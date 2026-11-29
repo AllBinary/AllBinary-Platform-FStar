@@ -1,0 +1,241 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.transform.info
+// jclass BasicViewData extends Object
+// jfield BasicViewData GENERICDIR USERDIR ADDRESSDIR BILLINGADDRESSDIR SHIPPINGADDRESSDIR COMMERCEDIR INVENTORYDIR BASKETDIR ITEMDIR MONEYDIR SHIPPINGDIR ORDERDIR ORDEREMAILDIR ORDERHISTORYDIR ORDERREVIEWDIR PAYMENTDIR GENERATIONDIR PRODUCTSDIR IGNOREXMLXSL REVIEWORDERVIEWXSL ORDERVIEWXSL INVENTORYXSL BASKETXSL CHECKOUTBASKETXSL MINIBASKETXSL BILLINGADDRESSCHANGEFORMXSL BILLINGADDRESSINPUTFORMXSL BILLINGADDRESSVIEWXSL SHIPPINGADDRESSCHANGEFORMXSL SHIPPINGADDRESSINPUTFORMXSL SHIPPINGADDRESSVIEWXSL NEWTAXADDRESSXSL EDITTAXADDRESSXSL SHIPPINGMETHODSXSL ORDERCUSTOMEREMAILVIEWXSL ORDERMANAGEREMAILVIEWXSL EDITCUSTOMERXSL ORDERHISTORYXSL PAYMENTVIEWXSL SUMMARYXSL PAYMENTGATEWAYOPTIONSXSL MAKEPAYMENTVIEWXSL
+let j_BasicViewData__sinit : ref int = alloc 0
+let j_BasicViewData__sv_instance : ref int = alloc 0
+and j_BasicViewData__sget_instance () : ML int =
+    jdrop (j_BasicViewData__clinit ());
+    !j_BasicViewData__sv_instance
+and j_BasicViewData__sset_instance (v:int) : ML int =
+  let v = alloc v in
+    jdrop (j_BasicViewData__clinit ());
+    j_BasicViewData__sv_instance := !v;
+    !v
+and j_BasicViewData__clinit () : ML int =
+    if (!j_BasicViewData__sinit <> 0) then (
+      0
+    ) else (
+      j_BasicViewData__sinit := 1;
+      jdrop (j_Object__clinit ());
+      j_BasicViewData__sv_instance := (j_BasicViewData__new_0 ());
+      0
+    )
+and j_BasicViewData__initFields (this:int) : ML int =
+  let this = alloc this in
+  let jres = alloc 0 in
+  (try jres := (
+    let jchunk1 () : ML unit =
+      jdrop (j_BasicViewData__uset_GENERICDIR !this (jr_str "generic/"));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_USERDIR !this (jr_concat (j_BasicViewData__uget_GENERICDIR !this) (jr_str "user/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_ADDRESSDIR !this (jr_concat (j_BasicViewData__uget_USERDIR !this) (jr_str "address/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_BILLINGADDRESSDIR !this (jr_concat (j_BasicViewData__uget_ADDRESSDIR !this) (jr_str "billing/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_SHIPPINGADDRESSDIR !this (jr_concat (j_BasicViewData__uget_ADDRESSDIR !this) (jr_str "shipping/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_COMMERCEDIR !this (jr_concat (j_BasicViewData__uget_USERDIR !this) (jr_str "commerce/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_INVENTORYDIR !this (jr_concat (j_BasicViewData__uget_COMMERCEDIR !this) (jr_str "inventory/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_BASKETDIR !this (jr_concat (j_BasicViewData__uget_INVENTORYDIR !this) (jr_str "basket/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_ITEMDIR !this (jr_concat (j_BasicViewData__uget_INVENTORYDIR !this) (jr_str "item/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_MONEYDIR !this (jr_concat (j_BasicViewData__uget_COMMERCEDIR !this) (jr_str "money/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_SHIPPINGDIR !this (jr_concat (j_BasicViewData__uget_COMMERCEDIR !this) (jr_str "shipping/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_ORDERDIR !this (jr_concat (j_BasicViewData__uget_INVENTORYDIR !this) (jr_str "order/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_ORDEREMAILDIR !this (jr_concat (j_BasicViewData__uget_ORDERDIR !this) (jr_str "email/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_ORDERHISTORYDIR !this (jr_concat (j_BasicViewData__uget_ORDERDIR !this) (jr_str "history/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_ORDERREVIEWDIR !this (jr_concat (j_BasicViewData__uget_ORDERDIR !this) (jr_str "review/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_PAYMENTDIR !this (jr_concat (j_BasicViewData__uget_MONEYDIR !this) (jr_str "payment/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_GENERATIONDIR !this (jr_concat (j_BasicViewData__uget_GENERICDIR !this) (jr_str "generation/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_PRODUCTSDIR !this (jr_concat (j_BasicViewData__uget_GENERICDIR !this) (jr_str "products/")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_IGNOREXMLXSL !this (jr_concat (j_BasicViewData__uget_GENERICDIR !this) (jr_str "ignoreXmlView.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_REVIEWORDERVIEWXSL !this (jr_concat (j_BasicViewData__uget_ORDERREVIEWDIR !this) (jr_str "reviewOrderView.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_ORDERVIEWXSL !this (j_BasicViewData__uget_REVIEWORDERVIEWXSL !this));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_INVENTORYXSL !this (jr_concat (j_BasicViewData__uget_INVENTORYDIR !this) (jr_str "inventory.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_BASKETXSL !this (jr_concat (j_BasicViewData__uget_BASKETDIR !this) (jr_str "basket.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_CHECKOUTBASKETXSL !this (jr_concat (j_BasicViewData__uget_BASKETDIR !this) (jr_str "staticBasket.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ))
+    in
+    let jchunk2 () : ML unit =
+      jdrop (j_BasicViewData__uset_MINIBASKETXSL !this (jr_concat (j_BasicViewData__uget_BASKETDIR !this) (jr_str "miniBasket.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_BILLINGADDRESSCHANGEFORMXSL !this (jr_concat (j_BasicViewData__uget_BILLINGADDRESSDIR !this) (jr_str "billingAddressChangeForm.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_BILLINGADDRESSINPUTFORMXSL !this (jr_concat (j_BasicViewData__uget_BILLINGADDRESSDIR !this) (jr_str "billingAddressInputForm.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_BILLINGADDRESSVIEWXSL !this (jr_concat (j_BasicViewData__uget_BILLINGADDRESSDIR !this) (jr_str "billingAddressView.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_SHIPPINGADDRESSCHANGEFORMXSL !this (jr_concat (j_BasicViewData__uget_SHIPPINGADDRESSDIR !this) (jr_str "shippingAddressChangeForm.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_SHIPPINGADDRESSINPUTFORMXSL !this (jr_concat (j_BasicViewData__uget_SHIPPINGADDRESSDIR !this) (jr_str "shippingAddressInputForm.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_SHIPPINGADDRESSVIEWXSL !this (jr_concat (j_BasicViewData__uget_SHIPPINGADDRESSDIR !this) (jr_str "shippingAddressView.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_NEWTAXADDRESSXSL !this (jr_concat (j_BasicViewData__uget_SHIPPINGADDRESSDIR !this) (jr_str "newTaxAddressView.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_EDITTAXADDRESSXSL !this (jr_concat (j_BasicViewData__uget_SHIPPINGADDRESSDIR !this) (jr_str "editTaxAddressView.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_SHIPPINGMETHODSXSL !this (jr_concat (j_BasicViewData__uget_SHIPPINGDIR !this) (jr_str "shippingMethods.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_ORDERCUSTOMEREMAILVIEWXSL !this (jr_concat (j_BasicViewData__uget_ORDEREMAILDIR !this) (jr_str "orderCustomerEmailView.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_ORDERMANAGEREMAILVIEWXSL !this (jr_concat (j_BasicViewData__uget_ORDEREMAILDIR !this) (jr_str "orderManagerEmailView.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_EDITCUSTOMERXSL !this (jr_concat (j_BasicViewData__uget_USERDIR !this) (jr_str "editCustomerInputForm.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_ORDERHISTORYXSL !this (jr_concat (j_BasicViewData__uget_ORDERHISTORYDIR !this) (jr_str "orderHistory.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_PAYMENTVIEWXSL !this (jr_concat (j_BasicViewData__uget_PAYMENTDIR !this) (jr_str "paymentView.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_SUMMARYXSL !this (jr_concat (j_BasicViewData__uget_ITEMDIR !this) (jr_str "summary/summary.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_PAYMENTGATEWAYOPTIONSXSL !this (jr_concat (j_BasicViewData__uget_PAYMENTDIR !this) (jr_str "paymentGatewayOptions.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      jdrop (j_BasicViewData__uset_MAKEPAYMENTVIEWXSL !this (jr_concat (jr_concat (j_BasicViewData__uget_PAYMENTDIR !this) (jr_str "invoice/")) (jr_str "makePayment.xsl")));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      (jres := 0; raise JRet)
+    in
+    jchunk1 ();
+    jchunk2 ();
+    0
+  ) with | JRet -> () | e -> raise e);
+  !jres
+and j_BasicViewData__s_getInstance_0 () : ML int =
+    jdrop (j_BasicViewData__clinit ());
+    (j_BasicViewData__sget_instance ())
+and j_BasicViewData__init_0 (this:int) : ML int =
+  let this = alloc this in
+    jdrop (j_Object__init_0 !this);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (j_BasicViewData__initFields !this);
+      0
+    )
+and j_BasicViewData__new_0 () : ML int =
+    jdrop (j_BasicViewData__clinit ());
+    let this = alloc (jnew jcid_BasicViewData jsize_BasicViewData) in
+    jdrop (j_BasicViewData__init_0 !this);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      !this
+    )
+

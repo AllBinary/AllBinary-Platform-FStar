@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMFStar</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMFStar</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryFStarM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryFStarM</module>
+
+        <module>../../../physics/MovementJavaLibraryFStarM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryFStarM</module>
+        <module>../../games/PickupGameJavaLibraryFStarM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryFStarM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryFStarM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryFStarM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryFStarM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryFStarM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryFStarM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryFStarM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryFStarM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryFStarM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryFStarM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryFStarM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryFStarM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryFStarM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryFStarM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryFStarM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryFStarM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryFStarM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryFStarM</module>
+        <module>../../games/CollisionLibraryFStarM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryFStarM</module>
+
+        <module>../../games/PickupLayerJavaLibraryFStarM</module>
+
+        <module>../../games/DamageGameJavaLibraryFStarM</module>
+        <module>../../games/DropJavaLibraryFStarM</module>
+        <module>../../games/WeaponLayerJavaLibraryFStarM</module>
+
+        <module>../../games/CombatGameJavaLibraryFStarM</module>
+        <module>../../games/LifeJavaLibraryFStarM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryFStarM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryFStarM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryFStarM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryFStarM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryFStarM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryFStarM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryFStarM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryFStarM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackFStarP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workfstar/j2me/games/strategy/rts/RTSGameJavaLibraryFStarP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryFStarP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryFStarM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryFStarM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryFStarM</module>
+
+        <module>../../input/TrackingEventJavaLibraryFStarM</module>
+        <module>../../../game/behavior/BehaviorLibraryFStarP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryFStarP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryFStarM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryFStarM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryFStarM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryFStarM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

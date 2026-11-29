@@ -1,0 +1,63 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2003 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input
+// jclass RTSPlayerLeftGameInputProcessor extends RTSPlayerGameInputProcessor
+let j_RTSPlayerLeftGameInputProcessor__sinit : ref int = alloc 0
+and j_RTSPlayerLeftGameInputProcessor__clinit () : ML int =
+    if (!j_RTSPlayerLeftGameInputProcessor__sinit <> 0) then (
+      0
+    ) else (
+      j_RTSPlayerLeftGameInputProcessor__sinit := 1;
+      jdrop (j_RTSPlayerGameInputProcessor__clinit ());
+      0
+    )
+and j_RTSPlayerLeftGameInputProcessor__initFields (this:int) : ML int =
+  let this = alloc this in
+    0
+and j_RTSPlayerLeftGameInputProcessor__init_1 (this:int) (p_rtsPlayerGameInput:int) : ML int =
+  let this = alloc this in
+  let p_rtsPlayerGameInput = alloc p_rtsPlayerGameInput in
+    let l_rtsPlayerGameInput = alloc !p_rtsPlayerGameInput in
+    jdrop (j_RTSPlayerGameInputProcessor__init_1 !this !l_rtsPlayerGameInput);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (j_RTSPlayerLeftGameInputProcessor__initFields !this);
+      0
+    )
+and j_RTSPlayerLeftGameInputProcessor__new_1 (p_rtsPlayerGameInput:int) : ML int =
+  let p_rtsPlayerGameInput = alloc p_rtsPlayerGameInput in
+    jdrop (j_RTSPlayerLeftGameInputProcessor__clinit ());
+    let this = alloc (jnew jcid_RTSPlayerLeftGameInputProcessor jsize_RTSPlayerLeftGameInputProcessor) in
+    jdrop (j_RTSPlayerLeftGameInputProcessor__init_1 !this !p_rtsPlayerGameInput);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      !this
+    )
+and j_RTSPlayerLeftGameInputProcessor__m_processEvent_2__pOO (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) : ML int =
+  let this = alloc this in
+  let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
+  let p_gameKeyEvent = alloc p_gameKeyEvent in
+    let l_allbinaryLayerManager = alloc !p_allbinaryLayerManager in
+    let l_gameKeyEvent = alloc !p_gameKeyEvent in
+    jdrop (jm_left_0 (j_RTSPlayerLeftGameInputProcessor__uget_rtsPlayerGameInput !this));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+

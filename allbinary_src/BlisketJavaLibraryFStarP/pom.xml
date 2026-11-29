@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPFStar</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPFStar</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryFStarP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryFStarM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryFStarM</module>        
+
+        <module>../data/DataTableInterfacesFStarM</module>
+        
+        <module>../QueueJavaLibraryFStarM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryFStarM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryFStarM</module>
+
+        <module>../JavaUtilLibraryFStarM</module>
+        <module>../NullInitInfoJavaLibraryFStarM</module>        
+        <module>../InitInfoJavaLibraryFStarM</module>
+        <module>../PreLoaderHttpJavaLibraryFStarM</module>
+        
+        <module>../TagsBaseJavaLibraryFStarM</module>
+        <module>../CustomLoaderJavaLibraryFStarM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryFStarM</module>
+        <module>../logic/data/file/FileJavaLibraryFStarM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryFStarM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryFStarM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryFStarM</module>
+
+        <module>../VisualStyleJavaLibraryFStarM</module>
+
+        <module>../ConfigurationJavaLibraryFStarM</module>
+
+        <module>../VisualTransformBaseJavaLibraryFStarM</module>
+
+        <module>../CategoryBaseJavaLibraryFStarM</module>
+        <module>../CategoryJavaLibraryFStarM</module>
+
+        <module>../UserJavaLibraryFStarM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryFStarM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryFStarM</module>
+        <module>../PaymentGatewayJavaLibraryFStarM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryFStarM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryFStarM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryFStarM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryFStarM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryFStarM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryFStarM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryFStarM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryFStarM</module>
+        <module>../data/EntityVisualTransformJavaLibraryFStarM</module>
+        <module>../data/EntityUserJavaLibraryFStarM</module>
+        <module>../data/EntityWorkflowJavaLibraryFStarM</module>
+
+        <module>../SMTPConfigurationJavaLibraryFStarM</module>
+        <module>../SMTPBaseJavaLibraryFStarM</module>
+
+        <module>../VisualTransformJavaLibraryFStarM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryFStarM</module>
+        <module>../GatewayJavaLibraryFStarM</module>
+        
+        <module>../WorkflowBaseJavaLibraryFStarM</module>
+        <module>../WorkflowJavaLibraryFStarM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryFStarM</module>
+        <module>../BlisketPreVOJavaLibraryFStarM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryFStarM</module>
+
+        <module>../UserCommerceJavaLibraryFStarM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryFStarM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryFStarM</module>
+        <module>../BlisketBaseJavaLibraryFStarM</module>
+
+        <module>../logging/LoggingGAEAllFStarM</module>
+        <module>../BlisketJavaLibraryFStarM</module>
+        
+    </modules>
+
+</project>
+

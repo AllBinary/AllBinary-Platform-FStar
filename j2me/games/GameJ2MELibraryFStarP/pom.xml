@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMFStar</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMFStar</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryFStarM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryFStarM</module>
+        <!--
+        <module>../../../../working_thirdpartyfstar/security/BouncyCastleDESJavaLibraryFStarM</module>
+        <module>../../../../working_thirdpartyfstar/communication/XmlRpc/XmlRpcJavaLibraryFStarM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryFStarM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryFStarM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryFStarM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryFStarM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryFStarM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryFStarM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryFStarM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryFStarM</module>
+
+        <module>../../DebugJavaLibraryFStarM</module>             
+        <module>../../ResourceLibraryFStarM</module>
+        <module>../../ResourceJ2MEJavaLibraryFStarM</module>
+        <!--<module>../../AndroidResourceLibraryFStarM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryFStarM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryFStarM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryFStarM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryFStarM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryFStarM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryFStarM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryFStarM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryFStarM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryFStarM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryFStarM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryFStarM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryFStarM</module>
+
+        <module>../../games/GameInputLibraryFStarM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryFStarM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryFStarM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryFStarM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryFStarM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryFStarM</module>   
+        <module>../../games/GameConfigurationJavaLibraryFStarM</module>
+
+        <module>../../games/GameIntermissionLibraryFStarM</module>
+
+        <module>../../GroupLibraryFStarM</module>
+
+        <module>../../input/NoSensorJavaLibraryFStarM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryFStarM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryFStarM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryFStarM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryFStarM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryFStarM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryFStarM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryFStarM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryFStarM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryFStarM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryFStarM</module>
+        <module>../../input/MotionGestureJavaLibraryFStarM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryFStarM</module>
+
+        <module>../../games/GameInputPersistanceLibraryFStarM</module>
+        <module>../../games/GameInputNoPersistanceLibraryFStarM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryFStarM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryFStarM</module>
+        <module>../../input/NoGyroSensorJavaLibraryFStarM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryFStarM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryFStarM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryFStarM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryFStarM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryFStarM</module>
+        <module>../../media/sound/SoundJ2MELibraryFStarM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryFStarM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryFStarM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryFStarM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryFStarM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryFStarM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryFStarM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryFStarM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryFStarM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryFStarM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryFStarM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryFStarM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryFStarM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryFStarM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryFStarM</module>
+        <module>../../games/GameResourceJavaLibraryFStarM</module>
+        <module>../../games/GameSoundsJavaLibraryFStarM</module>
+
+        <module>../../input/TouchInputLibraryFStarP</module>
+
+        <module>../../media/MediaDataFStarM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryFStarM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryFStarM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryFStarM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryFStarM</module>
+
+        <module>../../FullScreenNoneJavaLibraryFStarM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryFStarM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryFStarM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryFStarM</module>
+
+        <module>../../lib/TrigJ2MELibraryFStarM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryFStarM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryFStarM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryFStarM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryFStarM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryFStarM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryFStarM</module>
+
+        <module>../GameNotificationJavaLibraryFStarM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryFStarM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryFStarM</module>
+        <module>../SWTJavaLibraryFStarM</module>
+        <module>../GameJ2MELibraryFStarM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOFStarM</module>
+        -->
+    
+    </modules>
+
+</project>
+

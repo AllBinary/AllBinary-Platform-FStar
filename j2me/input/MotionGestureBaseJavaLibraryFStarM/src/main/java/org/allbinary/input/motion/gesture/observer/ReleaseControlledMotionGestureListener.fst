@@ -1,0 +1,276 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input.motion.gesture.observer
+// jclass ReleaseControlledMotionGestureListener extends Object implements MotionGestureEventListener
+// jfield ReleaseControlledMotionGestureListener logUtil commonStrings currentMotionGesture isMouseGestureOccurring motionGestureCollection signed
+let j_ReleaseControlledMotionGestureListener__sinit : ref int = alloc 0
+and j_ReleaseControlledMotionGestureListener__clinit () : ML int =
+    if (!j_ReleaseControlledMotionGestureListener__sinit <> 0) then (
+      0
+    ) else (
+      j_ReleaseControlledMotionGestureListener__sinit := 1;
+      jdrop (j_Object__clinit ());
+      0
+    )
+and j_ReleaseControlledMotionGestureListener__initFields (this:int) : ML int =
+  let this = alloc this in
+    jdrop (j_ReleaseControlledMotionGestureListener__uset_logUtil !this (j_LogUtil__s_getInstance_0 ()));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (j_ReleaseControlledMotionGestureListener__uset_commonStrings !this (j_CommonStrings__s_getInstance_0 ()));
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        jdrop (j_ReleaseControlledMotionGestureListener__uset_currentMotionGesture !this (jgetf_NO_MOTION (j_TouchMotionGestureFactory__s_getInstance_0 ())));
+        if (!jexc <> 0) then (
+          0
+        ) else (
+          jdrop (j_ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring !this 0);
+          if (!jexc <> 0) then (
+            0
+          ) else (
+            jdrop (j_ReleaseControlledMotionGestureListener__uset_motionGestureCollection !this (j_BasicArrayListD__new_0 ()));
+            if (!jexc <> 0) then (
+              0
+            ) else (
+              0
+            )
+          )
+        )
+      )
+    )
+and j_ReleaseControlledMotionGestureListener__init_1 (this:int) (p_signed:int) : ML int =
+  let this = alloc this in
+  let p_signed = alloc p_signed in
+    let l_signed = alloc !p_signed in
+    jdrop (j_Object__init_0 !this);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (j_ReleaseControlledMotionGestureListener__initFields !this);
+      jdrop (jm_putF_3__hSOS (j_ReleaseControlledMotionGestureListener__uget_logUtil !this) (jgetf_START (j_ReleaseControlledMotionGestureListener__uget_commonStrings !this)) !this (jgetf_CONSTRUCTOR (j_ReleaseControlledMotionGestureListener__uget_commonStrings !this)));
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        jdrop (j_ReleaseControlledMotionGestureListener__uset_signed !this !l_signed);
+        0
+      )
+    )
+and j_ReleaseControlledMotionGestureListener__new_1 (p_signed:int) : ML int =
+  let p_signed = alloc p_signed in
+    jdrop (j_ReleaseControlledMotionGestureListener__clinit ());
+    let this = alloc (jnew jcid_ReleaseControlledMotionGestureListener jsize_ReleaseControlledMotionGestureListener) in
+    jdrop (j_ReleaseControlledMotionGestureListener__init_1 !this !p_signed);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      !this
+    )
+and j_ReleaseControlledMotionGestureListener__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+  let this = alloc this in
+  let p_eventObject = alloc p_eventObject in
+    let l_eventObject = alloc !p_eventObject in
+    jdrop (j_ForcedLogUtil__s_log_2__hSO (jgetf_NOT_IMPLEMENTED (j_ReleaseControlledMotionGestureListener__uget_commonStrings !this)) !this);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+  let this = alloc this in
+  let p_ev = alloc p_ev in
+    let l_ev = alloc !p_ev in
+    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+  let this = alloc this in
+  let p_ev = alloc p_ev in
+    let l_ev = alloc !p_ev in
+    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+  let this = alloc this in
+  let p_ev = alloc p_ev in
+    let l_ev = alloc !p_ev in
+    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+  let this = alloc this in
+  let p_ev = alloc p_ev in
+    let l_ev = alloc !p_ev in
+    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+  let this = alloc this in
+  let p_ev = alloc p_ev in
+    let l_ev = alloc !p_ev in
+    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+  let this = alloc this in
+  let p_ev = alloc p_ev in
+    let l_ev = alloc !p_ev in
+    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+  let this = alloc this in
+  let p_ev = alloc p_ev in
+    let l_ev = alloc !p_ev in
+    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+  let this = alloc this in
+  let p_ev = alloc p_ev in
+    let l_ev = alloc !p_ev in
+    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+  let this = alloc this in
+  let p_ev = alloc p_ev in
+    let l_ev = alloc !p_ev in
+    jdrop (j_ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring !this 1);
+    jdrop (j_ReleaseControlledMotionGestureListener__uset_currentMotionGesture !this (jgetf_NO_MOTION (j_TouchMotionGestureFactory__s_getInstance_0 ())));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        0
+      )
+    )
+and j_ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO (this:int) (p_motionGestureEvent:int) : ML int =
+  let this = alloc this in
+  let p_motionGestureEvent = alloc p_motionGestureEvent in
+    let l_motionGestureEvent = alloc !p_motionGestureEvent in
+    0
+and j_ReleaseControlledMotionGestureListener__m_released_1__pO (this:int) (p_ev:int) : ML int =
+  let this = alloc this in
+  let p_ev = alloc p_ev in
+  let jres = alloc 0 in
+  (try jres := (
+    let l_ev = alloc !p_ev in
+    (try (
+      let rec jloop1 () : ML unit =
+        if true then (
+          (
+            (if ((j_ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring !this) = 0) then (
+              (jres := 0; raise JRet)
+            ));
+            jdrop (j_ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring !this 0);
+            jdrop (jm_onMotionGestureCompleted_1__hO (j_ReleaseControlledMotionGestureListener__uget_signed !this) (j_ReleaseControlledMotionGestureListener__uget_motionGestureCollection !this));
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            jdrop (jm_clear_0 (j_ReleaseControlledMotionGestureListener__uget_motionGestureCollection !this));
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            raise JBreak
+          );
+          jloop1 ()
+        ) in
+      jloop1 ()
+    ) with | JBreak -> () | e -> raise e);
+    (if (if (!jexc <> 0) then (jr_catch jcid_Exception) else false) then (
+      let l_e = alloc !jexc in
+      jexc := 0;
+      jdrop (jm_put_4__hSOSU (j_ReleaseControlledMotionGestureListener__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_EXCEPTION_LABEL (j_ReleaseControlledMotionGestureListener__uget_commonStrings !this))) (jm_toString_1__hU (j_StringUtil__s_getInstance_0 ()) (jm_getMotionGesture_0 !l_ev)))) !this (jr_str "release") !l_e);
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ))
+    ));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+  ) with | JRet -> () | e -> raise e);
+  !jres
+and j_ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+  let this = alloc this in
+  let p_ev = alloc p_ev in
+  let jres = alloc 0 in
+  (try jres := (
+    let l_ev = alloc !p_ev in
+    if ((j_ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring !this) = 0) then (
+      0
+    ) else (
+      let l_motionGestureInput = alloc (jm_getMotionGesture_0 !l_ev) in
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        (if (!l_motionGestureInput = (jgetf_PRESSED (j_TouchMotionGestureFactory__s_getInstance_0 ()))) then (
+          jdrop (jm_onPressedMotionGestureEvent_1__hO !this !l_ev);
+          (if (!jexc <> 0) then (
+            (jres := 0; raise JRet)
+          ))
+        ) else (
+          (if (!l_motionGestureInput = (jgetf_RELEASED (j_TouchMotionGestureFactory__s_getInstance_0 ()))) then (
+            jdrop (jm_released_1__hO !this !l_ev);
+            (if (!jexc <> 0) then (
+              (jres := 0; raise JRet)
+            ))
+          ) else (
+            (if ((j_ReleaseControlledMotionGestureListener__uget_currentMotionGesture !this) <> !l_motionGestureInput) then (
+              jdrop (j_ReleaseControlledMotionGestureListener__uset_currentMotionGesture !this !l_motionGestureInput);
+              jdrop (jm_add_1__hU (j_ReleaseControlledMotionGestureListener__uget_motionGestureCollection !this) (jm_getMotionGesture_0 !l_ev));
+              (if (!jexc <> 0) then (
+                (jres := 0; raise JRet)
+              ))
+            ))
+          ))
+        ));
+        0
+      )
+    )
+  ) with | JRet -> () | e -> raise e);
+  !jres
+

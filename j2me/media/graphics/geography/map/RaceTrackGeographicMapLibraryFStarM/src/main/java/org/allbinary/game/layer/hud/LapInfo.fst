@@ -1,0 +1,119 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer.hud
+// jclass LapInfo extends Object
+// jfield LapInfo numberOfLaps totalLaps
+let j_LapInfo__sinit : ref int = alloc 0
+let j_LapInfo__sv_NULL_LAP_INFO : ref int = alloc 0
+and j_LapInfo__sget_NULL_LAP_INFO () : ML int =
+    jdrop (j_LapInfo__clinit ());
+    !j_LapInfo__sv_NULL_LAP_INFO
+and j_LapInfo__sset_NULL_LAP_INFO (v:int) : ML int =
+  let v = alloc v in
+    jdrop (j_LapInfo__clinit ());
+    j_LapInfo__sv_NULL_LAP_INFO := !v;
+    !v
+and j_LapInfo__clinit () : ML int =
+    if (!j_LapInfo__sinit <> 0) then (
+      0
+    ) else (
+      j_LapInfo__sinit := 1;
+      jdrop (j_Object__clinit ());
+      j_LapInfo__sv_NULL_LAP_INFO := (j_LapInfo__new_1 (-1));
+      0
+    )
+and j_LapInfo__initFields (this:int) : ML int =
+  let this = alloc this in
+    0
+and j_LapInfo__init_1 (this:int) (p_totalLaps:int) : ML int =
+  let this = alloc this in
+  let p_totalLaps = alloc p_totalLaps in
+    let l_totalLaps = alloc !p_totalLaps in
+    jdrop (j_Object__init_0 !this);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (j_LapInfo__initFields !this);
+      jdrop (j_LapInfo__uset_totalLaps !this !l_totalLaps);
+      jdrop (j_LapInfo__uset_numberOfLaps !this 1);
+      0
+    )
+and j_LapInfo__new_1 (p_totalLaps:int) : ML int =
+  let p_totalLaps = alloc p_totalLaps in
+    jdrop (j_LapInfo__clinit ());
+    let this = alloc (jnew jcid_LapInfo jsize_LapInfo) in
+    jdrop (j_LapInfo__init_1 !this !p_totalLaps);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      !this
+    )
+and j_LapInfo__m_add_0 (this:int) : ML int =
+  let this = alloc this in
+    jdrop (j_LapInfo__uset_numberOfLaps !this (ji (jw ((j_LapInfo__uget_numberOfLaps !this) + 1))));
+    0
+and j_LapInfo__m_getCurrentLap_0 (this:int) : ML int =
+  let this = alloc this in
+    (j_LapInfo__uget_numberOfLaps !this)
+and j_LapInfo__m_getTotalLaps_0 (this:int) : ML int =
+  let this = alloc this in
+    (j_LapInfo__uget_totalLaps !this)
+and j_LapInfo__m_isDone_0 (this:int) : ML int =
+  let this = alloc this in
+    if ((j_LapInfo__uget_numberOfLaps !this) >= (j_LapInfo__uget_totalLaps !this)) then (
+      1
+    ) else (
+      0
+    )
+and j_LapInfo__m_toString_0 (this:int) : ML int =
+  let this = alloc this in
+    let l_stringBuffer = alloc (j_StringMaker__new_0 ()) in
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (jm_append_1__hS !l_stringBuffer (jr_str "isDone: "));
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        jdrop (jm_appendboolean_1__hZ !l_stringBuffer (jm_isDone_0 !this));
+        if (!jexc <> 0) then (
+          0
+        ) else (
+          jdrop (jm_append_1__hS !l_stringBuffer (jr_str " CurrentLap: "));
+          if (!jexc <> 0) then (
+            0
+          ) else (
+            jdrop (jm_appendint_1__hI !l_stringBuffer (jm_getCurrentLap_0 !this));
+            if (!jexc <> 0) then (
+              0
+            ) else (
+              jdrop (jm_append_1__hS !l_stringBuffer (jr_str " Total Laps: "));
+              if (!jexc <> 0) then (
+                0
+              ) else (
+                jdrop (jm_appendint_1__hI !l_stringBuffer (jm_getTotalLaps_0 !this));
+                if (!jexc <> 0) then (
+                  0
+                ) else (
+                  (jm_toString_0 !l_stringBuffer)
+                )
+              )
+            )
+          )
+        )
+      )
+    )
+

@@ -1,0 +1,149 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.log
+// jclass XmlRpcRemoteLogClient extends XmlRpcAbeClient
+// jfield XmlRpcRemoteLogClient noCrypt
+let j_XmlRpcRemoteLogClient__sinit : ref int = alloc 0
+and j_XmlRpcRemoteLogClient__clinit () : ML int =
+    if (!j_XmlRpcRemoteLogClient__sinit <> 0) then (
+      0
+    ) else (
+      j_XmlRpcRemoteLogClient__sinit := 1;
+      jdrop (j_XmlRpcAbeClient__clinit ());
+      0
+    )
+and j_XmlRpcRemoteLogClient__initFields (this:int) : ML int =
+  let this = alloc this in
+    jdrop (j_XmlRpcRemoteLogClient__uset_noCrypt !this (j_NoCrypt__new_0 ()));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_XmlRpcRemoteLogClient__init_1 (this:int) (p_clientInfo:int) : ML int =
+  let this = alloc this in
+  let p_clientInfo = alloc p_clientInfo in
+    let l_clientInfo = alloc !p_clientInfo in
+    jdrop (j_XmlRpcAbeClient__init_2 !this !l_clientInfo (jr_str "SSLLogServ.logUtil"));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (j_XmlRpcRemoteLogClient__initFields !this);
+      0
+    )
+and j_XmlRpcRemoteLogClient__new_1 (p_clientInfo:int) : ML int =
+  let p_clientInfo = alloc p_clientInfo in
+    jdrop (j_XmlRpcRemoteLogClient__clinit ());
+    let this = alloc (jnew jcid_XmlRpcRemoteLogClient jsize_XmlRpcRemoteLogClient) in
+    jdrop (j_XmlRpcRemoteLogClient__init_1 !this !p_clientInfo);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      !this
+    )
+and j_XmlRpcRemoteLogClient__m_get_1__pO (this:int) (p_anyType:int) : ML int =
+  let this = alloc this in
+  let p_anyType = alloc p_anyType in
+  let jres = alloc 0 in
+  (try jres := (
+    let l_anyType = alloc !p_anyType in
+    (try (
+      let rec jloop1 () : ML unit =
+        if true then (
+          (
+            let l_param = alloc (j_BasicArrayListD__new_0 ()) in
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            let l_serverUrl = alloc (jm_getLicenseServer_1__hI (j_XmlRpcRemoteLogClient__u_getClientInfo_0 !this) (jm_getServer_0 !this)) in
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            let l_index = alloc (jm_lastIndexOf_1__hS !l_serverUrl (jr_str "/")) in
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            l_serverUrl := (jr_concat (jm_substring_2__hII !l_serverUrl 0 (ji (jw (!l_index + 1)))) (jr_str "logservssl.php"));
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            let l_xmlRpcClient = alloc (j_XmlRpcClient__new_1 !l_serverUrl) in
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            jdrop (jm_setClient_1__hO !this !l_xmlRpcClient);
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            jdrop (jm_setBasicAuthentication_2__hSS !l_xmlRpcClient (jgetf_EMPTY_STRING (j_StringUtil__s_getInstance_0 ())) (jgetf_EMPTY_STRING (j_StringUtil__s_getInstance_0 ())));
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            let l_hashtable = alloc !l_anyType in
+            jdrop (jm_add_1__hO !l_param !l_hashtable);
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            let l_result = alloc (jm_executeWithCrypt_3__hUOO !l_xmlRpcClient (jm_getRemoteMethod_0 !this) !l_param (j_XmlRpcRemoteLogClient__uget_noCrypt !this)) in
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            jdrop (jr_println (jr_concat (jr_concat (jgetf_RESULT_ (j_CommonLabels__s_getInstance_0 ())) (jgetf_NEW_LINE (j_CommonSeps__s_getInstance_0 ()))) (jm_toString_0 !l_result)));
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            (jres := !l_result; raise JRet)
+          );
+          jloop1 ()
+        ) in
+      jloop1 ()
+    ) with | JBreak -> () | e -> raise e);
+    (if (if (!jexc <> 0) then (jr_catch jcid_IOException) else false) then (
+      let l_e = alloc !jexc in
+      jexc := 0;
+      jdrop (jr_println (jr_str "IOException Trying Other Servers"));
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ));
+      (if ((jm_startsWith_1__hU (jm_getMessage_0 !l_e) (j_XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED !this)) = 0) then (
+        (jres := (jm_tryAnother_1__hO !this !l_anyType); raise JRet)
+      ) else (
+        jdrop (jthrow (j_Exception__new_1 (j_XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG !this)));
+        (if (!jexc <> 0) then (
+          (jres := 0; raise JRet)
+        ))
+      ))
+    ) else (
+      (if (if (!jexc <> 0) then (jr_catch jcid_XmlRpcException) else false) then (
+        let l_e = alloc !jexc in
+        jexc := 0;
+        (jres := (jm_tryAnother_1__hO !this !l_anyType); raise JRet)
+      ) else (
+        (if (if (!jexc <> 0) then (jr_catch jcid_Exception) else false) then (
+          let l_e = alloc !jexc in
+          jexc := 0;
+          (jres := (jm_tryAnother_1__hO !this !l_anyType); raise JRet)
+        ))
+      ))
+    ));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+  ) with | JRet -> () | e -> raise e);
+  !jres
+

@@ -1,0 +1,124 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.business.context
+// jclass HttpContextView extends HttpComponentView
+// jfield HttpContextView logUtil commonStrings
+let j_HttpContextView__sinit : ref int = alloc 0
+and j_HttpContextView__clinit () : ML int =
+    if (!j_HttpContextView__sinit <> 0) then (
+      0
+    ) else (
+      j_HttpContextView__sinit := 1;
+      jdrop (j_HttpComponentView__clinit ());
+      0
+    )
+and j_HttpContextView__initFields (this:int) : ML int =
+  let this = alloc this in
+    jdrop (j_HttpContextView__uset_logUtil !this (j_LogUtil__s_getInstance_0 ()));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (j_HttpContextView__uset_commonStrings !this (j_CommonStrings__s_getInstance_0 ()));
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        0
+      )
+    )
+and j_HttpContextView__init_1 (this:int) (p_transformInfoInterface:int) : ML int =
+  let this = alloc this in
+  let p_transformInfoInterface = alloc p_transformInfoInterface in
+  let jres = alloc 0 in
+  (try jres := (
+    let l_transformInfoInterface = alloc !p_transformInfoInterface in
+    jdrop (j_HttpComponentView__init_1 !this !l_transformInfoInterface);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (j_HttpContextView__initFields !this);
+      (if (jm_contains_1__hU (j_LogConfigTypes__sget_LOGGING ()) (jgetf_VIEW (j_LogConfigTypeFactory__s_getInstance_0 ())) <> 0) then (
+        jdrop (jm_putF_3__hSOS (j_HttpContextView__uget_logUtil !this) (jr_concat (jr_str "View Name: ") (jm_getName_0 !l_transformInfoInterface)) !this (jgetf_CONSTRUCTOR (j_HttpContextView__uget_commonStrings !this)));
+        (if (!jexc <> 0) then (
+          (jres := 0; raise JRet)
+        ))
+      ));
+      jdrop (jm_setTransformDocumentInterface_1__hU !this (j_TransformHttpRequestDocumentFactory__s_getInstance_2__hUU (jm_getPageContext_0 !this) (jm_getWeblisketSession_0 !this)));
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        0
+      )
+    )
+  ) with | JRet -> () | e -> raise e);
+  !jres
+and j_HttpContextView__new_1 (p_transformInfoInterface:int) : ML int =
+  let p_transformInfoInterface = alloc p_transformInfoInterface in
+    jdrop (j_HttpContextView__clinit ());
+    let this = alloc (jnew jcid_HttpContextView jsize_HttpContextView) in
+    jdrop (j_HttpContextView__init_1 !this !p_transformInfoInterface);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      !this
+    )
+and j_HttpContextView__m_view_0 (this:int) : ML int =
+  let this = alloc this in
+  let jres = alloc 0 in
+  (try jres := (
+    (try (
+      let rec jloop1 () : ML unit =
+        if true then (
+          (
+            jdrop (jm_toXmlDoc_0 !this);
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            let l_success = alloc (j_XmlDocumentHelper__s_toString_1__hU (jm_getDoc_0 !this)) in
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            let l_result = alloc (jm_translate_1__hS (j_ContextTransformer__new_2 (j_HttpContextView__uget_abeClientInformation !this) (jm_getTransformInfoInterface_0 !this)) !l_success) in
+            (if (!jexc <> 0) then (
+              raise JBreak
+            ));
+            (jres := !l_result; raise JRet)
+          );
+          jloop1 ()
+        ) in
+      jloop1 ()
+    ) with | JBreak -> () | e -> raise e);
+    (if (if (!jexc <> 0) then (jr_catch jcid_Exception) else false) then (
+      let l_e = alloc !jexc in
+      jexc := 0;
+      (if (jm_contains_1__hU (j_LogConfigTypes__sget_LOGGING ()) (jgetf_VIEWERROR (j_LogConfigTypeFactory__s_getInstance_0 ())) <> 0) then (
+        jdrop (jm_put_4__hSOSU (j_HttpContextView__uget_logUtil !this) (jgetf_EXCEPTION (j_HttpContextView__uget_commonStrings !this)) !this (jr_str "view") !l_e);
+        (if (!jexc <> 0) then (
+          (jres := 0; raise JRet)
+        ))
+      ));
+      jdrop (jthrow !l_e);
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ))
+    ));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+  ) with | JRet -> () | e -> raise e);
+  !jres
+

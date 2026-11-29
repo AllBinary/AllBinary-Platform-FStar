@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMFStar</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMFStar</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryFStarM</module>
+        <module>../TempBaseJavaLibraryFStarM</module>
+        
+        <module>../../allbinary_src/LogFStarM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcFStarM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryFStarM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryFStarM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryFStarM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryFStarM</module>
+
+        <module>../ExceptionHTMLJavaLibraryFStarM</module>
+        <module>../J2MEExceptionLibraryFStarM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryFStarM</module>
+        <module>../J2MEUtilJavaLibraryFStarM</module>
+        <module>../J2MEColorJavaLibraryFStarM</module>
+        <module>../EventJ2MELibraryFStarM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryFStarM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryFStarM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryFStarM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryFStarM</module>-->
+        <module>../logging/LoggingNoneFStarM</module>
+        <module>../logging/LoggingJ2MEAllFStarM</module>
+        <module>../logging/LoggingJ2MEExceptionFStarM</module>
+        <!--<module>../logging/LoggingAndroidAllFStarM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionFStarM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryFStarM</module>
+        
+        <module>../lib/BaseMathLibraryFStarM</module>
+        <module>../lib/BasicMathLibraryFStarM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryFStarM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryFStarM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryFStarM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryFStarM</module>
+        <module>../time/TimeJavaLibraryFStarM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryFStarM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryFStarM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryFStarM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryFStarM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryFStarM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOFStarM</module>
+
+        <module>../lib/TrigBaseLibraryFStarM</module>
+
+    </modules>
+
+</project>
+

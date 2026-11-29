@@ -1,0 +1,151 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.audio
+// jclass AllBinaryMediaManager extends Object
+let j_AllBinaryMediaManager__sinit : ref int = alloc 0
+let j_AllBinaryMediaManager__sv_THIS : ref int = alloc 0
+and j_AllBinaryMediaManager__sget_THIS () : ML int =
+    jdrop (j_AllBinaryMediaManager__clinit ());
+    !j_AllBinaryMediaManager__sv_THIS
+and j_AllBinaryMediaManager__sset_THIS (v:int) : ML int =
+  let v = alloc v in
+    jdrop (j_AllBinaryMediaManager__clinit ());
+    j_AllBinaryMediaManager__sv_THIS := !v;
+    !v
+and j_AllBinaryMediaManager__clinit () : ML int =
+    if (!j_AllBinaryMediaManager__sinit <> 0) then (
+      0
+    ) else (
+      j_AllBinaryMediaManager__sinit := 1;
+      jdrop (j_Object__clinit ());
+      j_AllBinaryMediaManager__sv_THIS := (jr_str "AllBinaryMediaManagerHTML5");
+      0
+    )
+and j_AllBinaryMediaManager__initFields (this:int) : ML int =
+  let this = alloc this in
+    0
+and j_AllBinaryMediaManager__init_0 (this:int) : ML int =
+  let this = alloc this in
+    jdrop (j_Object__init_0 !this);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (j_AllBinaryMediaManager__initFields !this);
+      0
+    )
+and j_AllBinaryMediaManager__new_0 () : ML int =
+    jdrop (j_AllBinaryMediaManager__clinit ());
+    let this = alloc (jnew jcid_AllBinaryMediaManager jsize_AllBinaryMediaManager) in
+    jdrop (j_AllBinaryMediaManager__init_0 !this);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      !this
+    )
+and j_AllBinaryMediaManager__s_isMuted_0 () : ML int =
+    jdrop (j_AllBinaryMediaManager__clinit ());
+    0
+and j_AllBinaryMediaManager__s_setMuted_1__pZ (p_aMuted:int) : ML int =
+  let p_aMuted = alloc p_aMuted in
+    jdrop (j_AllBinaryMediaManager__clinit ());
+    let l_aMuted = alloc !p_aMuted in
+    0
+and j_AllBinaryMediaManager__s_update_0 () : ML int =
+    jdrop (j_AllBinaryMediaManager__clinit ());
+    1
+and j_AllBinaryMediaManager__s_init_1__pO (p_soundsFactoryInterface:int) : ML int =
+  let p_soundsFactoryInterface = alloc p_soundsFactoryInterface in
+    jdrop (j_AllBinaryMediaManager__clinit ());
+    let l_soundsFactoryInterface = alloc !p_soundsFactoryInterface in
+    let l_logUtil = alloc (j_LogUtil__s_getInstance_0 ()) in
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      let l_commonString = alloc (j_CommonStrings__s_getInstance_0 ()) in
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        jdrop (jm_putF_3__hSSS !l_logUtil (jgetf_START !l_commonString) (j_AllBinaryMediaManager__sget_THIS ()) (jgetf_INIT !l_commonString));
+        if (!jexc <> 0) then (
+          0
+        ) else (
+          jdrop (jm_addNormalPortion_2__hIS (j_ProgressCanvasFactory__s_getInstance_0 ()) 50 (jr_str "Media Manager"));
+          if (!jexc <> 0) then (
+            0
+          ) else (
+            jdrop (jm_init_0 (j_Sounds__new_1 !l_soundsFactoryInterface));
+            if (!jexc <> 0) then (
+              0
+            ) else (
+              0
+            )
+          )
+        )
+      )
+    )
+and j_AllBinaryMediaManager__s_shutdown_1__pO (p_soundsFactoryInterface:int) : ML int =
+  let p_soundsFactoryInterface = alloc p_soundsFactoryInterface in
+    jdrop (j_AllBinaryMediaManager__clinit ());
+    let l_soundsFactoryInterface = alloc !p_soundsFactoryInterface in
+    jdrop (jm_stopAll_0 (j_Sounds__new_1 !l_soundsFactoryInterface));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (jm_closeAll_0 (j_Sounds__new_1 !l_soundsFactoryInterface));
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        jdrop (jm_gc_0 (j_TsUtil__s_getInstance_0 ()));
+        if (!jexc <> 0) then (
+          0
+        ) else (
+          0
+        )
+      )
+    )
+and j_AllBinaryMediaManager__s_createPlayer_1__pS (p_resource:int) : ML int =
+  let p_resource = alloc p_resource in
+    jdrop (j_AllBinaryMediaManager__clinit ());
+    let l_resource = alloc !p_resource in
+    if (jm_isFeature_1__hU (j_Features__s_getInstance_0 ()) (jgetf_SOUND (j_GameFeatureFactory__s_getInstance_0 ())) <> 0) then (
+      if ((jm_compareTo_2__hSS (j_TsUtil__s_getInstance_0 ()) !l_resource (j_Manager__sget_TONE_DEVICE_LOCATOR ())) = 0) then (
+        (j_Manager__s_createPlayer_1__hS !l_resource)
+      ) else (
+        (j_Manager__s_createPlayer_1__hS (jm_substring_2__hII !l_resource 0 (ji (jw ((jm_length_0 !l_resource) - 4)))))
+      )
+    ) else (
+      (j_NoPlayer__sget_NO_PLAYER ())
+    )
+and j_AllBinaryMediaManager__s_playTone_3__pIII (p_frequency:int) (p_time:int) (p_volume:int) : ML int =
+  let p_frequency = alloc p_frequency in
+  let p_time = alloc p_time in
+  let p_volume = alloc p_volume in
+  let jres = alloc 0 in
+  (try jres := (
+    jdrop (j_AllBinaryMediaManager__clinit ());
+    let l_frequency = alloc !p_frequency in
+    let l_time = alloc !p_time in
+    let l_volume = alloc !p_volume in
+    (if (jm_isFeature_1__hU (j_Features__s_getInstance_0 ()) (jgetf_SOUND (j_GameFeatureFactory__s_getInstance_0 ())) <> 0) then (
+      jdrop (j_Manager__s_playTone_3__hIII !l_frequency !l_time !l_volume);
+      (if (!jexc <> 0) then (
+        (jres := 0; raise JRet)
+      ))
+    ));
+    0
+  ) with | JRet -> () | e -> raise e);
+  !jres
+

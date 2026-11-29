@@ -1,0 +1,72 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input
+// jclass GameInputLayerProcessor extends LayerProcessor
+let j_GameInputLayerProcessor__sinit : ref int = alloc 0
+and j_GameInputLayerProcessor__clinit () : ML int =
+    if (!j_GameInputLayerProcessor__sinit <> 0) then (
+      0
+    ) else (
+      j_GameInputLayerProcessor__sinit := 1;
+      jdrop (j_LayerProcessor__clinit ());
+      0
+    )
+and j_GameInputLayerProcessor__initFields (this:int) : ML int =
+  let this = alloc this in
+    0
+and j_GameInputLayerProcessor__init_0 (this:int) : ML int =
+  let this = alloc this in
+    jdrop (j_LayerProcessor__init_1 !this (j_GameInputLayerManager__new_0 ()));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (j_GameInputLayerProcessor__initFields !this);
+      0
+    )
+and j_GameInputLayerProcessor__new_0 () : ML int =
+    jdrop (j_GameInputLayerProcessor__clinit ());
+    let this = alloc (jnew jcid_GameInputLayerProcessor jsize_GameInputLayerProcessor) in
+    jdrop (j_GameInputLayerProcessor__init_0 !this);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      !this
+    )
+and j_GameInputLayerProcessor__m_processAt_3__pOOI (this:int) (p_allBinaryLayerManager:int) (p_layerInterface:int) (p_index:int) : ML int =
+  let this = alloc this in
+  let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
+  let p_layerInterface = alloc p_layerInterface in
+  let p_index = alloc p_index in
+    let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
+    let l_layerInterface = alloc !p_layerInterface in
+    let l_index = alloc !p_index in
+    let l_gameInputInterface = alloc !l_layerInterface in
+    jdrop (jm_processInput_1__hO !l_gameInputInterface !l_allBinaryLayerManager);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_GameInputLayerProcessor__m_isProcessorLayer_1__pO (this:int) (p_layerInterface:int) : ML int =
+  let this = alloc this in
+  let p_layerInterface = alloc p_layerInterface in
+    let l_layerInterface = alloc !p_layerInterface in
+    if (jm_implmentsGameInputInterface_0 !l_layerInterface <> 0) then (
+      1
+    ) else (
+      0
+    )
+

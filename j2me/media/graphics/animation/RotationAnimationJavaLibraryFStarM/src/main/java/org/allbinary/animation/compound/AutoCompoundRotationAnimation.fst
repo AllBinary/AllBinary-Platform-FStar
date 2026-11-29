@@ -1,0 +1,301 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation.compound
+// jclass AutoCompoundRotationAnimation extends RotationAnimation implements CompoundAnimationInterface
+// jfield AutoCompoundRotationAnimation animationInterfaceArray
+let j_AutoCompoundRotationAnimation__sinit : ref int = alloc 0
+and j_AutoCompoundRotationAnimation__clinit () : ML int =
+    if (!j_AutoCompoundRotationAnimation__sinit <> 0) then (
+      0
+    ) else (
+      j_AutoCompoundRotationAnimation__sinit := 1;
+      jdrop (j_RotationAnimation__clinit ());
+      0
+    )
+and j_AutoCompoundRotationAnimation__initFields (this:int) : ML int =
+  let this = alloc this in
+    0
+and j_AutoCompoundRotationAnimation__init_2 (this:int) (p_animationInterfaceArray:int) (p_animationBehavior:int) : ML int =
+  let this = alloc this in
+  let p_animationInterfaceArray = alloc p_animationInterfaceArray in
+  let p_animationBehavior = alloc p_animationBehavior in
+    let l_animationInterfaceArray = alloc !p_animationInterfaceArray in
+    let l_animationBehavior = alloc !p_animationBehavior in
+    jdrop (j_RotationAnimation__init_3 !this (j_AngleInfo__s_getInstance_1__hI (jgetf_QUARTER_TOTAL_ANGLE (j_AngleFactory__s_getInstance_0 ()))) (j_CircularIndexUtil__s_createInstance_1__hI 4) !l_animationBehavior);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (j_AutoCompoundRotationAnimation__initFields !this);
+      jdrop (j_AutoCompoundRotationAnimation__uset_animationInterfaceArray !this !l_animationInterfaceArray);
+      jdrop (j_AutoCompoundRotationAnimation__uset_circularIndexUtil !this (j_CircularIndexUtil__s_createInstance_1__hI (jr_alen (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this))));
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        0
+      )
+    )
+and j_AutoCompoundRotationAnimation__new_2 (p_animationInterfaceArray:int) (p_animationBehavior:int) : ML int =
+  let p_animationInterfaceArray = alloc p_animationInterfaceArray in
+  let p_animationBehavior = alloc p_animationBehavior in
+    jdrop (j_AutoCompoundRotationAnimation__clinit ());
+    let this = alloc (jnew jcid_AutoCompoundRotationAnimation jsize_AutoCompoundRotationAnimation) in
+    jdrop (j_AutoCompoundRotationAnimation__init_2 !this !p_animationInterfaceArray !p_animationBehavior);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      !this
+    )
+and j_AutoCompoundRotationAnimation__m_setFrame_1__pI (this:int) (p_index:int) : ML int =
+  let this = alloc this in
+  let p_index = alloc p_index in
+    let l_index = alloc !p_index in
+    jdrop (jm_setFrame_1__hI (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))) !l_index);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_AutoCompoundRotationAnimation__m_getFrame_0 (this:int) : ML int =
+  let this = alloc this in
+    (jm_getFrame_0 (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))))
+and j_AutoCompoundRotationAnimation__m_getAnimationSize_0 (this:int) : ML int =
+  let this = alloc this in
+    (jm_getAnimationSize_0 (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))))
+and j_AutoCompoundRotationAnimation__m_getSize_0 (this:int) : ML int =
+  let this = alloc this in
+    (jm_getSize_0 (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))))
+and j_AutoCompoundRotationAnimation__m_previousFrame_0 (this:int) : ML int =
+  let this = alloc this in
+    jdrop (jm_previous_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (jm_previousFrame_0 (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))));
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        0
+      )
+    )
+and j_AutoCompoundRotationAnimation__m_nextFrame_0 (this:int) : ML int =
+  let this = alloc this in
+    jdrop (jm_next_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (jm_nextFrame_0 (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))));
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        0
+      )
+    )
+and j_AutoCompoundRotationAnimation__m_previousRotation_0 (this:int) : ML int =
+  let this = alloc this in
+    jdrop (jm_previousRotation_0 (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_AutoCompoundRotationAnimation__m_nextRotation_0 (this:int) : ML int =
+  let this = alloc this in
+    jdrop (jm_nextRotation_0 (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_AutoCompoundRotationAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+  let this = alloc this in
+  let p_sequence = alloc p_sequence in
+    let l_sequence = alloc !p_sequence in
+    0
+and j_AutoCompoundRotationAnimation__m_getSequence_0 (this:int) : ML int =
+  let this = alloc this in
+    (j_PrimitiveIntUtil__s_getArrayInstance_0 ())
+and j_AutoCompoundRotationAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+  let this = alloc this in
+  let p_graphics = alloc p_graphics in
+  let p_x = alloc p_x in
+  let p_y = alloc p_y in
+    let l_graphics = alloc !p_graphics in
+    let l_x = alloc !p_x in
+    let l_y = alloc !p_y in
+    jdrop (jm_paintXY_3__hOII (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))) !l_graphics !l_x !l_y);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+  let this = alloc this in
+  let p_graphics = alloc p_graphics in
+  let p_x = alloc p_x in
+  let p_y = alloc p_y in
+  let p_z = alloc p_z in
+    let l_graphics = alloc !p_graphics in
+    let l_x = alloc !p_x in
+    let l_y = alloc !p_y in
+    let l_z = alloc !p_z in
+    jdrop (jm_paintThreedXYZ_4__hOIII (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))) !l_graphics !l_x !l_y !l_z);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_AutoCompoundRotationAnimation__m_getCurrentAnimation_0 (this:int) : ML int =
+  let this = alloc this in
+    (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this)))
+and j_AutoCompoundRotationAnimation__m_nextAnimation_0 (this:int) : ML int =
+  let this = alloc this in
+    let l_frame = alloc (jm_getFrame_0 !this) in
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (jm_next_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this));
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        jdrop (jm_setFrame_1__hI !this !l_frame);
+        if (!jexc <> 0) then (
+          0
+        ) else (
+          0
+        )
+      )
+    )
+and j_AutoCompoundRotationAnimation__m_previousAnimation_0 (this:int) : ML int =
+  let this = alloc this in
+    let l_frame = alloc (jm_getFrame_0 !this) in
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (jm_previous_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this));
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        jdrop (jm_setFrame_1__hI !this !l_frame);
+        if (!jexc <> 0) then (
+          0
+        ) else (
+          0
+        )
+      )
+    )
+and j_AutoCompoundRotationAnimation__m_setAnimation_1__pI (this:int) (p_index:int) : ML int =
+  let this = alloc this in
+  let p_index = alloc p_index in
+    let l_index = alloc !p_index in
+    let l_frame = alloc (jm_getFrame_0 !this) in
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      jdrop (jm_setIndex_1__hI (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this) !l_index);
+      if (!jexc <> 0) then (
+        0
+      ) else (
+        jdrop (jm_setFrame_1__hI !this !l_frame);
+        if (!jexc <> 0) then (
+          0
+        ) else (
+          0
+        )
+      )
+    )
+and j_AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO (this:int) (p_direction:int) : ML int =
+  let this = alloc this in
+  let p_direction = alloc p_direction in
+    let l_direction = alloc !p_direction in
+    jdrop (jm_setFrameByDirection_1__hO (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))) !l_direction);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO (this:int) (p_angle:int) : ML int =
+  let this = alloc this in
+  let p_angle = alloc p_angle in
+    let l_angle = alloc !p_angle in
+    jdrop (jm_setFrameToAngle_1__hO (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))) !l_angle);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO (this:int) (p_newAngle:int) : ML int =
+  let this = alloc this in
+  let p_newAngle = alloc p_newAngle in
+    let l_newAngle = alloc !p_newAngle in
+    jdrop (jm_adjustFrame_1__hI !this (jm_getValue_0 !l_newAngle));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_AutoCompoundRotationAnimation__m_adjustFrame_1__pI (this:int) (p_angle:int) : ML int =
+  let this = alloc this in
+  let p_angle = alloc p_angle in
+    let l_angle = alloc !p_angle in
+    jdrop (jm_adjustFrame_1__hI (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))) !l_angle);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_AutoCompoundRotationAnimation__m_getAngleInfoP_0 (this:int) : ML int =
+  let this = alloc this in
+    (jm_getAngleInfoP_0 (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) (jm_getIndex_0 (j_AutoCompoundRotationAnimation__uget_circularIndexUtil !this))))
+and j_AutoCompoundRotationAnimation__m_getAnimationInterfaceArray_0 (this:int) : ML int =
+  let this = alloc this in
+    (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this)
+and j_AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA (this:int) (p_animationInterfaceArray:int) : ML int =
+  let this = alloc this in
+  let p_animationInterfaceArray = alloc p_animationInterfaceArray in
+    let l_animationInterfaceArray = alloc !p_animationInterfaceArray in
+    jdrop (j_AutoCompoundRotationAnimation__uset_animationInterfaceArray !this !l_animationInterfaceArray);
+    0
+and j_AutoCompoundRotationAnimation__m_set_1__pO (this:int) (p_gl:int) : ML int =
+  let this = alloc this in
+  let p_gl = alloc p_gl in
+    let l_gl = alloc !p_gl in
+    (
+      let l_index = alloc (jr_alen (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this)) in
+      let jfirst_N71643 = alloc true in
+      (try (
+        let rec jloop2 () : ML unit =
+          if true then (
+            (
+              jfirst_N71643 := false;
+              (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
+                raise JBreak
+              ));
+              jdrop (jm_set_1__hO (jr_aget (j_AutoCompoundRotationAnimation__uget_animationInterfaceArray !this) !l_index) !l_gl);
+              (if (!jexc <> 0) then (
+                raise JBreak
+              ))
+            );
+            jloop2 ()
+          ) in
+        jloop2 ()
+      ) with | JBreak -> () | e -> raise e)
+    );
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+

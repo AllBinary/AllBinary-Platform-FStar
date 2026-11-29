@@ -1,0 +1,47 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2026 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.util
+// jclass ABVector extends Vector
+let j_ABVector__sinit : ref int = alloc 0
+and j_ABVector__clinit () : ML int =
+    if (!j_ABVector__sinit <> 0) then (
+      0
+    ) else (
+      j_ABVector__sinit := 1;
+      jdrop (j_Vector__clinit ());
+      0
+    )
+and j_ABVector__initFields (this:int) : ML int =
+  let this = alloc this in
+    0
+and j_ABVector__init_0 (this:int) : ML int =
+  let this = alloc this in
+    jdrop (j_Vector__init_0 !this);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      (j_ABVector__initFields !this)
+    )
+and j_ABVector__new_0 () : ML int =
+    jdrop (j_ABVector__clinit ());
+    let this = alloc (jnew jcid_ABVector jsize_ABVector) in
+    jdrop (j_ABVector__init_0 !this);
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      !this
+    )
+
