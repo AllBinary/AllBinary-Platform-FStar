@@ -726,7 +726,7 @@ and j_TransformInfoObjectConfig__m_getInputOutputTypeName_0 (this:int) : ML int 
     )
 and j_TransformInfoObjectConfig__m_getInputOutputTypeFile_0 (this:int) : ML int =
   let this = alloc this in
-    let l_node = alloc (j_DomSearchHelper__s_getNode_2__hUU (jgetf_FILE (j_InputOutputTypeData__s_getInstance_0 ())) (jm_getChildNodes_0 (jm_getRootNode_0 !this))) in
+    let l_node = alloc (j_DomSearchHelper__s_getNode_2__hSU (jgetf_FILE (j_InputOutputTypeData__s_getInstance_0 ())) (jm_getChildNodes_0 (jm_getRootNode_0 !this))) in
     if (!jexc <> 0) then (
       0
     ) else (

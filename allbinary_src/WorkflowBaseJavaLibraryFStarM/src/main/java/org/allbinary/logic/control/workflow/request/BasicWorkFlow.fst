@@ -53,7 +53,7 @@ and j_BasicWorkFlow__init_0 (this:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          let l_workFlowNode = alloc (jm_createElement_1__hU (j_BasicWorkFlow__uget_workFlowDoc !this) (jgetf_WORKFLOW (j_WorkFlowData__s_getInstance_0 ()))) in
+          let l_workFlowNode = alloc (jm_createElement_1__hS (j_BasicWorkFlow__uget_workFlowDoc !this) (jgetf_WORKFLOW (j_WorkFlowData__s_getInstance_0 ()))) in
           if (!jexc <> 0) then (
             0
           ) else (
@@ -269,7 +269,7 @@ and j_BasicWorkFlow__m_toXmlNode_1__pO (this:int) (p_document:int) : ML int =
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            let l_node = alloc (jm_createElement_1__hU !l_document (jgetf_WORKFLOW (j_WorkFlowData__s_getInstance_0 ()))) in
+            let l_node = alloc (jm_createElement_1__hS !l_document (jgetf_WORKFLOW (j_WorkFlowData__s_getInstance_0 ()))) in
             (if (!jexc <> 0) then (
               raise JBreak
             ));

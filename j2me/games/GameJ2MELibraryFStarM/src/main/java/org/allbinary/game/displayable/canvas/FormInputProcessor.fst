@@ -97,7 +97,7 @@ and j_FormInputProcessor__m_keyPressedByDevice_2__pII (this:int) (p_keyCode:int)
       let rec jloop1 () : ML unit =
         if true then (
           (
-            jdrop (j_PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_KEY_CODE_LABEL (j_FormInputProcessor__uget_inputFactory !this))) !l_keyCode) (jgetf_SPACE (j_CommonSeps__s_getInstance_0 ()))) (jgetf_DEVICE_ID_LABEL (j_FormInputProcessor__uget_inputFactory !this))) !l_deviceId)) !this (jgetf_KEY_PRESSED (j_FormInputProcessor__uget_gameInputStrings !this)));
+            jdrop (j_PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_KEY_CODE_LABEL (j_FormInputProcessor__uget_inputFactory !this))) !l_keyCode) (jgetf_SPACE (j_CommonSeps__s_getInstance_0 ()))) (jgetf_DEVICE_ID_LABEL (j_FormInputProcessor__uget_inputFactory !this))) !l_deviceId)) !this (jgetf_KEY_PRESSED (j_FormInputProcessor__uget_gameInputStrings !this)));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -153,7 +153,7 @@ and j_FormInputProcessor__m_keyReleasedByDevice_3__pOII (this:int) (p_canvas:int
               raise JBreak
             ));
             (if (jm_isEnter_1__hO (j_FormInputProcessor__uget_platformKeyFactory !this) !l_input <> 0) then (
-              jdrop (j_PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hU (jm_appendint_1__hI (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_KEY_CODE_LABEL (j_FormInputProcessor__uget_inputFactory !this))) !l_keyCode) (jgetf_SPACE (j_CommonSeps__s_getInstance_0 ()))) (jgetf_DEVICE_ID_LABEL (j_FormInputProcessor__uget_inputFactory !this))) !l_deviceId)) !this (jgetf_KEY_RELEASED (j_FormInputProcessor__uget_gameInputStrings !this)));
+              jdrop (j_PreLogUtil__s_put_3__hSOU (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_KEY_CODE_LABEL (j_FormInputProcessor__uget_inputFactory !this))) !l_keyCode) (jgetf_SPACE (j_CommonSeps__s_getInstance_0 ()))) (jgetf_DEVICE_ID_LABEL (j_FormInputProcessor__uget_inputFactory !this))) !l_deviceId)) !this (jgetf_KEY_RELEASED (j_FormInputProcessor__uget_gameInputStrings !this)));
               (if (!jexc <> 0) then (
                 raise JBreak
               ));

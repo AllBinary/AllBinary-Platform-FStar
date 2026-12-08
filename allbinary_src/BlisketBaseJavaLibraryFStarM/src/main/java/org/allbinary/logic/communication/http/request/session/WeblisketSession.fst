@@ -67,7 +67,7 @@ and j_WeblisketSession__init_b_2 (this:int) (p_hashMap:int) (p_httpServletReques
         0
       ) else (
         (if ((jm_getStoreName_0 !this) = 0) then (
-          jdrop (jm_setStoreName_1__hO !this (jm_get_1__hU !l_propertiesHashMap (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ()))));
+          jdrop (jm_setStoreName_1__hO !this (jm_get_1__hS !l_propertiesHashMap (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ()))));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -163,7 +163,7 @@ and j_WeblisketSession__m_setStoreName_1__pS (this:int) (p_value:int) : ML int =
   let this = alloc this in
   let p_value = alloc p_value in
     let l_value = alloc !p_value in
-    jdrop (jm_setAttribute_2__hUS (j_WeblisketSession__uget_session !this) (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())) !l_value);
+    jdrop (jm_setAttribute_2__hSS (j_WeblisketSession__uget_session !this) (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())) !l_value);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -192,7 +192,7 @@ and j_WeblisketSession__m_getTimeout_0 (this:int) : ML int =
     (jm_getAttribute_1__hU (j_WeblisketSession__uget_session !this) (j_WeblisketSessionData__sget_TIMEOUT ()))
 and j_WeblisketSession__m_getStoreName_0 (this:int) : ML int =
   let this = alloc this in
-    (jm_getAttribute_1__hU (j_WeblisketSession__uget_session !this) (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())))
+    (jm_getAttribute_1__hS (j_WeblisketSession__uget_session !this) (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())))
 and j_WeblisketSession__m_getRole_0 (this:int) : ML int =
   let this = alloc this in
     let l_userRole = alloc (jm_getAttribute_1__hS (j_WeblisketSession__uget_session !this) (jm_toString_0 (j_UserRoleData__sget_NAME ()))) in

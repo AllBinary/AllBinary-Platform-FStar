@@ -87,7 +87,7 @@ and j_TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO (this:int) 
       if (if (if (!l_type = 0) then true else ((jm_compareTo_1__hS !l_type (jgetf_RESPONSE (j_InputOutputTypeData__s_getInstance_0 ()))) = 0)) then true else (jm_isChild_0 !l_transformInfoInterface <> 0)) then (
         (j_BasicGenerator__new_0 ())
       ) else (
-        if ((jm_compareTo_1__hU !l_type (jgetf_FILE (j_InputOutputTypeData__s_getInstance_0 ()))) = 0) then (
+        if ((jm_compareTo_1__hS !l_type (jgetf_FILE (j_InputOutputTypeData__s_getInstance_0 ()))) = 0) then (
           (j_StoreFileGenerator__new_1 !l_transformInfoInterface)
         ) else (
           jdrop (jthrow (j_Exception__new_1 (jr_str "No Such TransformInfoObjectConfigGenerator Type")));

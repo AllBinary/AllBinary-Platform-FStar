@@ -230,6 +230,60 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- FStar (as GNU Awk): MIDPUtil of J2MEOnlyJavaLibraryFStar is used by a dependency (an optional dependency of a dependency is not transitive, and the FStar check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryFStar</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- FStar (as GNU Awk): ImageCache of ImageCacheJ2MEJavaLibraryFStar is used by a dependency (an optional dependency of a dependency is not transitive, and the FStar check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryFStar</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- FStar (as GNU Awk): OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryFStar is used by a dependency (an optional dependency of a dependency is not transitive, and the FStar check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneOtherJavaLibraryFStar</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- FStar (as GNU Awk): PlayerGameInputCompositeInterface of GameInputLibraryFStar is used by FormPlayerGameInputProcessor (getPlayerGameInput is called on it; without the interface the strict program generator reports jm_getPlayerGameInput_0 unresolved) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputLibraryFStar</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- FStar (as GNU Awk): ResourceUtil of PCResourceLibraryFStar is used by a dependency (an optional dependency of a dependency is not transitive, and the FStar check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryFStar</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- FStar (as GNU Awk): GDResources of GameResourceNoneJavaLibraryFStar is used by a dependency (an optional dependency of a dependency is not transitive, and the FStar check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryFStar</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

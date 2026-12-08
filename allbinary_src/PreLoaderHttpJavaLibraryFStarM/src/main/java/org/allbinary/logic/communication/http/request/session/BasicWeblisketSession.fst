@@ -135,7 +135,7 @@ and j_BasicWeblisketSession__m_setStoreName_1__pS (this:int) (p_value:int) : ML 
   let this = alloc this in
   let p_value = alloc p_value in
     let l_value = alloc !p_value in
-    jdrop (jm_setAttribute_2__hUS (j_BasicWeblisketSession__uget_session !this) (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())) !l_value);
+    jdrop (jm_setAttribute_2__hSS (j_BasicWeblisketSession__uget_session !this) (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())) !l_value);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -164,7 +164,7 @@ and j_BasicWeblisketSession__m_getTimeout_0 (this:int) : ML int =
     (jm_getAttribute_1__hU (j_BasicWeblisketSession__uget_session !this) (j_WeblisketSessionData__sget_TIMEOUT ()))
 and j_BasicWeblisketSession__m_getStoreName_0 (this:int) : ML int =
   let this = alloc this in
-    (jm_getAttribute_1__hU (j_BasicWeblisketSession__uget_session !this) (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())))
+    (jm_getAttribute_1__hS (j_BasicWeblisketSession__uget_session !this) (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())))
 and j_BasicWeblisketSession__m_setAuthenticated_1__pZ (this:int) (p_value:int) : ML int =
   let this = alloc this in
   let p_value = alloc p_value in

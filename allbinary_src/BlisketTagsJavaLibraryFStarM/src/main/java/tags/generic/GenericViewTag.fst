@@ -77,7 +77,7 @@ and j_GenericViewTag__m_setFile_1__pS (this:int) (p_value:int) : ML int =
   let p_value = alloc p_value in
     let l_value = alloc !p_value in
     jdrop (j_GenericViewTag__uset_file !this !l_value);
-    jdrop (jm_put_2__hUS (jm_getPropertiesHashMap_0 !this) (jgetf_FILE (j_InputOutputTypeData__s_getInstance_0 ())) (j_GenericViewTag__uget_file !this));
+    jdrop (jm_put_2__hSS (jm_getPropertiesHashMap_0 !this) (jgetf_FILE (j_InputOutputTypeData__s_getInstance_0 ())) (j_GenericViewTag__uget_file !this));
     if (!jexc <> 0) then (
       0
     ) else (

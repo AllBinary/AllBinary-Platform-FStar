@@ -197,7 +197,7 @@ and j_CategoryTag__m_doStartTag_0 (this:int) : ML int =
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                (if ((jm_compareTo_1__hU (jm_getCommand_0 !this) (jgetf_VIEW (j_CategoryData__s_getInstance_0 ()))) = 0) then (
+                (if ((jm_compareTo_1__hS (jm_getCommand_0 !this) (jgetf_VIEW (j_CategoryData__s_getInstance_0 ()))) = 0) then (
                   let l_output = alloc (jm_viewCategory_0 !this) in
                   (if (!jexc <> 0) then (
                     raise JBreak
@@ -209,7 +209,7 @@ and j_CategoryTag__m_doStartTag_0 (this:int) : ML int =
                     ))
                   ))
                 ) else (
-                  (if ((jm_compareTo_1__hU (jm_getCommand_0 !this) (jgetf_VIEW (j_CategoryData__s_getInstance_0 ()))) = 0) then (
+                  (if ((jm_compareTo_1__hS (jm_getCommand_0 !this) (jgetf_VIEW (j_CategoryData__s_getInstance_0 ()))) = 0) then (
                     let l_output = alloc (jm_viewCategories_0 !this) in
                     (if (!jexc <> 0) then (
                       raise JBreak

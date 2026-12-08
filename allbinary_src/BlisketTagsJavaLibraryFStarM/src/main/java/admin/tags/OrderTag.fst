@@ -192,7 +192,7 @@ and j_OrderTag__m_doStartTag_0 (this:int) : ML int =
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_put_2__hUS (j_OrderTag__uget_propertiesHashMap !this) (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())) (j_OrderTag__uget_storeName !this));
+              jdrop (jm_put_2__hSS (j_OrderTag__uget_propertiesHashMap !this) (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())) (j_OrderTag__uget_storeName !this));
               (if (!jexc <> 0) then (
                 raise JBreak
               ));

@@ -52,7 +52,7 @@ and j_OrderHelper__init_2 (this:int) (p_propertiesHashMap:int) (p_pageContext:in
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_storeName = alloc (jm_get_1__hU !l_propertiesHashMap (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ()))) in
+        let l_storeName = alloc (jm_get_1__hS !l_propertiesHashMap (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ()))) in
         if (!jexc <> 0) then (
           0
         ) else (

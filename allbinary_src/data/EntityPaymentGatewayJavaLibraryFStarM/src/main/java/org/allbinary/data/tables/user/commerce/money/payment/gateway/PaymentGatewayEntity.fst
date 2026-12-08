@@ -581,7 +581,7 @@ and j_PaymentGatewayEntity__m_createTableStatement_0 (this:int) : ML int =
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_append_1__hU !l_stringBuffer (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())));
+      jdrop (jm_append_1__hS !l_stringBuffer (jgetf_NAME (j_StoreFrontData__s_getInstance_0 ())));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));

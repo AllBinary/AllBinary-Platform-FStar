@@ -1572,7 +1572,7 @@ and j_UnitLayer__m_fireOrMove_0 (this:int) : ML int =
           (jres := 0; raise JRet)
         ))
       ) else (
-        jdrop (jm_update_2__hUU (j_UnitLayer__uget_captionAnimationHelper !this) (jgetf_FIRE (j_CommonPhoneStrings__s_getInstance_0 ())) (jgetf_RED (j_UnitLayer__uget_basicColorFactory !this)));
+        jdrop (jm_update_2__hSU (j_UnitLayer__uget_captionAnimationHelper !this) (jgetf_FIRE (j_CommonPhoneStrings__s_getInstance_0 ())) (jgetf_RED (j_UnitLayer__uget_basicColorFactory !this)));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
