@@ -24,6 +24,9 @@ set -uo pipefail
 
 export PATH="/usr/local/bin:/usr/bin:/bin:$PATH"
 export LC_ALL=C
+# fstar.exe (OCaml) with a smaller GC space overhead: a 13903-function program peaked at 3969 MB with o=40 and 3356 MB with
+# o=20 (+3% time). Every process under 4 GB
+export OCAMLRUNPARAM=o=20
 
 source_dir="$(cygpath -u "$1")"
 output_dir="$(cygpath -u "$2")"
@@ -112,7 +115,9 @@ trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
 # Tier 3 (-clinits): jmain also runs every static initializer of the program (FStarProgramGenerator.clinitRunner)
-generated="$(java -Xmx2g "$generator" . Jprogram.fst -clinits)" || { echo "$generated"; exit 1; }
+# -own: a program of more than 6000 functions keeps the module's own functions whole, every static initializer and what
+# they reach (FStarProgramGenerator.prune, Wave/Uiua precedent); base and microemu programs stay whole
+generated="$(java -Xmx2g "$generator" . Jprogram.fst -clinits "-own=$(cygpath -m "$source_dir")")" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^// j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.fst' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
