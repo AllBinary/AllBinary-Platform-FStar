@@ -63,7 +63,7 @@
         <module>../../../../workfstar/j2me/media/graphics/FormJSEJavaLibraryFStarM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryFStarM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryFStarM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryFStarM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryFStarM</module>-->
 
