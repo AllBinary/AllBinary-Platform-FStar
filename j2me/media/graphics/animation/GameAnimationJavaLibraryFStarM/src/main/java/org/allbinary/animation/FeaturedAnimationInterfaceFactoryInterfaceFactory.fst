@@ -90,15 +90,15 @@ and j_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSI
             0
           ) else (
             let l_index = alloc 0 in
-            let jfirst_N69182 = alloc true in
+            let jfirst_N69194 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N69182 then (
+                    (if not !jfirst_N69194 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N69182 := false;
+                    jfirst_N69194 := false;
                     (if not (!l_index < !l_size) then (
                       raise JBreak
                     ));
@@ -167,15 +167,15 @@ and j_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
           let l_featureInterface = alloc 0 in
           let l_animationInterfaceFactoryInterface = alloc 0 in
           let l_index = alloc 0 in
-          let jfirst_N70174 = alloc true in
+          let jfirst_N70186 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N70174 then (
+                  (if not !jfirst_N70186 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N70174 := false;
+                  jfirst_N70186 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -184,7 +184,7 @@ and j_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
                     raise JBreak
                   ));
                   (if (jm_isFeature_0 !l_featureInterface <> 0) then (
-                    jdrop (jm_add_1__hO !l_resourceTypeAvailableList !l_featureInterface);
+                    jdrop (jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface !l_resourceTypeAvailableList !l_featureInterface);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -240,15 +240,15 @@ and j_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
               ));
               (
                 let l_index = alloc 0 in
-                let jfirst_N71419 = alloc true in
+                let jfirst_N71431 = alloc true in
                 (try (
                   let rec jloop2 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N71419 then (
+                        (if not !jfirst_N71431 then (
                           l_index := (ji (jw (!l_index + 1)))
                         ));
-                        jfirst_N71419 := false;
+                        jfirst_N71431 := false;
                         (if not (!l_index < !l_size2) then (
                           raise JBreak
                         ));
@@ -279,15 +279,15 @@ and j_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
               ));
               (
                 let l_index = alloc 0 in
-                let jfirst_N71660 = alloc true in
+                let jfirst_N71672 = alloc true in
                 (try (
                   let rec jloop3 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N71660 then (
+                        (if not !jfirst_N71672 then (
                           l_index := (ji (jw (!l_index + 1)))
                         ));
-                        jfirst_N71660 := false;
+                        jfirst_N71672 := false;
                         (if not (!l_index < !l_size) then (
                           raise JBreak
                         ));
@@ -300,7 +300,7 @@ and j_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
                           raise JBreak
                         ));
                         (if (jm_isFeature_0 !l_featureInterface <> 0) then (
-                          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_featureInterface));
+                          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface (j_StringUtil__s_getInstance_0 ()) !l_featureInterface));
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ));
@@ -337,15 +337,15 @@ and j_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
               ));
               (
                 let l_index = alloc 0 in
-                let jfirst_N70538 = alloc true in
+                let jfirst_N70550 = alloc true in
                 (try (
                   let rec jloop4 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N70538 then (
+                        (if not !jfirst_N70550 then (
                           l_index := (ji (jw (!l_index + 1)))
                         ));
-                        jfirst_N70538 := false;
+                        jfirst_N70550 := false;
                         (if not (!l_index < !l_size) then (
                           raise JBreak
                         ));

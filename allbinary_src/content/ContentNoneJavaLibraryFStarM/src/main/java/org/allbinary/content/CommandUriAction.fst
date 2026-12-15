@@ -63,14 +63,14 @@ and j_CommandUriAction__new_0 () : ML int =
 and j_CommandUriAction__s_getInstance_0 () : ML int =
     jdrop (j_CommandUriAction__clinit ());
     (j_CommandUriAction__sget_instance ())
-and j_CommandUriAction__m_add_2__pOS (this:int) (p_command:int) (p_url:int) : ML int =
+and j_CommandUriAction__m_add_2__pOS__xCommand_String (this:int) (p_command:int) (p_url:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
   let p_url = alloc p_url in
     let l_command = alloc !p_command in
     let l_url = alloc !p_url in
     0
-and j_CommandUriAction__m_process_1__pO (this:int) (p_command:int) : ML int =
+and j_CommandUriAction__m_process_1__pO__xCommand (this:int) (p_command:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
     let l_command = alloc !p_command in

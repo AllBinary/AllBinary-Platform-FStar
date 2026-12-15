@@ -63,7 +63,7 @@ and j_SpriteFactory__new_0 () : ML int =
 and j_SpriteFactory__s_getInstance_0 () : ML int =
     jdrop (j_SpriteFactory__clinit ());
     (j_SpriteFactory__sget_instance ())
-and j_SpriteFactory__m_createSprite_3__pOII (this:int) (p_image:int) (p_frameWidth:int) (p_frameHeight:int) : ML int =
+and j_SpriteFactory__m_createSprite_3__pOII__xImage_int_int (this:int) (p_image:int) (p_frameWidth:int) (p_frameHeight:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
   let p_frameWidth = alloc p_frameWidth in

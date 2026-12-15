@@ -61,7 +61,7 @@ and j_TempExplosionWeaponLayer__new_6 (p_name:int) (p_movement:int) (p_animation
     ) else (
       !this
     )
-and j_TempExplosionWeaponLayer__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -77,7 +77,7 @@ and j_TempExplosionWeaponLayer__m_processTick_1__pO (this:int) (p_allBinaryLayer
         (jres := 0; raise JRet)
       ))
     ));
-    jdrop (j_SimpleWeaponLayer__m_processTick_1__hO !this !l_allBinaryLayerManager);
+    jdrop (j_SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager !this !l_allBinaryLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (

@@ -135,29 +135,29 @@ and j_TouchButtonsMappingPaintable__m_createPaintableTable_0 (this:int) : ML int
             ) else (
               (
                 let l_index = alloc (ji (jw (!l_totalColumns - 1))) in
-                let jfirst_N70377 = alloc true in
+                let jfirst_N70404 = alloc true in
                 (try (
                   let rec jloop1 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N70377 then (
+                        (if not !jfirst_N70404 then (
                           l_index := (ji (jw (!l_index - 1)))
                         ));
-                        jfirst_N70377 := false;
+                        jfirst_N70404 := false;
                         (if not (!l_index >= 0) then (
                           raise JBreak
                         ));
                         (
                           let l_rowIndex = alloc (ji (jw (!l_totalRows - 1))) in
-                          let jfirst_N70385 = alloc true in
+                          let jfirst_N70412 = alloc true in
                           (try (
                             let rec jloop2 () : ML unit =
                               if true then (
                                 (
-                                  (if not !jfirst_N70385 then (
+                                  (if not !jfirst_N70412 then (
                                     l_rowIndex := (ji (jw (!l_rowIndex - 1)))
                                   ));
-                                  jfirst_N70385 := false;
+                                  jfirst_N70412 := false;
                                   (if not (!l_rowIndex >= 0) then (
                                     raise JBreak
                                   ));
@@ -190,7 +190,7 @@ and j_TouchButtonsMappingPaintable__m_createPaintableTable_0 (this:int) : ML int
         )
       )
     )
-and j_TouchButtonsMappingPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -204,33 +204,33 @@ and j_TouchButtonsMappingPaintable__m_paint_1__pO (this:int) (p_graphics:int) : 
       ) else (
         (
           let l_index = alloc (ji (jw (!l_totalColumns - 1))) in
-          let jfirst_N70882 = alloc true in
+          let jfirst_N70909 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N70882 then (
+                  (if not !jfirst_N70909 then (
                     l_index := (ji (jw (!l_index - 1)))
                   ));
-                  jfirst_N70882 := false;
+                  jfirst_N70909 := false;
                   (if not (!l_index >= 0) then (
                     raise JBreak
                   ));
                   (
                     let l_rowIndex = alloc (ji (jw (!l_totalRows - 1))) in
-                    let jfirst_N70890 = alloc true in
+                    let jfirst_N70917 = alloc true in
                     (try (
                       let rec jloop2 () : ML unit =
                         if true then (
                           (
-                            (if not !jfirst_N70890 then (
+                            (if not !jfirst_N70917 then (
                               l_rowIndex := (ji (jw (!l_rowIndex - 1)))
                             ));
-                            jfirst_N70890 := false;
+                            jfirst_N70917 := false;
                             (if not (!l_rowIndex >= 0) then (
                               raise JBreak
                             ));
-                            jdrop (jm_paint_1__hO (jr_aget (jr_aget (j_TouchButtonsMappingPaintable__uget_paintableTable !this) !l_index) !l_rowIndex) !l_graphics);
+                            jdrop (jm_paint_1__hO__xGraphics (jr_aget (jr_aget (j_TouchButtonsMappingPaintable__uget_paintableTable !this) !l_index) !l_rowIndex) !l_graphics);
                             (if (!jexc <> 0) then (
                               raise JBreak
                             ))

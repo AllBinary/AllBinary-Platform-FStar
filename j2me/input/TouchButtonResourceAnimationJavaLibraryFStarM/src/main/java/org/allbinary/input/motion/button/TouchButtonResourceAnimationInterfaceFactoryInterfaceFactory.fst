@@ -61,7 +61,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI
     ) else (
       0
     )
-and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (this:int) (p_imageCache:int) (p_level:int) : ML int =
+and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (this:int) (p_imageCache:int) (p_level:int) : ML int =
   let this = alloc this in
   let p_imageCache = alloc p_imageCache in
   let p_level = alloc p_level in
@@ -209,7 +209,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_waitForImage_2__hOS !l_imageCompleteUtil !l_touchButtonBlankResourceImage (jgetf_RESOURCE !l_touchButtonBlankResource));
+      jdrop (jm_waitForImage_2__hOS__xImage_String !l_imageCompleteUtil !l_touchButtonBlankResourceImage (jgetf_RESOURCE !l_touchButtonBlankResource));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -217,7 +217,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_2__hSO !this (jgetf_HINT !l_touchButtonBlankResource) !l_nullAnimationFactory);
+      jdrop (jm_add_2__hSO__xString_NullAnimationFactory !this (jgetf_HINT !l_touchButtonBlankResource) !l_nullAnimationFactory);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -225,7 +225,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_waitForImage_2__hOS !l_imageCompleteUtil !l_touchButtonGenericActionResourceImage (jgetf_RESOURCE !l_touchButtonGenericActionResource));
+      jdrop (jm_waitForImage_2__hOS__xImage_String !l_imageCompleteUtil !l_touchButtonGenericActionResourceImage (jgetf_RESOURCE !l_touchButtonGenericActionResource));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -233,7 +233,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_2__hSO !this (jgetf_HINT !l_touchButtonGenericActionResource) !l_nullAnimationFactory);
+      jdrop (jm_add_2__hSO__xString_NullAnimationFactory !this (jgetf_HINT !l_touchButtonGenericActionResource) !l_nullAnimationFactory);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -241,7 +241,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_waitForImage_2__hOS !l_imageCompleteUtil !l_touchButtonStartResourceImage (jgetf_RESOURCE !l_touchButtonStartResource));
+      jdrop (jm_waitForImage_2__hOS__xImage_String !l_imageCompleteUtil !l_touchButtonStartResourceImage (jgetf_RESOURCE !l_touchButtonStartResource));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -253,7 +253,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_waitForImage_2__hOS !l_imageCompleteUtil !l_touchButtonUpResourceImage (jgetf_RESOURCE !l_touchButtonUpResource));
+      jdrop (jm_waitForImage_2__hOS__xImage_String !l_imageCompleteUtil !l_touchButtonUpResourceImage (jgetf_RESOURCE !l_touchButtonUpResource));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -261,7 +261,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_2__hSO !this (jgetf_HINT !l_touchButtonUpResource) !l_nullAnimationFactory);
+      jdrop (jm_add_2__hSO__xString_NullAnimationFactory !this (jgetf_HINT !l_touchButtonUpResource) !l_nullAnimationFactory);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -269,7 +269,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_waitForImage_2__hOS !l_imageCompleteUtil !l_touchButtonDownResourceImage (jgetf_RESOURCE !l_touchButtonDownResource));
+      jdrop (jm_waitForImage_2__hOS__xImage_String !l_imageCompleteUtil !l_touchButtonDownResourceImage (jgetf_RESOURCE !l_touchButtonDownResource));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -277,7 +277,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_2__hSO !this (jgetf_HINT !l_touchButtonDownResource) !l_nullAnimationFactory);
+      jdrop (jm_add_2__hSO__xString_NullAnimationFactory !this (jgetf_HINT !l_touchButtonDownResource) !l_nullAnimationFactory);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -285,7 +285,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_waitForImage_2__hOS !l_imageCompleteUtil !l_touchButtonTurnLeftResourceImage (jgetf_RESOURCE !l_touchButtonTurnLeftResource));
+      jdrop (jm_waitForImage_2__hOS__xImage_String !l_imageCompleteUtil !l_touchButtonTurnLeftResourceImage (jgetf_RESOURCE !l_touchButtonTurnLeftResource));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -295,7 +295,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_2__hSO !this (jgetf_HINT !l_touchButtonTurnLeftResource) !l_nullAnimationFactory);
+      jdrop (jm_add_2__hSO__xString_NullAnimationFactory !this (jgetf_HINT !l_touchButtonTurnLeftResource) !l_nullAnimationFactory);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -303,7 +303,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_waitForImage_2__hOS !l_imageCompleteUtil !l_touchButtonTurnRightResourceImage (jgetf_RESOURCE !l_touchButtonTurnRightResource));
+      jdrop (jm_waitForImage_2__hOS__xImage_String !l_imageCompleteUtil !l_touchButtonTurnRightResourceImage (jgetf_RESOURCE !l_touchButtonTurnRightResource));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -311,7 +311,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_2__hSO !this (jgetf_HINT !l_touchButtonTurnRightResource) !l_nullAnimationFactory);
+      jdrop (jm_add_2__hSO__xString_NullAnimationFactory !this (jgetf_HINT !l_touchButtonTurnRightResource) !l_nullAnimationFactory);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -319,7 +319,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_waitForImage_2__hOS !l_imageCompleteUtil !l_touchButtonStrafeLeftResourceImage (jgetf_RESOURCE !l_touchButtonStrafeLeftResource));
+      jdrop (jm_waitForImage_2__hOS__xImage_String !l_imageCompleteUtil !l_touchButtonStrafeLeftResourceImage (jgetf_RESOURCE !l_touchButtonStrafeLeftResource));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -327,7 +327,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_2__hSO !this (jgetf_HINT !l_touchButtonStrafeLeftResource) !l_nullAnimationFactory);
+      jdrop (jm_add_2__hSO__xString_NullAnimationFactory !this (jgetf_HINT !l_touchButtonStrafeLeftResource) !l_nullAnimationFactory);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -335,7 +335,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_waitForImage_2__hOS !l_imageCompleteUtil !l_touchButtonStrafeRightResourceImage (jgetf_RESOURCE !l_touchButtonStrafeRightResource));
+      jdrop (jm_waitForImage_2__hOS__xImage_String !l_imageCompleteUtil !l_touchButtonStrafeRightResourceImage (jgetf_RESOURCE !l_touchButtonStrafeRightResource));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -343,7 +343,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_2__hSO !this (jgetf_HINT !l_touchButtonStrafeRightResource) !l_nullAnimationFactory);
+      jdrop (jm_add_2__hSO__xString_NullAnimationFactory !this (jgetf_HINT !l_touchButtonStrafeRightResource) !l_nullAnimationFactory);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -357,7 +357,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
           (jres := 0; raise JRet)
         ))
       ) else (
-        jdrop (jm_add_2__hSO !this (jgetf_HINT !l_touchButtonStartResource) !l_nullAnimationFactory);
+        jdrop (jm_add_2__hSO__xString_NullAnimationFactory !this (jgetf_HINT !l_touchButtonStartResource) !l_nullAnimationFactory);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))

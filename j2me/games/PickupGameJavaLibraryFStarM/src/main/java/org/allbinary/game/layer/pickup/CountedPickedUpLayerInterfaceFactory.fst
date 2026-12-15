@@ -80,7 +80,7 @@ and j_CountedPickedUpLayerInterfaceFactory__new_3 (p_pickeUpLayerType:int) (p_ic
     ) else (
       !this
     )
-and j_CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII (this:int) (p_hashtable:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int (this:int) (p_hashtable:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
   let p_x = alloc p_x in

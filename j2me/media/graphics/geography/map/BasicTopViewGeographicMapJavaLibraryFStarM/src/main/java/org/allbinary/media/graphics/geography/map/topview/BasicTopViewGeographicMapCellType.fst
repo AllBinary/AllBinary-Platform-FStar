@@ -138,7 +138,7 @@ and j_BasicTopViewGeographicMapCellType__new_3 (p_name:int) (p_types:int) (p_cos
     ) else (
       !this
     )
-and j_BasicTopViewGeographicMapCellType__m_isType_1__pO (this:int) (p_type:int) : ML int =
+and j_BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType (this:int) (p_type:int) : ML int =
   let this = alloc this in
   let p_type = alloc p_type in
     let l_type = alloc !p_type in

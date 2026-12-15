@@ -100,7 +100,7 @@ and j_HighScoreRunnable__m_run_0 (this:int) : ML int =
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_onChangeRepaint_1__hO (jgetf_repaintBehavior !l_highScoresCanvas) !l_highScoresCanvas);
+                jdrop (jm_onChangeRepaint_1__hO__xHighScoresCanvas (jgetf_repaintBehavior !l_highScoresCanvas) !l_highScoresCanvas);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));

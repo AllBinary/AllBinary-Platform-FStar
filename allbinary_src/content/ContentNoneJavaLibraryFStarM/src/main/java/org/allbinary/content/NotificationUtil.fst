@@ -57,7 +57,7 @@ and j_NotificationUtil__new_0 () : ML int =
 and j_NotificationUtil__s_getInstance_0 () : ML int =
     jdrop (j_NotificationUtil__clinit ());
     (j_NotificationUtil__sget_SINGLETON ())
-and j_NotificationUtil__m_notify_3__pOSS (this:int) (p_command:int) (p_resource:int) (p_message:int) : ML int =
+and j_NotificationUtil__m_notify_3__pOSS__xCommand_String_String (this:int) (p_command:int) (p_resource:int) (p_message:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
   let p_resource = alloc p_resource in

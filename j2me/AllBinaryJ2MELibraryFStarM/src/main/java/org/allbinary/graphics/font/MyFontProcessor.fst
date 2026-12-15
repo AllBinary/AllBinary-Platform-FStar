@@ -65,11 +65,11 @@ and j_MyFontProcessor__s_defaultStringWidth_2__pOI (p_font:int) (p_size:int) : M
     jdrop (j_MyFontProcessor__clinit ());
     let l_font = alloc !p_font in
     let l_size = alloc !p_size in
-    (ji (jw ((j_MyFontProcessor__s_defaultCharWidth_1__hO !l_font) * !l_size)))
+    (ji (jw ((j_MyFontProcessor__s_defaultCharWidth_1__hO__xFont !l_font) * !l_size)))
 and j_MyFontProcessor__s_getInstance_0 () : ML int =
     jdrop (j_MyFontProcessor__clinit ());
     (j_MyFontProcessor__sget_instance ())
-and j_MyFontProcessor__m_process_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MyFontProcessor__m_process_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

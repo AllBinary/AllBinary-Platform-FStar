@@ -50,7 +50,7 @@ and j_SingleAnalogControllerVisitor__new_1 (p_playerInputId:int) : ML int =
     ) else (
       !this
     )
-and j_SingleAnalogControllerVisitor__m_process_2__pOO (this:int) (p_allbinaryLayerManager:int) (p_analogLocationInputProcessor:int) : ML int =
+and j_SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor (this:int) (p_allbinaryLayerManager:int) (p_analogLocationInputProcessor:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_analogLocationInputProcessor = alloc p_analogLocationInputProcessor in
@@ -60,7 +60,7 @@ and j_SingleAnalogControllerVisitor__m_process_2__pOO (this:int) (p_allbinaryLay
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_process_2__hOO !l_analogLocationInputProcessor !l_allbinaryLayerManager !l_analogLocationInput);
+      jdrop (jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput !l_analogLocationInputProcessor !l_allbinaryLayerManager !l_analogLocationInput);
       if (!jexc <> 0) then (
         0
       ) else (

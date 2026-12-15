@@ -63,17 +63,17 @@ and j_ThreadFactoryUtil__new_0 () : ML int =
 and j_ThreadFactoryUtil__s_getInstance_0 () : ML int =
     jdrop (j_ThreadFactoryUtil__clinit ());
     (j_ThreadFactoryUtil__sget_instance ())
-and j_ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO (this:int) (p_runnable:int) : ML int =
+and j_ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface (this:int) (p_runnable:int) : ML int =
   let this = alloc this in
   let p_runnable = alloc p_runnable in
     let l_runnable = alloc !p_runnable in
-    (jm_getInstanceType_2__hOI !this !l_runnable (jm_getType_0 !l_runnable))
-and j_ThreadFactoryUtil__m_getInstanceForRunnable_1__pO (this:int) (p_runnable:int) : ML int =
+    (jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int !this !l_runnable (jm_getType_0 !l_runnable))
+and j_ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable (this:int) (p_runnable:int) : ML int =
   let this = alloc this in
   let p_runnable = alloc p_runnable in
     let l_runnable = alloc !p_runnable in
-    (jm_getInstanceType_2__hOI !this !l_runnable (jm_getType_0 !l_runnable))
-and j_ThreadFactoryUtil__m_getInstanceType_2__pOI (this:int) (p_runnable:int) (p_type:int) : ML int =
+    (jm_getInstanceType_2__hOI__xABRunnable_int !this !l_runnable (jm_getType_0 !l_runnable))
+and j_ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int (this:int) (p_runnable:int) (p_type:int) : ML int =
   let this = alloc this in
   let p_runnable = alloc p_runnable in
   let p_type = alloc p_type in
@@ -91,7 +91,7 @@ and j_ThreadFactoryUtil__m_getInstanceType_2__pOI (this:int) (p_runnable:int) (p
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_runnable))) !this (jgetf_CONSTRUCTOR !l_commonStrings));
+          jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")) (jm_toString_1__hO__xRunnable (j_StringUtil__s_getInstance_0 ()) !l_runnable))) !this (jgetf_CONSTRUCTOR !l_commonStrings));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
@@ -99,12 +99,12 @@ and j_ThreadFactoryUtil__m_getInstanceType_2__pOI (this:int) (p_runnable:int) (p
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          jdrop (jm_runTask_1__hO !l_primaryThreadPool !l_demoGameSingleThreadStartRunnable);
+          jdrop (jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable !l_primaryThreadPool !l_demoGameSingleThreadStartRunnable);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
         ) else (
-          jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Using Pseudo Thread for Runnable under PlayN/HTML5: ")) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_runnable))) !this (jgetf_CONSTRUCTOR !l_commonStrings));
+          jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Using Pseudo Thread for Runnable under PlayN/HTML5: ")) (jm_toString_1__hO__xRunnable (j_StringUtil__s_getInstance_0 ()) !l_runnable))) !this (jgetf_CONSTRUCTOR !l_commonStrings));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
@@ -112,7 +112,7 @@ and j_ThreadFactoryUtil__m_getInstanceType_2__pOI (this:int) (p_runnable:int) (p
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          jdrop (jm_runTask_1__hO !l_primaryThreadPool !l_runnable);
+          jdrop (jm_runTask_1__hO__xRunnable !l_primaryThreadPool !l_runnable);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -132,7 +132,7 @@ and j_ThreadFactoryUtil__m_getInstanceType_2__pOI (this:int) (p_runnable:int) (p
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ThreadFactoryUtil__m_start_1__pO (this:int) (p_thread:int) : ML int =
+and j_ThreadFactoryUtil__m_start_1__pO__xThread (this:int) (p_thread:int) : ML int =
   let this = alloc this in
   let p_thread = alloc p_thread in
     let l_thread = alloc !p_thread in

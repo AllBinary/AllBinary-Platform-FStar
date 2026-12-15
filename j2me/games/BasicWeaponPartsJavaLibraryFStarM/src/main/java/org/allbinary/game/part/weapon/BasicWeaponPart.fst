@@ -85,11 +85,11 @@ and j_BasicWeaponPart__init_5 (this:int) (p_animationInterface:int) (p_sourceLay
       0
     ) else (
       jdrop (j_BasicWeaponPart__initFields !this);
-      jdrop (jm_init_4__hOOOO !this !l_sourceLayerInterface !l_weaponProperties !l_scoreableInterface !l_relativeRelationship);
+      jdrop (jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship !this !l_sourceLayerInterface !l_weaponProperties !l_scoreableInterface !l_relativeRelationship);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setAnimationInterface_1__hO !this !l_animationInterface);
+        jdrop (jm_setAnimationInterface_1__hO__xAnimation !this !l_animationInterface);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -111,7 +111,7 @@ and j_BasicWeaponPart__new_5 (p_animationInterface:int) (p_sourceLayerInterface:
     ) else (
       !this
     )
-and j_BasicWeaponPart__m_init_4__pOOOO (this:int) (p_sourceLayerInterface:int) (p_weaponProperties:int) (p_scoreableInterface:int) (p_relativeRelationship:int) : ML int =
+and j_BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship (this:int) (p_sourceLayerInterface:int) (p_weaponProperties:int) (p_scoreableInterface:int) (p_relativeRelationship:int) : ML int =
   let this = alloc this in
   let p_sourceLayerInterface = alloc p_sourceLayerInterface in
   let p_weaponProperties = alloc p_weaponProperties in
@@ -121,11 +121,11 @@ and j_BasicWeaponPart__m_init_4__pOOOO (this:int) (p_sourceLayerInterface:int) (
     let l_weaponProperties = alloc !p_weaponProperties in
     let l_scoreableInterface = alloc !p_scoreableInterface in
     let l_relativeRelationship = alloc !p_relativeRelationship in
-    jdrop (jm_setOwnerLayerInterface_1__hO !this !l_sourceLayerInterface);
+    jdrop (jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer !this !l_sourceLayerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setWeaponProperties_1__hO !this !l_weaponProperties);
+      jdrop (jm_setWeaponProperties_1__hO__xWeaponProperties !this !l_weaponProperties);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -134,7 +134,7 @@ and j_BasicWeaponPart__m_init_4__pOOOO (this:int) (p_sourceLayerInterface:int) (
         0
       )
     )
-and j_BasicWeaponPart__m_process_3__pOII (this:int) (p_allbinaryLayerManager:int) (p_angle:int) (p_otherAngle:int) : ML int =
+and j_BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short (this:int) (p_allbinaryLayerManager:int) (p_angle:int) (p_otherAngle:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_angle = alloc p_angle in
@@ -148,7 +148,7 @@ and j_BasicWeaponPart__m_process_3__pOII (this:int) (p_allbinaryLayerManager:int
     ) else (
       0
     )
-and j_BasicWeaponPart__m_processScore_5__pOIIOO (this:int) (p_allbinaryLayerManager:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreableInterface:int) : ML int =
+and j_BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface (this:int) (p_allbinaryLayerManager:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreableInterface:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_angle = alloc p_angle in
@@ -169,7 +169,7 @@ and j_BasicWeaponPart__m_processScore_5__pOIIOO (this:int) (p_allbinaryLayerMana
 and j_BasicWeaponPart__m_getOwnerLayerInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicWeaponPart__uget_ownerLayerInterface !this)
-and j_BasicWeaponPart__m_setOwnerLayerInterface_1__pO (this:int) (p_ownerLayerInterface:int) : ML int =
+and j_BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer (this:int) (p_ownerLayerInterface:int) : ML int =
   let this = alloc this in
   let p_ownerLayerInterface = alloc p_ownerLayerInterface in
     let l_ownerLayerInterface = alloc !p_ownerLayerInterface in
@@ -178,13 +178,13 @@ and j_BasicWeaponPart__m_setOwnerLayerInterface_1__pO (this:int) (p_ownerLayerIn
 and j_BasicWeaponPart__m_getAnimationInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicWeaponPart__uget_animationInterface !this)
-and j_BasicWeaponPart__m_setAnimationInterface_1__pO (this:int) (p_animationInterface:int) : ML int =
+and j_BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation (this:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_animationInterface = alloc p_animationInterface in
     let l_animationInterface = alloc !p_animationInterface in
     jdrop (j_BasicWeaponPart__uset_animationInterface !this !l_animationInterface);
     0
-and j_BasicWeaponPart__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_BasicWeaponPart__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -200,7 +200,7 @@ and j_BasicWeaponPart__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_paintXY_3__hOII (j_BasicWeaponPart__uget_animationInterface !this) !l_graphics !l_viewX !l_viewY);
+          jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_BasicWeaponPart__uget_animationInterface !this) !l_graphics !l_viewX !l_viewY);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -209,7 +209,7 @@ and j_BasicWeaponPart__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         )
       )
     )
-and j_BasicWeaponPart__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_BasicWeaponPart__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -217,7 +217,7 @@ and j_BasicWeaponPart__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int 
 and j_BasicWeaponPart__m_getWeaponProperties_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicWeaponPart__uget_weaponProperties !this)
-and j_BasicWeaponPart__m_setWeaponProperties_1__pO (this:int) (p_weaponProperties:int) : ML int =
+and j_BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties (this:int) (p_weaponProperties:int) : ML int =
   let this = alloc this in
   let p_weaponProperties = alloc p_weaponProperties in
     let l_weaponProperties = alloc !p_weaponProperties in

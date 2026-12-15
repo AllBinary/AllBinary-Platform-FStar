@@ -45,7 +45,7 @@ and j_WeaponLayerCircularPool__new_0 () : ML int =
     ) else (
       !this
     )
-and j_WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO (this:int) (p_sourceLayerInterface:int) (p_x:int) (p_y:int) (p_z:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreable:int) : ML int =
+and j_WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface (this:int) (p_sourceLayerInterface:int) (p_x:int) (p_y:int) (p_z:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreable:int) : ML int =
   let this = alloc this in
   let p_sourceLayerInterface = alloc p_sourceLayerInterface in
   let p_x = alloc p_x in
@@ -71,7 +71,7 @@ and j_WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO (this:int) 
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_init_5__hOIIOO !l_weaponLayer !l_sourceLayerInterface !l_angle !l_otherAngle !l_weaponProperties !l_scoreable);
+        jdrop (jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface !l_weaponLayer !l_sourceLayerInterface !l_angle !l_otherAngle !l_weaponProperties !l_scoreable);
         if (!jexc <> 0) then (
           0
         ) else (

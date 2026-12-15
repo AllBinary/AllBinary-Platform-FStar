@@ -58,17 +58,17 @@ and j_GeographicMapCellPositionEvent__new_2 (p_anyType:int) (p_geographicMapCell
     ) else (
       !this
     )
-and j_GeographicMapCellPositionEvent__m_init_1__pO (this:int) (p_anyType:int) : ML int =
+and j_GeographicMapCellPositionEvent__m_init_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
-    jdrop (jm_setSource_1__hO !this !l_anyType);
+    jdrop (jm_setSource_1__hO__xAny !this !l_anyType);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in

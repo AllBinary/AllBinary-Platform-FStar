@@ -73,7 +73,7 @@ and j_StringMaker__m_appendchar_1__pC (this:int) (p_c:int) : ML int =
         !this
       )
     )
-and j_StringMaker__m_appendCharArray_3__pAII (this:int) (p_charArray:int) (p_start:int) (p_end:int) : ML int =
+and j_StringMaker__m_appendCharArray_3__pAII__xcharA_int_int (this:int) (p_charArray:int) (p_start:int) (p_end:int) : ML int =
   let this = alloc this in
   let p_charArray = alloc p_charArray in
   let p_start = alloc p_start in

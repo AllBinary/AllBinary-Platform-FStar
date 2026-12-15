@@ -54,7 +54,7 @@ and j_NullXmlRpcHandler__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NullXmlRpcHandler__m_execute_2__pSO (this:int) (p_method:int) (p_params:int) : ML int =
+and j_NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList (this:int) (p_method:int) (p_params:int) : ML int =
   let this = alloc this in
   let p_method = alloc p_method in
   let p_params = alloc p_params in

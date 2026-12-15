@@ -66,12 +66,12 @@ and j_ImageCache__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ImageCache__m_addListener_1__pO (this:int) (p_renderer:int) : ML int =
+and j_ImageCache__m_addListener_1__pO__xAny (this:int) (p_renderer:int) : ML int =
   let this = alloc this in
   let p_renderer = alloc p_renderer in
     let l_renderer = alloc !p_renderer in
     0
-and j_ImageCache__m_getIndex_1__pO (this:int) (p_key:int) : ML int =
+and j_ImageCache__m_getIndex_1__pO__xAny (this:int) (p_key:int) : ML int =
   let this = alloc this in
   let p_key = alloc p_key in
   let jres = alloc 0 in
@@ -84,15 +84,15 @@ and j_ImageCache__m_getIndex_1__pO (this:int) (p_key:int) : ML int =
       let l_resourceStringArray = alloc (jgetf_resourceStringArray !l_gdResources) in
       let l_size = alloc (jr_alen !l_resourceStringArray) in
       let l_index = alloc 0 in
-      let jfirst_N75331 = alloc true in
+      let jfirst_N75556 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N75331 then (
+              (if not !jfirst_N75556 then (
                 l_index := (ji (jw (!l_index + 1)))
               ));
-              jfirst_N75331 := false;
+              jfirst_N75556 := false;
               (if not (!l_index < !l_size) then (
                 raise JBreak
               ));
@@ -107,7 +107,7 @@ and j_ImageCache__m_getIndex_1__pO (this:int) (p_key:int) : ML int =
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_putF_3__hSOS (j_ImageCache__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "unable to find key: ")) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_key))) !this (jgetf_RUN (j_ImageCache__uget_commonStrings !this)));
+        jdrop (jm_putF_3__hSOS (j_ImageCache__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "unable to find key: ")) (jm_toString_1__hO__xAny (j_StringUtil__s_getInstance_0 ()) !l_key))) !this (jgetf_RUN (j_ImageCache__uget_commonStrings !this)));
         if (!jexc <> 0) then (
           0
         ) else (
@@ -167,7 +167,7 @@ and j_ImageCache__m_get_3__pSII (this:int) (p_caller:int) (p_width:int) (p_heigh
               ));
               jdrop (j_ImageCache__uset_nextIndex !this (ji (jw ((j_ImageCache__uget_nextIndex !this) + 1))))
             ));
-            jdrop (jm_add_1__hO (jr_aget (j_ImageCache__uget_listOfList !this) !l_foundIndex) !l_image);
+            jdrop (jm_add_1__hO__xImage (jr_aget (j_ImageCache__uget_listOfList !this) !l_foundIndex) !l_image);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -178,13 +178,13 @@ and j_ImageCache__m_get_3__pSII (this:int) (p_caller:int) (p_width:int) (p_heigh
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImageCache__m_getWithKey_1__pO (this:int) (p_key:int) : ML int =
+and j_ImageCache__m_getWithKey_1__pO__xAny (this:int) (p_key:int) : ML int =
   let this = alloc this in
   let p_key = alloc p_key in
   let jres = alloc 0 in
   (try jres := (
     let l_key = alloc !p_key in
-    let l_image = alloc (jm_getImage_1__hO !this !l_key) in
+    let l_image = alloc (jm_getImage_1__hO__xAny !this !l_key) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -193,12 +193,12 @@ and j_ImageCache__m_getWithKey_1__pO (this:int) (p_key:int) : ML int =
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        let l_resourceInputStream = alloc (jm_getResourceAsStream_1__hO !l_resourceUtil !l_key) in
+        let l_resourceInputStream = alloc (jm_getResourceAsStream_1__hO__xString !l_resourceUtil !l_key) in
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
         (if (!l_resourceInputStream = 0) then (
-          jdrop (jthrow (j_RuntimeException__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Image resource is not available for key: ")) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_key)))));
+          jdrop (jthrow (j_RuntimeException__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Image resource is not available for key: ")) (jm_toString_1__hO__xAny (j_StringUtil__s_getInstance_0 ()) !l_key)))));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -207,7 +207,7 @@ and j_ImageCache__m_getWithKey_1__pO (this:int) (p_key:int) : ML int =
           let rec jloop1 () : ML unit =
             if true then (
               (
-                l_image := (jm_createImageFromInputStream_2__hOO !this !l_key !l_resourceInputStream);
+                l_image := (jm_createImageFromInputStream_2__hOO__xAny_InputStream !this !l_key !l_resourceInputStream);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -224,7 +224,7 @@ and j_ImageCache__m_getWithKey_1__pO (this:int) (p_key:int) : ML int =
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          jdrop (jm_putF_3__hSOS (j_ImageCache__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "InputStream: ")) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_resourceInputStream))) !this (jgetf_GET (j_ImageCache__uget_commonStrings !this)));
+          jdrop (jm_putF_3__hSOS (j_ImageCache__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "InputStream: ")) (jm_toString_1__hO__xInputStream (j_StringUtil__s_getInstance_0 ()) !l_resourceInputStream))) !this (jgetf_GET (j_ImageCache__uget_commonStrings !this)));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
@@ -244,7 +244,7 @@ and j_ImageCache__m_getWithKey_1__pO (this:int) (p_key:int) : ML int =
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          l_image := (jm_createImageFromInputStream_2__hOO !this !l_key !l_resourceInputStream);
+          l_image := (jm_createImageFromInputStream_2__hOO__xAny_InputStream !this !l_key !l_resourceInputStream);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -260,7 +260,7 @@ and j_ImageCache__m_getWithKey_1__pO (this:int) (p_key:int) : ML int =
             (jres := 0; raise JRet)
           ))
         ));
-        jdrop (jm_put_2__hOO (j_ImageCache__uget_hashtable !this) !l_key !l_image);
+        jdrop (jm_put_2__hOO__xAny_Image (j_ImageCache__uget_hashtable !this) !l_key !l_image);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))

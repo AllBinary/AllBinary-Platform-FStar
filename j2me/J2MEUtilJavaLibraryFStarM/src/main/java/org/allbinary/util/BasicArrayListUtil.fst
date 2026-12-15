@@ -73,22 +73,22 @@ and j_BasicArrayListUtil__new_0 () : ML int =
 and j_BasicArrayListUtil__s_getInstance_0 () : ML int =
     jdrop (j_BasicArrayListUtil__clinit ());
     (j_BasicArrayListUtil__sget_instance ())
-and j_BasicArrayListUtil__m_getRandom_1__pO (this:int) (p_list:int) : ML int =
+and j_BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
-    let l_i_random = alloc (jm_getRandomIndex_1__hO !this !l_list) in
+    let l_i_random = alloc (jm_getRandomIndex_1__hO__xBasicArrayList !this !l_list) in
     if (!jexc <> 0) then (
       0
     ) else (
       (jr_aget (jgetf_objectArray !l_list) !l_i_random)
     )
-and j_BasicArrayListUtil__m_getRandomIndex_1__pO (this:int) (p_list:int) : ML int =
+and j_BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
     (jm_getAbsoluteNextInt_1__hI (j_BasicArrayListUtil__uget_myRandomFactory !this) (jm_size_0 !l_list))
-and j_BasicArrayListUtil__m_reverse_1__pO (this:int) (p_list:int) : ML int =
+and j_BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -122,7 +122,7 @@ and j_BasicArrayListUtil__m_reverse_1__pO (this:int) (p_list:int) : ML int =
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_addAt_2__hIO !l_list (ji (jw (!l_secondSwapIndex + 1))) !l_temp);
+                jdrop (jm_addAt_2__hIO__xint_Any !l_list (ji (jw (!l_secondSwapIndex + 1))) !l_temp);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -138,7 +138,7 @@ and j_BasicArrayListUtil__m_reverse_1__pO (this:int) (p_list:int) : ML int =
         0
       )
     )
-and j_BasicArrayListUtil__m_log_1__pO (this:int) (p_list:int) : ML int =
+and j_BasicArrayListUtil__m_log_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -251,7 +251,7 @@ and j_BasicArrayListUtil__s_main_1__pA (p_args:int) : ML int =
                         if (!jexc <> 0) then (
                           0
                         ) else (
-                          jdrop (jm_reverse_1__hO (j_BasicArrayListUtil__s_getInstance_0 ()) !l_list);
+                          jdrop (jm_reverse_1__hO__xBasicArrayList (j_BasicArrayListUtil__s_getInstance_0 ()) !l_list);
                           if (!jexc <> 0) then (
                             0
                           ) else (

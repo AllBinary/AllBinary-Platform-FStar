@@ -55,7 +55,7 @@ and j_LockablePaintable__new_1 (p_lockedIndex:int) : ML int =
     ) else (
       !this
     )
-and j_LockablePaintable__m_paint_4__pOIII (this:int) (p_graphics:int) (p_currentIndex:int) (p_x:int) (p_y:int) : ML int =
+and j_LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_currentIndex:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_currentIndex = alloc p_currentIndex in
@@ -68,7 +68,7 @@ and j_LockablePaintable__m_paint_4__pOIII (this:int) (p_graphics:int) (p_current
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
     (if (if (jm_isLocked_0 (j_LockedUtil__s_getInstance_0 ()) <> 0) then (!l_currentIndex >= (jm_getLockedIndex_0 !this)) else false) then (
-      jdrop (jm_paintXY_3__hOII (jm_getAnimation_0 !this) !l_graphics !l_x !l_y);
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimation_0 !this) !l_graphics !l_x !l_y);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))

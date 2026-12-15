@@ -118,7 +118,7 @@ and j_Waypoint2SelectedLogHelper__new_0 () : ML int =
 and j_Waypoint2SelectedLogHelper__s_getInstance_0 () : ML int =
     jdrop (j_Waypoint2SelectedLogHelper__clinit ());
     (j_Waypoint2SelectedLogHelper__sget_instanceC ())
-and j_Waypoint2SelectedLogHelper__m_initRange_3__pOII (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_closeRange:int) (p_sensorRange:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_closeRange:int) (p_sensorRange:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_closeRange = alloc p_closeRange in
@@ -162,7 +162,7 @@ and j_Waypoint2SelectedLogHelper__m_initRange_3__pOII (this:int) (p_associatedAd
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) (p_layerInterface:int) (p_anotherTargetDistance:int) (p_isShorterThanCurrentTargetDistance:int) (p_isCurrentTargetDestroyed:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) (p_layerInterface:int) (p_anotherTargetDistance:int) (p_isShorterThanCurrentTargetDistance:int) (p_isCurrentTargetDestroyed:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_waypointBehaviorBase = alloc p_waypointBehaviorBase in
@@ -178,7 +178,7 @@ and j_Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ (this:int) 
     let l_anotherTargetDistance = alloc !p_anotherTargetDistance in
     let l_isShorterThanCurrentTargetDistance = alloc !p_isShorterThanCurrentTargetDistance in
     let l_isCurrentTargetDestroyed = alloc !p_isCurrentTargetDestroyed in
-    (if (if (jm_isWaypointListEmptyOrOnlyTargets_0 !l_waypointBehaviorBase <> 0) then (jm_isInSensorRange_2__hOI !l_waypointBehaviorBase !l_layerInterface !l_anotherTargetDistance <> 0) else false) then (
+    (if (if (jm_isWaypointListEmptyOrOnlyTargets_0 !l_waypointBehaviorBase <> 0) then (jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int !l_waypointBehaviorBase !l_layerInterface !l_anotherTargetDistance <> 0) else false) then (
       let l_stringBuffer = alloc (j_StringMaker__new_0 ()) in
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
@@ -227,7 +227,7 @@ and j_Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ (this:int) 
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) (p_layerInterface:int) (p_anotherTargetDistance:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) (p_layerInterface:int) (p_anotherTargetDistance:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_waypointBehaviorBase = alloc p_waypointBehaviorBase in
@@ -283,7 +283,7 @@ and j_Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI (this:int) (p_asso
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) (p_layerInterface:int) (p_anotherTargetDistance:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) (p_layerInterface:int) (p_anotherTargetDistance:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_waypointBehaviorBase = alloc p_waypointBehaviorBase in
@@ -339,7 +339,7 @@ and j_Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI (this:i
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) (p_layerInterface:int) (p_anotherTargetDistance:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) (p_layerInterface:int) (p_anotherTargetDistance:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_waypointBehaviorBase = alloc p_waypointBehaviorBase in
@@ -405,7 +405,7 @@ and j_Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI (this:int) (p_associatedA
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_setTargetPath_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -415,7 +415,7 @@ and j_Waypoint2SelectedLogHelper__m_setTargetPath_1__pO (this:int) (p_associated
     ) else (
       0
     )
-and j_Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_waypointBehaviorBase = alloc p_waypointBehaviorBase in
@@ -457,7 +457,7 @@ and j_Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO (this:int)
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) (p_targetLayer:int) (p_size:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) (p_targetLayer:int) (p_size:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_waypointBehaviorBase = alloc p_waypointBehaviorBase in
@@ -533,7 +533,7 @@ and j_Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI (this:int) (p_assoc
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_waypointBehaviorBase:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_waypointBehaviorBase = alloc p_waypointBehaviorBase in
@@ -585,7 +585,7 @@ and j_Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO (this:int) (p_
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_geographicMapCellPosition:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
@@ -603,7 +603,7 @@ and j_Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO (this:int
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO (j_Waypoint2SelectedLogHelper__uget_stringUtil !this) !l_geographicMapCellPosition));
+          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xGeographicMapCellPosition (j_Waypoint2SelectedLogHelper__uget_stringUtil !this) !l_geographicMapCellPosition));
           if (!jexc <> 0) then (
             0
           ) else (
@@ -617,7 +617,7 @@ and j_Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO (this:int
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_reason:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_reason:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_reason = alloc p_reason in
@@ -629,7 +629,7 @@ and j_Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS
     ) else (
       0
     )
-and j_Waypoint2SelectedLogHelper__m_wander_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_wander_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -639,7 +639,7 @@ and j_Waypoint2SelectedLogHelper__m_wander_1__pO (this:int) (p_associatedAdvance
     ) else (
       0
     )
-and j_Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -649,7 +649,7 @@ and j_Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO (this:int) (p_associat
     ) else (
       0
     )
-and j_Waypoint2SelectedLogHelper__m_processTargeting_3__pOII (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_dx:int) (p_dy:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_dx = alloc p_dx in
@@ -703,7 +703,7 @@ and j_Waypoint2SelectedLogHelper__m_processTargeting_3__pOII (this:int) (p_assoc
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_dx:int) (p_dy:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_dx = alloc p_dx in
@@ -757,7 +757,7 @@ and j_Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII (this:in
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_unitWaypointBehavior2:int) (p_waypointLayer:int) (p_reason:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_unitWaypointBehavior2:int) (p_waypointLayer:int) (p_reason:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_unitWaypointBehavior2 = alloc p_unitWaypointBehavior2 in
@@ -813,7 +813,7 @@ and j_Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS (this:int) (p_associ
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_unitWaypointBehavior2:int) (p_list:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_unitWaypointBehavior2:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_unitWaypointBehavior2 = alloc p_unitWaypointBehavior2 in
@@ -841,7 +841,7 @@ and j_Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO (this:int) (p_ass
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO (j_Waypoint2SelectedLogHelper__uget_stringUtil !this) !l_list));
+              jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xBasicArrayList (j_Waypoint2SelectedLogHelper__uget_stringUtil !this) !l_list));
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -857,7 +857,7 @@ and j_Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO (this:int) (p_ass
         )
       )
     )
-and j_Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -867,7 +867,7 @@ and j_Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO (this:int) (p_asso
     ) else (
       0
     )
-and j_Waypoint2SelectedLogHelper__m_clearTarget_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -877,7 +877,7 @@ and j_Waypoint2SelectedLogHelper__m_clearTarget_1__pO (this:int) (p_associatedAd
     ) else (
       0
     )
-and j_Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_advancedRTSGameLayer:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_advancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_advancedRTSGameLayer = alloc p_advancedRTSGameLayer in
@@ -923,7 +923,7 @@ and j_Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO (this:int) (p_ass
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in

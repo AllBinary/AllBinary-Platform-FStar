@@ -51,7 +51,7 @@ and j_BasicArrayListResetablePool__new_1 (p_cacheableInterfaceFactoryInterface:i
 and j_BasicArrayListResetablePool__m_clear_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_BasicArrayListResetablePool__m_remove_1__pO (this:int) (p_key:int) : ML int =
+and j_BasicArrayListResetablePool__m_remove_1__pO__xAny (this:int) (p_key:int) : ML int =
   let this = alloc this in
   let p_key = alloc p_key in
     let l_key = alloc !p_key in
@@ -62,7 +62,7 @@ and j_BasicArrayListResetablePool__m_remove_1__pO (this:int) (p_key:int) : ML in
       if (!l_size > 0) then (
         (jm_removeAt_1__hI (j_BasicArrayListResetablePool__uget_buffers !this) (ji (jw (!l_size - 1))))
       ) else (
-        (jm_getInstance_1__hO (j_BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface !this) !l_key)
+        (jm_getInstance_1__hO__xAny (j_BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface !this) !l_key)
       )
     )
 

@@ -58,12 +58,12 @@ and j_LogUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_LogUtil__m_putP_1__pO (this:int) (p_log:int) : ML int =
+and j_LogUtil__m_putP_1__pO__xLog (this:int) (p_log:int) : ML int =
   let this = alloc this in
   let p_log = alloc p_log in
     let l_log = alloc !p_log in
     0
-and j_LogUtil__m_putF_3__pSOS (this:int) (p_specialMessage:int) (p_anyType:int) (p_functionName:int) : ML int =
+and j_LogUtil__m_putF_3__pSOS__xString_Any_String (this:int) (p_specialMessage:int) (p_anyType:int) (p_functionName:int) : ML int =
   let this = alloc this in
   let p_specialMessage = alloc p_specialMessage in
   let p_anyType = alloc p_anyType in
@@ -81,7 +81,7 @@ and j_LogUtil__m_putFS_3__pSSS (this:int) (p_specialMessage:int) (p_className:in
     let l_className = alloc !p_className in
     let l_functionName = alloc !p_functionName in
     0
-and j_LogUtil__m_put_4__pSOSO (this:int) (p_specialMessage:int) (p_anyType:int) (p_functionName:int) (p_exception:int) : ML int =
+and j_LogUtil__m_put_4__pSOSO__xString_Any_String_Any (this:int) (p_specialMessage:int) (p_anyType:int) (p_functionName:int) (p_exception:int) : ML int =
   let this = alloc this in
   let p_specialMessage = alloc p_specialMessage in
   let p_anyType = alloc p_anyType in

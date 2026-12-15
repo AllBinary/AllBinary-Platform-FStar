@@ -126,7 +126,7 @@ and j_RecordStoreHighScores__s_getInstance_6__pOOSSSO (p_abeClientInformation:in
     let l_heading = alloc !p_heading in
     let l_columnTwoHeading = alloc !p_columnTwoHeading in
     let l_recordComparatorInterface = alloc !p_recordComparatorInterface in
-    let l_highScoresCanBeNull = alloc (jm_get_1__hO (j_RecordStoreHighScores__sget_hashTable ()) !l_highScoreName) in
+    let l_highScoresCanBeNull = alloc (jm_get_1__hO__xAny (j_RecordStoreHighScores__sget_hashTable ()) !l_highScoreName) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -135,7 +135,7 @@ and j_RecordStoreHighScores__s_getInstance_6__pOOSSSO (p_abeClientInformation:in
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_put_2__hSO (j_RecordStoreHighScores__sget_hashTable ()) (jm_getName_0 !l_highScores) !l_highScores);
+          jdrop (jm_put_2__hSO__xString_HighScores (j_RecordStoreHighScores__sget_hashTable ()) (jm_getName_0 !l_highScores) !l_highScores);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -146,12 +146,12 @@ and j_RecordStoreHighScores__s_getInstance_6__pOOSSSO (p_abeClientInformation:in
         !l_highScoresCanBeNull
       )
     )
-and j_RecordStoreHighScores__m_getRecordId_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
-    (jm_getRecordId_2__hOS (j_RecordStoreHighScores__uget_platformRecordIdUtil !this) !l_abeClientInformation (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_UNDERSCORE (j_CommonSeps__s_getInstance_0 ()))) (jm_getName_0 !this)) (j_RecordStoreHighScores__uget_RECORD_ID !this))))
-and j_RecordStoreHighScores__m_addHighScore_1__pO (this:int) (p_newHighScore:int) : ML int =
+    (jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (j_RecordStoreHighScores__uget_platformRecordIdUtil !this) !l_abeClientInformation (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_UNDERSCORE (j_CommonSeps__s_getInstance_0 ()))) (jm_getName_0 !this)) (j_RecordStoreHighScores__uget_RECORD_ID !this))))
+and j_RecordStoreHighScores__m_addHighScore_1__pO__xHighScore (this:int) (p_newHighScore:int) : ML int =
   let this = alloc this in
   let p_newHighScore = alloc p_newHighScore in
   let jres = alloc 0 in
@@ -184,7 +184,7 @@ and j_RecordStoreHighScores__m_addHighScore_1__pO (this:int) (p_newHighScore:int
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            let l_recordId = alloc (jm_addRecord_3__hAII !l_recordStore !l_highScoreBytes 0 (jr_alen !l_highScoreBytes)) in
+            let l_recordId = alloc (jm_addRecord_3__hAII__xbyteA_int_int !l_recordStore !l_highScoreBytes 0 (jr_alen !l_highScoreBytes)) in
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -224,7 +224,7 @@ and j_RecordStoreHighScores__m_addHighScore_1__pO (this:int) (p_newHighScore:int
         ))
       ))
     ));
-    let jsave_N74206 = alloc !jexc in
+    let jsave_N74249 = alloc !jexc in
     jexc := 0;
     (try (
       let rec jloop2 () : ML unit =
@@ -258,7 +258,7 @@ and j_RecordStoreHighScores__m_addHighScore_1__pO (this:int) (p_newHighScore:int
       0
     ) else (
       (if (!jexc = 0) then (
-        jexc := !jsave_N74206
+        jexc := !jsave_N74249
       ));
       if (!jexc <> 0) then (
         0
@@ -301,7 +301,7 @@ and j_RecordStoreHighScores__m_removeLowestHighScore_0 (this:int) : ML int =
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    l_recordAsBytes := (jm_getRecord_2__hOI (j_RecordStoreHighScores__uget_tsUtil !this) !l_recordStore !l_id);
+                    l_recordAsBytes := (jm_getRecord_2__hOI__xRecordStore_int (j_RecordStoreHighScores__uget_tsUtil !this) !l_recordStore !l_id);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -371,7 +371,7 @@ and j_RecordStoreHighScores__m_removeLowestHighScore_0 (this:int) : ML int =
         ))
       ))
     ));
-    let jsave_N75288 = alloc !jexc in
+    let jsave_N75331 = alloc !jexc in
     jexc := 0;
     (try (
       let rec jloop3 () : ML unit =
@@ -405,7 +405,7 @@ and j_RecordStoreHighScores__m_removeLowestHighScore_0 (this:int) : ML int =
       0
     ) else (
       (if (!jexc = 0) then (
-        jexc := !jsave_N75288
+        jexc := !jsave_N75331
       ));
       if (!jexc <> 0) then (
         0
@@ -428,7 +428,7 @@ and j_RecordStoreHighScores__m_load_0 (this:int) : ML int =
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_setList_1__hO !this (j_BasicArrayListD__new_0 ()));
+            jdrop (jm_setList_1__hO__xBasicArrayListD !this (j_BasicArrayListD__new_0 ()));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -447,7 +447,7 @@ and j_RecordStoreHighScores__m_load_0 (this:int) : ML int =
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    l_recordAsBytes := (jm_getRecord_2__hOI (j_RecordStoreHighScores__uget_tsUtil !this) !l_recordStore !l_id);
+                    l_recordAsBytes := (jm_getRecord_2__hOI__xRecordStore_int (j_RecordStoreHighScores__uget_tsUtil !this) !l_recordStore !l_id);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -487,15 +487,15 @@ and j_RecordStoreHighScores__m_load_0 (this:int) : ML int =
                               let l_lastIndex = alloc !l_size in
                               (
                                 let l_index = alloc 0 in
-                                let jfirst_N77882 = alloc true in
+                                let jfirst_N77925 = alloc true in
                                 (try (
                                   let rec jloop4 () : ML unit =
                                     if true then (
                                       (
-                                        (if not !jfirst_N77882 then (
+                                        (if not !jfirst_N77925 then (
                                           l_index := (ji (jw (!l_index + 1)))
                                         ));
-                                        jfirst_N77882 := false;
+                                        jfirst_N77925 := false;
                                         (if not (!l_index < !l_size) then (
                                           raise JBreak
                                         ));
@@ -516,7 +516,7 @@ and j_RecordStoreHighScores__m_load_0 (this:int) : ML int =
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ));
-                              jdrop (jm_addAt_2__hIO !l_list !l_lastIndex !l_newHighScore);
+                              jdrop (jm_addAt_2__hIO__xint_HighScore !l_list !l_lastIndex !l_newHighScore);
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ));
@@ -591,7 +591,7 @@ and j_RecordStoreHighScores__m_load_0 (this:int) : ML int =
         ))
       ))
     ));
-    let jsave_N76851 = alloc !jexc in
+    let jsave_N76894 = alloc !jexc in
     jexc := 0;
     (try (
       let rec jloop5 () : ML unit =
@@ -625,7 +625,7 @@ and j_RecordStoreHighScores__m_load_0 (this:int) : ML int =
       0
     ) else (
       (if (!jexc = 0) then (
-        jexc := !jsave_N76851
+        jexc := !jsave_N76894
       ));
       if (!jexc <> 0) then (
         0
@@ -647,7 +647,7 @@ and j_RecordStoreHighScores__m_isTooManyHighScores_0 (this:int) : ML int =
         1
       )
     )
-and j_RecordStoreHighScores__m_isBestScore_1__pO (this:int) (p_newHighScore:int) : ML int =
+and j_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore (this:int) (p_newHighScore:int) : ML int =
   let this = alloc this in
   let p_newHighScore = alloc p_newHighScore in
   let jres = alloc 0 in
@@ -674,15 +674,15 @@ and j_RecordStoreHighScores__m_isBestScore_1__pO (this:int) (p_newHighScore:int)
               ));
               (
                 let l_index = alloc 0 in
-                let jfirst_N79105 = alloc true in
+                let jfirst_N79148 = alloc true in
                 (try (
                   let rec jloop2 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N79105 then (
+                        (if not !jfirst_N79148 then (
                           l_index := (ji (jw (!l_index + 1)))
                         ));
-                        jfirst_N79105 := false;
+                        jfirst_N79148 := false;
                         (if not (!l_index < !l_size) then (
                           raise JBreak
                         ));
@@ -756,15 +756,15 @@ and j_RecordStoreHighScores__m_toString_0 (this:int) : ML int =
           ) else (
             (
               let l_index = alloc 0 in
-              let jfirst_N79856 = alloc true in
+              let jfirst_N79899 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N79856 then (
+                      (if not !jfirst_N79899 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N79856 := false;
+                      jfirst_N79899 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));

@@ -57,7 +57,7 @@ and j_ImageCompleteUtil__new_0 () : ML int =
 and j_ImageCompleteUtil__s_getInstance_0 () : ML int =
     jdrop (j_ImageCompleteUtil__clinit ());
     (j_ImageCompleteUtil__sget_instance ())
-and j_ImageCompleteUtil__m_waitForImage_2__pOS (this:int) (p_image:int) (p_name:int) : ML int =
+and j_ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String (this:int) (p_image:int) (p_name:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
   let p_name = alloc p_name in

@@ -85,7 +85,7 @@ and j_TrueTypeFontUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this:int) (p_gl:int) (p_filename:int) (p_cellSize:int) (p_basicColor:int) : ML int =
+and j_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor (this:int) (p_gl:int) (p_filename:int) (p_cellSize:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_filename = alloc p_filename in
@@ -120,7 +120,7 @@ and j_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this:int) (p_gl:int) (p_file
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (j_TrueTypeFontUtil__uset_fontImage !this (jm_encapsulate_1__hO (j_TrueTypeFontUtil__uget_preResourceImageUtil !this) !l_image));
+                jdrop (j_TrueTypeFontUtil__uset_fontImage !this (jm_encapsulate_1__hO__xImage (j_TrueTypeFontUtil__uget_preResourceImageUtil !this) !l_image));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -135,7 +135,7 @@ and j_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this:int) (p_gl:int) (p_file
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (j_TrueTypeFontUtil__uset_fontImage !this (jm_encapsulate_1__hO (j_TrueTypeFontUtil__uget_preResourceImageUtil !this) !l_image));
+                  jdrop (j_TrueTypeFontUtil__uset_fontImage !this (jm_encapsulate_1__hO__xImage (j_TrueTypeFontUtil__uget_preResourceImageUtil !this) !l_image));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -149,7 +149,7 @@ and j_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this:int) (p_gl:int) (p_file
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (j_TrueTypeFontUtil__uset_fontImage !this (jm_encapsulate_1__hO (j_TrueTypeFontUtil__uget_preResourceImageUtil !this) !l_image));
+                  jdrop (j_TrueTypeFontUtil__uset_fontImage !this (jm_encapsulate_1__hO__xImage (j_TrueTypeFontUtil__uget_preResourceImageUtil !this) !l_image));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -210,7 +210,7 @@ and j_TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this:int) : ML int =
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_getRGB_7__hAIIIIII !l_image !l_pixels 0 !l_width 0 0 !l_width !l_height);
+              jdrop (jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int !l_image !l_pixels 0 !l_width 0 0 !l_width !l_height);
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -220,15 +220,15 @@ and j_TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this:int) : ML int =
                 ) else (
                   (
                     let l_index = alloc 0 in
-                    let jfirst_N81788 = alloc true in
+                    let jfirst_N81920 = alloc true in
                     (try (
                       let rec jloop1 () : ML unit =
                         if true then (
                           (
-                            (if not !jfirst_N81788 then (
+                            (if not !jfirst_N81920 then (
                               l_index := (ji (jw (!l_index + 1)))
                             ));
-                            jfirst_N81788 := false;
+                            jfirst_N81920 := false;
                             (if not (!l_index < (jr_alen !l_pixels)) then (
                               raise JBreak
                             ));
@@ -247,19 +247,19 @@ and j_TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this:int) : ML int =
                   ) else (
                     (
                       let l_row = alloc 0 in
-                      let jfirst_N81903 = alloc true in
+                      let jfirst_N82035 = alloc true in
                       (try (
                         let rec jloop2 () : ML unit =
                           if true then (
                             (
-                              (if not !jfirst_N81903 then (
+                              (if not !jfirst_N82035 then (
                                 l_row := (ji (jw (!l_row + 1)))
                               ));
-                              jfirst_N81903 := false;
+                              jfirst_N82035 := false;
                               (if not (!l_row < !l_height) then (
                                 raise JBreak
                               ));
-                              jdrop (jm_setPixels_5__hIIIAI !l_imageData 0 !l_row !l_width !l_pixels (ji (jw (!l_row * !l_width))));
+                              jdrop (jm_setPixels_5__hIIIAI__xint_int_int_intA_int !l_imageData 0 !l_row !l_width !l_pixels (ji (jw (!l_row * !l_width))));
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ))
@@ -297,7 +297,7 @@ and j_TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this:int) : ML int =
         )
       )
     )
-and j_TrueTypeFontUtil__m_getFontBitmap_3__pSIO (this:int) (p_filename:int) (p_cellSize:int) (p_basicColor:int) : ML int =
+and j_TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor (this:int) (p_filename:int) (p_cellSize:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_filename = alloc p_filename in
   let p_cellSize = alloc p_cellSize in
@@ -332,15 +332,15 @@ and j_TrueTypeFontUtil__m_getFontBitmap_3__pSIO (this:int) (p_filename:int) (p_c
             let l_y = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N82923 = alloc true in
+              let jfirst_N83055 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N82923 then (
+                      (if not !jfirst_N83055 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N82923 := false;
+                      jfirst_N83055 := false;
                       (if not (!l_index < (j_TrueTypeFontUtil__uget_size !this)) then (
                         raise JBreak
                       ));
@@ -419,15 +419,15 @@ and j_TrueTypeFontUtil__m_getFontWidths_2__pSI (this:int) (p_filename:int) (p_fo
     ) else (
       (
         let l_index = alloc 0 in
-        let jfirst_N84071 = alloc true in
+        let jfirst_N84203 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N84071 then (
+                (if not !jfirst_N84203 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N84071 := false;
+                jfirst_N84203 := false;
                 (if not (!l_index < (j_TrueTypeFontUtil__uget_size !this)) then (
                   raise JBreak
                 ));

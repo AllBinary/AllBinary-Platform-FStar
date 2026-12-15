@@ -56,7 +56,7 @@ and j_LoadGameForm__init_4 (this:int) (p_commandListener:int) (p_title:int) (p_b
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_initCommands_1__hO !this !l_commandListener);
+          jdrop (jm_initCommands_1__hO__xCommandListener !this !l_commandListener);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -78,7 +78,7 @@ and j_LoadGameForm__new_4 (p_commandListener:int) (p_title:int) (p_backgrounBasi
     ) else (
       !this
     )
-and j_LoadGameForm__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_LoadGameForm__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -102,7 +102,7 @@ and j_LoadGameForm__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_setCommandListener_1__hO !this !l_cmdListener);
+              jdrop (jm_setCommandListener_1__hO__xCommandListener !this !l_cmdListener);
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -126,7 +126,7 @@ and j_LoadGameForm__m_update_0 (this:int) : ML int =
         0
       ) else (
         (if ((jm_size_0 !l_list) > 0) then (
-          jdrop (jm_add_3__hOSI !this !l_list (jr_str "Select A Saved Game") (j_Choice__sget_EXCLUSIVE ()));
+          jdrop (jm_add_3__hOSI__xBasicArrayList_String_int !this !l_list (jr_str "Select A Saved Game") (j_Choice__sget_EXCLUSIVE ()));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
@@ -148,7 +148,7 @@ and j_LoadGameForm__m_update_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_LoadGameForm__m_add_3__pOSI (this:int) (p_list:int) (p_name:int) (p_option:int) : ML int =
+and j_LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int (this:int) (p_list:int) (p_name:int) (p_option:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let p_name = alloc p_name in
@@ -158,7 +158,7 @@ and j_LoadGameForm__m_add_3__pOSI (this:int) (p_list:int) (p_name:int) (p_option
     let l_list = alloc !p_list in
     let l_name = alloc !p_name in
     let l_option = alloc !p_option in
-    let l_choiceGroup = alloc (jm_getChoiceGroup_3__hOSI !this !l_list !l_name !l_option) in
+    let l_choiceGroup = alloc (jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int !this !l_list !l_name !l_option) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -177,7 +177,7 @@ and j_LoadGameForm__m_add_3__pOSI (this:int) (p_list:int) (p_name:int) (p_option
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_LoadGameForm__m_getChoiceGroup_3__pOSI (this:int) (p_list:int) (p_name:int) (p_option:int) : ML int =
+and j_LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int (this:int) (p_list:int) (p_name:int) (p_option:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let p_name = alloc p_name in
@@ -197,15 +197,15 @@ and j_LoadGameForm__m_getChoiceGroup_3__pOSI (this:int) (p_list:int) (p_name:int
       ) else (
         (
           let l_index = alloc 0 in
-          let jfirst_N80747 = alloc true in
+          let jfirst_N81226 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N80747 then (
+                  (if not !jfirst_N81226 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N80747 := false;
+                  jfirst_N81226 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));

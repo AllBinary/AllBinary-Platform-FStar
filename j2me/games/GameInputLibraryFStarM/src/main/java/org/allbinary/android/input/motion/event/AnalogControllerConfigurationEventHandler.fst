@@ -64,14 +64,14 @@ and j_AnalogControllerConfigurationEventHandler__new_0 () : ML int =
     ) else (
       !this
     )
-and j_AnalogControllerConfigurationEventHandler__m_addListener_1__pO (this:int) (p_analogControllerConfigurationEventListenerInterface:int) : ML int =
+and j_AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControllerConfigurationEventListenerInterface (this:int) (p_analogControllerConfigurationEventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_analogControllerConfigurationEventListenerInterface = alloc p_analogControllerConfigurationEventListenerInterface in
   let jres = alloc 0 in
   (try jres := (
     let l_analogControllerConfigurationEventListenerInterface = alloc !p_analogControllerConfigurationEventListenerInterface in
-    (if ((jm_contains_1__hO (j_AnalogControllerConfigurationEventHandler__uget_list !this) !l_analogControllerConfigurationEventListenerInterface) = 0) then (
-      jdrop (jm_add_1__hO (j_AnalogControllerConfigurationEventHandler__uget_list !this) !l_analogControllerConfigurationEventListenerInterface);
+    (if ((jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface (j_AnalogControllerConfigurationEventHandler__uget_list !this) !l_analogControllerConfigurationEventListenerInterface) = 0) then (
+      jdrop (jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface (j_AnalogControllerConfigurationEventHandler__uget_list !this) !l_analogControllerConfigurationEventListenerInterface);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -92,22 +92,22 @@ and j_AnalogControllerConfigurationEventHandler__m_removeAllListeners_0 (this:in
         0
       )
     )
-and j_AnalogControllerConfigurationEventHandler__m_removeListener_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (jm_remove_1__hO (j_AnalogControllerConfigurationEventHandler__uget_list !this) !l_eventListenerInterface);
+    jdrop (jm_remove_1__hO__xEventListenerInterface (j_AnalogControllerConfigurationEventHandler__uget_list !this) !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BasicEventHandler__m_removeListener_1__hO !this !l_eventListenerInterface);
+      jdrop (j_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface !this !l_eventListenerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -130,7 +130,7 @@ and j_AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (this:int) (p
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_onAnalogControllerConfigurationEvent_1__hO !l_playerGameInput !l_eventObject);
+                      jdrop (jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent !l_playerGameInput !l_eventObject);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -160,21 +160,21 @@ and j_AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO (this:int) (p
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BasicEventHandler__m_fireEvent_1__hO !this !l_eventObject);
+      jdrop (j_BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject !this !l_eventObject);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_AnalogControllerConfigurationEventHandler__m_process_2__pOO (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
+and j_AnalogControllerConfigurationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventObject = alloc !p_eventObject in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
     let l_analogControllerConfigurationEventListenerInterface = alloc !l_eventListenerInterface in
-    jdrop (jm_onAnalogControllerConfigurationEvent_1__hO !l_analogControllerConfigurationEventListenerInterface !l_eventObject);
+    jdrop (jm_onAnalogControllerConfigurationEvent_1__hO__xAnalogControllerConfigurationEvent !l_analogControllerConfigurationEventListenerInterface !l_eventObject);
     if (!jexc <> 0) then (
       0
     ) else (

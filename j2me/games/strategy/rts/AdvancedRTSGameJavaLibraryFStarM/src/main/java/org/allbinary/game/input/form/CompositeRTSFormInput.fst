@@ -72,11 +72,11 @@ and j_CompositeRTSFormInput__new_3 (p_groupInterface:int) (p_isPrimaryWaypointCr
     ) else (
       !this
     )
-and j_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
-    jdrop (j_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO !this !l_allBinaryGameLayerManager);
+    jdrop (j_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager !this !l_allBinaryGameLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -88,19 +88,19 @@ and j_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_
         let l_size = alloc (jr_alen (j_CompositeRTSFormInput__uget_rtsFormInputArray !this)) in
         (
           let l_index = alloc 0 in
-          let jfirst_N80912 = alloc true in
+          let jfirst_N81676 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N80912 then (
+                  (if not !jfirst_N81676 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N80912 := false;
+                  jfirst_N81676 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
-                  jdrop (jm_setAllBinaryGameLayerManager_1__hO (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) !l_index) !l_allBinaryGameLayerManager);
+                  jdrop (jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) !l_index) !l_allBinaryGameLayerManager);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -117,7 +117,7 @@ and j_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_
         )
       )
     )
-and j_CompositeRTSFormInput__m_processAtPoint_4__pOOOO (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_point:int) : ML int =
+and j_CompositeRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_point:int) : ML int =
   let this = alloc this in
   let p_associatedRtsLayer = alloc p_associatedRtsLayer in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
@@ -133,20 +133,20 @@ and j_CompositeRTSFormInput__m_processAtPoint_4__pOOOO (this:int) (p_associatedR
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_index = alloc (jm_getSelectedIndexForPoint_1__hO !l_scrollSelectionForm !l_point) in
+      let l_index = alloc (jm_getSelectedIndexForPoint_1__hO__xGPoint !l_scrollSelectionForm !l_point) in
       if (!jexc <> 0) then (
         0
       ) else (
         (if (if (jm_isStickyItemSelected_0 !this <> 0) then (!l_associatedRtsLayer = (j_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ())) else false) then (
           (if ((jm_getSelectedStickyItemIndex_0 !this) <= (jr_aget (j_CompositeRTSFormInput__uget_itemIndex !this) 0)) then (
-            jdrop (jm_processAtPoint_4__hOOOO (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 0) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_point);
+            jdrop (jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 0) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_point);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
           ))
         ) else (
           (if (!l_index > (jr_aget (j_CompositeRTSFormInput__uget_itemIndex !this) 0)) then (
-            jdrop (jm_processAtPoint_4__hOOOO (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 1) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_point);
+            jdrop (jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 1) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_point);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -157,7 +157,7 @@ and j_CompositeRTSFormInput__m_processAtPoint_4__pOOOO (this:int) (p_associatedR
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_item:int) (p_index:int) : ML int =
+and j_CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_item:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_associatedRtsLayer = alloc p_associatedRtsLayer in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
@@ -181,14 +181,14 @@ and j_CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI (this:int) (p_assoc
       ) else (
         (if (if (jm_isStickyItemSelected_0 !this <> 0) then (!l_associatedRtsLayer = (j_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ())) else false) then (
           (if ((jm_getSelectedStickyItemIndex_0 !this) <= (jr_aget (j_CompositeRTSFormInput__uget_itemIndex !this) 0)) then (
-            jdrop (jm_processGameSpecific_5__hOOOOI (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 0) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_item !l_index);
+            jdrop (jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 0) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_item !l_index);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
           ))
         ) else (
           (if (!l_index > (jr_aget (j_CompositeRTSFormInput__uget_itemIndex !this) 0)) then (
-            jdrop (jm_processGameSpecific_5__hOOOOI (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 1) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_item !l_index);
+            jdrop (jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 1) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_item !l_index);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -199,7 +199,7 @@ and j_CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI (this:int) (p_assoc
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CompositeRTSFormInput__m_processSticky_4__pOOOO (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_point:int) : ML int =
+and j_CompositeRTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_point:int) : ML int =
   let this = alloc this in
   let p_associatedRtsLayer = alloc p_associatedRtsLayer in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
@@ -209,8 +209,8 @@ and j_CompositeRTSFormInput__m_processSticky_4__pOOOO (this:int) (p_associatedRt
     let l_rtsPlayerLayerInterface = alloc !p_rtsPlayerLayerInterface in
     let l_layerManager = alloc !p_layerManager in
     let l_point = alloc !p_point in
-    (jm_processSticky_4__hOOOO (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 0) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_point)
-and j_CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_item:int) (p_index:int) : ML int =
+    (jm_processSticky_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 0) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_point)
+and j_CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_item:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_associatedRtsLayer = alloc p_associatedRtsLayer in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
@@ -222,7 +222,7 @@ and j_CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI (this:int) (p
     let l_layerManager = alloc !p_layerManager in
     let l_item = alloc !p_item in
     let l_index = alloc !p_index in
-    jdrop (jm_processStickyGameSpecific_5__hOOOOI (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 0) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_item !l_index);
+    jdrop (jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 0) !l_associatedRtsLayer !l_rtsPlayerLayerInterface !l_layerManager !l_item !l_index);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -247,11 +247,11 @@ and j_CompositeRTSFormInput__m_setStickyItemSelected_1__pZ (this:int) (p_stickyI
 and j_CompositeRTSFormInput__m_getSelectedStickyItem_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getSelectedStickyItem_0 (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 0))
-and j_CompositeRTSFormInput__m_setSelectedStickyItem_1__pO (this:int) (p_selectedStickyItem:int) : ML int =
+and j_CompositeRTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem (this:int) (p_selectedStickyItem:int) : ML int =
   let this = alloc this in
   let p_selectedStickyItem = alloc p_selectedStickyItem in
     let l_selectedStickyItem = alloc !p_selectedStickyItem in
-    jdrop (jm_setSelectedStickyItem_1__hO (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 0) !l_selectedStickyItem);
+    jdrop (jm_setSelectedStickyItem_1__hO__xABCustomItem (jr_aget (j_CompositeRTSFormInput__uget_rtsFormInputArray !this) 0) !l_selectedStickyItem);
     if (!jexc <> 0) then (
       0
     ) else (

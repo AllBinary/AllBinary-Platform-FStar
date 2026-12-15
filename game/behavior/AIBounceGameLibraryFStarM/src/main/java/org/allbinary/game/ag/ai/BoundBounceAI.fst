@@ -65,7 +65,7 @@ and j_BoundBounceAI__new_4 (p_ownerLayerInterface:int) (p_gameInput:int) (p_laye
     ) else (
       !this
     )
-and j_BoundBounceAI__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_BoundBounceAI__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -80,7 +80,7 @@ and j_BoundBounceAI__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         0
       )
     )
-and j_BoundBounceAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in

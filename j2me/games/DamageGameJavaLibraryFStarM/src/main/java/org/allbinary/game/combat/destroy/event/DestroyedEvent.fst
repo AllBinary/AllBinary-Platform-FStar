@@ -47,7 +47,7 @@ and j_DestroyedEvent__init_1 (this:int) (p_combatGameCanvas:int) : ML int =
       0
     ) else (
       jdrop (j_DestroyedEvent__initFields !this);
-      jdrop (jm_setAllBinaryGameCanvas_1__hO !this !l_combatGameCanvas);
+      jdrop (jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas !this !l_combatGameCanvas);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -70,13 +70,13 @@ and j_DestroyedEvent__m_getAllBinaryGameCanvas_0 (this:int) : ML int =
 and j_DestroyedEvent__m_getLayerInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_DestroyedEvent__uget_allBinaryLayerInterface !this)
-and j_DestroyedEvent__m_setAllBinaryGameCanvas_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
     jdrop (j_DestroyedEvent__uset_allBinaryGameCanvas !this !l_allBinaryGameCanvas);
     0
-and j_DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO (this:int) (p_allBinaryLayerInterface:int) : ML int =
+and j_DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer (this:int) (p_allBinaryLayerInterface:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerInterface = alloc p_allBinaryLayerInterface in
     let l_allBinaryLayerInterface = alloc !p_allBinaryLayerInterface in

@@ -50,7 +50,7 @@ and j_AllBinaryRendererBase3__new_0 () : ML int =
     ) else (
       !this
     )
-and j_AllBinaryRendererBase3__m_update_1__pO (this:int) (p_gl:int) : ML int =
+and j_AllBinaryRendererBase3__m_update_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
@@ -63,7 +63,7 @@ and j_AllBinaryRendererBase3__m_update_1__pO (this:int) (p_gl:int) : ML int =
               raise JBreak
             ));
             (if (!l_openGLESImage <> 0) then (
-              jdrop (jm_set_1__hO !l_openGLESImage !l_gl);
+              jdrop (jm_set_1__hO__xGL10 !l_openGLESImage !l_gl);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -78,11 +78,11 @@ and j_AllBinaryRendererBase3__m_update_1__pO (this:int) (p_gl:int) : ML int =
     ) else (
       0
     )
-and j_AllBinaryRendererBase3__m_add_1__pO (this:int) (p_image:int) : ML int =
+and j_AllBinaryRendererBase3__m_add_1__pO__xImage (this:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
     let l_image = alloc !p_image in
-    jdrop (jm_add_1__hO (j_AllBinaryRendererBase3__uget_list !this) !l_image);
+    jdrop (jm_add_1__hO__xImage (j_AllBinaryRendererBase3__uget_list !this) !l_image);
     if (!jexc <> 0) then (
       0
     ) else (

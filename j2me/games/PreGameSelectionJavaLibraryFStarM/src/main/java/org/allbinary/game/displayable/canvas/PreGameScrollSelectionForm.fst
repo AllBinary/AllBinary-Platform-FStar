@@ -60,7 +60,7 @@ and j_PreGameScrollSelectionForm__new_5 (p_title:int) (p_items:int) (p_formPaint
     ) else (
       !this
     )
-and j_PreGameScrollSelectionForm__m_init_1__pO (this:int) (p_rectangle:int) : ML int =
+and j_PreGameScrollSelectionForm__m_init_1__pO__xRectangle (this:int) (p_rectangle:int) : ML int =
   let this = alloc this in
   let p_rectangle = alloc p_rectangle in
     let l_rectangle = alloc !p_rectangle in

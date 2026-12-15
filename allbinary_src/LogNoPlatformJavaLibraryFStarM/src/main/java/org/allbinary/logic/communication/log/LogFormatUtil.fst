@@ -58,7 +58,7 @@ and j_LogFormatUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_LogFormatUtil__m_get_4__pSSSO (this:int) (p_className:int) (p_functionName:int) (p_specialMessage:int) (p_exception:int) : ML int =
+and j_LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any (this:int) (p_className:int) (p_functionName:int) (p_specialMessage:int) (p_exception:int) : ML int =
   let this = alloc this in
   let p_className = alloc p_className in
   let p_functionName = alloc p_functionName in
@@ -88,7 +88,7 @@ and j_LogFormatUtil__m_getS_3__pSSS (this:int) (p_className:int) (p_functionName
     ) else (
       0
     )
-and j_LogFormatUtil__m_getO_1__pO (this:int) (p_exception:int) : ML int =
+and j_LogFormatUtil__m_getO_1__pO__xAny (this:int) (p_exception:int) : ML int =
   let this = alloc this in
   let p_exception = alloc p_exception in
     let l_exception = alloc !p_exception in

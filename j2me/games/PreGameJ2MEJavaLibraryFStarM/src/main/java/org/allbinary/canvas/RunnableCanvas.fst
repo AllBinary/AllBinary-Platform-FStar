@@ -152,7 +152,7 @@ and j_RunnableCanvas__init_3 (this:int) (p_commandListener:int) (p_childNameList
           0
         ) else (
           (if (!l_commandListener <> 0) then (
-            jdrop (jm_initCommands_1__hO !this !l_commandListener);
+            jdrop (jm_initCommands_1__hO__xCommandListener !this !l_commandListener);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -182,7 +182,7 @@ and j_RunnableCanvas__new_3 (p_commandListener:int) (p_childNameList:int) (p_has
     ) else (
       !this
     )
-and j_RunnableCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_RunnableCanvas__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -199,7 +199,7 @@ and j_RunnableCanvas__m_isMainCanvas_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_RunnableCanvas__m_setThread_1__pO (this:int) (p_thread:int) : ML int =
+and j_RunnableCanvas__m_setThread_1__pO__xThread (this:int) (p_thread:int) : ML int =
   let this = alloc this in
   let p_thread = alloc p_thread in
     let l_thread = alloc !p_thread in

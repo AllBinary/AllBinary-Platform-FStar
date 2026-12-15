@@ -55,7 +55,7 @@ and j_NoCompleteMotionGestureInputEventListener__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -65,7 +65,7 @@ and j_NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO (this:int) (p_e
     ) else (
       0
     )
-and j_NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO (this:int) (p_completeMotionGestureInputEvent:int) : ML int =
+and j_NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (this:int) (p_completeMotionGestureInputEvent:int) : ML int =
   let this = alloc this in
   let p_completeMotionGestureInputEvent = alloc p_completeMotionGestureInputEvent in
     let l_completeMotionGestureInputEvent = alloc !p_completeMotionGestureInputEvent in

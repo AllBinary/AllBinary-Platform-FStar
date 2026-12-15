@@ -50,7 +50,7 @@ and j_SelectAdvancedRTSLayerVisitor__new_1 (p_selectedRTSLayersPlayerGameInput:i
     ) else (
       !this
     )
-and j_SelectAdvancedRTSLayerVisitor__m_visit_1__pO (this:int) (p_anyType:int) : ML int =
+and j_SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let jres = alloc 0 in
@@ -71,15 +71,15 @@ and j_SelectAdvancedRTSLayerVisitor__m_visit_1__pO (this:int) (p_anyType:int) : 
       let l_unitLayer = alloc 0 in
       (
         let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-        let jfirst_N78922 = alloc true in
+        let jfirst_N78937 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N78922 then (
+                (if not !jfirst_N78937 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N78922 := false;
+                jfirst_N78937 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -89,11 +89,11 @@ and j_SelectAdvancedRTSLayerVisitor__m_visit_1__pO (this:int) (p_anyType:int) : 
                 ));
                 (if ((jm_getType_0 !l_currentRTSLayer) = (j_UnitLayer__s_getStaticType_0 ())) then (
                   l_unitLayer := !l_currentRTSLayer;
-                  jdrop (jm_setParentLayer_1__hO !l_unitLayer !l_rtsGameLayer);
+                  jdrop (jm_setParentLayer_1__hO__xAdvancedRTSGameLayer !l_unitLayer !l_rtsGameLayer);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_set_2__hOO !l_assignWaypointsUtil !l_unitLayer !l_rtsGameLayer);
+                  jdrop (jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer !l_assignWaypointsUtil !l_unitLayer !l_rtsGameLayer);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))

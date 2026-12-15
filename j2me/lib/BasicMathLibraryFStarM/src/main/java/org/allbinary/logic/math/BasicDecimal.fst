@@ -102,7 +102,7 @@ and j_BasicDecimal__m_setlong_1__pL (this:int) (p_value:int) : ML int =
     ) else (
       0
     )
-and j_BasicDecimal__m_set_1__pO (this:int) (p_bigDecimal:int) : ML int =
+and j_BasicDecimal__m_set_1__pO__xBasicDecimal (this:int) (p_bigDecimal:int) : ML int =
   let this = alloc this in
   let p_bigDecimal = alloc p_bigDecimal in
     let l_bigDecimal = alloc !p_bigDecimal in
@@ -139,7 +139,7 @@ and j_BasicDecimal__m_addlong_1__pL (this:int) (p_value:int) : ML int =
     ) else (
       0
     )
-and j_BasicDecimal__m_add_1__pO (this:int) (p_bigDecimal:int) : ML int =
+and j_BasicDecimal__m_add_1__pO__xBasicDecimal (this:int) (p_bigDecimal:int) : ML int =
   let this = alloc this in
   let p_bigDecimal = alloc p_bigDecimal in
     let l_bigDecimal = alloc !p_bigDecimal in
@@ -176,7 +176,7 @@ and j_BasicDecimal__m_subtractlong_1__pL (this:int) (p_value:int) : ML int =
     ) else (
       0
     )
-and j_BasicDecimal__m_subtract_1__pO (this:int) (p_bigDecimal:int) : ML int =
+and j_BasicDecimal__m_subtract_1__pO__xBasicDecimal (this:int) (p_bigDecimal:int) : ML int =
   let this = alloc this in
   let p_bigDecimal = alloc p_bigDecimal in
     let l_bigDecimal = alloc !p_bigDecimal in
@@ -213,7 +213,7 @@ and j_BasicDecimal__m_multiplylong_1__pL (this:int) (p_value:int) : ML int =
     ) else (
       0
     )
-and j_BasicDecimal__m_multiply_1__pO (this:int) (p_bigDecimal:int) : ML int =
+and j_BasicDecimal__m_multiply_1__pO__xBasicDecimal (this:int) (p_bigDecimal:int) : ML int =
   let this = alloc this in
   let p_bigDecimal = alloc p_bigDecimal in
     let l_bigDecimal = alloc !p_bigDecimal in
@@ -250,7 +250,7 @@ and j_BasicDecimal__m_dividelong_1__pL (this:int) (p_value:int) : ML int =
     ) else (
       0
     )
-and j_BasicDecimal__m_divide_1__pO (this:int) (p_bigDecimal:int) : ML int =
+and j_BasicDecimal__m_divide_1__pO__xBasicDecimal (this:int) (p_bigDecimal:int) : ML int =
   let this = alloc this in
   let p_bigDecimal = alloc p_bigDecimal in
     let l_bigDecimal = alloc !p_bigDecimal in

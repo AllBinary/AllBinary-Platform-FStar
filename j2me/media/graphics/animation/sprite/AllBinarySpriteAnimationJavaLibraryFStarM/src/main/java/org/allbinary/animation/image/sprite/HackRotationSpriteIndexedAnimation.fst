@@ -63,7 +63,7 @@ and j_HackRotationSpriteIndexedAnimation__new_4 (p_sprite:int) (p_image:int) (p_
 and j_HackRotationSpriteIndexedAnimation__m_getAnimationSize_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getSize_0 !this)
-and j_HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII (this:int) (p_g:int) (p_frame:int) (p_x:int) (p_y:int) : ML int =
+and j_HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (this:int) (p_g:int) (p_frame:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_g = alloc p_g in
   let p_frame = alloc p_frame in
@@ -77,14 +77,14 @@ and j_HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII (this:int) (p_g:
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintXY_3__hOII !this !l_g !l_x !l_y);
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int !this !l_g !l_x !l_y);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII (this:int) (p_g:int) (p_x:int) (p_y:int) : ML int =
+and j_HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_g:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_g = alloc p_g in
   let p_x = alloc p_x in
@@ -96,18 +96,18 @@ and j_HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII (this:int) (p_g:int)
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_1__hO !this !l_g);
+      jdrop (jm_paint_1__hO__xGraphics !this !l_g);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_HackRotationSpriteIndexedAnimation__m_paint_1__pO (this:int) (p_g:int) : ML int =
+and j_HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics (this:int) (p_g:int) : ML int =
   let this = alloc this in
   let p_g = alloc p_g in
     let l_g = alloc !p_g in
-    jdrop (jm_paint_1__hO (j_HackRotationSpriteIndexedAnimation__uget_sprite !this) !l_g);
+    jdrop (jm_paint_1__hO__xGraphics (j_HackRotationSpriteIndexedAnimation__uget_sprite !this) !l_g);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -145,7 +145,7 @@ and j_HackRotationSpriteIndexedAnimation__m_setFrame_1__pI (this:int) (p_frame:i
 and j_HackRotationSpriteIndexedAnimation__m_getFrame_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getFrame_0 (j_HackRotationSpriteIndexedAnimation__uget_sprite !this))
-and j_HackRotationSpriteIndexedAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in

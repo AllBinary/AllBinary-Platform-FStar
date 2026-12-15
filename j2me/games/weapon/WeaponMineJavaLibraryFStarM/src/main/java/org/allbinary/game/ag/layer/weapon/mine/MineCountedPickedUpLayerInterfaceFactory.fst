@@ -85,7 +85,7 @@ and j_MineCountedPickedUpLayerInterfaceFactory__s_getInstance_0 () : ML int =
 and j_MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0 (this:int) : ML int =
   let this = alloc this in
     3
-and j_MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII (this:int) (p_hashtable:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int (this:int) (p_hashtable:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
   let p_x = alloc p_x in
@@ -95,11 +95,11 @@ and j_MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII (this
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
     let l_z = alloc !p_z in
-    let l_sourceLayerInterface = alloc (jm_get_1__hO !l_hashtable (jm_getAt_1__hI (j_MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory !this) 0)) in
+    let l_sourceLayerInterface = alloc (jm_get_1__hO__xAny !l_hashtable (jm_getAt_1__hI (j_MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory !this) 0)) in
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_angle = alloc (jm_get_1__hO !l_hashtable (jm_getAt_1__hI (j_MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory !this) 1)) in
+      let l_angle = alloc (jm_get_1__hO__xAny !l_hashtable (jm_getAt_1__hI (j_MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory !this) 1)) in
       if (!jexc <> 0) then (
         0
       ) else (

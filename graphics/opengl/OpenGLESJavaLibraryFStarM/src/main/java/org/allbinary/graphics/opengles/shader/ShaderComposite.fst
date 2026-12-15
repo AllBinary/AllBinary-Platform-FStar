@@ -148,7 +148,7 @@ and j_ShaderComposite__new_8 (p_requiresOpenGLVersion:int) (p_shaderArray:int) (
     ) else (
       !this
     )
-and j_ShaderComposite__m_init_1__pO (this:int) (p_gl:int) : ML int =
+and j_ShaderComposite__m_init_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in

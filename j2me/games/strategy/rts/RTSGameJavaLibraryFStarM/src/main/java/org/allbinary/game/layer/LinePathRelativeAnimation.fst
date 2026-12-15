@@ -57,7 +57,7 @@ and j_LinePathRelativeAnimation__new_0 () : ML int =
 and j_LinePathRelativeAnimation__s_getInstance_0 () : ML int =
     jdrop (j_LinePathRelativeAnimation__clinit ());
     (j_LinePathRelativeAnimation__sget_instanceC ())
-and j_LinePathRelativeAnimation__m_paint_4__pOOOO (this:int) (p_graphics:int) (p_point:int) (p_nextPoint:int) (p_tiledLayer:int) : ML int =
+and j_LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer (this:int) (p_graphics:int) (p_point:int) (p_nextPoint:int) (p_tiledLayer:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_point = alloc p_point in

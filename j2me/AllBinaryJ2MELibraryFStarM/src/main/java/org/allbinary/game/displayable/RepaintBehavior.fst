@@ -68,12 +68,12 @@ and j_RepaintBehavior__new_0 () : ML int =
 and j_RepaintBehavior__s_getInstance_0 () : ML int =
     jdrop (j_RepaintBehavior__clinit ());
     (j_RepaintBehavior__sget_instance ())
-and j_RepaintBehavior__m_repaint_1__pO (this:int) (p_canvas:int) : ML int =
+and j_RepaintBehavior__m_repaint_1__pO__xCanvas (this:int) (p_canvas:int) : ML int =
   let this = alloc this in
   let p_canvas = alloc p_canvas in
     let l_canvas = alloc !p_canvas in
     0
-and j_RepaintBehavior__m_onChangeRepaint_1__pO (this:int) (p_canvas:int) : ML int =
+and j_RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas (this:int) (p_canvas:int) : ML int =
   let this = alloc this in
   let p_canvas = alloc p_canvas in
   let jres = alloc 0 in

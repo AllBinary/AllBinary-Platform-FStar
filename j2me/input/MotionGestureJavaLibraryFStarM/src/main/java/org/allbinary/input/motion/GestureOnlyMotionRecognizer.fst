@@ -94,7 +94,7 @@ and j_GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII (this:int)
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_processPressedMotionEvent_3__hOII (j_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer !this) !l_point !l_deviceId !l_modifiers);
+          jdrop (jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int (j_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer !this) !l_point !l_deviceId !l_modifiers);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -125,7 +125,7 @@ and j_GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII (this:int) (
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_processReleasedMotionEvent_3__hOII (j_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer !this) !l_point !l_deviceId !l_modifiers);
+          jdrop (jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int (j_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer !this) !l_point !l_deviceId !l_modifiers);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -156,7 +156,7 @@ and j_GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII (this:in
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_processDraggedMotionEvent_3__hOII (j_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer !this) !l_point !l_deviceId !l_modifiers);
+          jdrop (jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int (j_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer !this) !l_point !l_deviceId !l_modifiers);
           if (!jexc <> 0) then (
             0
           ) else (

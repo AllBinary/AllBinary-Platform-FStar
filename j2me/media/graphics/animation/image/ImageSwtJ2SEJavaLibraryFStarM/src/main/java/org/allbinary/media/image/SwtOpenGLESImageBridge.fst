@@ -37,14 +37,14 @@ and j_SwtOpenGLESImageBridge__s_addImage_2__pOO (p_util:int) (p_image:int) : ML 
     jdrop (j_SwtOpenGLESImageBridge__clinit ());
     let l_util = alloc !p_util in
     let l_image = alloc !p_image in
-    (jm_addImage_1__hO !l_util !l_image)
+    (jm_addImage_1__hO__xImage !l_util !l_image)
 and j_SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO (p_util:int) (p_image:int) : ML int =
   let p_util = alloc p_util in
   let p_image = alloc p_image in
     jdrop (j_SwtOpenGLESImageBridge__clinit ());
     let l_util = alloc !p_util in
     let l_image = alloc !p_image in
-    (jm_isCustomScaling_1__hO !l_util !l_image)
+    (jm_isCustomScaling_1__hO__xImage !l_util !l_image)
 and j_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO (p_image:int) : ML int =
   let p_image = alloc p_image in
     jdrop (j_SwtOpenGLESImageBridge__clinit ());

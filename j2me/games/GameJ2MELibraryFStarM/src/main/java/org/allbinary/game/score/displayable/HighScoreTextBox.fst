@@ -117,7 +117,7 @@ and j_HighScoreTextBox__new_9 (p_highScoresFactoryInterface:int) (p_highScoresHe
     ) else (
       !this
     )
-and j_HighScoreTextBox__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_HighScoreTextBox__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -133,7 +133,7 @@ and j_HighScoreTextBox__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_setCommandListener_1__hO !this !l_cmdListener);
+          jdrop (jm_setCommandListener_1__hO__xCommandListener !this !l_cmdListener);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -229,15 +229,15 @@ and j_HighScoreTextBox__m_update_0 (this:int) : ML int =
         )
       )
     )
-and j_HighScoreTextBox__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_HighScoreTextBox__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_CustomTextBox__m_paint_1__hO !this !l_graphics);
+    jdrop (j_CustomTextBox__m_paint_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_1__hO (j_HighScoreTextBox__uget_paintable !this) !l_graphics);
+      jdrop (jm_paint_1__hO__xGraphics (j_HighScoreTextBox__uget_paintable !this) !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (

@@ -63,7 +63,7 @@ and j_AnimationFactoryImageScaleUtil__new_0 () : ML int =
 and j_AnimationFactoryImageScaleUtil__s_getInstance_0 () : ML int =
     jdrop (j_AnimationFactoryImageScaleUtil__clinit ());
     (j_AnimationFactoryImageScaleUtil__sget_instance ())
-and j_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII (this:int) (p_image:int) (p_width:int) (p_height:int) (p_scaleWidth:int) (p_scaleHeight:int) : ML int =
+and j_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int (this:int) (p_image:int) (p_width:int) (p_height:int) (p_scaleWidth:int) (p_scaleHeight:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
   let p_width = alloc p_width in
@@ -86,7 +86,7 @@ and j_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII (this:int) (p_imag
       ) else (
         let l_scaledWidth = alloc (jr_d2i (jd2f (jr_dmul !l_scaleX (jd2f (jl2d !l_width))))) in
         let l_scaledHeight = alloc (jr_d2i (jd2f (jr_dmul !l_scaleY (jd2f (jl2d !l_height))))) in
-        l_scaledImage := (jm_scale_3__hOII (j_AnimationFactoryImageScaleUtil__uget_imageScaleUtil !this) !l_image !l_scaledWidth !l_scaledHeight);
+        l_scaledImage := (jm_scale_3__hOII__xImage_int_int (j_AnimationFactoryImageScaleUtil__uget_imageScaleUtil !this) !l_image !l_scaledWidth !l_scaledHeight);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -97,7 +97,7 @@ and j_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII (this:int) (p_imag
     !l_scaledImage
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AnimationFactoryImageScaleUtil__m_processAdjust_1__pO (this:int) (p_baseImageAnimationFactory:int) : ML int =
+and j_AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory (this:int) (p_baseImageAnimationFactory:int) : ML int =
   let this = alloc this in
   let p_baseImageAnimationFactory = alloc p_baseImageAnimationFactory in
   let jres = alloc 0 in

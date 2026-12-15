@@ -67,32 +67,32 @@ and j_PathFindingThreadPool__new_3 (p_poolName:int) (p_numThreads:int) (p_priori
     ) else (
       !this
     )
-and j_PathFindingThreadPool__m_runTaskWithPriority_1__pO (this:int) (p_task:int) : ML int =
+and j_PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable (this:int) (p_task:int) : ML int =
   let this = alloc this in
   let p_task = alloc p_task in
     let l_task = alloc !p_task in
-    jdrop (j_ThreadPool__m_runTaskWithPriority_1__hO !this !l_task);
+    jdrop (j_ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable !this !l_task);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_PathFindingThreadPool__m_runTask_1__pO (this:int) (p_task:int) : ML int =
+and j_PathFindingThreadPool__m_runTask_1__pO__xRunnable (this:int) (p_task:int) : ML int =
   let this = alloc this in
   let p_task = alloc p_task in
     let l_task = alloc !p_task in
-    jdrop (j_ThreadPool__m_runTask_1__hO !this !l_task);
+    jdrop (j_ThreadPool__m_runTask_1__hO__xRunnable !this !l_task);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_PathFindingThreadPool__m_startTask_1__pO (this:int) (p_task:int) : ML int =
+and j_PathFindingThreadPool__m_startTask_1__pO__xRunnable (this:int) (p_task:int) : ML int =
   let this = alloc this in
   let p_task = alloc p_task in
     let l_task = alloc !p_task in
     0
-and j_PathFindingThreadPool__m_completedTask_1__pO (this:int) (p_task:int) : ML int =
+and j_PathFindingThreadPool__m_completedTask_1__pO__xRunnable (this:int) (p_task:int) : ML int =
   let this = alloc this in
   let p_task = alloc p_task in
     let l_task = alloc !p_task in

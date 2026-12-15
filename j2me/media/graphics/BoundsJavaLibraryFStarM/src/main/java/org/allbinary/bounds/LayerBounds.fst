@@ -58,12 +58,12 @@ and j_LayerBounds__new_1 (p_rectangle:int) : ML int =
 and j_LayerBounds__m_getRectangleP_0 (this:int) : ML int =
   let this = alloc this in
     (j_LayerBounds__uget_rectangle !this)
-and j_LayerBounds__m_visit_1__pO (this:int) (p_boundsVisitorInterface:int) : ML int =
+and j_LayerBounds__m_visit_1__pO__xBoundsVisitorInterface (this:int) (p_boundsVisitorInterface:int) : ML int =
   let this = alloc this in
   let p_boundsVisitorInterface = alloc p_boundsVisitorInterface in
     let l_boundsVisitorInterface = alloc !p_boundsVisitorInterface in
     0
-and j_LayerBounds__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -73,7 +73,7 @@ and j_LayerBounds__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
     ) else (
       0
     )
-and j_LayerBounds__m_onBoundsChangeEvent_1__pO (this:int) (p_boundsChangeEvent:int) : ML int =
+and j_LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent (this:int) (p_boundsChangeEvent:int) : ML int =
   let this = alloc this in
   let p_boundsChangeEvent = alloc p_boundsChangeEvent in
     let l_boundsChangeEvent = alloc !p_boundsChangeEvent in

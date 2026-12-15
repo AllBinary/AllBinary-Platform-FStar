@@ -57,7 +57,7 @@ and j_PrimitiveLongUtil__s_createPowerOfTen_1__pI (p_powerOfTen:int) : ML int =
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_put_4__hSOSO !l_logUtil (jgetf_EXCEPTION !l_commonStrings) !l_primitiveLongUtil (jgetf_CONSTRUCTOR !l_commonStrings) (j_Exception__new_1 (jr_str "Max must be power of 10")));
+        jdrop (jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception !l_logUtil (jgetf_EXCEPTION !l_commonStrings) !l_primitiveLongUtil (jgetf_CONSTRUCTOR !l_commonStrings) (j_Exception__new_1 (jr_str "Max must be power of 10")));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))

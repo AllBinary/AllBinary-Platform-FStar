@@ -58,7 +58,7 @@ and j_DefaultGameInitializationListener__init_0 (this:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_addListenerInterface_1__hO !l_gameInitializedEventHandler !this);
+          jdrop (jm_addListenerInterface_1__hO__xGameInitializedListenerInterface !l_gameInitializedEventHandler !this);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -76,7 +76,7 @@ and j_DefaultGameInitializationListener__new_0 () : ML int =
     ) else (
       !this
     )
-and j_DefaultGameInitializationListener__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -86,7 +86,7 @@ and j_DefaultGameInitializationListener__m_onEvent_1__pO (this:int) (p_eventObje
     ) else (
       0
     )
-and j_DefaultGameInitializationListener__m_onGameInitialized_1__pO (this:int) (p_gameInitializedEvent:int) : ML int =
+and j_DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent (this:int) (p_gameInitializedEvent:int) : ML int =
   let this = alloc this in
   let p_gameInitializedEvent = alloc p_gameInitializedEvent in
   let jres = alloc 0 in

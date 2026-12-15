@@ -128,7 +128,7 @@ and j_AllBinaryMediaManager__s_createPlayer_1__pS (p_resource:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          (jm_createPlayerFromInputStream_2__hOS (j_MIDPUtil__s_getInstance_0 ()) !l_inputStream (jm_getName_0 (jgetf_MIME_AUDIO_WAV (j_AudioContentTypeDataFactory__s_getInstance_0 ()))))
+          (jm_createPlayerFromInputStream_2__hOS__xInputStream_String (j_MIDPUtil__s_getInstance_0 ()) !l_inputStream (jm_getName_0 (jgetf_MIME_AUDIO_WAV (j_AudioContentTypeDataFactory__s_getInstance_0 ()))))
         )
       )
     ) else (

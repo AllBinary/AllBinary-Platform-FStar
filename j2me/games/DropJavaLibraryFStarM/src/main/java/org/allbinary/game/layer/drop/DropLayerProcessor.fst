@@ -58,7 +58,7 @@ and j_DropLayerProcessor__new_0 () : ML int =
 and j_DropLayerProcessor__s_getInstance_0 () : ML int =
     jdrop (j_DropLayerProcessor__clinit ());
     (j_DropLayerProcessor__sget_LAYER_PROCESSOR ())
-and j_DropLayerProcessor__m_process_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
@@ -74,15 +74,15 @@ and j_DropLayerProcessor__m_process_1__pO (this:int) (p_allBinaryLayerManager:in
         let l_dropLayerInterface = alloc 0 in
         (
           let l_index = alloc 0 in
-          let jfirst_N70131 = alloc true in
+          let jfirst_N70146 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N70131 then (
+                  (if not !jfirst_N70146 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N70131 := false;
+                  jfirst_N70146 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));

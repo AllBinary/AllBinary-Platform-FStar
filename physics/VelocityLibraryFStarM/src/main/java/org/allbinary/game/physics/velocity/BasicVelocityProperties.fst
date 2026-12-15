@@ -103,7 +103,7 @@ and j_BasicVelocityProperties__m_getVelocityYBasicDecimalP_0 (this:int) : ML int
 and j_BasicVelocityProperties__m_getVelocityZBasicDecimalP_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicVelocityProperties__uget_velocityZBasicDecimal !this)
-and j_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO (this:int) (p_magnitudeBasicDecimal:int) (p_direction:int) (p_otherDirection:int) : ML int =
+and j_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction (this:int) (p_magnitudeBasicDecimal:int) (p_direction:int) (p_otherDirection:int) : ML int =
   let this = alloc this in
   let p_magnitudeBasicDecimal = alloc p_magnitudeBasicDecimal in
   let p_direction = alloc p_direction in
@@ -111,15 +111,15 @@ and j_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO (
     let l_magnitudeBasicDecimal = alloc !p_magnitudeBasicDecimal in
     let l_direction = alloc !p_direction in
     let l_otherDirection = alloc !p_otherDirection in
-    let l_angle = alloc (jm_getAngle_1__hO (j_BasicVelocityProperties__uget_directionUtil !this) !l_direction) in
+    let l_angle = alloc (jm_getAngle_1__hO__xDirection (j_BasicVelocityProperties__uget_directionUtil !this) !l_direction) in
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_otherAngle = alloc (jm_getAngle_1__hO (j_BasicVelocityProperties__uget_directionUtil !this) !l_otherDirection) in
+      let l_otherAngle = alloc (jm_getAngle_1__hO__xDirection (j_BasicVelocityProperties__uget_directionUtil !this) !l_otherDirection) in
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setVelocityWithBigDecimal_3__hOOO !this !l_magnitudeBasicDecimal !l_angle !l_otherAngle);
+        jdrop (jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle !this !l_magnitudeBasicDecimal !l_angle !l_otherAngle);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -127,7 +127,7 @@ and j_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO (
         )
       )
     )
-and j_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO (this:int) (p_magnitude:int) (p_direction:int) (p_otherDirection:int) : ML int =
+and j_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction (this:int) (p_magnitude:int) (p_direction:int) (p_otherDirection:int) : ML int =
   let this = alloc this in
   let p_magnitude = alloc p_magnitude in
   let p_direction = alloc p_direction in
@@ -135,15 +135,15 @@ and j_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO (this:int) (p_
     let l_magnitude = alloc !p_magnitude in
     let l_direction = alloc !p_direction in
     let l_otherDirection = alloc !p_otherDirection in
-    let l_angle = alloc (jm_getAngle_1__hO (j_BasicVelocityProperties__uget_directionUtil !this) !l_direction) in
+    let l_angle = alloc (jm_getAngle_1__hO__xDirection (j_BasicVelocityProperties__uget_directionUtil !this) !l_direction) in
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_otherAngle = alloc (jm_getAngle_1__hO (j_BasicVelocityProperties__uget_directionUtil !this) !l_otherDirection) in
+      let l_otherAngle = alloc (jm_getAngle_1__hO__xDirection (j_BasicVelocityProperties__uget_directionUtil !this) !l_otherDirection) in
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setVelocity_3__hLOO !this !l_magnitude !l_angle !l_otherAngle);
+        jdrop (jm_setVelocity_3__hLOO__xlong_Angle_Angle !this !l_magnitude !l_angle !l_otherAngle);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -151,7 +151,7 @@ and j_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO (this:int) (p_
         )
       )
     )
-and j_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO (this:int) (p_magnitudeBasicDecimal:int) (p_direction:int) (p_otherDirection:int) : ML int =
+and j_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction (this:int) (p_magnitudeBasicDecimal:int) (p_direction:int) (p_otherDirection:int) : ML int =
   let this = alloc this in
   let p_magnitudeBasicDecimal = alloc p_magnitudeBasicDecimal in
   let p_direction = alloc p_direction in
@@ -159,15 +159,15 @@ and j_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO (
     let l_magnitudeBasicDecimal = alloc !p_magnitudeBasicDecimal in
     let l_direction = alloc !p_direction in
     let l_otherDirection = alloc !p_otherDirection in
-    let l_angle = alloc (jm_getAngle_1__hO (j_BasicVelocityProperties__uget_directionUtil !this) !l_direction) in
+    let l_angle = alloc (jm_getAngle_1__hO__xDirection (j_BasicVelocityProperties__uget_directionUtil !this) !l_direction) in
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_otherAngle = alloc (jm_getAngle_1__hO (j_BasicVelocityProperties__uget_directionUtil !this) !l_otherDirection) in
+      let l_otherAngle = alloc (jm_getAngle_1__hO__xDirection (j_BasicVelocityProperties__uget_directionUtil !this) !l_otherDirection) in
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_addVelocityWithBigDecimal_3__hOOO !this !l_magnitudeBasicDecimal !l_angle !l_otherAngle);
+        jdrop (jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle !this !l_magnitudeBasicDecimal !l_angle !l_otherAngle);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -175,7 +175,7 @@ and j_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO (
         )
       )
     )
-and j_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO (this:int) (p_magnitude:int) (p_direction:int) (p_otherDirection:int) : ML int =
+and j_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction (this:int) (p_magnitude:int) (p_direction:int) (p_otherDirection:int) : ML int =
   let this = alloc this in
   let p_magnitude = alloc p_magnitude in
   let p_direction = alloc p_direction in
@@ -183,15 +183,15 @@ and j_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO (this:int) (p_
     let l_magnitude = alloc !p_magnitude in
     let l_direction = alloc !p_direction in
     let l_otherDirection = alloc !p_otherDirection in
-    let l_angle = alloc (jm_getAngle_1__hO (j_BasicVelocityProperties__uget_directionUtil !this) !l_direction) in
+    let l_angle = alloc (jm_getAngle_1__hO__xDirection (j_BasicVelocityProperties__uget_directionUtil !this) !l_direction) in
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_otherAngle = alloc (jm_getAngle_1__hO (j_BasicVelocityProperties__uget_directionUtil !this) !l_otherDirection) in
+      let l_otherAngle = alloc (jm_getAngle_1__hO__xDirection (j_BasicVelocityProperties__uget_directionUtil !this) !l_otherDirection) in
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_addVelocity_3__hLOO !this !l_magnitude !l_angle !l_otherAngle);
+        jdrop (jm_addVelocity_3__hLOO__xlong_Angle_Angle !this !l_magnitude !l_angle !l_otherAngle);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -199,7 +199,7 @@ and j_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO (this:int) (p_
         )
       )
     )
-and j_BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO (this:int) (p_magnitudeBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
+and j_BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle (this:int) (p_magnitudeBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
   let this = alloc this in
   let p_magnitudeBasicDecimal = alloc p_magnitudeBasicDecimal in
   let p_angle = alloc p_angle in
@@ -211,14 +211,14 @@ and j_BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO (this:int) (p
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setVelocity_3__hLOO !this !l_magnitude !l_angle !l_otherAngle);
+      jdrop (jm_setVelocity_3__hLOO__xlong_Angle_Angle !this !l_magnitude !l_angle !l_otherAngle);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO (this:int) (p_magnitudeBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
+and j_BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle (this:int) (p_magnitudeBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
   let this = alloc this in
   let p_magnitudeBasicDecimal = alloc p_magnitudeBasicDecimal in
   let p_angle = alloc p_angle in
@@ -230,14 +230,14 @@ and j_BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO (this:int) (p
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_addVelocity_3__hLOO !this !l_magnitude !l_angle !l_otherAngle);
+      jdrop (jm_addVelocity_3__hLOO__xlong_Angle_Angle !this !l_magnitude !l_angle !l_otherAngle);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_BasicVelocityProperties__m_setVelocity_3__pLOO (this:int) (p_magnitude:int) (p_angle:int) (p_otherAngle:int) : ML int =
+and j_BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle (this:int) (p_magnitude:int) (p_angle:int) (p_otherAngle:int) : ML int =
   let this = alloc this in
   let p_magnitude = alloc p_magnitude in
   let p_angle = alloc p_angle in
@@ -251,7 +251,7 @@ and j_BasicVelocityProperties__m_setVelocity_3__pLOO (this:int) (p_magnitude:int
     ) else (
       0
     )
-and j_BasicVelocityProperties__m_addVelocity_3__pLOO (this:int) (p_magnitude:int) (p_angle:int) (p_otherAngle:int) : ML int =
+and j_BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle (this:int) (p_magnitude:int) (p_angle:int) (p_otherAngle:int) : ML int =
   let this = alloc this in
   let p_magnitude = alloc p_magnitude in
   let p_angle = alloc p_angle in

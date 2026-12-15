@@ -76,7 +76,7 @@ and j_CompositeShaderUpdater__new_4 (p_uniformBlockArray:int) (p_uniformArray:in
     ) else (
       !this
     )
-and j_CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI (this:int) (p_gl:int) (p_eglConfig:int) (p_programHandle:int) : ML int =
+and j_CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int (this:int) (p_gl:int) (p_eglConfig:int) (p_programHandle:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_eglConfig = alloc p_eglConfig in
@@ -85,7 +85,7 @@ and j_CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI (this:int) (p_gl:int) (
     let l_eglConfig = alloc !p_eglConfig in
     let l_programHandle = alloc !p_programHandle in
     0
-and j_CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO (this:int) (p_gl:int) : ML int =
+and j_CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in

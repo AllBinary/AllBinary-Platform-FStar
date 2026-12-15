@@ -90,7 +90,7 @@ and j_PreGameSelectionGameInputProcessor__m_process_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_PreGameSelectionGameInputProcessor__m_onInput_1__pO (this:int) (p_list:int) : ML int =
+and j_PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -116,7 +116,7 @@ and j_PreGameSelectionGameInputProcessor__m_onInput_1__pO (this:int) (p_list:int
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                let l_key = alloc (j_GameKeyEventUtil__s_getKey_1__hO !l_anyType) in
+                let l_key = alloc (j_GameKeyEventUtil__s_getKey_1__hO__xAny !l_anyType) in
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -144,7 +144,7 @@ and j_PreGameSelectionGameInputProcessor__m_onInput_1__pO (this:int) (p_list:int
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));
-                        jdrop (jm_processThread_1__hO (j_ThreadObjectUtil__s_getInstance_0 ()) (j_PreGameSelectionGameInputProcessor__uget_abRunnable !this));
+                        jdrop (jm_processThread_1__hO__xABRunnable (j_ThreadObjectUtil__s_getInstance_0 ()) (j_PreGameSelectionGameInputProcessor__uget_abRunnable !this));
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ))
@@ -178,7 +178,7 @@ and j_PreGameSelectionGameInputProcessor__m_onInput_1__pO (this:int) (p_list:int
 and j_PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0 (this:int) : ML int =
   let this = alloc this in
     (j_PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable !this)
-and j_PreGameSelectionGameInputProcessor__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
     let l_layerManager = alloc !p_layerManager in
@@ -192,7 +192,7 @@ and j_PreGameSelectionGameInputProcessor__m_getName_0 (this:int) : ML int =
 and j_PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0 (this:int) : ML int =
   let this = alloc this in
     (j_PreGameSelectionGameInputProcessor__uget_playerGameInput !this)
-// jclass PreGameSelectionRunnable extends Processor
+// jclass PreGameSelectionRunnable extends ABRunnable
 // jfield PreGameSelectionRunnable jouter inputProcessor
 // jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 let j_PreGameSelectionRunnable__sinit : ref int = alloc 0
@@ -201,35 +201,38 @@ and j_PreGameSelectionRunnable__clinit () : ML int =
       0
     ) else (
       j_PreGameSelectionRunnable__sinit := 1;
-      jdrop (j_Processor__clinit ());
+      jdrop (j_ABRunnable__clinit ());
       0
     )
 and j_PreGameSelectionRunnable__initFields (this:int) : ML int =
   let this = alloc this in
     0
-and j_PreGameSelectionGameInputProcessor__init_1 (this:int) (p_inputProcessor:int) : ML int =
+and j_PreGameSelectionRunnable__init_2 (this:int) (p_jouter:int) (p_inputProcessor:int) : ML int =
   let this = alloc this in
+  let p_jouter = alloc p_jouter in
   let p_inputProcessor = alloc p_inputProcessor in
+    jdrop (j_PreGameSelectionRunnable__uset_jouter !this !p_jouter);
     let l_inputProcessor = alloc !p_inputProcessor in
-    jdrop (j_Processor__init_0 !this);
+    jdrop (j_ABRunnable__init_0 !this);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_PreGameSelectionGameInputProcessor__initFields !this);
-      jdrop (j_PreGameSelectionGameInputProcessor__uset_inputProcessor !this !l_inputProcessor);
+      jdrop (j_PreGameSelectionRunnable__initFields !this);
+      jdrop (j_PreGameSelectionRunnable__uset_inputProcessor !this !l_inputProcessor);
       0
     )
-and j_PreGameSelectionGameInputProcessor__new_1 (p_inputProcessor:int) : ML int =
+and j_PreGameSelectionRunnable__new_2 (p_jouter:int) (p_inputProcessor:int) : ML int =
+  let p_jouter = alloc p_jouter in
   let p_inputProcessor = alloc p_inputProcessor in
-    jdrop (j_PreGameSelectionGameInputProcessor__clinit ());
-    let this = alloc (jnew jcid_PreGameSelectionGameInputProcessor jsize_PreGameSelectionGameInputProcessor) in
-    jdrop (j_PreGameSelectionGameInputProcessor__init_1 !this !p_inputProcessor);
+    jdrop (j_PreGameSelectionRunnable__clinit ());
+    let this = alloc (jnew jcid_PreGameSelectionRunnable jsize_PreGameSelectionRunnable) in
+    jdrop (j_PreGameSelectionRunnable__init_2 !this !p_jouter !p_inputProcessor);
     if (!jexc <> 0) then (
       0
     ) else (
       !this
     )
-and j_PreGameSelectionGameInputProcessor__m_run_0 (this:int) : ML int =
+and j_PreGameSelectionRunnable__m_run_0 (this:int) : ML int =
   let this = alloc this in
   let jres = alloc 0 in
   (try jres := (
@@ -245,11 +248,11 @@ and j_PreGameSelectionGameInputProcessor__m_run_0 (this:int) : ML int =
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_setGameState_1__hU (jgetf_gameCanvas (j_PreGameSelectionGameInputProcessor__uget_inputProcessor !this)) (jgetf_nextGameState (j_PreGameSelectionGameInputProcessor__uget_inputProcessor !this)));
+            jdrop (jm_setGameState_1__hU (jgetf_gameCanvas (j_PreGameSelectionRunnable__uget_inputProcessor !this)) (jgetf_nextGameState (j_PreGameSelectionRunnable__uget_inputProcessor !this)));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_removeListener_1__hU (j_GameKeyEventHandler__s_getInstance_0 ()) (jm_getPlayerGameInput_0 (j_PreGameSelectionGameInputProcessor__uget_inputProcessor !this)));
+            jdrop (jm_removeListener_1__hU (j_GameKeyEventHandler__s_getInstance_0 ()) (jm_getPlayerGameInput_0 (j_PreGameSelectionRunnable__uget_inputProcessor !this)));
             (if (!jexc <> 0) then (
               raise JBreak
             ));

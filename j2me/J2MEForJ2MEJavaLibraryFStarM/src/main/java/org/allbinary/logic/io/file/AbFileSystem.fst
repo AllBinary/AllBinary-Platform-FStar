@@ -91,16 +91,16 @@ and j_AbFileSystem__m_readAsString_1__pS (this:int) (p_fileName:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      (jm_readAsString_2__hSA !this !l_fileName !l_bytes)
+      (jm_readAsString_2__hSA__xString_byteA !this !l_fileName !l_bytes)
     )
-and j_AbFileSystem__m_readAsString_2__pSA (this:int) (p_fileName:int) (p_bytes:int) : ML int =
+and j_AbFileSystem__m_readAsString_2__pSA__xString_byteA (this:int) (p_fileName:int) (p_bytes:int) : ML int =
   let this = alloc this in
   let p_fileName = alloc p_fileName in
   let p_bytes = alloc p_bytes in
     let l_fileName = alloc !p_fileName in
     let l_bytes = alloc !p_bytes in
     (jgetf_EMPTY_STRING (j_StringUtil__s_getInstance_0 ()))
-and j_AbFileSystem__m_close_1__pO (this:int) (p_closeable:int) : ML int =
+and j_AbFileSystem__m_close_1__pO__xAny (this:int) (p_closeable:int) : ML int =
   let this = alloc this in
   let p_closeable = alloc p_closeable in
   let jres = alloc 0 in

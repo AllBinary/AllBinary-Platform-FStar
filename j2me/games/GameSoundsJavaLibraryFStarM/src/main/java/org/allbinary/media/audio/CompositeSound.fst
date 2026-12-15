@@ -50,7 +50,7 @@ and j_CompositeSound__new_1 (p_resource:int) : ML int =
     )
 and j_CompositeSound__m_init_0 (this:int) : ML int =
   let this = alloc this in
-    jdrop (jm_setPlayerP_1__hO !this (j_PlayerComposite__new_2 (j_AllBinaryMediaManager__s_createPlayer_1__hU (jm_getResource_0 !this)) 570));
+    jdrop (jm_setPlayerP_1__hO__xPlayerComposite !this (j_PlayerComposite__new_2 (j_AllBinaryMediaManager__s_createPlayer_1__hU (jm_getResource_0 !this)) 570));
     if (!jexc <> 0) then (
       0
     ) else (

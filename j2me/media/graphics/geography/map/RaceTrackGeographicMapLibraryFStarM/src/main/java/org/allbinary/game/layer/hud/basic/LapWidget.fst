@@ -72,7 +72,7 @@ and j_LapWidget__new_3 (p_location:int) (p_direction:int) (p_basicColor:int) : M
     ) else (
       !this
     )
-and j_LapWidget__m_update_1__pO (this:int) (p_lapInfo:int) : ML int =
+and j_LapWidget__m_update_1__pO__xLapInfo (this:int) (p_lapInfo:int) : ML int =
   let this = alloc this in
   let p_lapInfo = alloc p_lapInfo in
     let l_lapInfo = alloc !p_lapInfo in
@@ -112,11 +112,11 @@ and j_LapWidget__m_update_1__pO (this:int) (p_lapInfo:int) : ML int =
         )
       )
     )
-and j_LapWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_LapWidget__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_BasicHud__m_paintString_2__hOS !this !l_graphics (j_LapWidget__uget_string !this));
+    jdrop (j_BasicHud__m_paintString_2__hOS__xGraphics_String !this !l_graphics (j_LapWidget__uget_string !this));
     if (!jexc <> 0) then (
       0
     ) else (

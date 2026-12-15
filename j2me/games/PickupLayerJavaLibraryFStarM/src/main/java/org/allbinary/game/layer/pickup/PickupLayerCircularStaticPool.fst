@@ -58,7 +58,7 @@ and j_PickupLayerCircularStaticPool__new_0 () : ML int =
 and j_PickupLayerCircularStaticPool__s_getInstance_0 () : ML int =
     jdrop (j_PickupLayerCircularStaticPool__clinit ());
     (j_PickupLayerCircularStaticPool__sget_SINGLETON ())
-and j_PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII (this:int) (p_pickedUpLayerInterfaceFactoryInterface:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int (this:int) (p_pickedUpLayerInterfaceFactoryInterface:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_pickedUpLayerInterfaceFactoryInterface = alloc p_pickedUpLayerInterfaceFactoryInterface in
   let p_x = alloc p_x in

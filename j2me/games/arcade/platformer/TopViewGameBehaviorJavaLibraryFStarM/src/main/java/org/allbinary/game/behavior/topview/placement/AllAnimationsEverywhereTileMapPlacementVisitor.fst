@@ -44,7 +44,7 @@ and j_AllAnimationsEverywhereTileMapPlacementVisitor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA (this:int) (p_lastMap:int) (p_mapData:int) : ML int =
+and j_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (this:int) (p_lastMap:int) (p_mapData:int) : ML int =
   let this = alloc this in
   let p_lastMap = alloc p_lastMap in
   let p_mapData = alloc p_mapData in
@@ -57,29 +57,29 @@ and j_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA (this:int) 
     ) else (
       (
         let l_index = alloc 0 in
-        let jfirst_N67621 = alloc true in
+        let jfirst_N67648 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N67621 then (
+                (if not !jfirst_N67648 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N67621 := false;
+                jfirst_N67648 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
                 (
                   let l_index2 = alloc 0 in
-                  let jfirst_N67629 = alloc true in
+                  let jfirst_N67656 = alloc true in
                   (try (
                     let rec jloop2 () : ML unit =
                       if true then (
                         (
-                          (if not !jfirst_N67629 then (
+                          (if not !jfirst_N67656 then (
                             l_index2 := (ji (jw (!l_index2 + 7)))
                           ));
-                          jfirst_N67629 := false;
+                          jfirst_N67656 := false;
                           (if not (!l_index2 < !l_size2) then (
                             raise JBreak
                           ));

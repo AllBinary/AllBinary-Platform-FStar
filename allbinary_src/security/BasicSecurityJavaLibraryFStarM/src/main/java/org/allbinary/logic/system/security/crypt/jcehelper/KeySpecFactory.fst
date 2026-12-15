@@ -74,7 +74,7 @@ and j_KeySpecFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_KeySpecFactory__m_getInstance_2__pSA (this:int) (p_algorithm:int) (p_keyData:int) : ML int =
+and j_KeySpecFactory__m_getInstance_2__pSA__xString_byteA (this:int) (p_algorithm:int) (p_keyData:int) : ML int =
   let this = alloc this in
   let p_algorithm = alloc p_algorithm in
   let p_keyData = alloc p_keyData in

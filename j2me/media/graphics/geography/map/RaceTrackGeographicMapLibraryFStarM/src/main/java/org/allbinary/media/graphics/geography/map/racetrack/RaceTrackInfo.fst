@@ -81,7 +81,7 @@ and j_RaceTrackInfo__new_8 (p_id:int) (p_name:int) (p_raceTrackFrictionPropertie
 and j_RaceTrackInfo__m_getId_0 (this:int) : ML int =
   let this = alloc this in
     (j_RaceTrackInfo__uget_id !this)
-and j_RaceTrackInfo__m_setId_1__pO (this:int) (p_id:int) : ML int =
+and j_RaceTrackInfo__m_setId_1__pO__xInteger (this:int) (p_id:int) : ML int =
   let this = alloc this in
   let p_id = alloc p_id in
     let l_id = alloc !p_id in
@@ -126,7 +126,7 @@ and j_RaceTrackInfo__m_setTotalLaps_1__pI (this:int) (p_totalLaps:int) : ML int 
 and j_RaceTrackInfo__m_getForegroundBasicColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_RaceTrackInfo__uget_foregroundBasicColor !this)
-and j_RaceTrackInfo__m_setForegroundBasicColor_1__pO (this:int) (p_foregroundBasicColor:int) : ML int =
+and j_RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor (this:int) (p_foregroundBasicColor:int) : ML int =
   let this = alloc this in
   let p_foregroundBasicColor = alloc p_foregroundBasicColor in
     let l_foregroundBasicColor = alloc !p_foregroundBasicColor in
@@ -135,7 +135,7 @@ and j_RaceTrackInfo__m_setForegroundBasicColor_1__pO (this:int) (p_foregroundBas
 and j_RaceTrackInfo__m_getBackgroundBasicColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_RaceTrackInfo__uget_backgroundBasicColor !this)
-and j_RaceTrackInfo__m_setBackgroundBasicColor_1__pO (this:int) (p_backgroundBasicColor:int) : ML int =
+and j_RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor (this:int) (p_backgroundBasicColor:int) : ML int =
   let this = alloc this in
   let p_backgroundBasicColor = alloc p_backgroundBasicColor in
     let l_backgroundBasicColor = alloc !p_backgroundBasicColor in
@@ -144,7 +144,7 @@ and j_RaceTrackInfo__m_setBackgroundBasicColor_1__pO (this:int) (p_backgroundBas
 and j_RaceTrackInfo__m_getRaceTrackFrictionProperties_0 (this:int) : ML int =
   let this = alloc this in
     (j_RaceTrackInfo__uget_raceTrackFrictionProperties !this)
-and j_RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO (this:int) (p_raceTrackFrictionProperties:int) : ML int =
+and j_RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties (this:int) (p_raceTrackFrictionProperties:int) : ML int =
   let this = alloc this in
   let p_raceTrackFrictionProperties = alloc p_raceTrackFrictionProperties in
     let l_raceTrackFrictionProperties = alloc !p_raceTrackFrictionProperties in

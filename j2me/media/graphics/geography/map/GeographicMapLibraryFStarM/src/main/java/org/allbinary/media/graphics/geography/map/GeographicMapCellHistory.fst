@@ -111,7 +111,7 @@ and j_GeographicMapCellHistory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GeographicMapCellHistory__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -140,7 +140,7 @@ and j_GeographicMapCellHistory__m_getTotalNotVisited_0 (this:int) : ML int =
 and j_GeographicMapCellHistory__m_getSize_0 (this:int) : ML int =
   let this = alloc this in
     (jm_size_0 (j_GeographicMapCellHistory__uget_list !this))
-and j_GeographicMapCellHistory__m_trackAll_1__pO (this:int) (p_list:int) : ML int =
+and j_GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -175,7 +175,7 @@ and j_GeographicMapCellHistory__m_trackAll_1__pO (this:int) (p_list:int) : ML in
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_track_1__hO !this !l_geographicMapCellPosition);
+                    jdrop (jm_track_1__hO__xGeographicMapCellPosition !this !l_geographicMapCellPosition);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))
@@ -193,14 +193,14 @@ and j_GeographicMapCellHistory__m_trackAll_1__pO (this:int) (p_list:int) : ML in
         )
       )
     )
-and j_GeographicMapCellHistory__m_track_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
   let jres = alloc 0 in
   (try jres := (
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
-    (if ((jm_contains_1__hO (j_GeographicMapCellHistory__uget_list !this) !l_geographicMapCellPosition) = 0) then (
-      jdrop (jm_add_1__hO (j_GeographicMapCellHistory__uget_list !this) !l_geographicMapCellPosition);
+    (if ((jm_contains_1__hO__xGeographicMapCellPosition (j_GeographicMapCellHistory__uget_list !this) !l_geographicMapCellPosition) = 0) then (
+      jdrop (jm_add_1__hO__xGeographicMapCellPosition (j_GeographicMapCellHistory__uget_list !this) !l_geographicMapCellPosition);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -218,12 +218,12 @@ and j_GeographicMapCellHistory__m_getTracked_0 (this:int) : ML int =
 and j_GeographicMapCellHistory__m_getVisited_0 (this:int) : ML int =
   let this = alloc this in
     (j_GeographicMapCellHistory__uget_visitedList !this)
-and j_GeographicMapCellHistory__m_getAfterIfNotLast_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
     let l_localList = alloc (j_GeographicMapCellHistory__uget_list !this) in
-    let l_index = alloc (jm_indexOf_1__hO !l_localList !l_geographicMapCellPosition) in
+    let l_index = alloc (jm_indexOf_1__hO__xGeographicMapCellPosition !l_localList !l_geographicMapCellPosition) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -320,7 +320,7 @@ and j_GeographicMapCellHistory__m_getFirstUnvisitedIndex_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GeographicMapCellHistory__m_getInPathButNotTracked_1__pO (this:int) (p_pathList:int) : ML int =
+and j_GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList (this:int) (p_pathList:int) : ML int =
   let this = alloc this in
   let p_pathList = alloc p_pathList in
     let l_pathList = alloc !p_pathList in
@@ -352,8 +352,8 @@ and j_GeographicMapCellHistory__m_getInPathButNotTracked_1__pO (this:int) (p_pat
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  (if ((jm_contains_1__hO !l_localList !l_geographicMapCellPosition) = 0) then (
-                    jdrop (jm_add_1__hO !l_inPathButNotTrackedList !l_geographicMapCellPosition);
+                  (if ((jm_contains_1__hO__xGeographicMapCellPosition !l_localList !l_geographicMapCellPosition) = 0) then (
+                    jdrop (jm_add_1__hO__xGeographicMapCellPosition !l_inPathButNotTrackedList !l_geographicMapCellPosition);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))
@@ -371,13 +371,13 @@ and j_GeographicMapCellHistory__m_getInPathButNotTracked_1__pO (this:int) (p_pat
         )
       )
     )
-and j_GeographicMapCellHistory__m_isVisited_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
   let jres = alloc 0 in
   (try jres := (
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
-    let l_index = alloc (jm_indexOf_1__hO (j_GeographicMapCellHistory__uget_list !this) !l_geographicMapCellPosition) in
+    let l_index = alloc (jm_indexOf_1__hO__xGeographicMapCellPosition (j_GeographicMapCellHistory__uget_list !this) !l_geographicMapCellPosition) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -396,13 +396,13 @@ and j_GeographicMapCellHistory__m_isVisited_1__pO (this:int) (p_geographicMapCel
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GeographicMapCellHistory__m_visit_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
   let jres = alloc 0 in
   (try jres := (
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
-    let l_index = alloc (jm_indexOf_1__hO (j_GeographicMapCellHistory__uget_list !this) !l_geographicMapCellPosition) in
+    let l_index = alloc (jm_indexOf_1__hO__xGeographicMapCellPosition (j_GeographicMapCellHistory__uget_list !this) !l_geographicMapCellPosition) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -414,7 +414,7 @@ and j_GeographicMapCellHistory__m_visit_1__pO (this:int) (p_geographicMapCellPos
         ));
         let l_TRUE = alloc (jgetf_TRUE (j_GeographicMapCellHistory__uget_booleanFactory !this)) in
         (if (!l_value <> !l_TRUE) then (
-          jdrop (jm_set_2__hIO (j_GeographicMapCellHistory__uget_visitedList !this) !l_index !l_TRUE);
+          jdrop (jm_set_2__hIO__xint_Boolean (j_GeographicMapCellHistory__uget_visitedList !this) !l_index !l_TRUE);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
@@ -442,7 +442,7 @@ and j_GeographicMapCellHistory__m_isAllVisited2_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_GeographicMapCellHistory__m_isPortionVisited_1__pO (this:int) (p_basicDecimal:int) : ML int =
+and j_GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal (this:int) (p_basicDecimal:int) : ML int =
   let this = alloc this in
   let p_basicDecimal = alloc p_basicDecimal in
     let l_basicDecimal = alloc !p_basicDecimal in
@@ -488,7 +488,7 @@ and j_GeographicMapCellHistory__m_reset_0 (this:int) : ML int =
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_set_2__hIO !l_localVisitedList !l_index !l_localFalseBoolean);
+                jdrop (jm_set_2__hIO__xint_Boolean !l_localVisitedList !l_index !l_localFalseBoolean);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -505,7 +505,7 @@ and j_GeographicMapCellHistory__m_reset_0 (this:int) : ML int =
         0
       )
     )
-and j_GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO (this:int) (p_graphics:int) (p_tiledLayer:int) (p_point:int) : ML int =
+and j_GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint (this:int) (p_graphics:int) (p_tiledLayer:int) (p_point:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_tiledLayer = alloc p_tiledLayer in
@@ -530,7 +530,7 @@ and j_GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO (this:i
           ))
         ));
         let l_height = alloc (ji (jw (2 * (j_GeographicMapCellHistory__uget_fontHeight !this)))) in
-        jdrop (jm_paintXY_3__hOII (j_GeographicMapCellHistory__uget_animation !this) !l_graphics (ji (jw (!l_x + (j_GeographicMapCellHistory__uget_halfWidth !this)))) (ji (jw (!l_y + !l_height))));
+        jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_GeographicMapCellHistory__uget_animation !this) !l_graphics (ji (jw (!l_x + (j_GeographicMapCellHistory__uget_halfWidth !this)))) (ji (jw (!l_y + !l_height))));
         if (!jexc <> 0) then (
           0
         ) else (
@@ -540,7 +540,7 @@ and j_GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO (this:i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GeographicMapCellHistory__m_paintNotVisited_2__pOO (this:int) (p_graphics:int) (p_geographicMapInterface:int) : ML int =
+and j_GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap (this:int) (p_graphics:int) (p_geographicMapInterface:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
@@ -552,7 +552,7 @@ and j_GeographicMapCellHistory__m_paintNotVisited_2__pOO (this:int) (p_graphics:
       let rec jloop2 () : ML unit =
         if true then (
           (
-            jdrop (jm_process_1__hO (j_GeographicMapCellHistory__uget_myFontProcessor !this) !l_graphics);
+            jdrop (jm_process_1__hO__xGraphics (j_GeographicMapCellHistory__uget_myFontProcessor !this) !l_graphics);
             (if (!jexc <> 0) then (
               raise JBreak
             ));

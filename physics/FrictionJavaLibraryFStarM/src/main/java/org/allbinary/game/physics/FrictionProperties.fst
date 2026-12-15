@@ -45,13 +45,13 @@ and j_FrictionProperties__new_0 () : ML int =
     ) else (
       !this
     )
-and j_FrictionProperties__m_friction_2__pOI (this:int) (p_velocityProperties:int) (p_nominator:int) : ML int =
+and j_FrictionProperties__m_friction_2__pOI__xVelocityProperties_int (this:int) (p_velocityProperties:int) (p_nominator:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
   let p_nominator = alloc p_nominator in
     let l_velocityProperties = alloc !p_velocityProperties in
     let l_nominator = alloc !p_nominator in
-    jdrop (jm_reduce_3__hOII (j_DragVelocityBehavior__sget_instance ()) !l_velocityProperties !l_nominator (j_FrictionData__s_getFrictionDenominator_0 ()));
+    jdrop (jm_reduce_3__hOII__xVelocityProperties_int_int (j_DragVelocityBehavior__sget_instance ()) !l_velocityProperties !l_nominator (j_FrictionData__s_getFrictionDenominator_0 ()));
     if (!jexc <> 0) then (
       0
     ) else (

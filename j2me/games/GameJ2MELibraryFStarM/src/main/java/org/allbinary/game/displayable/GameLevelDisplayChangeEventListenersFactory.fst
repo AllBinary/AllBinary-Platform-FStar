@@ -63,15 +63,15 @@ and j_GameLevelDisplayChangeEventListenersFactory__new_0 () : ML int =
 and j_GameLevelDisplayChangeEventListenersFactory__s_getInstance_0 () : ML int =
     jdrop (j_GameLevelDisplayChangeEventListenersFactory__clinit ());
     (j_GameLevelDisplayChangeEventListenersFactory__sget_instance ())
-and j_GameLevelDisplayChangeEventListenersFactory__m_add_1__pO (this:int) (p_displayChangeEventListener:int) : ML int =
+and j_GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener (this:int) (p_displayChangeEventListener:int) : ML int =
   let this = alloc this in
   let p_displayChangeEventListener = alloc p_displayChangeEventListener in
     let l_displayChangeEventListener = alloc !p_displayChangeEventListener in
-    jdrop (jm_add_1__hO (j_GameLevelDisplayChangeEventListenersFactory__uget_list !this) !l_displayChangeEventListener);
+    jdrop (jm_add_1__hO__xDisplayChangeEventListener (j_GameLevelDisplayChangeEventListenersFactory__uget_list !this) !l_displayChangeEventListener);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_addListenerInterface_1__hO (j_DisplayChangeEventHandler__s_getInstance_0 ()) !l_displayChangeEventListener);
+      jdrop (jm_addListenerInterface_1__hO__xDisplayChangeEventListener (j_DisplayChangeEventHandler__s_getInstance_0 ()) !l_displayChangeEventListener);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -100,7 +100,7 @@ and j_GameLevelDisplayChangeEventListenersFactory__m_clear_0 (this:int) : ML int
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_removeListener_1__hO !l_displayChangeEventHandler !l_displayChangeEventListener);
+                jdrop (jm_removeListener_1__hO__xDisplayChangeEventListener !l_displayChangeEventHandler !l_displayChangeEventListener);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

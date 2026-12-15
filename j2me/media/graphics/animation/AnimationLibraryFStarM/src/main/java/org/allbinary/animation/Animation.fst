@@ -70,7 +70,7 @@ and j_Animation__m_setAlpha_1__pI (this:int) (p_alpha:int) : ML int =
 and j_Animation__m_nextFrame_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_Animation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_Animation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -84,7 +84,7 @@ and j_Animation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:in
     ) else (
       0
     )
-and j_Animation__m_paintThreedXYZ_4__pOIII (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -101,7 +101,7 @@ and j_Animation__m_isThreed_0 (this:int) : ML int =
 and j_Animation__m_getBasicColorP_0 (this:int) : ML int =
   let this = alloc this in
     (j_Animation__uget_basicColor !this)
-and j_Animation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_Animation__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
@@ -112,7 +112,7 @@ and j_Animation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
     ) else (
       0
     )
-and j_Animation__m_setBackgroundBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
@@ -120,7 +120,7 @@ and j_Animation__m_setBackgroundBasicColorP_1__pO (this:int) (p_basicColor:int) 
 and j_Animation__m_getChangeBasicColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_Animation__uget_changeBasicColorP !this)
-and j_Animation__m_changeBasicColor_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_Animation__m_changeBasicColor_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
@@ -151,7 +151,7 @@ and j_Animation__m_setMaxScale_2__pDD (this:int) (p_maxScaleX:int) (p_maxScaleY:
     let l_maxScaleX = alloc !p_maxScaleX in
     let l_maxScaleY = alloc !p_maxScaleY in
     0
-and j_Animation__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_Animation__m_set_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in

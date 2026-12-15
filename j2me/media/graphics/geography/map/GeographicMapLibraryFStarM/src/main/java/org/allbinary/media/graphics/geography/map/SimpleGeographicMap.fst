@@ -71,11 +71,11 @@ and j_SimpleGeographicMap__init_6 (this:int) (p_id:int) (p_name:int) (p_cellType
       jdrop (j_SimpleGeographicMap__uset_name !this !l_name);
       jdrop (j_SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType !this !l_cellTypeIdToGeographicMapCellType);
       jdrop (j_SimpleGeographicMap__uset_tiledLayer !this !l_tiledLayer);
-      jdrop (jm_setBackgroundBasicColor_1__hO !this !l_backgroundBasicColor);
+      jdrop (jm_setBackgroundBasicColor_1__hO__xBasicColor !this !l_backgroundBasicColor);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setForegroundBasicColor_1__hO !this !l_foregroundBasicColor);
+        jdrop (jm_setForegroundBasicColor_1__hO__xBasicColor !this !l_foregroundBasicColor);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -110,7 +110,7 @@ and j_SimpleGeographicMap__m_reset_0 (this:int) : ML int =
 and j_SimpleGeographicMap__m_getAllBinaryTiledLayer_0 (this:int) : ML int =
   let this = alloc this in
     (j_SimpleGeographicMap__uget_tiledLayer !this)
-and j_SimpleGeographicMap__m_getCellTypeAt_1__pO (this:int) (p_cellPosition:int) : ML int =
+and j_SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
   let jres = alloc 0 in
@@ -148,7 +148,7 @@ and j_SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI (this:int) (p_c
 and j_SimpleGeographicMap__m_getForegroundBasicColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_SimpleGeographicMap__uget_foregroundBasicColor !this)
-and j_SimpleGeographicMap__m_setForegroundBasicColor_1__pO (this:int) (p_foregroundBasicColor:int) : ML int =
+and j_SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor (this:int) (p_foregroundBasicColor:int) : ML int =
   let this = alloc this in
   let p_foregroundBasicColor = alloc p_foregroundBasicColor in
     let l_foregroundBasicColor = alloc !p_foregroundBasicColor in
@@ -157,7 +157,7 @@ and j_SimpleGeographicMap__m_setForegroundBasicColor_1__pO (this:int) (p_foregro
 and j_SimpleGeographicMap__m_getBackgroundBasicColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_SimpleGeographicMap__uget_backgroundBasicColor !this)
-and j_SimpleGeographicMap__m_setBackgroundBasicColor_1__pO (this:int) (p_backgroundBasicColor:int) : ML int =
+and j_SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor (this:int) (p_backgroundBasicColor:int) : ML int =
   let this = alloc this in
   let p_backgroundBasicColor = alloc p_backgroundBasicColor in
     let l_backgroundBasicColor = alloc !p_backgroundBasicColor in

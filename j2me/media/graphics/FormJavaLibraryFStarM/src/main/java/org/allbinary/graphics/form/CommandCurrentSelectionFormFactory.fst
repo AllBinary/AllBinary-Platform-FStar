@@ -67,7 +67,7 @@ and j_CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO (p_title:in
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_init_2__hOO !l_scrollSelectionForm !l_rectangle !l_formType);
+        jdrop (jm_init_2__hOO__xRectangle_FormType !l_scrollSelectionForm !l_rectangle !l_formType);
         if (!jexc <> 0) then (
           0
         ) else (

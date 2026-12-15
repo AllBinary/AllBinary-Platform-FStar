@@ -38,7 +38,7 @@ and j_PointsLayerCircularStaticPool__init_2 (this:int) (p_allbinaryLayerFactoryI
       0
     ) else (
       jdrop (j_PointsLayerCircularStaticPool__initFields !this);
-      jdrop (j_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI !this !l_allbinaryLayerFactoryInterface !l_total);
+      jdrop (j_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int !this !l_allbinaryLayerFactoryInterface !l_total);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -56,7 +56,7 @@ and j_PointsLayerCircularStaticPool__new_2 (p_allbinaryLayerFactoryInterface:int
     ) else (
       !this
     )
-and j_PointsLayerCircularStaticPool__m_visit_1__pO (this:int) (p_sourceLayerInterface:int) : ML int =
+and j_PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer (this:int) (p_sourceLayerInterface:int) : ML int =
   let this = alloc this in
   let p_sourceLayerInterface = alloc p_sourceLayerInterface in
     let l_sourceLayerInterface = alloc !p_sourceLayerInterface in
@@ -65,7 +65,7 @@ and j_PointsLayerCircularStaticPool__m_visit_1__pO (this:int) (p_sourceLayerInte
       0
     ) else (
       let l_scoreableInterface = alloc !l_sourceLayerInterface in
-      jdrop (jm_visit_1__hO !l_pointsLayer !l_scoreableInterface);
+      jdrop (jm_visit_1__hO__xScoreableInterface !l_pointsLayer !l_scoreableInterface);
       if (!jexc <> 0) then (
         0
       ) else (

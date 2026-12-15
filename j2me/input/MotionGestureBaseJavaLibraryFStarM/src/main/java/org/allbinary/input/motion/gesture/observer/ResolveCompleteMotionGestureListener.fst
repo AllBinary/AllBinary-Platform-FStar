@@ -48,7 +48,7 @@ and j_ResolveCompleteMotionGestureListener__init_0 (this:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_addListener_1__hO (j_CompleteMotionGestureInputEventHandler__s_getInstance_0 ()) (j_GameKeyFromMotionGestureEventListener__new_0 ()));
+          jdrop (jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener (j_CompleteMotionGestureInputEventHandler__s_getInstance_0 ()) (j_GameKeyFromMotionGestureEventListener__new_0 ()));
           if (!jexc <> 0) then (
             0
           ) else (
@@ -66,7 +66,7 @@ and j_ResolveCompleteMotionGestureListener__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO (this:int) (p_list:int) : ML int =
+and j_ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -100,12 +100,12 @@ and j_ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO (th
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    (if ((jm_isMotionGestureArrayEquals_1__hO !l_association !l_list) = 1) then (
+                    (if ((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList !l_association !l_list) = 1) then (
                       let l_completeMotionGestureInputEvent = alloc (jm_getCommandAction_0 !l_association) in
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_fireEvent_1__hO (j_CompleteMotionGestureInputEventHandler__s_getInstance_0 ()) !l_completeMotionGestureInputEvent);
+                      jdrop (jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent (j_CompleteMotionGestureInputEventHandler__s_getInstance_0 ()) !l_completeMotionGestureInputEvent);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));

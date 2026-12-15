@@ -152,11 +152,11 @@ and j_CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII (this:int)
     jdrop (j_CollidableDestroyableDamageableLayer__uset_initY !this !l_y);
     jdrop (j_CollidableDestroyableDamageableLayer__uset_initZ !this !l_z);
     0
-and j_CollidableDestroyableDamageableLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_CollidableCompositeLayer__m_paint_1__hO !this !l_graphics);
+    jdrop (j_CollidableCompositeLayer__m_paint_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -195,13 +195,13 @@ and j_CollidableDestroyableDamageableLayer__m_isDestroyed_0 (this:int) : ML int 
 and j_CollidableDestroyableDamageableLayer__m_getGroupInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_CollidableDestroyableDamageableLayer__uget_groupInterface !this)
-and j_CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA (this:int) (p_teamInterface:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA (this:int) (p_teamInterface:int) : ML int =
   let this = alloc this in
   let p_teamInterface = alloc p_teamInterface in
     let l_teamInterface = alloc !p_teamInterface in
     jdrop (j_CollidableDestroyableDamageableLayer__uset_groupInterface !this !l_teamInterface);
     0
-and j_CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
   let jres = alloc 0 in
@@ -256,42 +256,42 @@ and j_CollidableDestroyableDamageableLayer__m_strafeLeft_0 (this:int) : ML int =
 and j_CollidableDestroyableDamageableLayer__m_strafeRight_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_CollidableDestroyableDamageableLayer__m_fire_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_CollidableDestroyableDamageableLayer__m_special1_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_CollidableDestroyableDamageableLayer__m_special2_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_CollidableDestroyableDamageableLayer__m_special3_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_CollidableDestroyableDamageableLayer__m_special4_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_CollidableDestroyableDamageableLayer__m_special5_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
@@ -318,7 +318,7 @@ and j_CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI (this:int) (p_xAn
   let p_xAnalogValue = alloc p_xAnalogValue in
     let l_xAnalogValue = alloc !p_xAnalogValue in
     0
-and j_CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI (this:int) (p_layerManager:int) (p_gameKeyEvent:int) (p_xAnalogValue:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this:int) (p_layerManager:int) (p_gameKeyEvent:int) (p_xAnalogValue:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
@@ -327,7 +327,7 @@ and j_CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI (this:int) (p
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     let l_xAnalogValue = alloc !p_xAnalogValue in
     0
-and j_CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI (this:int) (p_layerManager:int) (p_gameKeyEvent:int) (p_xAnalogValue:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this:int) (p_layerManager:int) (p_gameKeyEvent:int) (p_xAnalogValue:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
@@ -336,7 +336,7 @@ and j_CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI (this:int) (p_
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     let l_xAnalogValue = alloc !p_xAnalogValue in
     0
-and j_CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO (this:int) (p_destroyedEvent:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent (this:int) (p_destroyedEvent:int) : ML int =
   let this = alloc this in
   let p_destroyedEvent = alloc p_destroyedEvent in
     let l_destroyedEvent = alloc !p_destroyedEvent in
@@ -344,18 +344,18 @@ and j_CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO (this:int) (p_de
 and j_CollidableDestroyableDamageableLayer__m_getPickupBehavior_0 (this:int) : ML int =
   let this = alloc this in
     (j_CollidableDestroyableDamageableLayer__uget_pickupBehavior !this)
-and j_CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO (this:int) (p_pickupBehavior:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior (this:int) (p_pickupBehavior:int) : ML int =
   let this = alloc this in
   let p_pickupBehavior = alloc p_pickupBehavior in
     let l_pickupBehavior = alloc !p_pickupBehavior in
     jdrop (j_CollidableDestroyableDamageableLayer__uset_pickupBehavior !this !l_pickupBehavior);
     0
-and j_CollidableDestroyableDamageableLayer__m_addPart_1__pO (this:int) (p_pickedUpLayerInterfaceFactoryInterface:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface (this:int) (p_pickedUpLayerInterfaceFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_pickedUpLayerInterfaceFactoryInterface = alloc p_pickedUpLayerInterfaceFactoryInterface in
     let l_pickedUpLayerInterfaceFactoryInterface = alloc !p_pickedUpLayerInterfaceFactoryInterface in
     0
-and j_CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA (this:int) (p_partInterfaceArray:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA (this:int) (p_partInterfaceArray:int) : ML int =
   let this = alloc this in
   let p_partInterfaceArray = alloc p_partInterfaceArray in
     let l_partInterfaceArray = alloc !p_partInterfaceArray in
@@ -364,7 +364,7 @@ and j_CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA (this:
 and j_CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0 (this:int) : ML int =
   let this = alloc this in
     (j_CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP !this)
-and j_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO (this:int) (p_stringBuffer:int) : ML int =
+and j_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker (this:int) (p_stringBuffer:int) : ML int =
   let this = alloc this in
   let p_stringBuffer = alloc p_stringBuffer in
   let jres = alloc 0 in
@@ -378,7 +378,7 @@ and j_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO (this:int) (p
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (j_CollidableCompositeLayer__m_toStringAppend_1__hO !this !l_stringBuffer);
+        jdrop (j_CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker !this !l_stringBuffer);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -393,15 +393,15 @@ and j_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO (this:int) (p
               let l_size = alloc (jr_alen !l_groupInterfaceArray) in
               (
                 let l_index = alloc 0 in
-                let jfirst_N81261 = alloc true in
+                let jfirst_N82082 = alloc true in
                 (try (
                   let rec jloop1 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N81261 then (
+                        (if not !jfirst_N82082 then (
                           l_index := (ji (jw (!l_index + 1)))
                         ));
-                        jfirst_N81261 := false;
+                        jfirst_N82082 := false;
                         (if not (!l_index < !l_size) then (
                           raise JBreak
                         ));
@@ -512,7 +512,7 @@ and j_CollidableDestroyableDamageableLayer__m_toString_0 (this:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_toStringAppend_1__hO !this !l_stringBuffer);
+      jdrop (jm_toStringAppend_1__hO__xStringMaker !this !l_stringBuffer);
       if (!jexc <> 0) then (
         0
       ) else (

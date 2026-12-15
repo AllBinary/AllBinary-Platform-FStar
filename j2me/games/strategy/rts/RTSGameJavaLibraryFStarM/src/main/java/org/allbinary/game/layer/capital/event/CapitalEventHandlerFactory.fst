@@ -34,15 +34,15 @@ and j_CapitalEventHandlerFactory__clinit () : ML int =
       j_CapitalEventHandlerFactory__sv_capitalEventHandlerArray := (jr_newArray 10);
       (
         let l_index = alloc (ji (jw ((jr_alen (j_CapitalEventHandlerFactory__sget_capitalEventHandlerArray ())) - 1))) in
-        let jfirst_N67645 = alloc true in
+        let jfirst_N68855 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N67645 then (
+                (if not !jfirst_N68855 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N67645 := false;
+                jfirst_N68855 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -96,15 +96,15 @@ and j_CapitalEventHandlerFactory__s_removeAll_0 () : ML int =
     jdrop (j_CapitalEventHandlerFactory__clinit ());
     (
       let l_index = alloc (ji (jw ((jr_alen (j_CapitalEventHandlerFactory__sget_capitalEventHandlerArray ())) - 1))) in
-      let jfirst_N67944 = alloc true in
+      let jfirst_N69154 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N67944 then (
+              (if not !jfirst_N69154 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N67944 := false;
+              jfirst_N69154 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));

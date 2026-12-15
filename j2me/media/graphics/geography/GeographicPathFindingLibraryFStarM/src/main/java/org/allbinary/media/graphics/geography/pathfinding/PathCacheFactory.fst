@@ -72,23 +72,23 @@ and j_PathCacheFactory__s_getInstance_0 () : ML int =
 and j_PathCacheFactory__m_getSize_0 (this:int) : ML int =
   let this = alloc this in
     (jm_size_0 (j_PathCacheFactory__uget_hashtable !this))
-and j_PathCacheFactory__m_add_2__pOO (this:int) (p_pathId:int) (p_list:int) : ML int =
+and j_PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList (this:int) (p_pathId:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_pathId = alloc p_pathId in
   let p_list = alloc p_list in
     let l_pathId = alloc !p_pathId in
     let l_list = alloc !p_list in
-    jdrop (jm_put_2__hOO (j_PathCacheFactory__uget_hashtable !this) !l_pathId !l_list);
+    jdrop (jm_put_2__hOO__xInteger_BasicArrayList (j_PathCacheFactory__uget_hashtable !this) !l_pathId !l_list);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_PathCacheFactory__m_remove_1__pO (this:int) (p_pathId:int) : ML int =
+and j_PathCacheFactory__m_remove_1__pO__xInteger (this:int) (p_pathId:int) : ML int =
   let this = alloc this in
   let p_pathId = alloc p_pathId in
     let l_pathId = alloc !p_pathId in
-    jdrop (jm_remove_1__hO (j_PathCacheFactory__uget_hashtable !this) !l_pathId);
+    jdrop (jm_remove_1__hO__xInteger (j_PathCacheFactory__uget_hashtable !this) !l_pathId);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -112,13 +112,13 @@ and j_PathCacheFactory__m_removeAll_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_PathCacheFactory__m_getOrCreate_1__pO (this:int) (p_pathIdInteger:int) : ML int =
+and j_PathCacheFactory__m_getOrCreate_1__pO__xInteger (this:int) (p_pathIdInteger:int) : ML int =
   let this = alloc this in
   let p_pathIdInteger = alloc p_pathIdInteger in
   let jres = alloc 0 in
   (try jres := (
     let l_pathIdInteger = alloc !p_pathIdInteger in
-    let l_listCanBeNull = alloc (jm_get_1__hO (j_PathCacheFactory__uget_hashtable !this) !l_pathIdInteger) in
+    let l_listCanBeNull = alloc (jm_get_1__hO__xInteger (j_PathCacheFactory__uget_hashtable !this) !l_pathIdInteger) in
     if (!jexc <> 0) then (
       0
     ) else (

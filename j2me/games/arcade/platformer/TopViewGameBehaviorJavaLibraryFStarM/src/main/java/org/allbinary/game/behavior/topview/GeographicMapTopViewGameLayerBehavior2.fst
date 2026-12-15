@@ -72,7 +72,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__new_3 (p_maxGravityActionIndex:int
     ) else (
       !this
     )
-and j_GeographicMapTopViewGameLayerBehavior2__m_gravity_4__pOAAO (this:int) (p_velocityProperties:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_geographicMapCellPosition:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (this:int) (p_velocityProperties:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
@@ -85,16 +85,16 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_gravity_4__pOAAO (this:int) (p_v
     let l_geographicMapCellTypeArray = alloc !p_geographicMapCellTypeArray in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
     (if (!l_geographicMapCellPosition <> (j_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) then (
-      jdrop (jm_getCellTypeAt_3__hAAO (j_GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior !this) !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_geographicMapCellPosition);
+      jdrop (jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (j_GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior !this) !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_geographicMapCellPosition);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      let l_hasSolidBlock = alloc (jm_hasSolidBlock_2__hAA !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray) in
+      let l_hasSolidBlock = alloc (jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray) in
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
       (if (!l_hasSolidBlock = 0) then (
-        jdrop (jm_process_2__hOI (j_GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil !this) !l_velocityProperties (jgetf_GAME_GRAVITY_VELOCITY (j_GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil !this)));
+        jdrop (jm_process_2__hOI__xVelocityProperties_int (j_GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil !this) !l_velocityProperties (jgetf_GAME_GRAVITY_VELOCITY (j_GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil !this)));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -113,7 +113,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_gravity_4__pOAAO (this:int) (p_v
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionTopLeft_4__pAOII (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionTopLeft_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_layer = alloc p_layer in
@@ -134,7 +134,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionTopLeft_4__pAOII (thi
         (jm_getCellPositionAtXYNoThrow_2__hII (jr_aget !l_geographicMapInterfaceArray 0) !l_xCellPosition !l_yCellPosition)
       )
     )
-and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionTopRight_4__pAOII (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionTopRight_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_layer = alloc p_layer in
@@ -155,7 +155,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionTopRight_4__pAOII (th
         (jm_getCellPositionAtXYNoThrow_2__hII (jr_aget !l_geographicMapInterfaceArray 0) !l_xCellPosition !l_yCellPosition)
       )
     )
-and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomLeft_4__pAOII (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomLeft_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_layer = alloc p_layer in
@@ -176,7 +176,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomLeft_4__pAOII (
         (jm_getCellPositionAtXYNoThrow_2__hII (jr_aget !l_geographicMapInterfaceArray 0) !l_xCellPosition !l_yCellPosition)
       )
     )
-and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomRight_4__pAOII (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomRight_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_layer = alloc p_layer in
@@ -197,7 +197,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomRight_4__pAOII 
         (jm_getCellPositionAtXYNoThrow_2__hII (jr_aget !l_geographicMapInterfaceArray 0) !l_xCellPosition !l_yCellPosition)
       )
     )
-and j_GeographicMapTopViewGameLayerBehavior2__m_getLeftPosition_2__pAO (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_getLeftPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_layer = alloc p_layer in
@@ -214,7 +214,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_getLeftPosition_2__pAO (this:int
         (jm_getCellPositionAtXYNoThrow_2__hII (jr_aget !l_geographicMapInterfaceArray 0) !l_xCellPosition !l_yCellPosition)
       )
     )
-and j_GeographicMapTopViewGameLayerBehavior2__m_getRightPosition_2__pAO (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_getRightPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer (this:int) (p_geographicMapInterfaceArray:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_layer = alloc p_layer in
@@ -231,7 +231,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_getRightPosition_2__pAO (this:in
         (jm_getCellPositionAtXYNoThrow_2__hII (jr_aget !l_geographicMapInterfaceArray 0) !l_xCellPosition !l_yCellPosition)
       )
     )
-and j_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_velocityProperties:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_velocityProperties:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_geographicMapCellTypeArray = alloc p_geographicMapCellTypeArray in
@@ -246,44 +246,44 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNo
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
     let l_geographicMapCellPosition = alloc (j_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ()) in
-    let l_topLeftGeographicMapCellPosition = alloc (jm_getPositionTopLeft_4__hAOII !this !l_geographicMapInterfaceArray !l_layer !l_x !l_y) in
+    let l_topLeftGeographicMapCellPosition = alloc (jm_getPositionTopLeft_4__hAOII__xBasicGeographicMapA_AllBinaryLayer_int_int !this !l_geographicMapInterfaceArray !l_layer !l_x !l_y) in
     if (!jexc <> 0) then (
       0
     ) else (
-      l_geographicMapCellPosition := (jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_topLeftGeographicMapCellPosition !l_velocityProperties !l_layer);
+      l_geographicMapCellPosition := (jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_topLeftGeographicMapCellPosition !l_velocityProperties !l_layer);
       if (!jexc <> 0) then (
         0
       ) else (
         if (!l_geographicMapCellPosition = (j_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) then (
           (j_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())
         ) else (
-          let l_topRightGeographicMapCellPosition = alloc (jm_getPositionTopRight_4__hAOII !this !l_geographicMapInterfaceArray !l_layer !l_x !l_y) in
+          let l_topRightGeographicMapCellPosition = alloc (jm_getPositionTopRight_4__hAOII__xBasicGeographicMapA_AllBinaryLayer_int_int !this !l_geographicMapInterfaceArray !l_layer !l_x !l_y) in
           if (!jexc <> 0) then (
             0
           ) else (
-            l_geographicMapCellPosition := (jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_topRightGeographicMapCellPosition !l_velocityProperties !l_layer);
+            l_geographicMapCellPosition := (jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_topRightGeographicMapCellPosition !l_velocityProperties !l_layer);
             if (!jexc <> 0) then (
               0
             ) else (
               if (!l_geographicMapCellPosition = (j_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) then (
                 (j_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())
               ) else (
-                let l_bottomLeftGeographicMapCellPosition = alloc (jm_getPositionBottomLeft_4__hAOII !this !l_geographicMapInterfaceArray !l_layer !l_x !l_y) in
+                let l_bottomLeftGeographicMapCellPosition = alloc (jm_getPositionBottomLeft_4__hAOII__xBasicGeographicMapA_AllBinaryLayer_int_int !this !l_geographicMapInterfaceArray !l_layer !l_x !l_y) in
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  l_geographicMapCellPosition := (jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_bottomLeftGeographicMapCellPosition !l_velocityProperties !l_layer);
+                  l_geographicMapCellPosition := (jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_bottomLeftGeographicMapCellPosition !l_velocityProperties !l_layer);
                   if (!jexc <> 0) then (
                     0
                   ) else (
                     if (!l_geographicMapCellPosition = (j_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) then (
                       (j_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())
                     ) else (
-                      let l_bottomRightGeographicMapCellPosition = alloc (jm_getPositionBottomRight_4__hAOII !this !l_geographicMapInterfaceArray !l_layer !l_x !l_y) in
+                      let l_bottomRightGeographicMapCellPosition = alloc (jm_getPositionBottomRight_4__hAOII__xBasicGeographicMapA_AllBinaryLayer_int_int !this !l_geographicMapInterfaceArray !l_layer !l_x !l_y) in
                       if (!jexc <> 0) then (
                         0
                       ) else (
-                        l_geographicMapCellPosition := (jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_bottomRightGeographicMapCellPosition !l_velocityProperties !l_layer);
+                        l_geographicMapCellPosition := (jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__hAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_bottomRightGeographicMapCellPosition !l_velocityProperties !l_layer);
                         if (!jexc <> 0) then (
                           0
                         ) else (
@@ -304,7 +304,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNo
         )
       )
     )
-and j_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_geographicMapCellPosition:int) (p_velocityProperties:int) (p_layer:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_geographicMapCellPosition:int) (p_velocityProperties:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_geographicMapCellTypeArray = alloc p_geographicMapCellTypeArray in
@@ -325,15 +325,15 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNo
         (jres := 0; raise JRet)
       ));
       (if (if (if (if ((jm_getColumn_0 !l_possibleStepGeographicMapCellPosition) > 0) then ((jm_getRow_0 !l_possibleStepGeographicMapCellPosition) > 0) else false) then ((jm_getColumn_0 !l_possibleStepGeographicMapCellPosition) < (jm_getColumns_0 !l_tiledLayer)) else false) then ((jm_getRow_0 !l_possibleStepGeographicMapCellPosition) < (jm_getRows_0 !l_tiledLayer)) else false) then (
-        jdrop (jm_getCellTypeAt_3__hAAO (j_GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior !this) !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_possibleStepGeographicMapCellPosition);
+        jdrop (jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (j_GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior !this) !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_possibleStepGeographicMapCellPosition);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        let l_hasSolidBlock = alloc (jm_hasSolidBlock_2__hAA !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray) in
+        let l_hasSolidBlock = alloc (jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray) in
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        let l_hasOffMap = alloc (jm_isOffMap_2__hAA !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray) in
+        let l_hasOffMap = alloc (jm_isOffMap_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray) in
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -352,7 +352,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNo
     (j_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GeographicMapTopViewGameLayerBehavior2__m_moveAndLand_7__pAAOOOII (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_geographicMapCellPosition:int) (p_velocityProperties:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_geographicMapCellPosition:int) (p_velocityProperties:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_geographicMapCellTypeArray = alloc p_geographicMapCellTypeArray in
@@ -372,7 +372,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_moveAndLand_7__pAAOOOII (this:in
     let l_y = alloc !p_y in
     (if (!l_geographicMapCellPosition <> (j_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ())) then (
       let l_topViewCharacterInterface = alloc !l_layer in
-      jdrop (jm_terrainMove_4__hAAII !l_topViewCharacterInterface !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_x !l_y);
+      jdrop (jm_terrainMove_4__hAAII__xBasicGeographicMapA_GeographicMapCellTypeA_int_int !l_topViewCharacterInterface !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_x !l_y);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -382,7 +382,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_moveAndLand_7__pAAOOOII (this:in
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GeographicMapTopViewGameLayerBehavior2__m_move_6__pAAOOII (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_velocityProperties:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_velocityProperties:int) (p_layer:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_geographicMapCellTypeArray = alloc p_geographicMapCellTypeArray in
@@ -396,11 +396,11 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_move_6__pAAOOII (this:int) (p_ge
     let l_layer = alloc !p_layer in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    let l_geographicMapCellPosition = alloc (jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__hAAOOII !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_velocityProperties !l_layer !l_x !l_y) in
+    let l_geographicMapCellPosition = alloc (jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__hAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_velocityProperties !l_layer !l_x !l_y) in
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_moveAndLand_7__hAAOOOII !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_geographicMapCellPosition !l_velocityProperties !l_layer !l_x !l_y);
+      jdrop (jm_moveAndLand_7__hAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_geographicMapCellPosition !l_velocityProperties !l_layer !l_x !l_y);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -411,7 +411,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_move_6__pAAOOII (this:int) (p_ge
         )
       )
     )
-and j_GeographicMapTopViewGameLayerBehavior2__m_left_4__pAAOO (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_velocityProperties:int) (p_layer:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_velocityProperties:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_geographicMapCellTypeArray = alloc p_geographicMapCellTypeArray in
@@ -423,7 +423,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_left_4__pAAOO (this:int) (p_geog
     let l_geographicMapCellTypeArray = alloc !p_geographicMapCellTypeArray in
     let l_velocityProperties = alloc !p_velocityProperties in
     let l_layer = alloc !p_layer in
-    let l_geographicMapCellPosition = alloc (jm_getLeftPosition_2__hAO !this !l_geographicMapInterfaceArray !l_layer) in
+    let l_geographicMapCellPosition = alloc (jm_getLeftPosition_2__hAO__xBasicGeographicMapA_AllBinaryLayer !this !l_geographicMapInterfaceArray !l_layer) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -432,11 +432,11 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_left_4__pAAOO (this:int) (p_geog
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_getCellTypeAt_3__hAAO (j_GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior !this) !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_possibleStepGeographicMapCellPosition);
+        jdrop (jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (j_GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior !this) !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_possibleStepGeographicMapCellPosition);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        let l_hasSolidBlock = alloc (jm_hasSolidBlock_2__hAA !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray) in
+        let l_hasSolidBlock = alloc (jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray) in
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -465,7 +465,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_left_4__pAAOO (this:int) (p_geog
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GeographicMapTopViewGameLayerBehavior2__m_right_4__pAAOO (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_velocityProperties:int) (p_layer:int) : ML int =
+and j_GeographicMapTopViewGameLayerBehavior2__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_velocityProperties:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_geographicMapCellTypeArray = alloc p_geographicMapCellTypeArray in
@@ -477,7 +477,7 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_right_4__pAAOO (this:int) (p_geo
     let l_geographicMapCellTypeArray = alloc !p_geographicMapCellTypeArray in
     let l_velocityProperties = alloc !p_velocityProperties in
     let l_layer = alloc !p_layer in
-    let l_geographicMapCellPosition = alloc (jm_getRightPosition_2__hAO !this !l_geographicMapInterfaceArray !l_layer) in
+    let l_geographicMapCellPosition = alloc (jm_getRightPosition_2__hAO__xBasicGeographicMapA_AllBinaryLayer !this !l_geographicMapInterfaceArray !l_layer) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -486,11 +486,11 @@ and j_GeographicMapTopViewGameLayerBehavior2__m_right_4__pAAOO (this:int) (p_geo
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_getCellTypeAt_3__hAAO (j_GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior !this) !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_possibleStepGeographicMapCellPosition);
+        jdrop (jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (j_GeographicMapTopViewGameLayerBehavior2__uget_geographicMapBehavior !this) !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray !l_possibleStepGeographicMapCellPosition);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        let l_hasSolidBlock = alloc (jm_hasSolidBlock_2__hAA !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray) in
+        let l_hasSolidBlock = alloc (jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA !this !l_geographicMapInterfaceArray !l_geographicMapCellTypeArray) in
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));

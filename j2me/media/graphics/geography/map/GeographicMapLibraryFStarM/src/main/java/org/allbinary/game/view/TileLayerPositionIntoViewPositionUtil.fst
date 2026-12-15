@@ -62,7 +62,7 @@ and j_TileLayerPositionIntoViewPositionUtil__s_init_2__pOO (p_gameCanvasInterfac
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_setTiledLayer_1__hO !l_viewPosition !l_tiledLayer);
+          jdrop (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer !l_viewPosition !l_tiledLayer);
           if (!jexc <> 0) then (
             0
           ) else (

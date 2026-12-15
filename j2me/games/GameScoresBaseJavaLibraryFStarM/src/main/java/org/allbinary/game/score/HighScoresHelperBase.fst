@@ -55,7 +55,7 @@ and j_HighScoresHelperBase__new_0 () : ML int =
     ) else (
       !this
     )
-and j_HighScoresHelperBase__m_setHighScoresArray_1__pA (this:int) (p_highScoresArrayP:int) : ML int =
+and j_HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA (this:int) (p_highScoresArrayP:int) : ML int =
   let this = alloc this in
   let p_highScoresArrayP = alloc p_highScoresArrayP in
   let jres = alloc 0 in
@@ -95,7 +95,7 @@ and j_HighScoresHelperBase__m_isAnyHighScores_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_HighScoresHelperBase__m_setSelectedHighScores_1__pO (this:int) (p_selectedHighScores:int) : ML int =
+and j_HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores (this:int) (p_selectedHighScores:int) : ML int =
   let this = alloc this in
   let p_selectedHighScores = alloc p_selectedHighScores in
     let l_selectedHighScores = alloc !p_selectedHighScores in

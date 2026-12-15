@@ -54,12 +54,12 @@ and j_NullInputMappingEventListener__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NullInputMappingEventListener__m_onInputMappingEvent_1__pO (this:int) (p_inputMappingEvent:int) : ML int =
+and j_NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent (this:int) (p_inputMappingEvent:int) : ML int =
   let this = alloc this in
   let p_inputMappingEvent = alloc p_inputMappingEvent in
     let l_inputMappingEvent = alloc !p_inputMappingEvent in
     0
-and j_NullInputMappingEventListener__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in

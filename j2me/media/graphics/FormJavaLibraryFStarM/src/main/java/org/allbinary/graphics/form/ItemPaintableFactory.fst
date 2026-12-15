@@ -57,7 +57,7 @@ and j_ItemPaintableFactory__new_0 () : ML int =
 and j_ItemPaintableFactory__s_getInstance_0 () : ML int =
     jdrop (j_ItemPaintableFactory__clinit ());
     (j_ItemPaintableFactory__sget_instance ())
-and j_ItemPaintableFactory__m_getInstanceItemPaintable_1__pO (this:int) (p_paintableForm:int) : ML int =
+and j_ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm (this:int) (p_paintableForm:int) : ML int =
   let this = alloc this in
   let p_paintableForm = alloc p_paintableForm in
     let l_paintableForm = alloc !p_paintableForm in

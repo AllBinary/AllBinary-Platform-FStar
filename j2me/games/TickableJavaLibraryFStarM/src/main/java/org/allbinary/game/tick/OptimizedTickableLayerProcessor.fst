@@ -45,7 +45,7 @@ and j_OptimizedTickableLayerProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OptimizedTickableLayerProcessor__m_processAt_3__pOOI (this:int) (p_allBinaryLayerManager:int) (p_layerInterface:int) (p_index:int) : ML int =
+and j_OptimizedTickableLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this:int) (p_allBinaryLayerManager:int) (p_layerInterface:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let p_layerInterface = alloc p_layerInterface in
@@ -54,13 +54,13 @@ and j_OptimizedTickableLayerProcessor__m_processAt_3__pOOI (this:int) (p_allBina
     let l_layerInterface = alloc !p_layerInterface in
     let l_index = alloc !p_index in
     let l_tickableInterface = alloc !l_layerInterface in
-    jdrop (jm_processTick_1__hO !l_tickableInterface !l_allBinaryLayerManager);
+    jdrop (jm_processTick_1__hO__xAllBinaryLayerManager !l_tickableInterface !l_allBinaryLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in

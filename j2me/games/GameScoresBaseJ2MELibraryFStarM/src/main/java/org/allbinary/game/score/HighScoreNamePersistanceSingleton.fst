@@ -101,7 +101,7 @@ and j_HighScoreNamePersistanceSingleton__m_clear_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO (this:int) (p_abeClientInformation:int) (p_gameInfo:int) : ML int =
+and j_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo (this:int) (p_abeClientInformation:int) (p_gameInfo:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_gameInfo = alloc p_gameInfo in
@@ -129,7 +129,7 @@ and j_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO (this:int) (p_abeCli
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_delete_3__hOOI !this !l_abeClientInformation !l_gameInfo (jm_intValue_0 !l_integer));
+                jdrop (jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int !this !l_abeClientInformation !l_gameInfo (jm_intValue_0 !l_integer));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -150,12 +150,12 @@ and j_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO (this:int) (p_abeCli
         )
       )
     )
-and j_HighScoreNamePersistanceSingleton__m_getRecordId_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
-    (jm_getRecordId_2__hOS (j_HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil !this) !l_abeClientInformation (j_HighScoreNamePersistanceSingleton__uget_RECORD_ID !this))
-and j_HighScoreNamePersistanceSingleton__m_delete_3__pOOI (this:int) (p_abeClientInformation:int) (p_gameInfo:int) (p_deleteId:int) : ML int =
+    (jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (j_HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil !this) !l_abeClientInformation (j_HighScoreNamePersistanceSingleton__uget_RECORD_ID !this))
+and j_HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int (this:int) (p_abeClientInformation:int) (p_gameInfo:int) (p_deleteId:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_gameInfo = alloc p_gameInfo in
@@ -174,7 +174,7 @@ and j_HighScoreNamePersistanceSingleton__m_delete_3__pOOI (this:int) (p_abeClien
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            l_recordStore := (j_RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO !this !l_abeClientInformation) 1);
+            l_recordStore := (j_RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation) 1);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -221,7 +221,7 @@ and j_HighScoreNamePersistanceSingleton__m_delete_3__pOOI (this:int) (p_abeClien
 and j_HighScoreNamePersistanceSingleton__m_getIds_0 (this:int) : ML int =
   let this = alloc this in
     (j_HighScoreNamePersistanceSingleton__uget_nameBasicArrayList !this)
-and j_HighScoreNamePersistanceSingleton__m_load_2__pOO (this:int) (p_abeClientInformation:int) (p_gameInfo:int) : ML int =
+and j_HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo (this:int) (p_abeClientInformation:int) (p_gameInfo:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_gameInfo = alloc p_gameInfo in
@@ -236,7 +236,7 @@ and j_HighScoreNamePersistanceSingleton__m_load_2__pOO (this:int) (p_abeClientIn
           (
             (if ((j_HighScoreNamePersistanceSingleton__uget_name !this) = (jgetf_EMPTY_STRING (j_StringUtil__s_getInstance_0 ()))) then (
               let l_LOADING_ID = alloc (jr_str "Loading id: ") in
-              l_recordStore := (j_RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO !this !l_abeClientInformation) 1);
+              l_recordStore := (j_RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation) 1);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
@@ -263,7 +263,7 @@ and j_HighScoreNamePersistanceSingleton__m_load_2__pOO (this:int) (p_abeClientIn
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      l_recordAsBytes := (jm_getRecord_2__hOI (j_HighScoreNamePersistanceSingleton__uget_tsUtil !this) !l_recordStore !l_id);
+                      l_recordAsBytes := (jm_getRecord_2__hOI__xRecordStore_int (j_HighScoreNamePersistanceSingleton__uget_tsUtil !this) !l_recordStore !l_id);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -313,7 +313,7 @@ and j_HighScoreNamePersistanceSingleton__m_load_2__pOO (this:int) (p_abeClientIn
     (if (if (!jexc <> 0) then (jr_catch jcid_Exception) else false) then (
       let l_e = alloc !jexc in
       jexc := 0;
-      jdrop (jm_save_3__hOOS !this !l_abeClientInformation !l_gameInfo (j_HighScoreNamePersistanceSingleton__uget_name !this));
+      jdrop (jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String !this !l_abeClientInformation !l_gameInfo (j_HighScoreNamePersistanceSingleton__uget_name !this));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -366,7 +366,7 @@ and j_HighScoreNamePersistanceSingleton__m_load_2__pOO (this:int) (p_abeClientIn
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_HighScoreNamePersistanceSingleton__m_save_3__pOOS (this:int) (p_abeClientInformation:int) (p_gameInfo:int) (p_name:int) : ML int =
+and j_HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String (this:int) (p_abeClientInformation:int) (p_gameInfo:int) (p_name:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_gameInfo = alloc p_gameInfo in
@@ -385,7 +385,7 @@ and j_HighScoreNamePersistanceSingleton__m_save_3__pOOS (this:int) (p_abeClientI
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            l_recordStore := (j_RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO !this !l_abeClientInformation) 1);
+            l_recordStore := (j_RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation) 1);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -405,7 +405,7 @@ and j_HighScoreNamePersistanceSingleton__m_save_3__pOOS (this:int) (p_abeClientI
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_addRecord_3__hAII !l_recordStore !l_savedGameBytes 0 (jr_alen !l_savedGameBytes));
+            jdrop (jm_addRecord_3__hAII__xbyteA_int_int !l_recordStore !l_savedGameBytes 0 (jr_alen !l_savedGameBytes));
             (if (!jexc <> 0) then (
               raise JBreak
             ));

@@ -105,7 +105,7 @@ and j_ImageSegmentAnimation__m_getFrame_0 (this:int) : ML int =
 and j_ImageSegmentAnimation__m_getSize_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getSize_0 (j_ImageSegmentAnimation__uget_circularIndexUtil !this))
-and j_ImageSegmentAnimation__m_setSequence_1__pA (this:int) (p_sequenceArray:int) : ML int =
+and j_ImageSegmentAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequenceArray:int) : ML int =
   let this = alloc this in
   let p_sequenceArray = alloc p_sequenceArray in
     let l_sequenceArray = alloc !p_sequenceArray in
@@ -114,7 +114,7 @@ and j_ImageSegmentAnimation__m_setSequence_1__pA (this:int) (p_sequenceArray:int
 and j_ImageSegmentAnimation__m_getSequence_0 (this:int) : ML int =
   let this = alloc this in
     (j_ImageSegmentAnimation__uget_sequenceArray !this)
-and j_ImageSegmentAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in

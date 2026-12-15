@@ -64,7 +64,7 @@ and j_StreamUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_StreamUtil__m_get_3__pOOA (this:int) (p_inputStream:int) (p_outputStream:int) (p_buffer:int) : ML int =
+and j_StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA (this:int) (p_inputStream:int) (p_outputStream:int) (p_buffer:int) : ML int =
   let this = alloc this in
   let p_inputStream = alloc p_inputStream in
   let p_outputStream = alloc p_outputStream in
@@ -77,7 +77,7 @@ and j_StreamUtil__m_get_3__pOOA (this:int) (p_inputStream:int) (p_outputStream:i
       let rec jloop1 () : ML unit =
         if (1 <> 0) then (
           (
-            l_len := (jm_read_3__hAII !l_inputStream !l_buffer 0 (jr_alen !l_buffer));
+            l_len := (jm_read_3__hAII__xbyteA_int_int !l_inputStream !l_buffer 0 (jr_alen !l_buffer));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -86,7 +86,7 @@ and j_StreamUtil__m_get_3__pOOA (this:int) (p_inputStream:int) (p_outputStream:i
             ) else (
               raise JBreak
             ));
-            jdrop (jm_write_3__hAII !l_outputStream !l_buffer 0 !l_len);
+            jdrop (jm_write_3__hAII__xbyteA_int_int !l_outputStream !l_buffer 0 !l_len);
             (if (!jexc <> 0) then (
               raise JBreak
             ))
@@ -100,7 +100,7 @@ and j_StreamUtil__m_get_3__pOOA (this:int) (p_inputStream:int) (p_outputStream:i
     ) else (
       !l_outputStream
     )
-and j_StreamUtil__m_getByteArray_3__pOOA (this:int) (p_inputStream:int) (p_outputStream2:int) (p_byteArray:int) : ML int =
+and j_StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA (this:int) (p_inputStream:int) (p_outputStream2:int) (p_byteArray:int) : ML int =
   let this = alloc this in
   let p_inputStream = alloc p_inputStream in
   let p_outputStream2 = alloc p_outputStream2 in
@@ -115,7 +115,7 @@ and j_StreamUtil__m_getByteArray_3__pOOA (this:int) (p_inputStream:int) (p_outpu
       let rec jloop1 () : ML unit =
         if true then (
           (
-            jdrop (jm_get_3__hOOA !this !l_inputStream !l_outputStream !l_byteArray);
+            jdrop (jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA !this !l_inputStream !l_outputStream !l_byteArray);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -135,7 +135,7 @@ and j_StreamUtil__m_getByteArray_3__pOOA (this:int) (p_inputStream:int) (p_outpu
     ));
     let jsave_N69233 = alloc !jexc in
     jexc := 0;
-    jdrop (jm_close_1__hO !this !l_outputStream);
+    jdrop (jm_close_1__hO__xByteArrayOutputStream !this !l_outputStream);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -150,7 +150,7 @@ and j_StreamUtil__m_getByteArray_3__pOOA (this:int) (p_inputStream:int) (p_outpu
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_StreamUtil__m_close_1__pO (this:int) (p_closeable:int) : ML int =
+and j_StreamUtil__m_close_1__pO__xCloseable (this:int) (p_closeable:int) : ML int =
   let this = alloc this in
   let p_closeable = alloc p_closeable in
   let jres = alloc 0 in

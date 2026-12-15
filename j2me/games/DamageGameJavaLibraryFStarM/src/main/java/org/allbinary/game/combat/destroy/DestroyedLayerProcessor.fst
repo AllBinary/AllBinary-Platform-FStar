@@ -66,7 +66,7 @@ and j_DestroyedLayerProcessor__s_init_0 () : ML int =
 and j_DestroyedLayerProcessor__s_getInstance_0 () : ML int =
     jdrop (j_DestroyedLayerProcessor__clinit ());
     (j_DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR ())
-and j_DestroyedLayerProcessor__m_process_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
@@ -90,15 +90,15 @@ and j_DestroyedLayerProcessor__m_process_1__pO (this:int) (p_allBinaryLayerManag
             let l_layerInterface = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N74046 = alloc true in
+              let jfirst_N74061 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N74046 then (
+                      (if not !jfirst_N74061 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N74046 := false;
+                      jfirst_N74061 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -108,15 +108,15 @@ and j_DestroyedLayerProcessor__m_process_1__pO (this:int) (p_allBinaryLayerManag
                       ));
                       (if (!l_layerInterfaceCanBeNull <> 0) then (
                         l_layerInterface := !l_layerInterfaceCanBeNull;
-                        jdrop (jm_remove_1__hO !l_allBinaryLayerManager !l_layerInterface);
+                        jdrop (jm_remove_1__hO__xAllBinaryLayer !l_allBinaryLayerManager !l_layerInterface);
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));
-                        l_destroyedEvent := (jm_getInstanceForLayer_1__hO !l_destroyEventCircularStaticPool !l_layerInterface);
+                        l_destroyedEvent := (jm_getInstanceForLayer_1__hO__xAllBinaryLayer !l_destroyEventCircularStaticPool !l_layerInterface);
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));
-                        jdrop (jm_fireEvent_1__hO !l_destroyedEventHandler !l_destroyedEvent);
+                        jdrop (jm_fireEvent_1__hO__xDestroyedEvent !l_destroyedEventHandler !l_destroyedEvent);
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ))

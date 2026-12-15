@@ -50,7 +50,7 @@ and j_LockableFormPaintableFactory__new_1 (p_lockedIndex:int) : ML int =
     ) else (
       !this
     )
-and j_LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO (this:int) (p_paintableForm:int) : ML int =
+and j_LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm (this:int) (p_paintableForm:int) : ML int =
   let this = alloc this in
   let p_paintableForm = alloc p_paintableForm in
     let l_paintableForm = alloc !p_paintableForm in

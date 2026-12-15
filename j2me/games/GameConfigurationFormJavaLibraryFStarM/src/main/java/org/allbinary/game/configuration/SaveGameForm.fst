@@ -89,7 +89,7 @@ and j_SaveGameForm__init_4 (this:int) (p_commandListener:int) (p_title:int) (p_b
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_initCommands_1__hO !this !l_commandListener);
+            jdrop (jm_initCommands_1__hO__xCommandListener !this !l_commandListener);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -112,7 +112,7 @@ and j_SaveGameForm__new_4 (p_commandListener:int) (p_title:int) (p_backgrounBasi
     ) else (
       !this
     )
-and j_SaveGameForm__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_SaveGameForm__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -132,7 +132,7 @@ and j_SaveGameForm__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_setCommandListener_1__hO !this !l_cmdListener);
+            jdrop (jm_setCommandListener_1__hO__xCommandListener !this !l_cmdListener);
             if (!jexc <> 0) then (
               0
             ) else (

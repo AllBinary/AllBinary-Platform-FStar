@@ -52,7 +52,7 @@ and j_LineAnimation__init_1 (this:int) (p_basicColor:int) : ML int =
       0
     ) else (
       jdrop (j_LineAnimation__initFields !this);
-      jdrop (jm_setBasicColorP_1__hO !this !l_basicColor);
+      jdrop (jm_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -131,7 +131,7 @@ and j_LineAnimation__m_setPosition_3__pIII (this:int) (p_x:int) (p_y:int) (p_z:i
         )
       )
     )
-and j_LineAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_LineAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -157,11 +157,11 @@ and j_LineAnimation__m_nextFrame_0 (this:int) : ML int =
 and j_LineAnimation__m_getBasicColorP_0 (this:int) : ML int =
   let this = alloc this in
     (j_Animation__m_getBasicColorP_0 !this)
-and j_LineAnimation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_LineAnimation__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
-    jdrop (j_Animation__m_setBasicColorP_1__hO !this !l_basicColor);
+    jdrop (j_Animation__m_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (

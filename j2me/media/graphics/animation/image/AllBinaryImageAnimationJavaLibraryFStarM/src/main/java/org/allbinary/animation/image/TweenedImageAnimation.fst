@@ -110,7 +110,7 @@ and j_TweenedImageAnimation__m_getFrame_0 (this:int) : ML int =
 and j_TweenedImageAnimation__m_getSize_0 (this:int) : ML int =
   let this = alloc this in
     (j_TweenedImageAnimation__uget_totalFrames !this)
-and j_TweenedImageAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_TweenedImageAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in
@@ -118,7 +118,7 @@ and j_TweenedImageAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : M
 and j_TweenedImageAnimation__m_getSequence_0 (this:int) : ML int =
   let this = alloc this in
     (j_PrimitiveIntUtil__s_getArrayInstance_0 ())
-and j_TweenedImageAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in

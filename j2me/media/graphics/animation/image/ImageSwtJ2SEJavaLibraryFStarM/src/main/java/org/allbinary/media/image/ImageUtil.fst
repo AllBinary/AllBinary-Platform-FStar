@@ -124,9 +124,9 @@ and j_ImageUtil__m_create_2__pII (this:int) (p_width:int) (p_height:int) : ML in
     if (!jexc <> 0) then (
       0
     ) else (
-      (j_Image__new_3 !l_display !l_width !l_height)
+      (j_SwtGraphicsImage__new_3 !l_display !l_width !l_height)
     )
-and j_ImageUtil__m_createBufferedImage_3__pAIZ (this:int) (p_bufferedImageArray:int) (p_percent:int) (p_scale:int) : ML int =
+and j_ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean (this:int) (p_bufferedImageArray:int) (p_percent:int) (p_scale:int) : ML int =
   let this = alloc this in
   let p_bufferedImageArray = alloc p_bufferedImageArray in
   let p_percent = alloc p_percent in
@@ -143,15 +143,15 @@ and j_ImageUtil__m_createBufferedImage_3__pAIZ (this:int) (p_bufferedImageArray:
       let l_imageData = alloc 0 in
       (
         let l_index = alloc 0 in
-        let jfirst_N91094 = alloc true in
+        let jfirst_N96644 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N91094 then (
+                (if not !jfirst_N96644 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N91094 := false;
+                jfirst_N96644 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -165,7 +165,7 @@ and j_ImageUtil__m_createBufferedImage_3__pAIZ (this:int) (p_bufferedImageArray:
                 ));
                 let l_newWidth = alloc (jidiv (ji (jw ((jgetf_width !l_imageData) * !l_percent))) 100) in
                 let l_newHeight = alloc (jidiv (ji (jw ((jgetf_height !l_imageData) * !l_percent))) 100) in
-                jdrop (jr_aset !l_scaledBufferedImageArray !l_index (jm_createBufferedImage5_4__hOIIZ !this !l_bufferedImage !l_newWidth !l_newHeight !l_scale));
+                jdrop (jr_aset !l_scaledBufferedImageArray !l_index (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean !this !l_bufferedImage !l_newWidth !l_newHeight !l_scale));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -181,7 +181,7 @@ and j_ImageUtil__m_createBufferedImage_3__pAIZ (this:int) (p_bufferedImageArray:
         !l_scaledBufferedImageArray
       )
     )
-and j_ImageUtil__m_createBufferedImage2_3__pADZ (this:int) (p_bufferedImageArray:int) (p_percent:int) (p_scale:int) : ML int =
+and j_ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean (this:int) (p_bufferedImageArray:int) (p_percent:int) (p_scale:int) : ML int =
   let this = alloc this in
   let p_bufferedImageArray = alloc p_bufferedImageArray in
   let p_percent = alloc p_percent in
@@ -198,15 +198,15 @@ and j_ImageUtil__m_createBufferedImage2_3__pADZ (this:int) (p_bufferedImageArray
       let l_imageData = alloc 0 in
       (
         let l_index = alloc 0 in
-        let jfirst_N91769 = alloc true in
+        let jfirst_N97319 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N91769 then (
+                (if not !jfirst_N97319 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N91769 := false;
+                jfirst_N97319 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -220,7 +220,7 @@ and j_ImageUtil__m_createBufferedImage2_3__pADZ (this:int) (p_bufferedImageArray
                 ));
                 let l_newWidth = alloc (jr_d2i (jd2f (jr_dmul (jd2f (jl2d (jgetf_width !l_imageData))) !l_percent))) in
                 let l_newHeight = alloc (jr_d2i (jd2f (jr_dmul (jd2f (jl2d (jgetf_height !l_imageData))) !l_percent))) in
-                jdrop (jr_aset !l_scaledBufferedImageArray !l_index (jm_createBufferedImage5_4__hOIIZ !this !l_bufferedImage !l_newWidth !l_newHeight !l_scale));
+                jdrop (jr_aset !l_scaledBufferedImageArray !l_index (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean !this !l_bufferedImage !l_newWidth !l_newHeight !l_scale));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -236,7 +236,7 @@ and j_ImageUtil__m_createBufferedImage2_3__pADZ (this:int) (p_bufferedImageArray
         !l_scaledBufferedImageArray
       )
     )
-and j_ImageUtil__m_createBufferedImage3_4__pAIIZ (this:int) (p_bufferedImageArray:int) (p_width:int) (p_height:int) (p_scale:int) : ML int =
+and j_ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean (this:int) (p_bufferedImageArray:int) (p_width:int) (p_height:int) (p_scale:int) : ML int =
   let this = alloc this in
   let p_bufferedImageArray = alloc p_bufferedImageArray in
   let p_width = alloc p_width in
@@ -253,15 +253,15 @@ and j_ImageUtil__m_createBufferedImage3_4__pAIIZ (this:int) (p_bufferedImageArra
     ) else (
       (
         let l_index = alloc 0 in
-        let jfirst_N92372 = alloc true in
+        let jfirst_N97922 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N92372 then (
+                (if not !jfirst_N97922 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N92372 := false;
+                jfirst_N97922 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -281,7 +281,7 @@ and j_ImageUtil__m_createBufferedImage3_4__pAIIZ (this:int) (p_bufferedImageArra
         !l_scaledBufferedImageArray
       )
     )
-and j_ImageUtil__m_createBufferedImage4_3__pOII (this:int) (p_bufferedImage:int) (p_newWidth:int) (p_newHeight:int) : ML int =
+and j_ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int (this:int) (p_bufferedImage:int) (p_newWidth:int) (p_newHeight:int) : ML int =
   let this = alloc this in
   let p_bufferedImage = alloc p_bufferedImage in
   let p_newWidth = alloc p_newWidth in
@@ -289,8 +289,8 @@ and j_ImageUtil__m_createBufferedImage4_3__pOII (this:int) (p_bufferedImage:int)
     let l_bufferedImage = alloc !p_bufferedImage in
     let l_newWidth = alloc !p_newWidth in
     let l_newHeight = alloc !p_newHeight in
-    (jm_createBufferedImage5_4__hOIIZ !this !l_bufferedImage !l_newWidth !l_newHeight 1)
-and j_ImageUtil__m_createBufferedImage5_4__pOIIZ (this:int) (p_bufferedImage:int) (p_newWidth:int) (p_newHeight:int) (p_scale:int) : ML int =
+    (jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean !this !l_bufferedImage !l_newWidth !l_newHeight 1)
+and j_ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean (this:int) (p_bufferedImage:int) (p_newWidth:int) (p_newHeight:int) (p_scale:int) : ML int =
   let this = alloc this in
   let p_bufferedImage = alloc p_bufferedImage in
   let p_newWidth = alloc p_newWidth in
@@ -300,8 +300,8 @@ and j_ImageUtil__m_createBufferedImage5_4__pOIIZ (this:int) (p_bufferedImage:int
     let l_newWidth = alloc !p_newWidth in
     let l_newHeight = alloc !p_newHeight in
     let l_scale = alloc !p_scale in
-    (jm_createBufferedImage6_5__hOIIZZ !this !l_bufferedImage !l_newWidth !l_newHeight !l_scale 0)
-and j_ImageUtil__m_createBufferedImage6_5__pOIIZZ (this:int) (p_bufferedImage:int) (p_newWidth:int) (p_newHeight:int) (p_scale:int) (p_allowTranslate:int) : ML int =
+    (jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean !this !l_bufferedImage !l_newWidth !l_newHeight !l_scale 0)
+and j_ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean (this:int) (p_bufferedImage:int) (p_newWidth:int) (p_newHeight:int) (p_scale:int) (p_allowTranslate:int) : ML int =
   let this = alloc this in
   let p_bufferedImage = alloc p_bufferedImage in
   let p_newWidth = alloc p_newWidth in
@@ -345,7 +345,7 @@ and j_ImageUtil__m_createBufferedImage6_5__pOIIZZ (this:int) (p_bufferedImage:in
             (jres := 0; raise JRet)
           ))
         ));
-        let l_newBufferedImage = alloc (j_Image__new_3 (jm_getDisplay_0 (j_BareMain__sget_shell ())) !l_newWidth !l_newHeight) in
+        let l_newBufferedImage = alloc (j_SwtGraphicsImage__new_3 (jm_getDisplay_0 (j_BareMain__sget_shell ())) !l_newWidth !l_newHeight) in
         if (!jexc <> 0) then (
           0
         ) else (
@@ -365,7 +365,7 @@ and j_ImageUtil__m_createBufferedImage6_5__pOIIZZ (this:int) (p_bufferedImage:in
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  jdrop (jm_setTransform_1__hO !l_gc !l_affineTransform);
+                  jdrop (jm_setTransform_1__hO__xTransform !l_gc !l_affineTransform);
                   if (!jexc <> 0) then (
                     0
                   ) else (
@@ -377,7 +377,7 @@ and j_ImageUtil__m_createBufferedImage6_5__pOIIZZ (this:int) (p_bufferedImage:in
                       if (!jexc <> 0) then (
                         0
                       ) else (
-                        jdrop (jm_drawImage_9__hOIIUIIIII !l_gc !l_bufferedImage 0 0 (jgetf_width (jm_getBounds_0 !l_bufferedImage)) (jgetf_height (jm_getBounds_0 !l_bufferedImage)) 0 0 !l_newWidth !l_newHeight);
+                        jdrop (jm_drawImage_9__hOIIUUIIII !l_gc !l_bufferedImage 0 0 (jgetf_width (jm_getBounds_0 !l_bufferedImage)) (jgetf_height (jm_getBounds_0 !l_bufferedImage)) 0 0 !l_newWidth !l_newHeight);
                         if (!jexc <> 0) then (
                           0
                         ) else (
@@ -400,7 +400,7 @@ and j_ImageUtil__m_createBufferedImage6_5__pOIIZZ (this:int) (p_bufferedImage:in
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImageUtil__m_drawTransformedImage_6__pOOIIII (this:int) (p_image:int) (p_parent:int) (p_dx:int) (p_dy:int) (p_width:int) (p_height:int) : ML int =
+and j_ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int (this:int) (p_image:int) (p_parent:int) (p_dx:int) (p_dy:int) (p_width:int) (p_height:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
   let p_parent = alloc p_parent in
@@ -414,18 +414,18 @@ and j_ImageUtil__m_drawTransformedImage_6__pOOIIII (this:int) (p_image:int) (p_p
     let l_dy = alloc !p_dy in
     let l_width = alloc !p_width in
     let l_height = alloc !p_height in
-    let l_imageCanvas = alloc (j_Canvas__new_2 !l_parent (j_SWT__sget_NONE ())) in
+    let l_imageCanvas = alloc (j_SwtWidgetsCanvas__new_2 !l_parent (j_SWT__sget_NONE ())) in
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_addPaintListener_1__hO !l_imageCanvas (j_ImageUtil_1__new_6 !this !l_dx !l_dy !l_image !l_width !l_height));
+      jdrop (jm_addPaintListener_1__hO__xPaintListener !l_imageCanvas (j_ImageUtil_1__new_6 !this !l_dx !l_dy !l_image !l_width !l_height));
       if (!jexc <> 0) then (
         0
       ) else (
         !l_imageCanvas
       )
     )
-and j_ImageUtil__m_toString_1__pO (this:int) (p_bufferedImage:int) : ML int =
+and j_ImageUtil__m_toString_1__pO__xSwtGraphicsImage (this:int) (p_bufferedImage:int) : ML int =
   let this = alloc this in
   let p_bufferedImage = alloc p_bufferedImage in
     let l_bufferedImage = alloc !p_bufferedImage in
@@ -513,7 +513,7 @@ and j_ImageUtil_1__new_6 (p_jouter:int) (p_c_dx:int) (p_c_dy:int) (p_c_image:int
         !this
       )
     )
-and j_ImageUtil_1__m_paintControl_1__pO (this:int) (p_event:int) : ML int =
+and j_ImageUtil_1__m_paintControl_1__pO__xPaintEvent (this:int) (p_event:int) : ML int =
   let this = alloc this in
   let p_event = alloc p_event in
     let l_event = alloc !p_event in
@@ -534,7 +534,7 @@ and j_ImageUtil_1__m_paintControl_1__pO (this:int) (p_event:int) : ML int =
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_drawImage_9__hOIIUIIIII !l_gc (j_ImageUtil_1__uget_c_image !this) 0 0 (jgetf_width (jm_getBounds_0 (j_ImageUtil_1__uget_c_image !this))) (jgetf_height (jm_getBounds_0 (j_ImageUtil_1__uget_c_image !this))) 0 0 (j_ImageUtil_1__uget_c_width !this) (j_ImageUtil_1__uget_c_height !this));
+            jdrop (jm_drawImage_9__hOIIUUIIII !l_gc (j_ImageUtil_1__uget_c_image !this) 0 0 (jgetf_width (jm_getBounds_0 (j_ImageUtil_1__uget_c_image !this))) (jgetf_height (jm_getBounds_0 (j_ImageUtil_1__uget_c_image !this))) 0 0 (j_ImageUtil_1__uget_c_width !this) (j_ImageUtil_1__uget_c_height !this));
             if (!jexc <> 0) then (
               0
             ) else (

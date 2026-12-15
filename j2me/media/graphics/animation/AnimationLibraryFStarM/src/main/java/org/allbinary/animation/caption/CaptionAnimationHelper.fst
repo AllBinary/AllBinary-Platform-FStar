@@ -101,13 +101,13 @@ and j_CaptionAnimationHelper__m_tick_0 (this:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CaptionAnimationHelper__m_update_2__pSO (this:int) (p_message:int) (p_basicColor:int) : ML int =
+and j_CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor (this:int) (p_message:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_message = alloc p_message in
   let p_basicColor = alloc p_basicColor in
     let l_message = alloc !p_message in
     let l_basicColor = alloc !p_basicColor in
-    jdrop (jm_setBasicColorP_1__hO (j_CaptionAnimationHelper__uget_textAnimation !this) !l_basicColor);
+    jdrop (jm_setBasicColorP_1__hO__xBasicColor (j_CaptionAnimationHelper__uget_textAnimation !this) !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -124,7 +124,7 @@ and j_CaptionAnimationHelper__m_update_2__pSO (this:int) (p_message:int) (p_basi
         )
       )
     )
-and j_CaptionAnimationHelper__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -132,7 +132,7 @@ and j_CaptionAnimationHelper__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x
     let l_graphics = alloc !p_graphics in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_paintXY_3__hOII (j_CaptionAnimationHelper__uget_animation !this) !l_graphics !l_x !l_y);
+    jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_CaptionAnimationHelper__uget_animation !this) !l_graphics !l_x !l_y);
     if (!jexc <> 0) then (
       0
     ) else (

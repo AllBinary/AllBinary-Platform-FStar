@@ -138,7 +138,7 @@ and j_BasicTouchInputFactory__s_getInstance_0 () : ML int =
     (j_BasicTouchInputFactory__sget_instance ())
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicTouchInputFactory__m_init_1__pO (this:int) (p_inputToGameKeyMapping:int) : ML int =
+and j_BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping (this:int) (p_inputToGameKeyMapping:int) : ML int =
   let this = alloc this in
   let p_inputToGameKeyMapping = alloc p_inputToGameKeyMapping in
   let jres = alloc 0 in
@@ -162,27 +162,27 @@ and j_BasicTouchInputFactory__m_init_1__pO (this:int) (p_inputToGameKeyMapping:i
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_1__hO (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO !this));
+      jdrop (jm_add_1__hO__xTouchButtonInput (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO !this));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_1__hO (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR !this));
+      jdrop (jm_add_1__hO__xTouchButtonInput (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR !this));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_1__hO (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE !this));
+      jdrop (jm_add_1__hO__xTouchButtonInput (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE !this));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_1__hO (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE !this));
+      jdrop (jm_add_1__hO__xTouchButtonInput (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE !this));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_1__hO (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE !this));
+      jdrop (jm_add_1__hO__xTouchButtonInput (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE !this));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_1__hO (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX !this));
+      jdrop (jm_add_1__hO__xTouchButtonInput (j_BasicTouchInputFactory__uget_list !this) (j_BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX !this));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -194,7 +194,7 @@ and j_BasicTouchInputFactory__m_init_1__pO (this:int) (p_inputToGameKeyMapping:i
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicTouchInputFactory__m_updateAll_1__pO (this:int) (p_inputToGameKeyMapping:int) : ML int =
+and j_BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping (this:int) (p_inputToGameKeyMapping:int) : ML int =
   let this = alloc this in
   let p_inputToGameKeyMapping = alloc p_inputToGameKeyMapping in
     let l_inputToGameKeyMapping = alloc !p_inputToGameKeyMapping in
@@ -204,7 +204,7 @@ and j_BasicTouchInputFactory__m_updateAll_1__pO (this:int) (p_inputToGameKeyMapp
     ) else (
       0
     )
-and j_BasicTouchInputFactory__m_updateAllList_2__pOO (this:int) (p_list:int) (p_inputToGameKeyMapping:int) : ML int =
+and j_BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMapping (this:int) (p_list:int) (p_inputToGameKeyMapping:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let p_inputToGameKeyMapping = alloc p_inputToGameKeyMapping in
@@ -232,7 +232,7 @@ and j_BasicTouchInputFactory__m_updateAllList_2__pOO (this:int) (p_list:int) (p_
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_update_1__hO !l_touchButtonInput !l_inputToGameKeyMapping);
+                jdrop (jm_update_1__hO__xInputToGameKeyMapping !l_touchButtonInput !l_inputToGameKeyMapping);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

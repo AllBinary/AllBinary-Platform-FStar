@@ -44,24 +44,24 @@ and j_LayerManagerLoggingBase__new_0 () : ML int =
     ) else (
       !this
     )
-and j_LayerManagerLoggingBase__m_append_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
     0
-and j_LayerManagerLoggingBase__m_appendAt_2__pOI (this:int) (p_layerInterface:int) (p_index:int) : ML int =
+and j_LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int (this:int) (p_layerInterface:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let p_index = alloc p_index in
     let l_layerInterface = alloc !p_layerInterface in
     let l_index = alloc !p_index in
     0
-and j_LayerManagerLoggingBase__m_remove_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
     0
-and j_LayerManagerLoggingBase__m_removeResult_3__pOOZ (this:int) (p_layerManager:int) (p_layerInterface:int) (p_result:int) : ML int =
+and j_LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean (this:int) (p_layerManager:int) (p_layerInterface:int) (p_result:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_layerInterface = alloc p_layerInterface in

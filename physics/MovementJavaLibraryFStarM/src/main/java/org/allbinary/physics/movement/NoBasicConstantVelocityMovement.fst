@@ -45,7 +45,7 @@ and j_NoBasicConstantVelocityMovement__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NoBasicConstantVelocityMovement__m_process_1__pO (this:int) (p_layer:int) : ML int =
+and j_NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
     let l_layer = alloc !p_layer in

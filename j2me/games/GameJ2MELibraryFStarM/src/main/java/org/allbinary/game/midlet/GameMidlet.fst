@@ -513,7 +513,7 @@ and j_GameMidlet__m_startApp_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayable:int) : ML int =
+and j_GameMidlet__m_commandAction_2__pOO__xCommand_Displayable (this:int) (p_command:int) (p_displayable:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
   let p_displayable = alloc p_displayable in
@@ -551,7 +551,7 @@ and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayab
             let l_gameCanvasRunnableInterface = alloc !l_allbinaryGameCanvasRunnableInterface in
             (if (!l_command = (jgetf_SHOW_GAME_CANVAS !l_gameCommandsFactory)) then (
               (if (if ((jm_getCurrent_0 (jm_getDisplay_0 !this)) <> !l_gameCanvasRunnableInterface) then ((jm_getType_0 !l_allbinaryGameCanvasRunnableInterface) <> (jm_getType_0 (j_NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE ()))) else false) then (
-                jdrop (jm_setDisplay_1__hO !this !l_gameCanvasRunnableInterface);
+                jdrop (jm_setDisplay_1__hO__xDisplayable !this !l_gameCanvasRunnableInterface);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -567,7 +567,7 @@ and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayab
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_setDisplay_1__hO !this !l_gameCanvasRunnableInterface);
+                jdrop (jm_setDisplay_1__hO__xDisplayable !this !l_gameCanvasRunnableInterface);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -583,7 +583,7 @@ and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayab
                       raise JBreak
                     ))
                   ));
-                  jdrop (jm_fireEvent_1__hO (j_GameMidletEventHandler__s_getInstance_0 ()) (j_DemoGameMidletEvent__new_2 !this (jgetf_NONE (j_DemoGameMidletStateFactory__s_getInstance_0 ()))));
+                  jdrop (jm_fireEvent_1__hO__xDemoGameMidletEvent (j_GameMidletEventHandler__s_getInstance_0 ()) (j_DemoGameMidletEvent__new_2 !this (jgetf_NONE (j_DemoGameMidletStateFactory__s_getInstance_0 ()))));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -639,8 +639,8 @@ and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayab
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));
-                        (if (if ((jm_size_0 !l_list) > 0) then ((jm_isPurchased_1__hO !l_inApplicationPurchaseFactory !l_lockableFeature) = 0) else false) then (
-                          jdrop (jm_purchase_1__hO !l_inApplicationPurchaseFactory !l_lockableFeature);
+                        (if (if ((jm_size_0 !l_list) > 0) then ((jm_isPurchased_1__hO__xLockableFeature !l_inApplicationPurchaseFactory !l_lockableFeature) = 0) else false) then (
+                          jdrop (jm_purchase_1__hO__xLockableFeature !l_inApplicationPurchaseFactory !l_lockableFeature);
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ))
@@ -691,7 +691,7 @@ and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayab
                                 (if (!jexc <> 0) then (
                                   raise JBreak
                                 ));
-                                jdrop (jm_setDisplay_1__hO !this !l_displayable);
+                                jdrop (jm_setDisplay_1__hO__xDisplayable !this !l_displayable);
                                 (if (!jexc <> 0) then (
                                   raise JBreak
                                 ))
@@ -706,7 +706,7 @@ and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayab
                                   (if (!jexc <> 0) then (
                                     raise JBreak
                                   ));
-                                  jdrop (jm_setDisplay_1__hO !this !l_displayable);
+                                  jdrop (jm_setDisplay_1__hO__xDisplayable !this !l_displayable);
                                   (if (!jexc <> 0) then (
                                     raise JBreak
                                   ))
@@ -752,7 +752,7 @@ and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayab
                                       (if (!l_command = (jgetf_DEFAULT_OPTIONS !l_gameCommandsFactory)) then (
                                         let l_tempDisplayable = alloc !l_displayable in
                                         (if jisa (jclass !l_tempDisplayable) jcid_GameOptionsForm then (
-                                          jdrop (jm_setDefault_1__hO (j_GameFeatureFormUtil__s_getInstance_0 ()) !l_tempDisplayable);
+                                          jdrop (jm_setDefault_1__hO__xCommandForm (j_GameFeatureFormUtil__s_getInstance_0 ()) !l_tempDisplayable);
                                           (if (!jexc <> 0) then (
                                             raise JBreak
                                           ))
@@ -772,11 +772,11 @@ and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayab
                                             raise JBreak
                                           ))
                                         ) else (
-                                          (if (jm_isHighScoreCommand_1__hO (j_HighScoreCommandsFactory__s_getInstance_0 ()) !l_command <> 0) then (
+                                          (if (jm_isHighScoreCommand_1__hO__xCommand (j_HighScoreCommandsFactory__s_getInstance_0 ()) !l_command <> 0) then (
                                             let l_tempDisplayable = alloc !l_displayable in
                                             (if jisa (jclass !l_tempDisplayable) jcid_HighScoresCanvas then (
                                               let l_highScoresCanvas = alloc !l_tempDisplayable in
-                                              jdrop (jm_updateCommand_1__hO !l_highScoresCanvas !l_command);
+                                              jdrop (jm_updateCommand_1__hO__xCommand !l_highScoresCanvas !l_command);
                                               (if (!jexc <> 0) then (
                                                 raise JBreak
                                               ))
@@ -850,7 +850,7 @@ and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayab
                                                       (if (!jexc <> 0) then (
                                                         raise JBreak
                                                       ));
-                                                      jdrop (jm_setItemStateListener_1__hO !l_inGameOptionsForm !l_allbinaryGameCanvasRunnableInterface);
+                                                      jdrop (jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface !l_inGameOptionsForm !l_allbinaryGameCanvasRunnableInterface);
                                                       (if (!jexc <> 0) then (
                                                         raise JBreak
                                                       ));
@@ -864,7 +864,7 @@ and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayab
                                                         (if (!jexc <> 0) then (
                                                           raise JBreak
                                                         ));
-                                                        jdrop (jm_setDefault_1__hO (j_GameFeatureFormUtil__s_getInstance_0 ()) !l_inGameOptionsForm);
+                                                        jdrop (jm_setDefault_1__hO__xInGameOptionsForm (j_GameFeatureFormUtil__s_getInstance_0 ()) !l_inGameOptionsForm);
                                                         (if (!jexc <> 0) then (
                                                           raise JBreak
                                                         ))
@@ -969,7 +969,7 @@ and j_GameMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayab
                                                                 (if (!jexc <> 0) then (
                                                                   raise JBreak
                                                                 ));
-                                                                jdrop (jm_setLoadGameForm_1__hO !this (j_LoadGameForm__new_4 !this (jr_str "Load Game") (jm_getBackgroundBasicColor_0 !l_layerManager) (jm_getForegroundBasicColor_0 !l_layerManager)));
+                                                                jdrop (jm_setLoadGameForm_1__hO__xLoadGameForm !this (j_LoadGameForm__new_4 !this (jr_str "Load Game") (jm_getBackgroundBasicColor_0 !l_layerManager) (jm_getForegroundBasicColor_0 !l_layerManager)));
                                                                 (if (!jexc <> 0) then (
                                                                   raise JBreak
                                                                 ))
@@ -1227,7 +1227,7 @@ and j_GameMidlet__m_updateFullScreen_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameMidlet__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -1362,7 +1362,7 @@ and j_GameMidlet__m_stopGameCanvasRunnableInterface_0 (this:int) : ML int =
 and j_GameMidlet__m_getGameCanvasRunnableInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_GameMidlet__uget_allbinaryGameCanvasRunnableInterface !this)
-and j_GameMidlet__m_setGameCanvasRunnableInterface_1__pO (this:int) (p_gameCanvasRunnableInterface:int) : ML int =
+and j_GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface (this:int) (p_gameCanvasRunnableInterface:int) : ML int =
   let this = alloc this in
   let p_gameCanvasRunnableInterface = alloc p_gameCanvasRunnableInterface in
     let l_gameCanvasRunnableInterface = alloc !p_gameCanvasRunnableInterface in
@@ -1426,13 +1426,13 @@ and j_GameMidlet__m_getCurrentStateHashtable_0 (this:int) : ML int =
           let l_key = alloc 0 in
           (try (
             let rec jloop1 () : ML unit =
-              if (jm_hasMoreElements_1__hO (j_GameMidlet__uget_enumerationUtil !this) !l_enumeration <> 0) then (
+              if (jm_hasMoreElements_1__hO__xEnumeration (j_GameMidlet__uget_enumerationUtil !this) !l_enumeration <> 0) then (
                 (
-                  l_key := (jm_nextElement_1__hO (j_GameMidlet__uget_enumerationUtil !this) !l_enumeration);
+                  l_key := (jm_nextElement_1__hO__xEnumeration (j_GameMidlet__uget_enumerationUtil !this) !l_enumeration);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_put_2__hOU !l_hashtable !l_key (jm_get_1__hO !l_currentHashtable !l_key));
+                  jdrop (jm_put_2__hOU !l_hashtable !l_key (jm_get_1__hO__xAny !l_currentHashtable !l_key));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -1450,7 +1450,7 @@ and j_GameMidlet__m_getCurrentStateHashtable_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameMidlet__m_setLoadGameForm_1__pO (this:int) (p_loadGameForm:int) : ML int =
+and j_GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm (this:int) (p_loadGameForm:int) : ML int =
   let this = alloc this in
   let p_loadGameForm = alloc p_loadGameForm in
     let l_loadGameForm = alloc !p_loadGameForm in

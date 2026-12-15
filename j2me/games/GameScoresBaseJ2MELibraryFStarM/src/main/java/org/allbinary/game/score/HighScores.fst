@@ -68,7 +68,7 @@ and j_HighScores__new_3 (p_name:int) (p_heading:int) (p_columnTwoHeading:int) : 
     ) else (
       !this
     )
-and j_HighScores__m_setList_1__pO (this:int) (p_orderedHighScoresList:int) : ML int =
+and j_HighScores__m_setList_1__pO__xBasicArrayList (this:int) (p_orderedHighScoresList:int) : ML int =
   let this = alloc this in
   let p_orderedHighScoresList = alloc p_orderedHighScoresList in
     let l_orderedHighScoresList = alloc !p_orderedHighScoresList in
@@ -83,11 +83,11 @@ and j_HighScores__m_getName_0 (this:int) : ML int =
 and j_HighScores__m_getTotal_0 (this:int) : ML int =
   let this = alloc this in
     (jm_size_0 (jm_getList_0 !this))
-and j_HighScores__m_addHighScore_1__pO (this:int) (p_newHighScore:int) : ML int =
+and j_HighScores__m_addHighScore_1__pO__xHighScore (this:int) (p_newHighScore:int) : ML int =
   let this = alloc this in
   let p_newHighScore = alloc p_newHighScore in
     let l_newHighScore = alloc !p_newHighScore in
-    jdrop (jm_add_1__hO (j_HighScores__uget_orderedHighScoresList !this) !l_newHighScore);
+    jdrop (jm_add_1__hO__xHighScore (j_HighScores__uget_orderedHighScoresList !this) !l_newHighScore);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -102,7 +102,7 @@ and j_HighScores__m_getColumnOneHeading_0 (this:int) : ML int =
 and j_HighScores__m_getColumnTwoHeading_0 (this:int) : ML int =
   let this = alloc this in
     (j_HighScores__uget_columnTwoHeading !this)
-and j_HighScores__m_isBestScore_1__pO (this:int) (p_newHighScore:int) : ML int =
+and j_HighScores__m_isBestScore_1__pO__xHighScore (this:int) (p_newHighScore:int) : ML int =
   let this = alloc this in
   let p_newHighScore = alloc p_newHighScore in
     let l_newHighScore = alloc !p_newHighScore in

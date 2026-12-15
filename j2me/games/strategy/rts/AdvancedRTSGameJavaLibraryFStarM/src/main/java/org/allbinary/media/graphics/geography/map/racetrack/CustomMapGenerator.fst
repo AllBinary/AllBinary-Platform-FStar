@@ -97,29 +97,29 @@ and j_CustomMapGenerator__m_copyMapIntoCustomMap_0 (this:int) : ML int =
       ) else (
         (
           let l_index = alloc (ji (jw ((jr_alen !l_mapArray) - 1))) in
-          let jfirst_N77438 = alloc true in
+          let jfirst_N77453 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N77438 then (
+                  (if not !jfirst_N77453 then (
                     l_index := (ji (jw (!l_index - 1)))
                   ));
-                  jfirst_N77438 := false;
+                  jfirst_N77453 := false;
                   (if not (!l_index >= 0) then (
                     raise JBreak
                   ));
                   (
                     let l_index2 = alloc !l_startIndex2 in
-                    let jfirst_N77446 = alloc true in
+                    let jfirst_N77461 = alloc true in
                     (try (
                       let rec jloop2 () : ML unit =
                         if true then (
                           (
-                            (if not !jfirst_N77446 then (
+                            (if not !jfirst_N77461 then (
                               l_index2 := (ji (jw (!l_index2 - 1)))
                             ));
-                            jfirst_N77446 := false;
+                            jfirst_N77461 := false;
                             (if not (!l_index2 >= 0) then (
                               raise JBreak
                             ));
@@ -171,8 +171,8 @@ and j_CustomMapGenerator__m_getCustomType_3__pIII (this:int) (p_column:int) (p_r
         if (!jexc <> 0) then (
           0
         ) else (
-          (if (jm_isCellPositionWithDrop_1__hO (j_CustomMapGenerator__uget_dropCellPositionHistory !this) !l_cellPosition <> 0) then (
-            let l_layer = alloc (jm_getLayerInterface_1__hO (j_CustomMapGenerator__uget_dropCellPositionHistory !this) !l_cellPosition) in
+          (if (jm_isCellPositionWithDrop_1__hO__xCellPosition (j_CustomMapGenerator__uget_dropCellPositionHistory !this) !l_cellPosition <> 0) then (
+            let l_layer = alloc (jm_getLayerInterface_1__hO__xCellPosition (j_CustomMapGenerator__uget_dropCellPositionHistory !this) !l_cellPosition) in
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));

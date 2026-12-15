@@ -62,12 +62,12 @@ and j_NumberTextFieldItemValidator__new_4 (p_textFieldItem:int) (p_maxChars:int)
     ) else (
       !this
     )
-and j_NumberTextFieldItemValidator__m_isNumberValid_1__pO (this:int) (p_value:int) : ML int =
+and j_NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger (this:int) (p_value:int) : ML int =
   let this = alloc this in
   let p_value = alloc p_value in
     let l_value = alloc !p_value in
     (jgetf_TRUE (j_BooleanFactory__s_getInstance_0 ()))
-and j_NumberTextFieldItemValidator__m_toNumberVector_1__pO (this:int) (p_value:int) : ML int =
+and j_NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger (this:int) (p_value:int) : ML int =
   let this = alloc this in
   let p_value = alloc p_value in
     let l_value = alloc !p_value in

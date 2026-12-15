@@ -122,7 +122,7 @@ and j_BasicPlatormGeographicMapCellType__new_1 (p_types:int) : ML int =
     ) else (
       !this
     )
-and j_BasicPlatormGeographicMapCellType__m_isType_1__pO (this:int) (p_type:int) : ML int =
+and j_BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType (this:int) (p_type:int) : ML int =
   let this = alloc this in
   let p_type = alloc p_type in
     let l_type = alloc !p_type in

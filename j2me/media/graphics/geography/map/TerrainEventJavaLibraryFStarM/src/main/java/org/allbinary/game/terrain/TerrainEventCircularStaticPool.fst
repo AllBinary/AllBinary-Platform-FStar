@@ -65,13 +65,13 @@ and j_TerrainEventCircularStaticPool__s_getInstance_0 () : ML int =
     (j_TerrainEventCircularStaticPool__sget_instance ())
 and j_TerrainEventCircularStaticPool__m_init_0 (this:int) : ML int =
   let this = alloc this in
-    jdrop (jm_initAllBinaryEventCircularPool_1__hO (j_TerrainEventCircularStaticPool__uget_EVENT_POOL !this) (j_TerrainEventFactory__new_0 ()));
+    jdrop (jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory (j_TerrainEventCircularStaticPool__uget_EVENT_POOL !this) (j_TerrainEventFactory__new_0 ()));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_TerrainEventCircularStaticPool__m_getNext_1__pO (this:int) (p_basicTerrainInfo:int) : ML int =
+and j_TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo (this:int) (p_basicTerrainInfo:int) : ML int =
   let this = alloc this in
   let p_basicTerrainInfo = alloc p_basicTerrainInfo in
     let l_basicTerrainInfo = alloc !p_basicTerrainInfo in
@@ -79,7 +79,7 @@ and j_TerrainEventCircularStaticPool__m_getNext_1__pO (this:int) (p_basicTerrain
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setBasicTerrainInfoForCircularStaticPool_1__hO !l_trackingEvent !l_basicTerrainInfo);
+      jdrop (jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo !l_trackingEvent !l_basicTerrainInfo);
       if (!jexc <> 0) then (
         0
       ) else (

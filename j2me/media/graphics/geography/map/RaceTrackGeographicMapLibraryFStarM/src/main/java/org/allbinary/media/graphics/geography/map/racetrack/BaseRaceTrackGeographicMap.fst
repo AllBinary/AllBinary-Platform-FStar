@@ -120,13 +120,13 @@ and j_BaseRaceTrackGeographicMap__new_7 (p_raceTrackInfo:int) (p_raceTrackData:i
 and j_BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0 (this:int) : ML int =
   let this = alloc this in
     (j_BaseRaceTrackGeographicMap__uget_raceTrackInfo !this)
-and j_BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO (this:int) (p_aRaceTrackInfo:int) : ML int =
+and j_BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo (this:int) (p_aRaceTrackInfo:int) : ML int =
   let this = alloc this in
   let p_aRaceTrackInfo = alloc p_aRaceTrackInfo in
     let l_aRaceTrackInfo = alloc !p_aRaceTrackInfo in
     jdrop (j_BaseRaceTrackGeographicMap__uset_raceTrackInfo !this !l_aRaceTrackInfo);
     0
-and j_BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO (this:int) (p_miniBasicGeographicMap:int) : ML int =
+and j_BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap (this:int) (p_miniBasicGeographicMap:int) : ML int =
   let this = alloc this in
   let p_miniBasicGeographicMap = alloc p_miniBasicGeographicMap in
     let l_miniBasicGeographicMap = alloc !p_miniBasicGeographicMap in
@@ -138,7 +138,7 @@ and j_BaseRaceTrackGeographicMap__m_getMiniBasicGeographicMap_0 (this:int) : ML 
 and j_BaseRaceTrackGeographicMap__m_getRaceTrackData_0 (this:int) : ML int =
   let this = alloc this in
     (j_BaseRaceTrackGeographicMap__uget_raceTrackData !this)
-and j_BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO (this:int) (p_raceTrackData:int) : ML int =
+and j_BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData (this:int) (p_raceTrackData:int) : ML int =
   let this = alloc this in
   let p_raceTrackData = alloc p_raceTrackData in
     let l_raceTrackData = alloc !p_raceTrackData in
@@ -166,11 +166,11 @@ and j_BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI (this:in
   let p_cellTypeId = alloc p_cellTypeId in
     let l_cellTypeId = alloc !p_cellTypeId in
     (j_BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI !this !l_cellTypeId)
-and j_BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO (this:int) (p_cellPosition:int) : ML int =
+and j_BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
     let l_cellPosition = alloc !p_cellPosition in
-    (j_BasicGeographicMap__m_getCellTypeAt_1__hO !this !l_cellPosition)
+    (j_BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition !this !l_cellPosition)
 and j_BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicGeographicMap__m_getForegroundBasicColor_0 !this)

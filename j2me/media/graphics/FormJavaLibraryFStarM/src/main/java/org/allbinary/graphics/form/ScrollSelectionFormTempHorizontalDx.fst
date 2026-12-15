@@ -50,7 +50,7 @@ and j_ScrollSelectionFormTempHorizontalDx__new_1 (p_scrollSelectionForm:int) : M
     ) else (
       !this
     )
-and j_ScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+and j_ScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_item = alloc p_item in
@@ -60,5 +60,5 @@ and j_ScrollSelectionFormTempHorizontalDx__m_getDx_4__pIOII (this:int) (p_index:
     let l_item = alloc !p_item in
     let l_dx = alloc !p_dx in
     let l_dy = alloc !p_dy in
-    (jm_getSelectedIndexForPointTempHorizontalDx_4__hIOII (j_ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm !this) !l_index !l_item !l_dx !l_dy)
+    (jm_getSelectedIndexForPointTempHorizontalDx_4__hIOII__xint_ABCustomItem_int_int (j_ScrollSelectionFormTempHorizontalDx__uget_scrollSelectionForm !this) !l_index !l_item !l_dx !l_dy)
 

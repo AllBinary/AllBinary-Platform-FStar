@@ -133,7 +133,7 @@ and j_BufferedWriterUtil__m_overwrite_2__pSS (this:int) (p_path:int) (p_data:int
           ))
         ))
       ));
-      jdrop (jm_write_2__hOS !this !l_abFile !l_data);
+      jdrop (jm_write_2__hOS__xAbFile_String !this !l_abFile !l_data);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -142,7 +142,7 @@ and j_BufferedWriterUtil__m_overwrite_2__pSS (this:int) (p_path:int) (p_data:int
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BufferedWriterUtil__m_overwrite_2__pOS (this:int) (p_abFile:int) (p_data:int) : ML int =
+and j_BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String (this:int) (p_abFile:int) (p_data:int) : ML int =
   let this = alloc this in
   let p_abFile = alloc p_abFile in
   let p_data = alloc p_data in
@@ -193,7 +193,7 @@ and j_BufferedWriterUtil__m_overwrite_2__pOS (this:int) (p_abFile:int) (p_data:i
         ))
       ))
     ));
-    jdrop (jm_write_2__hOS !this !l_abFile !l_data);
+    jdrop (jm_write_2__hOS__xAbFile_String !this !l_abFile !l_data);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -201,13 +201,13 @@ and j_BufferedWriterUtil__m_overwrite_2__pOS (this:int) (p_abFile:int) (p_data:i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BufferedWriterUtil__m_write_2__pOS (this:int) (p_abFile:int) (p_data:int) : ML int =
+and j_BufferedWriterUtil__m_write_2__pOS__xAbFile_String (this:int) (p_abFile:int) (p_data:int) : ML int =
   let this = alloc this in
   let p_abFile = alloc p_abFile in
   let p_data = alloc p_data in
     let l_abFile = alloc !p_abFile in
     let l_data = alloc !p_data in
-    let l_fileOut = alloc (j_BufferedWriter__new_1 (j_FileWriter__new_1 (j_AbFileNativeUtil__s_get_1__hO !l_abFile))) in
+    let l_fileOut = alloc (j_BufferedWriter__new_1 (j_FileWriter__new_1 (j_AbFileNativeUtil__s_get_1__hO__xAbFile !l_abFile))) in
     if (!jexc <> 0) then (
       0
     ) else (

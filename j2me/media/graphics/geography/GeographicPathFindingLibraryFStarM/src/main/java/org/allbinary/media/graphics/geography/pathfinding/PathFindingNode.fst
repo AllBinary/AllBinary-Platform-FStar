@@ -52,7 +52,7 @@ and j_PathFindingNode__init_2 (this:int) (p_parent:int) (p_geographicMapCellPosi
     ) else (
       jdrop (j_PathFindingNode__initFields !this);
       jdrop (j_PathFindingNode__uset_parent !this !l_parent);
-      jdrop (jm_setGeographicMapCellPositionP_1__hO !this !l_geographicMapCellPosition);
+      jdrop (jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition !this !l_geographicMapCellPosition);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -81,7 +81,7 @@ and j_PathFindingNode__new_2 (p_parent:int) (p_geographicMapCellPosition:int) : 
 and j_PathFindingNode__m_getParentP_0 (this:int) : ML int =
   let this = alloc this in
     (j_PathFindingNode__uget_parent !this)
-and j_PathFindingNode__m_setGeographicMapCellPositionP_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in

@@ -100,7 +100,7 @@ and j_GeographicMapCellTypeFactory__m_getEmptyType_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_GeographicMapCellTypeFactory__m_isPath_1__pO (this:int) (p_cellType:int) : ML int =
+and j_GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this:int) (p_cellType:int) : ML int =
   let this = alloc this in
   let p_cellType = alloc p_cellType in
     let l_cellType = alloc !p_cellType in

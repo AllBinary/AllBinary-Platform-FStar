@@ -41,7 +41,7 @@ and j_ObjectPermutationVisitor__new_1 (p_data:int) : ML int =
     ) else (
       !this
     )
-and j_ObjectPermutationVisitor__m_visit_1__pO (this:int) (p_anyType:int) : ML int =
+and j_ObjectPermutationVisitor__m_visit_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
@@ -56,7 +56,7 @@ and j_ObjectPermutationVisitor__m_visit_1__pO (this:int) (p_anyType:int) : ML in
         (jgetf_NULL_OBJECT (j_NullUtil__s_getInstance_0 ()))
       )
     )
-and j_ObjectPermutationVisitor__m_print_1__pA (this:int) (p_data:int) : ML int =
+and j_ObjectPermutationVisitor__m_print_1__pA__xAnyA (this:int) (p_data:int) : ML int =
   let this = alloc this in
   let p_data = alloc p_data in
     let l_data = alloc !p_data in
@@ -64,14 +64,14 @@ and j_ObjectPermutationVisitor__m_print_1__pA (this:int) (p_data:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_print_2__hAO !this !l_data !l_stringBuilder);
+      jdrop (jm_print_2__hAO__xAnyA_StringMaker !this !l_data !l_stringBuilder);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_ObjectPermutationVisitor__m_print_2__pAO (this:int) (p_data:int) (p_stringBuilder:int) : ML int =
+and j_ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker (this:int) (p_data:int) (p_stringBuilder:int) : ML int =
   let this = alloc this in
   let p_data = alloc p_data in
   let p_stringBuilder = alloc p_stringBuilder in

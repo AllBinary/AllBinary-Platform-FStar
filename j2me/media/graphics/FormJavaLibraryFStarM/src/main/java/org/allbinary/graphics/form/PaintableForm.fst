@@ -87,7 +87,7 @@ and j_PaintableForm__new_4 (p_title:int) (p_items:int) (p_backgroundBasicColor:i
     ) else (
       !this
     )
-and j_PaintableForm__m_init_2__pOO (this:int) (p_rectangle:int) (p_formType:int) : ML int =
+and j_PaintableForm__m_init_2__pOO__xRectangle_FormType (this:int) (p_rectangle:int) (p_formType:int) : ML int =
   let this = alloc this in
   let p_rectangle = alloc p_rectangle in
   let p_formType = alloc p_formType in

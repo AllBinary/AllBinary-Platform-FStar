@@ -66,11 +66,11 @@ and j_AllBinaryMediaManagerShutdown__s_shutdown_1__pO (p_soundsFactoryInterface:
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_putF_3__hSOS !l_logUtil (jgetf_START !l_commonStrings) (j_AllBinaryMediaManagerShutdown__uget_instance 0) (jr_str "shutdown"));
+        jdrop (jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String !l_logUtil (jgetf_START !l_commonStrings) (j_AllBinaryMediaManagerShutdown__uget_instance 0) (jr_str "shutdown"));
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (j_AllBinaryMediaManager__s_shutdown_1__hO !l_soundsFactoryInterface);
+          jdrop (j_AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface !l_soundsFactoryInterface);
           if (!jexc <> 0) then (
             0
           ) else (

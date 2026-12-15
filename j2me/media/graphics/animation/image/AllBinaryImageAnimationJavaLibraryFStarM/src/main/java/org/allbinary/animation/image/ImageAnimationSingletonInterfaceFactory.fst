@@ -35,7 +35,7 @@ and j_ImageAnimationSingletonInterfaceFactory__init_3 (this:int) (p_animationInt
     let l_animationInterface = alloc !p_animationInterface in
     let l_width = alloc !p_width in
     let l_height = alloc !p_height in
-    jdrop (j_SingletonAnimationInterfaceFactory__init_1 !this (j_ImageAnimation__new_2 (jm_getInstanceWH_3__hIIO (j_AnimationFrameToImageUtil__s_getInstance_0 ()) !l_width !l_height !l_animationInterface) (j_AnimationBehavior__s_getInstance_0 ())));
+    jdrop (j_SingletonAnimationInterfaceFactory__init_1 !this (j_ImageAnimation__new_2 (jm_getInstanceWH_3__hIIO__xint_int_Animation (j_AnimationFrameToImageUtil__s_getInstance_0 ()) !l_width !l_height !l_animationInterface) (j_AnimationBehavior__s_getInstance_0 ())));
     if (!jexc <> 0) then (
       0
     ) else (

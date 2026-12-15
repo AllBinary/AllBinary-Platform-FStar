@@ -55,7 +55,7 @@ and j_SingleSensorGameUpdateProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_SingleSensorGameUpdateProcessor__m_process_1__pO (this:int) (p_anyType:int) : ML int =
+and j_SingleSensorGameUpdateProcessor__m_process_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
@@ -65,7 +65,7 @@ and j_SingleSensorGameUpdateProcessor__m_process_1__pO (this:int) (p_anyType:int
     ) else (
       0
     )
-and j_SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO (this:int) (p_anyType:int) : ML int =
+and j_SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in

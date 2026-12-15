@@ -135,7 +135,7 @@ and j_CustomTextAnimationFactory__m_getInstance_1__pI (this:int) (p_instanceId:i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CustomTextAnimationFactory__m_setInitialScale_1__pO (this:int) (p_scaleProperties:int) : ML int =
+and j_CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this:int) (p_scaleProperties:int) : ML int =
   let this = alloc this in
   let p_scaleProperties = alloc p_scaleProperties in
     let l_scaleProperties = alloc !p_scaleProperties in

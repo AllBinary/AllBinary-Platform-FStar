@@ -57,13 +57,13 @@ and j_FontDebugFactory__new_0 () : ML int =
 and j_FontDebugFactory__s_getInstance_0 () : ML int =
     jdrop (j_FontDebugFactory__clinit ());
     (j_FontDebugFactory__sget_instance ())
-and j_FontDebugFactory__m_setFont_2__pOO (this:int) (p_font:int) (p_graphics:int) : ML int =
+and j_FontDebugFactory__m_setFont_2__pOO__xFont_Graphics (this:int) (p_font:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_font = alloc p_font in
   let p_graphics = alloc p_graphics in
     let l_font = alloc !p_font in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_setFont_1__hO !l_graphics !l_font);
+    jdrop (jm_setFont_1__hO__xFont !l_graphics !l_font);
     if (!jexc <> 0) then (
       0
     ) else (

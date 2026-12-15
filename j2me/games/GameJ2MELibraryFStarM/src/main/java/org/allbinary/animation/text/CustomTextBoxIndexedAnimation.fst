@@ -65,27 +65,27 @@ and j_CustomTextBoxIndexedAnimation__new_1 (p_customTextBox:int) : ML int =
     ) else (
       !this
     )
-and j_CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
-    jdrop (jm_setForegroundBasicColorP_1__hO (jm_getTextFieldItem_0 (j_CustomTextBoxIndexedAnimation__uget_customTextBox !this)) !l_basicColor);
+    jdrop (jm_setForegroundBasicColorP_1__hO__xBasicColor (jm_getTextFieldItem_0 (j_CustomTextBoxIndexedAnimation__uget_customTextBox !this)) !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
-    jdrop (jm_setBackgroundBasicColorP_1__hO (jm_getTextFieldItem_0 (j_CustomTextBoxIndexedAnimation__uget_customTextBox !this)) !l_basicColor);
+    jdrop (jm_setBackgroundBasicColorP_1__hO__xBasicColor (jm_getTextFieldItem_0 (j_CustomTextBoxIndexedAnimation__uget_customTextBox !this)) !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO (this:int) (p_text:int) (p_textChangeListener:int) : ML int =
+and j_CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener (this:int) (p_text:int) (p_textChangeListener:int) : ML int =
   let this = alloc this in
   let p_text = alloc p_text in
   let p_textChangeListener = alloc p_textChangeListener in
@@ -98,7 +98,7 @@ and j_CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO (this:int) (p
       jdrop (j_CustomTextBoxIndexedAnimation__uset_textChangeListener !this !l_textChangeListener);
       0
     )
-and j_CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -155,7 +155,7 @@ and j_CustomTextBoxIndexedAnimation__m_onEventRaw_3__pIIZ (this:int) (p_keyCode:
 and j_CustomTextBoxIndexedAnimation__m_getFontHeight_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getFontHeight_0 (jm_getTextFieldItem_0 (j_CustomTextBoxIndexedAnimation__uget_customTextBox !this)))
-and j_CustomTextBoxIndexedAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -163,13 +163,13 @@ and j_CustomTextBoxIndexedAnimation__m_paintXY_3__pOII (this:int) (p_graphics:in
     let l_graphics = alloc !p_graphics in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_paintXY_3__hOII (j_CustomTextBoxIndexedAnimation__uget_customTextBox !this) !l_graphics !l_x !l_y);
+    jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_CustomTextBoxIndexedAnimation__uget_customTextBox !this) !l_graphics !l_x !l_y);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in

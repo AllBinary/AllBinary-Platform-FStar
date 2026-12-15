@@ -87,15 +87,15 @@ and j_ImageCacheBase__init_0 (this:int) : ML int =
       jdrop (j_ImageCacheBase__initFields !this);
       (
         let l_index = alloc (ji (jw ((jr_alen (j_ImageCacheBase__uget_listOfList !this)) - 1))) in
-        let jfirst_N74824 = alloc true in
+        let jfirst_N74894 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N74824 then (
+                (if not !jfirst_N74894 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N74824 := false;
+                jfirst_N74894 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -114,15 +114,15 @@ and j_ImageCacheBase__init_0 (this:int) : ML int =
       ) else (
         (
           let l_index = alloc (ji (jw ((jr_alen (j_ImageCacheBase__uget_availableListOfList !this)) - 1))) in
-          let jfirst_N74966 = alloc true in
+          let jfirst_N75036 = alloc true in
           (try (
             let rec jloop2 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N74966 then (
+                  (if not !jfirst_N75036 then (
                     l_index := (ji (jw (!l_index - 1)))
                   ));
-                  jfirst_N74966 := false;
+                  jfirst_N75036 := false;
                   (if not (!l_index >= 0) then (
                     raise JBreak
                   ));
@@ -152,11 +152,11 @@ and j_ImageCacheBase__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ImageCacheBase__m_getImage_1__pO (this:int) (p_resourceId:int) : ML int =
+and j_ImageCacheBase__m_getImage_1__pO__xAny (this:int) (p_resourceId:int) : ML int =
   let this = alloc this in
   let p_resourceId = alloc p_resourceId in
     let l_resourceId = alloc !p_resourceId in
-    let l_imageCanBeNull = alloc (jm_get_1__hO (j_ImageCacheBase__uget_hashtable !this) !l_resourceId) in
+    let l_imageCanBeNull = alloc (jm_get_1__hO__xAny (j_ImageCacheBase__uget_hashtable !this) !l_resourceId) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -170,15 +170,15 @@ and j_ImageCacheBase__m_releaseAll_0 (this:int) : ML int =
   let this = alloc this in
     (
       let l_index = alloc (ji (jw ((jr_alen (j_ImageCacheBase__uget_listOfList !this)) - 1))) in
-      let jfirst_N75322 = alloc true in
+      let jfirst_N75392 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N75322 then (
+              (if not !jfirst_N75392 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N75322 := false;
+              jfirst_N75392 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
@@ -217,15 +217,15 @@ and j_ImageCacheBase__m_getIndexWH_2__pII (this:int) (p_width:int) (p_height:int
     let l_foundIndex = alloc (-1) in
     let l_size = alloc (jr_alen (j_ImageCacheBase__uget_widths !this)) in
     let l_index = alloc 0 in
-    let jfirst_N75701 = alloc true in
+    let jfirst_N75771 = alloc true in
     (try (
       let rec jloop1 () : ML unit =
         if true then (
           (
-            (if not !jfirst_N75701 then (
+            (if not !jfirst_N75771 then (
               l_index := (ji (jw (!l_index + 1)))
             ));
-            jfirst_N75701 := false;
+            jfirst_N75771 := false;
             (if not (!l_index < !l_size) then (
               raise JBreak
             ));
@@ -281,7 +281,7 @@ and j_ImageCacheBase__m_get_3__pSII (this:int) (p_caller:int) (p_width:int) (p_h
     ) else (
       0
     )
-and j_ImageCacheBase__m_getWithKey_1__pO (this:int) (p_key:int) : ML int =
+and j_ImageCacheBase__m_getWithKey_1__pO__xAny (this:int) (p_key:int) : ML int =
   let this = alloc this in
   let p_key = alloc p_key in
     let l_key = alloc !p_key in
@@ -300,13 +300,13 @@ and j_ImageCacheBase__m_createImage_3__pSII (this:int) (p_caller:int) (p_width:i
     let l_width = alloc !p_width in
     let l_height = alloc !p_height in
     (jm_createImage_3__hSII (j_ImageCacheBase__uget_imageFactory !this) !l_caller !l_width !l_height)
-and j_ImageCacheBase__m_createImageFromInputStream_2__pOO (this:int) (p_key:int) (p_inputStream:int) : ML int =
+and j_ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream (this:int) (p_key:int) (p_inputStream:int) : ML int =
   let this = alloc this in
   let p_key = alloc p_key in
   let p_inputStream = alloc p_inputStream in
     let l_key = alloc !p_key in
     let l_inputStream = alloc !p_inputStream in
-    (jm_createImageFromInputStream_2__hOO (j_ImageCacheBase__uget_imageFactory !this) !l_key !l_inputStream)
+    (jm_createImageFromInputStream_2__hOO__xAny_InputStream (j_ImageCacheBase__uget_imageFactory !this) !l_key !l_inputStream)
 and j_ImageCacheBase__m_toString_0 (this:int) : ML int =
   let this = alloc this in
     let l_stringBuffer = alloc (j_StringMaker__new_0 ()) in
@@ -315,15 +315,15 @@ and j_ImageCacheBase__m_toString_0 (this:int) : ML int =
     ) else (
       (
         let l_index = alloc (ji (jw ((j_ImageCacheBase__uget_nextIndex !this) - 1))) in
-        let jfirst_N76842 = alloc true in
+        let jfirst_N76912 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N76842 then (
+                (if not !jfirst_N76912 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N76842 := false;
+                jfirst_N76912 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -394,7 +394,7 @@ and j_ImageCacheBase__m_toString_0 (this:int) : ML int =
 and j_ImageCacheBase__m_getHashtableP_0 (this:int) : ML int =
   let this = alloc this in
     (j_ImageCacheBase__uget_hashtable !this)
-and j_ImageCacheBase__m_init_1__pO (this:int) (p_image:int) : ML int =
+and j_ImageCacheBase__m_init_1__pO__xImage (this:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
     let l_image = alloc !p_image in

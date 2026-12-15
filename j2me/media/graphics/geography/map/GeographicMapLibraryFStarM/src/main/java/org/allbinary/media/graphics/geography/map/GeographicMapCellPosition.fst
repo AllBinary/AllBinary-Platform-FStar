@@ -95,7 +95,7 @@ and j_GeographicMapCellPosition__m_getPoint_0 (this:int) : ML int =
 and j_GeographicMapCellPosition__m_getMidPoint_0 (this:int) : ML int =
   let this = alloc this in
     (j_GeographicMapCellPosition__uget_midPoint !this)
-and j_GeographicMapCellPosition__m_setMidPoint_1__pO (this:int) (p_midPoint:int) : ML int =
+and j_GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint (this:int) (p_midPoint:int) : ML int =
   let this = alloc this in
   let p_midPoint = alloc p_midPoint in
     let l_midPoint = alloc !p_midPoint in

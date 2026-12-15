@@ -63,7 +63,7 @@ and j_AllBinaryAdjustedSpriteRotationAnimation__new_5 (p_sprite:int) (p_image:in
     ) else (
       !this
     )
-and j_AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII (this:int) (p_g:int) (p_x:int) (p_y:int) : ML int =
+and j_AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_g:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_g = alloc p_g in
   let p_x = alloc p_x in
@@ -75,7 +75,7 @@ and j_AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII (this:int) (p_
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_1__hO !this !l_g);
+      jdrop (jm_paint_1__hO__xGraphics !this !l_g);
       if (!jexc <> 0) then (
         0
       ) else (

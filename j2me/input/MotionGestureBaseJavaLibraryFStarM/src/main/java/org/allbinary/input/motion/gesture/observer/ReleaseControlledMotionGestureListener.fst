@@ -80,7 +80,7 @@ and j_ReleaseControlledMotionGestureListener__new_1 (p_signed:int) : ML int =
     ) else (
       !this
     )
-and j_ReleaseControlledMotionGestureListener__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -90,87 +90,87 @@ and j_ReleaseControlledMotionGestureListener__m_onEvent_1__pO (this:int) (p_even
     ) else (
       0
     )
-and j_ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_ev:int) : ML int =
   let this = alloc this in
   let p_ev = alloc p_ev in
     let l_ev = alloc !p_ev in
-    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    jdrop (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent !this !l_ev);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_ev:int) : ML int =
   let this = alloc this in
   let p_ev = alloc p_ev in
     let l_ev = alloc !p_ev in
-    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    jdrop (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent !this !l_ev);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_ev:int) : ML int =
   let this = alloc this in
   let p_ev = alloc p_ev in
     let l_ev = alloc !p_ev in
-    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    jdrop (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent !this !l_ev);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_ev:int) : ML int =
   let this = alloc this in
   let p_ev = alloc p_ev in
     let l_ev = alloc !p_ev in
-    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    jdrop (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent !this !l_ev);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_ev:int) : ML int =
   let this = alloc this in
   let p_ev = alloc p_ev in
     let l_ev = alloc !p_ev in
-    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    jdrop (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent !this !l_ev);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_ev:int) : ML int =
   let this = alloc this in
   let p_ev = alloc p_ev in
     let l_ev = alloc !p_ev in
-    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    jdrop (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent !this !l_ev);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_ev:int) : ML int =
   let this = alloc this in
   let p_ev = alloc p_ev in
     let l_ev = alloc !p_ev in
-    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    jdrop (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent !this !l_ev);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_ev:int) : ML int =
   let this = alloc this in
   let p_ev = alloc p_ev in
     let l_ev = alloc !p_ev in
-    jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+    jdrop (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent !this !l_ev);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_ev:int) : ML int =
   let this = alloc this in
   let p_ev = alloc p_ev in
     let l_ev = alloc !p_ev in
@@ -179,19 +179,19 @@ and j_ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__p
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_onMotionGestureEvent_1__hO !this !l_ev);
+      jdrop (jm_onMotionGestureEvent_1__hO__xMotionGestureEvent !this !l_ev);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO (this:int) (p_motionGestureEvent:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_motionGestureEvent:int) : ML int =
   let this = alloc this in
   let p_motionGestureEvent = alloc p_motionGestureEvent in
     let l_motionGestureEvent = alloc !p_motionGestureEvent in
     0
-and j_ReleaseControlledMotionGestureListener__m_released_1__pO (this:int) (p_ev:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent (this:int) (p_ev:int) : ML int =
   let this = alloc this in
   let p_ev = alloc p_ev in
   let jres = alloc 0 in
@@ -234,7 +234,7 @@ and j_ReleaseControlledMotionGestureListener__m_released_1__pO (this:int) (p_ev:
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO (this:int) (p_ev:int) : ML int =
+and j_ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_ev:int) : ML int =
   let this = alloc this in
   let p_ev = alloc p_ev in
   let jres = alloc 0 in
@@ -248,13 +248,13 @@ and j_ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO (this
         0
       ) else (
         (if (!l_motionGestureInput = (jgetf_PRESSED (j_TouchMotionGestureFactory__s_getInstance_0 ()))) then (
-          jdrop (jm_onPressedMotionGestureEvent_1__hO !this !l_ev);
+          jdrop (jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent !this !l_ev);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
         ) else (
           (if (!l_motionGestureInput = (jgetf_RELEASED (j_TouchMotionGestureFactory__s_getInstance_0 ()))) then (
-            jdrop (jm_released_1__hO !this !l_ev);
+            jdrop (jm_released_1__hO__xMotionGestureEvent !this !l_ev);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))

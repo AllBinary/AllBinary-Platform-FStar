@@ -71,11 +71,11 @@ and j_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_clear_0 (this:in
 and j_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0 () : ML int =
     jdrop (j_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit ());
     (j_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON ())
-and j_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO (this:int) (p_hashtable:int) : ML int =
+and j_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable (this:int) (p_hashtable:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
     let l_hashtable = alloc !p_hashtable in
-    let l_typeInteger = alloc (jm_get_1__hO !l_hashtable (j_BasicAI__sget_ID ())) in
+    let l_typeInteger = alloc (jm_get_1__hO__xAny !l_hashtable (j_BasicAI__sget_ID ())) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -91,11 +91,11 @@ and j_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromC
         )
       )
     )
-and j_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO (this:int) (p_artificialIntelligenceInterfaceFactoryInterface:int) : ML int =
+and j_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface (this:int) (p_artificialIntelligenceInterfaceFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_artificialIntelligenceInterfaceFactoryInterface = alloc p_artificialIntelligenceInterfaceFactoryInterface in
     let l_artificialIntelligenceInterfaceFactoryInterface = alloc !p_artificialIntelligenceInterfaceFactoryInterface in
-    jdrop (jm_add_1__hO (j_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list !this) !l_artificialIntelligenceInterfaceFactoryInterface);
+    jdrop (jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface (j_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list !this) !l_artificialIntelligenceInterfaceFactoryInterface);
     if (!jexc <> 0) then (
       0
     ) else (

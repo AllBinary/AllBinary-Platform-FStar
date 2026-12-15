@@ -92,15 +92,15 @@ and j_CheatGameInputProcessor__m_update_0 (this:int) : ML int =
             ));
             (
               let l_index = alloc 0 in
-              let jfirst_N83136 = alloc true in
+              let jfirst_N83214 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N83136 then (
+                      (if not !jfirst_N83214 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N83136 := false;
+                      jfirst_N83214 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -108,7 +108,7 @@ and j_CheatGameInputProcessor__m_update_0 (this:int) : ML int =
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      let l_key = alloc (j_GameKeyEventUtil__s_getKey_1__hO !l_anyType) in
+                      let l_key = alloc (j_GameKeyEventUtil__s_getKey_1__hO__xAny !l_anyType) in
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));

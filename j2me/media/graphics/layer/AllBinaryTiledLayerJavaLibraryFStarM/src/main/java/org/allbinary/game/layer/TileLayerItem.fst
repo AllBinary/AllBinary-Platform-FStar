@@ -65,7 +65,7 @@ and j_TileLayerItem__new_6 (p_label:int) (p_tiledLayer:int) (p_layout:int) (p_al
     ) else (
       !this
     )
-and j_TileLayerItem__m_setOwner_1__pO (this:int) (p_owner:int) : ML int =
+and j_TileLayerItem__m_setOwner_1__pO__xScreen (this:int) (p_owner:int) : ML int =
   let this = alloc this in
   let p_owner = alloc p_owner in
     let l_owner = alloc !p_owner in
@@ -92,7 +92,7 @@ and j_TileLayerItem__m_getPrefContentWidth_1__pI (this:int) (p_height:int) : ML 
   let p_height = alloc p_height in
     let l_height = alloc !p_height in
     (jm_getWidth_0 (j_TileLayerItem__uget_tiledLayer !this))
-and j_TileLayerItem__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -104,14 +104,14 @@ and j_TileLayerItem__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_1__hO (j_TileLayerItem__uget_tiledLayer !this) !l_graphics);
+      jdrop (jm_paint_1__hO__xGraphics (j_TileLayerItem__uget_tiledLayer !this) !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_TileLayerItem__m_paintUnselected_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in

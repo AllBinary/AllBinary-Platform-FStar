@@ -87,15 +87,15 @@ and j_WeaponLayerArrayLayerCircularStaticPool__m_init_0 (this:int) : ML int =
   let this = alloc this in
     (
       let l_index = alloc 0 in
-      let jfirst_N72117 = alloc true in
+      let jfirst_N72132 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N72117 then (
+              (if not !jfirst_N72132 then (
                 l_index := (ji (jw (!l_index + 1)))
               ));
-              jfirst_N72117 := false;
+              jfirst_N72132 := false;
               (if not (!l_index < (j_WeaponLayerArrayLayerCircularStaticPool__uget_MAX !this)) then (
                 raise JBreak
               ));

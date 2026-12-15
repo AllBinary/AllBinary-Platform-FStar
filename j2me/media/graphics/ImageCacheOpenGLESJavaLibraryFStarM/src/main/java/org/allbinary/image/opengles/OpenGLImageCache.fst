@@ -76,28 +76,28 @@ and j_OpenGLImageCache__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OpenGLImageCache__m_addListener_1__pO (this:int) (p_renderer:int) : ML int =
+and j_OpenGLImageCache__m_addListener_1__pO__xAny (this:int) (p_renderer:int) : ML int =
   let this = alloc this in
   let p_renderer = alloc p_renderer in
     let l_renderer = alloc !p_renderer in
     jdrop (j_OpenGLImageCache__uset_renderer !this !l_renderer);
     0
-and j_OpenGLImageCache__m_update_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLImageCache__m_update_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
     jdrop (j_OpenGLImageCache__uset_gl !this !l_gl);
     (
       let l_index = alloc (ji (jw ((jm_size_0 (j_OpenGLImageCache__uget_list !this)) - 1))) in
-      let jfirst_N77471 = alloc true in
+      let jfirst_N77576 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N77471 then (
+              (if not !jfirst_N77576 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N77471 := false;
+              jfirst_N77576 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
@@ -106,7 +106,7 @@ and j_OpenGLImageCache__m_update_1__pO (this:int) (p_gl:int) : ML int =
                 raise JBreak
               ));
               (if (!l_openGLESImage <> (j_OpenGLESImage__sget_NULL_OPENGL_IMAGE ())) then (
-                jdrop (jm_set_1__hO !l_openGLESImage !l_gl);
+                jdrop (jm_set_1__hO__xGL10 !l_openGLESImage !l_gl);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -152,12 +152,12 @@ and j_OpenGLImageCache__m_createImage_3__pSII (this:int) (p_caller:int) (p_width
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_image = alloc (jm_encapsulate_1__hO (j_OpenGLImageCache__uget_preResourceImageUtil !this) !l_image2) in
+      let l_image = alloc (jm_encapsulate_1__hO__xImage (j_OpenGLImageCache__uget_preResourceImageUtil !this) !l_image2) in
       if (!jexc <> 0) then (
         0
       ) else (
         (if (!l_image <> (j_NullImage__sget_NULL_IMAGE ())) then (
-          jdrop (jm_add_1__hO (j_OpenGLImageCache__uget_list !this) !l_image);
+          jdrop (jm_add_1__hO__xImage (j_OpenGLImageCache__uget_list !this) !l_image);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -167,7 +167,7 @@ and j_OpenGLImageCache__m_createImage_3__pSII (this:int) (p_caller:int) (p_width
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLImageCache__m_createImageFromInputStream_2__pOO (this:int) (p_key:int) (p_inputStream:int) : ML int =
+and j_OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream (this:int) (p_key:int) (p_inputStream:int) : ML int =
   let this = alloc this in
   let p_key = alloc p_key in
   let p_inputStream = alloc p_inputStream in
@@ -175,16 +175,16 @@ and j_OpenGLImageCache__m_createImageFromInputStream_2__pOO (this:int) (p_key:in
   (try jres := (
     let l_key = alloc !p_key in
     let l_inputStream = alloc !p_inputStream in
-    let l_cachedImage = alloc (jm_getWithKey_1__hO (j_OpenGLImageCache__uget_imageCache !this) !l_key) in
+    let l_cachedImage = alloc (jm_getWithKey_1__hO__xAny (j_OpenGLImageCache__uget_imageCache !this) !l_key) in
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_image = alloc (jm_encapsulate_1__hO (j_OpenGLImageCache__uget_preResourceImageUtil !this) !l_cachedImage) in
+      let l_image = alloc (jm_encapsulate_1__hO__xImage (j_OpenGLImageCache__uget_preResourceImageUtil !this) !l_cachedImage) in
       if (!jexc <> 0) then (
         0
       ) else (
         (if (!l_image <> (j_NullImage__sget_NULL_IMAGE ())) then (
-          jdrop (jm_add_1__hO (j_OpenGLImageCache__uget_list !this) !l_image);
+          jdrop (jm_add_1__hO__xImage (j_OpenGLImageCache__uget_list !this) !l_image);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -197,7 +197,7 @@ and j_OpenGLImageCache__m_createImageFromInputStream_2__pOO (this:int) (p_key:in
 and j_OpenGLImageCache__m_getGlP_0 (this:int) : ML int =
   let this = alloc this in
     (j_OpenGLImageCache__uget_gl !this)
-and j_OpenGLImageCache__m_init_1__pO (this:int) (p_image:int) : ML int =
+and j_OpenGLImageCache__m_init_1__pO__xImage (this:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
   let jres = alloc 0 in
@@ -208,18 +208,18 @@ and j_OpenGLImageCache__m_init_1__pO (this:int) (p_image:int) : ML int =
         if true then (
           (
             (
-              (if (jm_contains_1__hO (j_OpenGLImageCache__uget_list !this) !l_image <> 0) then (
+              (if (jm_contains_1__hO__xImage (j_OpenGLImageCache__uget_list !this) !l_image <> 0) then (
                 jdrop (jthrow (j_RuntimeException__new_0 ()));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
               ));
-              jdrop (jm_add_1__hO (j_OpenGLImageCache__uget_list !this) !l_image);
+              jdrop (jm_add_1__hO__xImage (j_OpenGLImageCache__uget_list !this) !l_image);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
             );
-            jdrop (jm_add_1__hO (j_OpenGLImageCache__uget_renderer !this) !l_image);
+            jdrop (jm_add_1__hO__xImage (j_OpenGLImageCache__uget_renderer !this) !l_image);
             (if (!jexc <> 0) then (
               raise JBreak
             ));

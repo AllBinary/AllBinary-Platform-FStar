@@ -140,7 +140,7 @@ and j_DiveAndDirectionalTrackingAI__new_4 (p_ownerLayerInterface:int) (p_artific
     ) else (
       !this
     )
-and j_DiveAndDirectionalTrackingAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -157,7 +157,7 @@ and j_DiveAndDirectionalTrackingAI__m_processAI_1__pO (this:int) (p_allBinaryLay
       ))
     ));
     (if ((j_DiveAndDirectionalTrackingAI__uget_diveP !this) = 0) then (
-      jdrop (jm_target_1__hO !this !l_allBinaryLayerManager);
+      jdrop (jm_target_1__hO__xAllBinaryLayerManager !this !l_allBinaryLayerManager);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -193,7 +193,7 @@ and j_DiveAndDirectionalTrackingAI__m_init_0 (this:int) : ML int =
         0
       )
     )
-and j_DiveAndDirectionalTrackingAI__m_target_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -282,7 +282,7 @@ and j_DiveAndDirectionalTrackingAI__m_target_1__pO (this:int) (p_allBinaryLayerM
                                     (jres := 0; raise JRet)
                                   ))
                                 ) else (
-                                  jdrop (jm_processAI_1__hO (j_DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface !this) !l_allBinaryLayerManager);
+                                  jdrop (jm_processAI_1__hO__xAllBinaryLayerManager (j_DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface !this) !l_allBinaryLayerManager);
                                   (if (!jexc <> 0) then (
                                     (jres := 0; raise JRet)
                                   ))
@@ -524,7 +524,7 @@ and j_DiveAndDirectionalTrackingAI__m_isBeyondTarget_0 (this:int) : ML int =
         )
       )
     )
-and j_DiveAndDirectionalTrackingAI__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -534,17 +534,17 @@ and j_DiveAndDirectionalTrackingAI__m_onEvent_1__pO (this:int) (p_eventObject:in
     ) else (
       0
     )
-and j_DiveAndDirectionalTrackingAI__m_onMovement_1__pO (this:int) (p_trackingEvent:int) : ML int =
+and j_DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent (this:int) (p_trackingEvent:int) : ML int =
   let this = alloc this in
   let p_trackingEvent = alloc p_trackingEvent in
     let l_trackingEvent = alloc !p_trackingEvent in
-    jdrop (jm_add_1__hO (j_DiveAndDirectionalTrackingAI__uget_list !this) !l_trackingEvent);
+    jdrop (jm_add_1__hO__xTrackingEvent (j_DiveAndDirectionalTrackingAI__uget_list !this) !l_trackingEvent);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO (this:int) (p_destroyedEvent:int) : ML int =
+and j_DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent (this:int) (p_destroyedEvent:int) : ML int =
   let this = alloc this in
   let p_destroyedEvent = alloc p_destroyedEvent in
   let jres = alloc 0 in
@@ -563,7 +563,7 @@ and j_DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO (this:int) (p_destroyedE
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO (this:int) (p_lastDirection:int) : ML int =
+and j_DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection (this:int) (p_lastDirection:int) : ML int =
   let this = alloc this in
   let p_lastDirection = alloc p_lastDirection in
   let jres = alloc 0 in

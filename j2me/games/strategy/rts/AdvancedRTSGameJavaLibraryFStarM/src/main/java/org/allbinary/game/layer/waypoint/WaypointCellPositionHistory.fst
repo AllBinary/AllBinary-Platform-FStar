@@ -68,24 +68,24 @@ and j_WaypointCellPositionHistory__new_0 () : ML int =
 and j_WaypointCellPositionHistory__s_getInstance_0 () : ML int =
     jdrop (j_WaypointCellPositionHistory__clinit ());
     (j_WaypointCellPositionHistory__sget_SINGLETON ())
-and j_WaypointCellPositionHistory__m_add_2__pOO (this:int) (p_cellPosition:int) (p_layerInterface:int) : ML int =
+and j_WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer (this:int) (p_cellPosition:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
   let p_layerInterface = alloc p_layerInterface in
     let l_cellPosition = alloc !p_cellPosition in
     let l_layerInterface = alloc !p_layerInterface in
-    jdrop (jm_add_1__hO (j_WaypointCellPositionHistory__uget_positionList !this) !l_cellPosition);
+    jdrop (jm_add_1__hO__xCellPosition (j_WaypointCellPositionHistory__uget_positionList !this) !l_cellPosition);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_WaypointCellPositionHistory__uget_layerList !this) !l_layerInterface);
+      jdrop (jm_add_1__hO__xAllBinaryLayer (j_WaypointCellPositionHistory__uget_layerList !this) !l_layerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_WaypointCellPositionHistory__m_addList_2__pOO (this:int) (p_list:int) (p_layerInterface:int) : ML int =
+and j_WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer (this:int) (p_list:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let p_layerInterface = alloc p_layerInterface in
@@ -93,19 +93,19 @@ and j_WaypointCellPositionHistory__m_addList_2__pOO (this:int) (p_list:int) (p_l
     let l_layerInterface = alloc !p_layerInterface in
     (
       let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-      let jfirst_N68961 = alloc true in
+      let jfirst_N68976 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N68961 then (
+              (if not !jfirst_N68976 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N68961 := false;
+              jfirst_N68976 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
-              jdrop (jm_add_2__hOO !this (jm_get_1__hI !l_list !l_index) !l_layerInterface);
+              jdrop (jm_add_2__hOO__xCellPosition_AllBinaryLayer !this (jm_get_1__hI !l_list !l_index) !l_layerInterface);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -120,13 +120,13 @@ and j_WaypointCellPositionHistory__m_addList_2__pOO (this:int) (p_list:int) (p_l
     ) else (
       0
     )
-and j_WaypointCellPositionHistory__m_remove_1__pO (this:int) (p_cellPosition:int) : ML int =
+and j_WaypointCellPositionHistory__m_remove_1__pO__xCellPosition (this:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
   let jres = alloc 0 in
   (try jres := (
     let l_cellPosition = alloc !p_cellPosition in
-    let l_index = alloc (jm_indexOf_1__hO (j_WaypointCellPositionHistory__uget_positionList !this) !l_cellPosition) in
+    let l_index = alloc (jm_indexOf_1__hO__xCellPosition (j_WaypointCellPositionHistory__uget_positionList !this) !l_cellPosition) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -144,7 +144,7 @@ and j_WaypointCellPositionHistory__m_remove_1__pO (this:int) (p_cellPosition:int
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_WaypointCellPositionHistory__m_removeLayer_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
@@ -153,7 +153,7 @@ and j_WaypointCellPositionHistory__m_removeLayer_1__pO (this:int) (p_layerInterf
       let rec jloop1 () : ML unit =
         if (!l_index <> (-1)) then (
           (
-            l_index := (jm_indexOf_1__hO (j_WaypointCellPositionHistory__uget_layerList !this) !l_layerInterface);
+            l_index := (jm_indexOf_1__hO__xAllBinaryLayer (j_WaypointCellPositionHistory__uget_layerList !this) !l_layerInterface);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -190,31 +190,31 @@ and j_WaypointCellPositionHistory__m_clear_0 (this:int) : ML int =
         0
       )
     )
-and j_WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO (this:int) (p_cellPosition:int) : ML int =
+and j_WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition (this:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
     let l_cellPosition = alloc !p_cellPosition in
-    (jm_contains_1__hO (j_WaypointCellPositionHistory__uget_positionList !this) !l_cellPosition)
-and j_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO (this:int) (p_list:int) : ML int =
+    (jm_contains_1__hO__xCellPosition (j_WaypointCellPositionHistory__uget_positionList !this) !l_cellPosition)
+and j_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let jres = alloc 0 in
   (try jres := (
     let l_list = alloc !p_list in
     let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-    let jfirst_N69772 = alloc true in
+    let jfirst_N69787 = alloc true in
     (try (
       let rec jloop1 () : ML unit =
         if true then (
           (
-            (if not !jfirst_N69772 then (
+            (if not !jfirst_N69787 then (
               l_index := (ji (jw (!l_index - 1)))
             ));
-            jfirst_N69772 := false;
+            jfirst_N69787 := false;
             (if not (!l_index >= 0) then (
               raise JBreak
             ));
-            (if (jm_isCellPositionWithDrop_1__hO !this (jm_get_1__hI !l_list !l_index) <> 0) then (
+            (if (jm_isCellPositionWithDrop_1__hO__xCellPosition !this (jm_get_1__hI !l_list !l_index) <> 0) then (
               (jres := 1; raise JRet)
             ))
           );
@@ -229,11 +229,11 @@ and j_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO (this:int) (p
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_WaypointCellPositionHistory__m_getLayerInterface_1__pO (this:int) (p_cellPosition:int) : ML int =
+and j_WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition (this:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
     let l_cellPosition = alloc !p_cellPosition in
-    let l_index = alloc (jm_indexOf_1__hO (j_WaypointCellPositionHistory__uget_positionList !this) !l_cellPosition) in
+    let l_index = alloc (jm_indexOf_1__hO__xCellPosition (j_WaypointCellPositionHistory__uget_positionList !this) !l_cellPosition) in
     if (!jexc <> 0) then (
       0
     ) else (

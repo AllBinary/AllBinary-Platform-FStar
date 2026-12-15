@@ -70,7 +70,7 @@ and j_MultiKeyPressesAI__new_3 (p_hashtable:int) (p_ownerLayerInterface:int) (p_
     ) else (
       !this
     )
-and j_MultiKeyPressesAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
@@ -88,15 +88,15 @@ and j_MultiKeyPressesAI__m_update_0 (this:int) : ML int =
       (if (jm_isOn_0 !this <> 0) then (
         (
           let l_index = alloc 0 in
-          let jfirst_N71785 = alloc true in
+          let jfirst_N71843 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N71785 then (
+                  (if not !jfirst_N71843 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N71785 := false;
+                  jfirst_N71843 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -122,15 +122,15 @@ and j_MultiKeyPressesAI__m_update_0 (this:int) : ML int =
       ) else (
         (
           let l_index = alloc 0 in
-          let jfirst_N71564 = alloc true in
+          let jfirst_N71622 = alloc true in
           (try (
             let rec jloop2 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N71564 then (
+                  (if not !jfirst_N71622 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N71564 := false;
+                  jfirst_N71622 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));

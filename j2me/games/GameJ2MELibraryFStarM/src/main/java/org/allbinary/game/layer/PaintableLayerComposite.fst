@@ -50,7 +50,7 @@ and j_PaintableLayerComposite__new_1 (p_paintableArray:int) : ML int =
     ) else (
       !this
     )
-and j_PaintableLayerComposite__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PaintableLayerComposite__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -65,7 +65,7 @@ and j_PaintableLayerComposite__m_paint_1__pO (this:int) (p_graphics:int) : ML in
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
-              jdrop (jm_paint_1__hO (jr_aget (j_PaintableLayerComposite__uget_paintableArray !this) !l_index) !l_graphics);
+              jdrop (jm_paint_1__hO__xGraphics (jr_aget (j_PaintableLayerComposite__uget_paintableArray !this) !l_index) !l_graphics);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -80,7 +80,7 @@ and j_PaintableLayerComposite__m_paint_1__pO (this:int) (p_graphics:int) : ML in
     ) else (
       0
     )
-and j_PaintableLayerComposite__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PaintableLayerComposite__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -100,7 +100,7 @@ and j_PaintableLayerComposite__m_paintThreed_1__pO (this:int) (p_graphics:int) :
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_paintThreed_1__hO !l_paintableInterface !l_graphics);
+              jdrop (jm_paintThreed_1__hO__xGraphics !l_paintableInterface !l_graphics);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))

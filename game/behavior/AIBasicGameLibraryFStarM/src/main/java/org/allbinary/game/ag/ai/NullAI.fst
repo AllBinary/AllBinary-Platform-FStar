@@ -45,7 +45,7 @@ and j_NullAI__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NullAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_NullAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in

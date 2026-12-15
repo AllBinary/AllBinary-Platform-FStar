@@ -76,7 +76,7 @@ and j_LockedFeatureNotificationUtil__m_fire_0 (this:int) : ML int =
         0
       )
     )
-and j_LockedFeatureNotificationUtil__m_fireWithColor_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
@@ -84,7 +84,7 @@ and j_LockedFeatureNotificationUtil__m_fireWithColor_1__pO (this:int) (p_basicCo
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setBasicColorP_1__hO (j_LockedFeatureNotificationUtil__uget_gameNotificationEvent !this) !l_basicColor);
+      jdrop (jm_setBasicColorP_1__hO__xBasicColor (j_LockedFeatureNotificationUtil__uget_gameNotificationEvent !this) !l_basicColor);
       if (!jexc <> 0) then (
         0
       ) else (

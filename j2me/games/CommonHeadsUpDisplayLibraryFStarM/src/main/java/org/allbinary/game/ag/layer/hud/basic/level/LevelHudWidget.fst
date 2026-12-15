@@ -88,7 +88,7 @@ and j_LevelHudWidget__new_3 (p_maxlevel:int) (p_location:int) (p_direction:int) 
     ) else (
       !this
     )
-and j_LevelHudWidget__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_LevelHudWidget__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -104,7 +104,7 @@ and j_LevelHudWidget__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (j_BasicHud__m_updateMeasurement_1__hO !this !l_graphics);
+          jdrop (j_BasicHud__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -165,7 +165,7 @@ and j_LevelHudWidget__m_isComplete_0 (this:int) : ML int =
     ) else (
       1
     )
-and j_LevelHudWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_LevelHudWidget__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -175,7 +175,7 @@ and j_LevelHudWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
     ) else (
       0
     )
-and j_LevelHudWidget__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_LevelHudWidget__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

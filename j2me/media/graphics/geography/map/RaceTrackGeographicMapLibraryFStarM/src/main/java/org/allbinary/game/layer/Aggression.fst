@@ -56,15 +56,15 @@ and j_Aggression__init_3 (this:int) (p_ram:int) (p_projectile:int) (p_drops:int)
       0
     ) else (
       jdrop (j_Aggression__initFields !this);
-      jdrop (jm_setRam_1__hO !this !l_ram);
+      jdrop (jm_setRam_1__hO__xInteger !this !l_ram);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setProjectile_1__hO !this !l_projectile);
+        jdrop (jm_setProjectile_1__hO__xInteger !this !l_projectile);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_setDrops_1__hO !this !l_drops);
+          jdrop (jm_setDrops_1__hO__xInteger !this !l_drops);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -88,7 +88,7 @@ and j_Aggression__new_3 (p_ram:int) (p_projectile:int) (p_drops:int) : ML int =
 and j_Aggression__m_getRam_0 (this:int) : ML int =
   let this = alloc this in
     (j_Aggression__uget_ram !this)
-and j_Aggression__m_setRam_1__pO (this:int) (p_ram:int) : ML int =
+and j_Aggression__m_setRam_1__pO__xInteger (this:int) (p_ram:int) : ML int =
   let this = alloc this in
   let p_ram = alloc p_ram in
     let l_ram = alloc !p_ram in
@@ -97,7 +97,7 @@ and j_Aggression__m_setRam_1__pO (this:int) (p_ram:int) : ML int =
 and j_Aggression__m_getProjectile_0 (this:int) : ML int =
   let this = alloc this in
     (j_Aggression__uget_projectile !this)
-and j_Aggression__m_setProjectile_1__pO (this:int) (p_projectile:int) : ML int =
+and j_Aggression__m_setProjectile_1__pO__xInteger (this:int) (p_projectile:int) : ML int =
   let this = alloc this in
   let p_projectile = alloc p_projectile in
     let l_projectile = alloc !p_projectile in
@@ -106,7 +106,7 @@ and j_Aggression__m_setProjectile_1__pO (this:int) (p_projectile:int) : ML int =
 and j_Aggression__m_getDrops_0 (this:int) : ML int =
   let this = alloc this in
     (j_Aggression__uget_drops !this)
-and j_Aggression__m_setDrops_1__pO (this:int) (p_drops:int) : ML int =
+and j_Aggression__m_setDrops_1__pO__xInteger (this:int) (p_drops:int) : ML int =
   let this = alloc this in
   let p_drops = alloc p_drops in
     let l_drops = alloc !p_drops in

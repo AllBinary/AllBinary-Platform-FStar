@@ -44,7 +44,7 @@ and j_NumberLayersSequenceAIFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO (this:int) (p_numberOfEnemiesLeft:int) (p_artificialIntelligenceInterface:int) (p_ownerLayerInterface:int) (p_gameInput:int) : ML int =
+and j_NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput (this:int) (p_numberOfEnemiesLeft:int) (p_artificialIntelligenceInterface:int) (p_ownerLayerInterface:int) (p_gameInput:int) : ML int =
   let this = alloc this in
   let p_numberOfEnemiesLeft = alloc p_numberOfEnemiesLeft in
   let p_artificialIntelligenceInterface = alloc p_artificialIntelligenceInterface in

@@ -62,7 +62,7 @@ and j_BasePathFinderGraphVisitor__new_4 (p_geographicMapInterface:int) (p_edgeMi
     ) else (
       !this
     )
-and j_BasePathFinderGraphVisitor__m_visit_3__pOOO (this:int) (p_graph:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) : ML int =
+and j_BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList (this:int) (p_graph:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) : ML int =
   let this = alloc this in
   let p_graph = alloc p_graph in
   let p_startPathFindingNodeList = alloc p_startPathFindingNodeList in
@@ -71,7 +71,7 @@ and j_BasePathFinderGraphVisitor__m_visit_3__pOOO (this:int) (p_graph:int) (p_st
     let l_startPathFindingNodeList = alloc !p_startPathFindingNodeList in
     let l_endPathFindingNodeList = alloc !p_endPathFindingNodeList in
     0
-and j_BasePathFinderGraphVisitor__m_fixPath_3__pOOO (this:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) (p_pathList:int) : ML int =
+and j_BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList (this:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) (p_pathList:int) : ML int =
   let this = alloc this in
   let p_startPathFindingNodeList = alloc p_startPathFindingNodeList in
   let p_endPathFindingNodeList = alloc p_endPathFindingNodeList in
@@ -117,12 +117,12 @@ and j_BasePathFinderGraphVisitor__m_fixPath_3__pOOO (this:int) (p_startPathFindi
     ) else (
       0
     )
-and j_BasePathFinderGraphVisitor__m_isValid_1__pO (this:int) (p_graphPath:int) : ML int =
+and j_BasePathFinderGraphVisitor__m_isValid_1__pO__xAny (this:int) (p_graphPath:int) : ML int =
   let this = alloc this in
   let p_graphPath = alloc p_graphPath in
     let l_graphPath = alloc !p_graphPath in
     0
-and j_BasePathFinderGraphVisitor__m_getInvalidReason_1__pO (this:int) (p_graphPath:int) : ML int =
+and j_BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny (this:int) (p_graphPath:int) : ML int =
   let this = alloc this in
   let p_graphPath = alloc p_graphPath in
     let l_graphPath = alloc !p_graphPath in

@@ -36,7 +36,7 @@ and j_OpenGLBitmap__new_1 (p_bitmap:int) : ML int =
     ) else (
       !this
     )
-and j_OpenGLBitmap__m_getPixels_7__pAIIIIII (this:int) (p_pixels:int) (p_offset:int) (p_stride:int) (p_x:int) (p_y:int) (p_width:int) (p_height:int) : ML int =
+and j_OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int (this:int) (p_pixels:int) (p_offset:int) (p_stride:int) (p_x:int) (p_y:int) (p_width:int) (p_height:int) : ML int =
   let this = alloc this in
   let p_pixels = alloc p_pixels in
   let p_offset = alloc p_offset in
@@ -53,7 +53,7 @@ and j_OpenGLBitmap__m_getPixels_7__pAIIIIII (this:int) (p_pixels:int) (p_offset:
     let l_width = alloc !p_width in
     let l_height = alloc !p_height in
     0
-and j_OpenGLBitmap__m_setPixels_7__pAIIIIII (this:int) (p_pixels:int) (p_offset:int) (p_stride:int) (p_x:int) (p_y:int) (p_width:int) (p_height:int) : ML int =
+and j_OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int (this:int) (p_pixels:int) (p_offset:int) (p_stride:int) (p_x:int) (p_y:int) (p_width:int) (p_height:int) : ML int =
   let this = alloc this in
   let p_pixels = alloc p_pixels in
   let p_offset = alloc p_offset in

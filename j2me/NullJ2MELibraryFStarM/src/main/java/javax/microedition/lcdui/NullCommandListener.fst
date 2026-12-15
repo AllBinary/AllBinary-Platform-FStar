@@ -40,7 +40,7 @@ and j_NullCommandListener__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NullCommandListener__m_commandAction_2__pOO (this:int) (p_c:int) (p_d:int) : ML int =
+and j_NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable (this:int) (p_c:int) (p_d:int) : ML int =
   let this = alloc this in
   let p_c = alloc p_c in
   let p_d = alloc p_d in

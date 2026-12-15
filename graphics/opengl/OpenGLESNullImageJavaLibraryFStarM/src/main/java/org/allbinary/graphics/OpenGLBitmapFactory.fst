@@ -49,7 +49,7 @@ and j_OpenGLBitmapFactory__new_0 () : ML int =
 and j_OpenGLBitmapFactory__s_getInstance_0 () : ML int =
     jdrop (j_OpenGLBitmapFactory__clinit ());
     (j_OpenGLBitmapFactory__sget_instance ())
-and j_OpenGLBitmapFactory__m_createBitmap_3__pIIO (this:int) (p_width:int) (p_height:int) (p_config:int) : ML int =
+and j_OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig (this:int) (p_width:int) (p_height:int) (p_config:int) : ML int =
   let this = alloc this in
   let p_width = alloc p_width in
   let p_height = alloc p_height in
@@ -58,12 +58,12 @@ and j_OpenGLBitmapFactory__m_createBitmap_3__pIIO (this:int) (p_width:int) (p_he
     let l_height = alloc !p_height in
     let l_config = alloc !p_config in
     (j_OpenGLBitmap__new_1 (jgetf_NULL_OBJECT (j_NullUtil__s_getInstance_0 ())))
-and j_OpenGLBitmapFactory__m_decodeStream_1__pO (this:int) (p_inputStream:int) : ML int =
+and j_OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream (this:int) (p_inputStream:int) : ML int =
   let this = alloc this in
   let p_inputStream = alloc p_inputStream in
     let l_inputStream = alloc !p_inputStream in
     (j_OpenGLBitmap__new_1 (jgetf_NULL_OBJECT (j_NullUtil__s_getInstance_0 ())))
-and j_OpenGLBitmapFactory__m_createBitmap_1__pO (this:int) (p_image:int) : ML int =
+and j_OpenGLBitmapFactory__m_createBitmap_1__pO__xImage (this:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
     let l_image = alloc !p_image in

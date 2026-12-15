@@ -109,7 +109,7 @@ and j_AllBinaryMidlet__new_0 () : ML int =
     ) else (
       !this
     )
-and j_AllBinaryMidlet__m_setDisplay_1__pO (this:int) (p_newDisplay:int) : ML int =
+and j_AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable (this:int) (p_newDisplay:int) : ML int =
   let this = alloc this in
   let p_newDisplay = alloc p_newDisplay in
   let jres = alloc 0 in
@@ -124,7 +124,7 @@ and j_AllBinaryMidlet__m_setDisplay_1__pO (this:int) (p_newDisplay:int) : ML int
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_putF_3__hSOS (j_AllBinaryMidlet__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (j_AllBinaryMidlet__uget_SETTING_ !this)) !l_title) (j_AllBinaryMidlet__uget__DISPLAY_ !this)) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_newDisplay))) !this (j_AllBinaryMidlet__uget_SET_DISPLAY !this));
+        jdrop (jm_putF_3__hSOS (j_AllBinaryMidlet__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (j_AllBinaryMidlet__uget_SETTING_ !this)) !l_title) (j_AllBinaryMidlet__uget__DISPLAY_ !this)) (jm_toString_1__hO__xDisplayable (j_StringUtil__s_getInstance_0 ()) !l_newDisplay))) !this (j_AllBinaryMidlet__uget_SET_DISPLAY !this));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -133,7 +133,7 @@ and j_AllBinaryMidlet__m_setDisplay_1__pO (this:int) (p_newDisplay:int) : ML int
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setCurrent_1__hO !l_display !l_newDisplay);
+        jdrop (jm_setCurrent_1__hO__xDisplayable !l_display !l_newDisplay);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -225,11 +225,11 @@ and j_AllBinaryMidlet__m_destroyApp_1__pZ (this:int) (p_unconditional:int) : ML 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AllBinaryMidlet__m_setStartStateHashtable_1__pO (this:int) (p_hashtable:int) : ML int =
+and j_AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable (this:int) (p_hashtable:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
     let l_hashtable = alloc !p_hashtable in
-    jdrop (jm_putF_3__hSOS (j_AllBinaryMidlet__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START_LABEL (j_CommonLabels__s_getInstance_0 ()))) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_hashtable))) !this (jr_str "setStartStateHashtable"));
+    jdrop (jm_putF_3__hSOS (j_AllBinaryMidlet__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START_LABEL (j_CommonLabels__s_getInstance_0 ()))) (jm_toString_1__hO__xABHashtable (j_StringUtil__s_getInstance_0 ()) !l_hashtable))) !this (jr_str "setStartStateHashtable"));
     if (!jexc <> 0) then (
       0
     ) else (
@@ -252,7 +252,7 @@ and j_AllBinaryMidlet__m_getCurrentStateHashtable_0 (this:int) : ML int =
     ) else (
       (jgetf_NULL_TABLE (j_StdUtil__s_getInstance_0 ()))
     )
-and j_AllBinaryMidlet__m_commandAction_2__pOO (this:int) (p_command:int) (p_displayable:int) : ML int =
+and j_AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable (this:int) (p_command:int) (p_displayable:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
   let p_displayable = alloc p_displayable in

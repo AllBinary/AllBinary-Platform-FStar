@@ -53,11 +53,11 @@ and j_GameCanvasPaintHelper__new_1 (p_gameCanvas:int) : ML int =
 and j_GameCanvasPaintHelper__m_process_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_GameCanvasPaintHelper__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_GameCanvasPaintHelper__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_draw_1__hO (j_GameCanvasPaintHelper__uget_gameCanvas !this) !l_graphics);
+    jdrop (jm_draw_1__hO__xGraphics (j_GameCanvasPaintHelper__uget_gameCanvas !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (

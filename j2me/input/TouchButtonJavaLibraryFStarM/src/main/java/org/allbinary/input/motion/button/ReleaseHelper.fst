@@ -50,7 +50,7 @@ and j_ReleaseHelper__new_1 (p_touchButtonRecognizer:int) : ML int =
     ) else (
       !this
     )
-and j_ReleaseHelper__m_release_2__pOI (this:int) (p_touchButtonInput:int) (p_deviceId:int) : ML int =
+and j_ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int (this:int) (p_touchButtonInput:int) (p_deviceId:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
   let p_deviceId = alloc p_deviceId in
@@ -80,11 +80,11 @@ and j_ReleaseHelper__m_release_2__pOI (this:int) (p_touchButtonInput:int) (p_dev
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (jgetf_upGameKeyEventHandler (j_ReleaseHelper__uget_touchButtonRecognizer !this)) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (jgetf_upGameKeyEventHandler (j_ReleaseHelper__uget_touchButtonRecognizer !this)) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (j_ReleaseHelper__uget_touchButtonRecognizer !this)) !l_deviceId) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (j_ReleaseHelper__uget_touchButtonRecognizer !this)) !l_deviceId) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));

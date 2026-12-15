@@ -56,11 +56,11 @@ and j_PCClipWavPlayer__init_1 (this:int) (p_inputStream:int) : ML int =
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  l_audioInputStream := (j_AudioSystem__s_getAudioInputStream_1__hO !l_inputStream);
+                  l_audioInputStream := (j_AudioSystem__s_getAudioInputStream_1__hO__xInputStream !l_inputStream);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  l_clip := (jm_create_1__hO !this !l_audioInputStream);
+                  l_clip := (jm_create_1__hO__xAudioInputStream !this !l_audioInputStream);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
@@ -112,7 +112,7 @@ and j_PCClipWavPlayer__new_1 (p_inputStream:int) : ML int =
     )
 and j_PCClipWavPlayer__m_close_0 (this:int) : ML int =
   let this = alloc this in
-    jdrop (jm_runTask_1__hO (j_MusicThreadPool__s_getInstance_0 ()) (j_PCClipWavPlayer_1__new_1 !this));
+    jdrop (jm_runTask_1__hO__xARunnable (j_MusicThreadPool__s_getInstance_0 ()) (j_PCClipWavPlayer_1__new_1 !this));
     if (!jexc <> 0) then (
       0
     ) else (
@@ -141,7 +141,7 @@ and j_PCClipWavPlayer__m_getContentType_0 (this:int) : ML int =
     (jgetf_EMPTY_STRING (j_StringUtil__s_getInstance_0 ()))
 and j_PCClipWavPlayer__m_start_0 (this:int) : ML int =
   let this = alloc this in
-    jdrop (jm_runTask_1__hO (j_MusicThreadPool__s_getInstance_0 ()) (j_PCClipWavPlayer_2__new_1 !this));
+    jdrop (jm_runTask_1__hO__xARunnable (j_MusicThreadPool__s_getInstance_0 ()) (j_PCClipWavPlayer_2__new_1 !this));
     if (!jexc <> 0) then (
       0
     ) else (
@@ -170,7 +170,7 @@ and j_PCClipWavPlayer__m_start2_0 (this:int) : ML int =
         )
       )
     )
-and j_PCClipWavPlayer__m_create_1__pO (this:int) (p_audioInputStream:int) : ML int =
+and j_PCClipWavPlayer__m_create_1__pO__xAudioInputStream (this:int) (p_audioInputStream:int) : ML int =
   let this = alloc this in
   let p_audioInputStream = alloc p_audioInputStream in
     let l_audioInputStream = alloc !p_audioInputStream in
@@ -182,7 +182,7 @@ and j_PCClipWavPlayer__m_create_1__pO (this:int) (p_audioInputStream:int) : ML i
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_open_1__hO !l_clip !l_audioInputStream);
+        jdrop (jm_open_1__hO__xAudioInputStream !l_clip !l_audioInputStream);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -192,7 +192,7 @@ and j_PCClipWavPlayer__m_create_1__pO (this:int) (p_audioInputStream:int) : ML i
     )
 and j_PCClipWavPlayer__m_stop_0 (this:int) : ML int =
   let this = alloc this in
-    jdrop (jm_runTask_1__hO (j_MusicThreadPool__s_getInstance_0 ()) (j_PCClipWavPlayer_3__new_1 !this));
+    jdrop (jm_runTask_1__hO__xARunnable (j_MusicThreadPool__s_getInstance_0 ()) (j_PCClipWavPlayer_3__new_1 !this));
     if (!jexc <> 0) then (
       0
     ) else (
@@ -267,7 +267,7 @@ and j_PCClipWavPlayer__m_setVolumeF_1__pD (this:int) (p_volume:int) : ML int =
 and j_PCClipWavPlayer__m_getDuration_0 (this:int) : ML int =
   let this = alloc this in
     (jldiv (jm_getMicrosecondLength_0 (j_PCClipWavPlayer__uget_clip !this)) 1000)
-and j_PCClipWavPlayer__m_update_1__pO (this:int) (p_event:int) : ML int =
+and j_PCClipWavPlayer__m_update_1__pO__xLineEvent (this:int) (p_event:int) : ML int =
   let this = alloc this in
   let p_event = alloc p_event in
   let jres = alloc 0 in
@@ -280,15 +280,15 @@ and j_PCClipWavPlayer__m_update_1__pO (this:int) (p_event:int) : ML int =
       ));
       (
         let l_index = alloc 0 in
-        let jfirst_N85687 = alloc true in
+        let jfirst_N85747 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N85687 then (
+                (if not !jfirst_N85747 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N85687 := false;
+                jfirst_N85747 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));

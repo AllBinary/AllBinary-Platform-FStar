@@ -62,7 +62,7 @@ and j_NullAllBinaryGameCanvas__m_getLayerManager_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_NullAllBinaryGameCanvas__m_addCommand_1__pO (this:int) (p_cmd:int) : ML int =
+and j_NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand (this:int) (p_cmd:int) : ML int =
   let this = alloc this in
   let p_cmd = alloc p_cmd in
     let l_cmd = alloc !p_cmd in
@@ -88,7 +88,7 @@ and j_NullAllBinaryGameCanvas__m_getWidth_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_NullAllBinaryGameCanvas__m_removeCommand_1__pO (this:int) (p_cmd:int) : ML int =
+and j_NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand (this:int) (p_cmd:int) : ML int =
   let this = alloc this in
   let p_cmd = alloc p_cmd in
     let l_cmd = alloc !p_cmd in
@@ -98,7 +98,7 @@ and j_NullAllBinaryGameCanvas__m_removeCommand_1__pO (this:int) (p_cmd:int) : ML
     ) else (
       0
     )
-and j_NullAllBinaryGameCanvas__m_setCommandListener_1__pO (this:int) (p_l:int) : ML int =
+and j_NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener (this:int) (p_l:int) : ML int =
   let this = alloc this in
   let p_l = alloc p_l in
     let l_l = alloc !p_l in

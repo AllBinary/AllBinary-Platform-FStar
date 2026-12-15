@@ -68,7 +68,7 @@ and j_ArtificialIntelligence__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ArtificialIntelligence__m_processAI_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
     let l_layerManager = alloc !p_layerManager in

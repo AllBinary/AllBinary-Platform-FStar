@@ -61,7 +61,7 @@ and j_MirrorMotionGestureEventUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI (this:int) (p_motionGestureEvent:int) (p_halfWidth:int) : ML int =
+and j_MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int (this:int) (p_motionGestureEvent:int) (p_halfWidth:int) : ML int =
   let this = alloc this in
   let p_motionGestureEvent = alloc p_motionGestureEvent in
   let p_halfWidth = alloc p_halfWidth in
@@ -91,11 +91,11 @@ and j_MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI (this:int) (p_motion
               if (!jexc <> 0) then (
                 0
               ) else (
-                jdrop (jm_setPreviousPoint_1__hO !l_event !l_mirroredPreviousPoint);
+                jdrop (jm_setPreviousPoint_1__hO__xGPoint !l_event !l_mirroredPreviousPoint);
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  jdrop (jm_setCurrentPoint_1__hO !l_event !l_mirroredCurrentPoint);
+                  jdrop (jm_setCurrentPoint_1__hO__xGPoint !l_event !l_mirroredCurrentPoint);
                   if (!jexc <> 0) then (
                     0
                   ) else (

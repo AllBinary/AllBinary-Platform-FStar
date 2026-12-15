@@ -79,7 +79,7 @@ and j_SmallBasicColorCacheFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_SmallBasicColorCacheFactory__m_add_1__pO (this:int) (p_basicDefaultColor:int) : ML int =
+and j_SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor (this:int) (p_basicDefaultColor:int) : ML int =
   let this = alloc this in
   let p_basicDefaultColor = alloc p_basicDefaultColor in
     let l_basicDefaultColor = alloc !p_basicDefaultColor in
@@ -131,7 +131,7 @@ and j_SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI (this:int) (p_colorAsI
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_add_1__hO !this !l_basicColor);
+        jdrop (jm_add_1__hO__xBasicColor !this !l_basicColor);
         if (!jexc <> 0) then (
           0
         ) else (

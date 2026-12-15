@@ -82,27 +82,27 @@ and j_PathFindingInfo__m_getEndPathFindingNodeList_0 (this:int) : ML int =
 and j_PathFindingInfo__m_getPathFinder_0 (this:int) : ML int =
   let this = alloc this in
     (j_PathFindingInfo__uget_pathFinder !this)
-and j_PathFindingInfo__m_addStartPathFindingNode_1__pO (this:int) (p_startPathFindingNode:int) : ML int =
+and j_PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode (this:int) (p_startPathFindingNode:int) : ML int =
   let this = alloc this in
   let p_startPathFindingNode = alloc p_startPathFindingNode in
     let l_startPathFindingNode = alloc !p_startPathFindingNode in
-    jdrop (jm_add_1__hO (j_PathFindingInfo__uget_startPathFindingNodeList !this) !l_startPathFindingNode);
+    jdrop (jm_add_1__hO__xPathFindingNode (j_PathFindingInfo__uget_startPathFindingNodeList !this) !l_startPathFindingNode);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_PathFindingInfo__m_addEndPathFindingNode_1__pO (this:int) (p_endPathFindingNode:int) : ML int =
+and j_PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode (this:int) (p_endPathFindingNode:int) : ML int =
   let this = alloc this in
   let p_endPathFindingNode = alloc p_endPathFindingNode in
     let l_endPathFindingNode = alloc !p_endPathFindingNode in
-    jdrop (jm_add_1__hO (j_PathFindingInfo__uget_endPathFindingNodeList !this) !l_endPathFindingNode);
+    jdrop (jm_add_1__hO__xPathFindingNode (j_PathFindingInfo__uget_endPathFindingNodeList !this) !l_endPathFindingNode);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_PathFindingInfo__m_setPathFinder_1__pO (this:int) (p_pathFinder:int) : ML int =
+and j_PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase (this:int) (p_pathFinder:int) : ML int =
   let this = alloc this in
   let p_pathFinder = alloc p_pathFinder in
     let l_pathFinder = alloc !p_pathFinder in

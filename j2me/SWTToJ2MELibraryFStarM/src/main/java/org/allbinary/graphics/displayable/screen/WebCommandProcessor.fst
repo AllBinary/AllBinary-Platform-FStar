@@ -73,7 +73,7 @@ and j_WebCommandProcessor__new_0 () : ML int =
 and j_WebCommandProcessor__s_getInstance_0 () : ML int =
     jdrop (j_WebCommandProcessor__clinit ());
     (j_WebCommandProcessor__sget_instance ())
-and j_WebCommandProcessor__m_process_3__pOOO (this:int) (p_midletCommandListener:int) (p_command:int) (p_canvas:int) : ML int =
+and j_WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas (this:int) (p_midletCommandListener:int) (p_command:int) (p_canvas:int) : ML int =
   let this = alloc this in
   let p_midletCommandListener = alloc p_midletCommandListener in
   let p_command = alloc p_command in
@@ -88,7 +88,7 @@ and j_WebCommandProcessor__m_process_3__pOOO (this:int) (p_midletCommandListener
         if true then (
           (
             (if (if (j_Desktop__s_isDesktopSupported_0 () <> 0) then (jm_isSupported_1__hU (j_Desktop__s_getDesktop_0 ()) (jgetf_BROWSE (j_Desktop__sget_Action ())) <> 0) else false) then (
-              jdrop (jm_browse_1__hO (j_Desktop__s_getDesktop_0 ()) (j_URI__new_1 (jm_removeAt_1__hI (j_WebCommandProcessor__uget_list !this) 0)));
+              jdrop (jm_browse_1__hO__xURI (j_Desktop__s_getDesktop_0 ()) (j_URI__new_1 (jm_removeAt_1__hI (j_WebCommandProcessor__uget_list !this) 0)));
               (if (!jexc <> 0) then (
                 raise JBreak
               ))

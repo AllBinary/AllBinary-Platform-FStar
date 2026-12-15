@@ -73,7 +73,7 @@ and j_WaypointBase__new_1 (p_sound:int) : ML int =
 and j_WaypointBase__m_getSound_0 (this:int) : ML int =
   let this = alloc this in
     (j_WaypointBase__uget_sound !this)
-and j_WaypointBase__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
@@ -82,7 +82,7 @@ and j_WaypointBase__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinary
 and j_WaypointBase__m_getConnectedWaypointList_0 (this:int) : ML int =
   let this = alloc this in
     (j_WaypointBase__uget_connectedWaypointList !this)
-and j_WaypointBase__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -92,7 +92,7 @@ and j_WaypointBase__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
     ) else (
       0
     )
-and j_WaypointBase__m_getPathFindingInfo_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
@@ -102,7 +102,7 @@ and j_WaypointBase__m_getPathFindingInfo_1__pO (this:int) (p_geographicMapCellPo
     ) else (
       0
     )
-and j_WaypointBase__m_getPathsList_3__pOOO (this:int) (p_geographicMapCellPosition:int) (p_pathFindingInfo:int) (p_multipassState:int) : ML int =
+and j_WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState (this:int) (p_geographicMapCellPosition:int) (p_pathFindingInfo:int) (p_multipassState:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
   let p_pathFindingInfo = alloc p_pathFindingInfo in
@@ -116,7 +116,7 @@ and j_WaypointBase__m_getPathsList_3__pOOO (this:int) (p_geographicMapCellPositi
     ) else (
       0
     )
-and j_WaypointBase__m_getPathsListRunnable_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
@@ -126,7 +126,7 @@ and j_WaypointBase__m_getPathsListRunnable_1__pO (this:int) (p_geographicMapCell
     ) else (
       0
     )
-and j_WaypointBase__m_getPathsListFromCacheOnly_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
@@ -136,7 +136,7 @@ and j_WaypointBase__m_getPathsListFromCacheOnly_1__pO (this:int) (p_geographicMa
     ) else (
       0
     )
-and j_WaypointBase__m_visit_1__pO (this:int) (p_unitLayer:int) : ML int =
+and j_WaypointBase__m_visit_1__pO__xPathFindingLayerInterface (this:int) (p_unitLayer:int) : ML int =
   let this = alloc this in
   let p_unitLayer = alloc p_unitLayer in
     let l_unitLayer = alloc !p_unitLayer in

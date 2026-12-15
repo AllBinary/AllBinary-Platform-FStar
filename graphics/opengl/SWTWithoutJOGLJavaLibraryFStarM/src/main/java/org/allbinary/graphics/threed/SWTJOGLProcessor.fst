@@ -63,7 +63,7 @@ and j_SWTJOGLProcessor__new_0 () : ML int =
 and j_SWTJOGLProcessor__s_getInstance_0 () : ML int =
     jdrop (j_SWTJOGLProcessor__clinit ());
     (j_SWTJOGLProcessor__sget_instance ())
-and j_SWTJOGLProcessor__m_init_2__pOO (this:int) (p_display:int) (p_comp:int) : ML int =
+and j_SWTJOGLProcessor__m_init_2__pOO__xAny_Any (this:int) (p_display:int) (p_comp:int) : ML int =
   let this = alloc this in
   let p_display = alloc p_display in
   let p_comp = alloc p_comp in
@@ -73,7 +73,7 @@ and j_SWTJOGLProcessor__m_init_2__pOO (this:int) (p_display:int) (p_comp:int) : 
 and j_SWTJOGLProcessor__m_isHolderCreated_0 (this:int) : ML int =
   let this = alloc this in
     (jgetf_isCreated (j_SWTJOGLProcessor__uget_glHolder !this))
-and j_SWTJOGLProcessor__m_setRenderer_1__pO (this:int) (p_renderer:int) : ML int =
+and j_SWTJOGLProcessor__m_setRenderer_1__pO__xAny (this:int) (p_renderer:int) : ML int =
   let this = alloc this in
   let p_renderer = alloc p_renderer in
     let l_renderer = alloc !p_renderer in
@@ -87,7 +87,7 @@ and j_SWTJOGLProcessor__m_createSurface_0 (this:int) : ML int =
 and j_SWTJOGLProcessor__m_onSurfaceCreated_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO (this:int) (p_event:int) : ML int =
+and j_SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny (this:int) (p_event:int) : ML int =
   let this = alloc this in
   let p_event = alloc p_event in
     let l_event = alloc !p_event in
@@ -105,7 +105,7 @@ and j_SWTJOGLProcessor__m_onSurfaceChangedWH_2__pII (this:int) (p_width:int) (p_
 and j_SWTJOGLProcessor__m_addListener_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_SWTJOGLProcessor__m_addListeners_1__pO (this:int) (p_midlet:int) : ML int =
+and j_SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet (this:int) (p_midlet:int) : ML int =
   let this = alloc this in
   let p_midlet = alloc p_midlet in
     let l_midlet = alloc !p_midlet in
@@ -125,12 +125,12 @@ and j_SWTJOGLProcessor__m_setCustom_3__pIID (this:int) (p_width:int) (p_height:i
     let l_height = alloc !p_height in
     let l_ratio = alloc !p_ratio in
     0
-and j_SWTJOGLProcessor__m_setRatioProcessor_1__pO (this:int) (p_ratioProcessor:int) : ML int =
+and j_SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor (this:int) (p_ratioProcessor:int) : ML int =
   let this = alloc this in
   let p_ratioProcessor = alloc p_ratioProcessor in
     let l_ratioProcessor = alloc !p_ratioProcessor in
     0
-and j_SWTJOGLProcessor__m_charWidth_2__pOC (this:int) (p_font:int) (p_ch:int) : ML int =
+and j_SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char (this:int) (p_font:int) (p_ch:int) : ML int =
   let this = alloc this in
   let p_font = alloc p_font in
   let p_ch = alloc p_ch in
@@ -142,7 +142,7 @@ and j_SWTJOGLProcessor__m_charWidth_2__pOC (this:int) (p_font:int) (p_ch:int) : 
     ) else (
       0
     )
-and j_SWTJOGLProcessor__m_charsWidth_4__pOAII (this:int) (p_font:int) (p_ch:int) (p_offset:int) (p_length:int) : ML int =
+and j_SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int (this:int) (p_font:int) (p_ch:int) (p_offset:int) (p_length:int) : ML int =
   let this = alloc this in
   let p_font = alloc p_font in
   let p_ch = alloc p_ch in
@@ -158,7 +158,7 @@ and j_SWTJOGLProcessor__m_charsWidth_4__pOAII (this:int) (p_font:int) (p_ch:int)
     ) else (
       0
     )
-and j_SWTJOGLProcessor__m_stringWidth_2__pOS (this:int) (p_font:int) (p_str:int) : ML int =
+and j_SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String (this:int) (p_font:int) (p_str:int) : ML int =
   let this = alloc this in
   let p_font = alloc p_font in
   let p_str = alloc p_str in
@@ -170,7 +170,7 @@ and j_SWTJOGLProcessor__m_stringWidth_2__pOS (this:int) (p_font:int) (p_str:int)
     ) else (
       0
     )
-and j_SWTJOGLProcessor__m_substringWidth_4__pOSII (this:int) (p_font:int) (p_str:int) (p_offset:int) (p_len:int) : ML int =
+and j_SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int (this:int) (p_font:int) (p_str:int) (p_offset:int) (p_len:int) : ML int =
   let this = alloc this in
   let p_font = alloc p_font in
   let p_str = alloc p_str in
@@ -209,7 +209,7 @@ and j_SWTJOGLProcessor_1__new_1 (p_jouter:int) : ML int =
         !this
       )
     )
-and j_SWTJOGLProcessor_1__m_run_1__pO (this:int) (p_renderer:int) : ML int =
+and j_SWTJOGLProcessor_1__m_run_1__pO__xAny (this:int) (p_renderer:int) : ML int =
   let this = alloc this in
   let p_renderer = alloc p_renderer in
     let l_renderer = alloc !p_renderer in

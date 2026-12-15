@@ -89,7 +89,7 @@ and j_NullGameCanvasRunnable__m_processGameOver_0 (this:int) : ML int =
 and j_NullGameCanvasRunnable__m_isGameOver_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_NullGameCanvasRunnable__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -100,7 +100,7 @@ and j_NullGameCanvasRunnable__m_getCurrentStateHashtable_0 (this:int) : ML int =
 and j_NullGameCanvasRunnable__m_getLoadStateHashtable_0 (this:int) : ML int =
   let this = alloc this in
     (jgetf_NULL_TABLE (j_StdUtil__s_getInstance_0 ()))
-and j_NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO (this:int) (p_hashtable:int) : ML int =
+and j_NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable (this:int) (p_hashtable:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
     let l_hashtable = alloc !p_hashtable in
@@ -108,7 +108,7 @@ and j_NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO (this:int) (p_hashta
 and j_NullGameCanvasRunnable__m_getType_0 (this:int) : ML int =
   let this = alloc this in
     (-1)
-and j_NullGameCanvasRunnable__m_setGameState_1__pO (this:int) (p_gameState:int) : ML int =
+and j_NullGameCanvasRunnable__m_setGameState_1__pO__xGameState (this:int) (p_gameState:int) : ML int =
   let this = alloc this in
   let p_gameState = alloc p_gameState in
     let l_gameState = alloc !p_gameState in
@@ -116,17 +116,17 @@ and j_NullGameCanvasRunnable__m_setGameState_1__pO (this:int) (p_gameState:int) 
 and j_NullGameCanvasRunnable__m_getGameState_0 (this:int) : ML int =
   let this = alloc this in
     (jgetf_NO_GAME_STATE (j_NullGameCanvasRunnable__uget_gameStateFactory !this))
-and j_NullGameCanvasRunnable__m_itemStateChanged_1__pO (this:int) (p_item:int) : ML int =
+and j_NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem (this:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_item = alloc p_item in
     let l_item = alloc !p_item in
     0
-and j_NullGameCanvasRunnable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_NullGameCanvasRunnable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
     0
-and j_NullGameCanvasRunnable__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -139,7 +139,7 @@ and j_NullGameCanvasRunnable__m_setRunning_1__pZ (this:int) (p_isRunning:int) : 
   let p_isRunning = alloc p_isRunning in
     let l_isRunning = alloc !p_isRunning in
     0
-and j_NullGameCanvasRunnable__m_setThread_1__pO (this:int) (p_thread:int) : ML int =
+and j_NullGameCanvasRunnable__m_setThread_1__pO__xThread (this:int) (p_thread:int) : ML int =
   let this = alloc this in
   let p_thread = alloc p_thread in
     let l_thread = alloc !p_thread in

@@ -106,7 +106,7 @@ and j_LicenseInitInfo__m_addServer_1__pS (this:int) (p_value:int) : ML int =
 and j_LicenseInitInfo__m_getServerList_0 (this:int) : ML int =
   let this = alloc this in
     (j_LicenseInitInfo__uget_serverList !this)
-and j_LicenseInitInfo__m_setServerList_1__pO (this:int) (p_servers:int) : ML int =
+and j_LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList (this:int) (p_servers:int) : ML int =
   let this = alloc this in
   let p_servers = alloc p_servers in
     let l_servers = alloc !p_servers in

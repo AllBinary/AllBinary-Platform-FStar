@@ -43,7 +43,7 @@ and j_AllBinaryOrientationSensor__initFields (this:int) : ML int =
     ) else (
       0
     )
-and j_AllBinaryOrientationSensor__m_setListener_1__pO (this:int) (p_completeMotionGestureInputEventListenerInterface:int) : ML int =
+and j_AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface (this:int) (p_completeMotionGestureInputEventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_completeMotionGestureInputEventListenerInterface = alloc p_completeMotionGestureInputEventListenerInterface in
     let l_completeMotionGestureInputEventListenerInterface = alloc !p_completeMotionGestureInputEventListenerInterface in

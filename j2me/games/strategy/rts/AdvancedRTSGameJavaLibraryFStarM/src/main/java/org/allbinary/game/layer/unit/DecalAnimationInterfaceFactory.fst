@@ -57,7 +57,7 @@ and j_DecalAnimationInterfaceFactory__new_0 () : ML int =
 and j_DecalAnimationInterfaceFactory__s_getInstance_0 () : ML int =
     jdrop (j_DecalAnimationInterfaceFactory__clinit ());
     (j_DecalAnimationInterfaceFactory__sget_instance ())
-and j_DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO (this:int) (p_basicGameResources:int) (p_basicColor:int) : ML int =
+and j_DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor (this:int) (p_basicGameResources:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicGameResources = alloc p_basicGameResources in
   let p_basicColor = alloc p_basicColor in

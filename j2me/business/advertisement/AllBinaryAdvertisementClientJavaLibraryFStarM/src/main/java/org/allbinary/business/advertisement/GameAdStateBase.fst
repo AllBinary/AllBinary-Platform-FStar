@@ -55,12 +55,12 @@ and j_GameAdStateBase__new_1 (p_adConfiguration:int) : ML int =
     ) else (
       !this
     )
-and j_GameAdStateBase__m_initViewArray_1__pA (this:int) (p_viewArray:int) : ML int =
+and j_GameAdStateBase__m_initViewArray_1__pA__xAnyA (this:int) (p_viewArray:int) : ML int =
   let this = alloc this in
   let p_viewArray = alloc p_viewArray in
     let l_viewArray = alloc !p_viewArray in
     0
-and j_GameAdStateBase__m_onStart_1__pO (this:int) (p_anyType:int) : ML int =
+and j_GameAdStateBase__m_onStart_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
@@ -87,7 +87,7 @@ and j_GameAdStateBase__m_show_0 (this:int) : ML int =
 and j_GameAdStateBase__m_hide_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_GameAdStateBase__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -97,7 +97,7 @@ and j_GameAdStateBase__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
     ) else (
       0
     )
-and j_GameAdStateBase__m_processAdState_2__pOO (this:int) (p_gameState:int) (p_gameType:int) : ML int =
+and j_GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType (this:int) (p_gameState:int) (p_gameType:int) : ML int =
   let this = alloc this in
   let p_gameState = alloc p_gameState in
   let p_gameType = alloc p_gameType in

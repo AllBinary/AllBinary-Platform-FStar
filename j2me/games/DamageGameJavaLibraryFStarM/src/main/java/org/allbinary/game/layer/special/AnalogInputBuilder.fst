@@ -57,7 +57,7 @@ and j_AnalogInputBuilder__new_0 () : ML int =
 and j_AnalogInputBuilder__s_getInstance_0 () : ML int =
     jdrop (j_AnalogInputBuilder__clinit ());
     (j_AnalogInputBuilder__sget_instance ())
-and j_AnalogInputBuilder__m_disable_2__pAO (this:int) (p_inputProcessorArray:int) (p_collidableDestroyableDamageableLayer:int) : ML int =
+and j_AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer (this:int) (p_inputProcessorArray:int) (p_collidableDestroyableDamageableLayer:int) : ML int =
   let this = alloc this in
   let p_inputProcessorArray = alloc p_inputProcessorArray in
   let p_collidableDestroyableDamageableLayer = alloc p_collidableDestroyableDamageableLayer in
@@ -94,7 +94,7 @@ and j_AnalogInputBuilder__m_disable_2__pAO (this:int) (p_inputProcessorArray:int
         )
       )
     )
-and j_AnalogInputBuilder__m_enable_2__pAO (this:int) (p_inputProcessorArray:int) (p_collidableDestroyableDamageableLayer:int) : ML int =
+and j_AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer (this:int) (p_inputProcessorArray:int) (p_collidableDestroyableDamageableLayer:int) : ML int =
   let this = alloc this in
   let p_inputProcessorArray = alloc p_inputProcessorArray in
   let p_collidableDestroyableDamageableLayer = alloc p_collidableDestroyableDamageableLayer in

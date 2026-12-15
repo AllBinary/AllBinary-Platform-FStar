@@ -48,7 +48,7 @@ and j_SourceCollisionHelper__new_1 (p_layerInterface:int) : ML int =
     ) else (
       !this
     )
-and j_SourceCollisionHelper__m_isCollidable_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in

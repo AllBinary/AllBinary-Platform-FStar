@@ -139,7 +139,7 @@ and j_GameCommandCanvas__init_4 (this:int) (p_cmdListener:int) (p_name:int) (p_b
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_initCommands_1__hO !this !l_cmdListener);
+            jdrop (jm_initCommands_1__hO__xCommandListener !this !l_cmdListener);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -195,7 +195,7 @@ and j_GameCommandCanvas__new_4 (p_cmdListener:int) (p_name:int) (p_backgroundBas
     ) else (
       !this
     )
-and j_GameCommandCanvas__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -209,7 +209,7 @@ and j_GameCommandCanvas__m_updateMeasurement_1__pO (this:int) (p_graphics:int) :
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_putF_3__hSOS (j_GameCommandCanvas__uget_logUtil !this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START (j_GameCommandCanvas__uget_commonStrings !this))) (jgetf_FD_WIDTH (j_GameCommandCanvas__uget_canvasStrings !this))) (j_MyFontProcessor__s_defaultCharWidth_1__hO !l_font)) (jgetf_FD_HEIGHT (j_GameCommandCanvas__uget_canvasStrings !this))) (jm_getHeight_0 !l_font))) !this (jgetf_UPDATE_MEASUREMENT (j_GameCommandCanvas__uget_canvasStrings !this)));
+            jdrop (jm_putF_3__hSOS (j_GameCommandCanvas__uget_logUtil !this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START (j_GameCommandCanvas__uget_commonStrings !this))) (jgetf_FD_WIDTH (j_GameCommandCanvas__uget_canvasStrings !this))) (j_MyFontProcessor__s_defaultCharWidth_1__hO__xFont !l_font)) (jgetf_FD_HEIGHT (j_GameCommandCanvas__uget_canvasStrings !this))) (jm_getHeight_0 !l_font))) !this (jgetf_UPDATE_MEASUREMENT (j_GameCommandCanvas__uget_canvasStrings !this)));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -255,7 +255,7 @@ and j_GameCommandCanvas__m_updateMeasurement_1__pO (this:int) (p_graphics:int) :
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameCommandCanvas__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -265,7 +265,7 @@ and j_GameCommandCanvas__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int
     ) else (
       0
     )
-and j_GameCommandCanvas__m_onDisplayChangeEvent_1__pO (this:int) (p_displayChangeEvent:int) : ML int =
+and j_GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this:int) (p_displayChangeEvent:int) : ML int =
   let this = alloc this in
   let p_displayChangeEvent = alloc p_displayChangeEvent in
     let l_displayChangeEvent = alloc !p_displayChangeEvent in
@@ -276,7 +276,7 @@ and j_GameCommandCanvas__m_onDisplayChangeEvent_1__pO (this:int) (p_displayChang
       jdrop (j_GameCommandCanvas__uset_myFontProcessor !this (j_GameCommandCanvas__uget_updateMyFontProcessor !this));
       0
     )
-and j_GameCommandCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_GameCommandCanvas__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -288,7 +288,7 @@ and j_GameCommandCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : M
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setCommandListener_1__hO !this !l_cmdListener);
+        jdrop (jm_setCommandListener_1__hO__xCommandListener !this !l_cmdListener);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -306,7 +306,7 @@ and j_GameCommandCanvas__m_initMenu_0 (this:int) : ML int =
     ) else (
       jdrop (j_GameCommandCanvas__uset_menuForm !this !l_form);
       (if (!l_form <> (j_ScrollSelectionFormNoneFactory__s_getInstance_0 ())) then (
-        jdrop (jm_setMenuInputProcessor_1__hO !this (j_ImmediateCommandFormInputProcessor__new_4 (j_BasicArrayListD__new_0 ()) (-1) !this !l_form));
+        jdrop (jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor !this (j_ImmediateCommandFormInputProcessor__new_4 (j_BasicArrayListD__new_0 ()) (-1) !this !l_form));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -514,11 +514,11 @@ and j_GameCommandCanvas__m_addGameKeyEvent_3__pIIZ (this:int) (p_keyCode:int) (p
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (j_GameCommandCanvas__uget_downGameKeyEventHandler !this) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (j_GameCommandCanvas__uget_downGameKeyEventHandler !this) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (j_GameCommandCanvas__uget_downGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (j_GameCommandCanvas__uget_downGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -572,11 +572,11 @@ and j_GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ (this:int) (p_keyCode:int)
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (j_GameCommandCanvas__uget_upGameKeyEventHandler !this) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (j_GameCommandCanvas__uget_upGameKeyEventHandler !this) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (j_GameCommandCanvas__uget_upGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (j_GameCommandCanvas__uget_upGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -607,15 +607,15 @@ and j_GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ (this:int) (p_keyCode:int)
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameCommandCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_GameCommandCanvas__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_GameCommandCanvas__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_GameCommandCanvas__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_1__hO (j_GameCommandCanvas__uget_menuPaintable !this) !l_graphics);
+      jdrop (jm_paint_1__hO__xGraphics (j_GameCommandCanvas__uget_menuPaintable !this) !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -627,7 +627,7 @@ and j_GameCommandCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         )
       )
     )
-and j_GameCommandCanvas__m_setMenuInputProcessor_1__pO (this:int) (p_menuInputProcessor:int) : ML int =
+and j_GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (this:int) (p_menuInputProcessor:int) : ML int =
   let this = alloc this in
   let p_menuInputProcessor = alloc p_menuInputProcessor in
     let l_menuInputProcessor = alloc !p_menuInputProcessor in

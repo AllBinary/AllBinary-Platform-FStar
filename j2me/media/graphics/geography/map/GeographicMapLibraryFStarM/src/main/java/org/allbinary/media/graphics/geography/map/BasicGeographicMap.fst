@@ -95,7 +95,7 @@ and j_BasicGeographicMap__new_9 (p_id:int) (p_name:int) (p_cellTypeIdToGeographi
     ) else (
       !this
     )
-and j_BasicGeographicMap__m_getCellPosition_2__pIO (this:int) (p_direction:int) (p_oldGeographicMapCellPosition:int) : ML int =
+and j_BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition (this:int) (p_direction:int) (p_oldGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_direction = alloc p_direction in
   let p_oldGeographicMapCellPosition = alloc p_oldGeographicMapCellPosition in
@@ -142,7 +142,7 @@ and j_BasicGeographicMap__m_getCellPosition_2__pIO (this:int) (p_direction:int) 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicGeographicMap__m_getCellPositionNoThrow_2__pIO (this:int) (p_direction:int) (p_oldGeographicMapCellPosition:int) : ML int =
+and j_BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition (this:int) (p_direction:int) (p_oldGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_direction = alloc p_direction in
   let p_oldGeographicMapCellPosition = alloc p_oldGeographicMapCellPosition in
@@ -202,7 +202,7 @@ and j_BasicGeographicMap__m_getCellPositionNoThrow_2__pIO (this:int) (p_directio
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicGeographicMap__m_isOfFourDirections_2__pOO (this:int) (p_oldGeographicMapCellPosition:int) (p_newGeographicMapCellPosition:int) : ML int =
+and j_BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this:int) (p_oldGeographicMapCellPosition:int) (p_newGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_oldGeographicMapCellPosition = alloc p_oldGeographicMapCellPosition in
   let p_newGeographicMapCellPosition = alloc p_newGeographicMapCellPosition in
@@ -223,7 +223,7 @@ and j_BasicGeographicMap__m_isOfFourDirections_2__pOO (this:int) (p_oldGeographi
             (if not (!l_index < 4) then (
               raise JBreak
             ));
-            (if (!l_newGeographicMapCellPosition = (jm_getCellPositionNoThrow_2__hIO !this !l_index !l_oldGeographicMapCellPosition)) then (
+            (if (!l_newGeographicMapCellPosition = (jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition !this !l_index !l_oldGeographicMapCellPosition)) then (
               (jres := 1; raise JRet)
             ))
           );
@@ -310,7 +310,7 @@ and j_BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII (this:int) (p_x:in
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicGeographicMap__m_isOnMap_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
@@ -334,7 +334,7 @@ and j_BasicGeographicMap__m_isOnMap_1__pO (this:int) (p_geographicMapCellPositio
         )
       )
     )
-and j_BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO (this:int) (p_x:int) (p_y:int) (p_x2:int) (p_y2:int) (p_geographicMapCellPositionList:int) : ML int =
+and j_BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList (this:int) (p_x:int) (p_y:int) (p_x2:int) (p_y2:int) (p_geographicMapCellPositionList:int) : ML int =
   let this = alloc this in
   let p_x = alloc p_x in
   let p_y = alloc p_y in
@@ -430,7 +430,7 @@ and j_BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO (this:int) (p_x:i
         )
       )
     )
-and j_BasicGeographicMap__m_getCellPositionsAt_3__pOAA (this:int) (p_layer:int) (p_currentCellPositionArray:int) (p_cellPositionArray:int) : ML int =
+and j_BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA (this:int) (p_layer:int) (p_currentCellPositionArray:int) (p_cellPositionArray:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
   let p_currentCellPositionArray = alloc p_currentCellPositionArray in
@@ -522,7 +522,7 @@ and j_BasicGeographicMap__m_getCellTypeAtXY_2__pII (this:int) (p_x:int) (p_y:int
     if (!jexc <> 0) then (
       0
     ) else (
-      (jm_getCellTypeAt_1__hO !this !l_cellPosition)
+      (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition !this !l_cellPosition)
     )
 and j_BasicGeographicMap__m_getGeographicMapCellPositionFactory_0 (this:int) : ML int =
   let this = alloc this in
@@ -555,11 +555,11 @@ and j_BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI (this:int) (p_ce
   let p_cellTypeId = alloc p_cellTypeId in
     let l_cellTypeId = alloc !p_cellTypeId in
     (j_SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI !this !l_cellTypeId)
-and j_BasicGeographicMap__m_getCellTypeAt_1__pO (this:int) (p_cellPosition:int) : ML int =
+and j_BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
     let l_cellPosition = alloc !p_cellPosition in
-    (j_SimpleGeographicMap__m_getCellTypeAt_1__hO !this !l_cellPosition)
+    (j_SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition !this !l_cellPosition)
 and j_BasicGeographicMap__m_getForegroundBasicColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_SimpleGeographicMap__m_getForegroundBasicColor_0 !this)

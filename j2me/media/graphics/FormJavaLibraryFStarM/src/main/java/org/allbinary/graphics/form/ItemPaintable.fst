@@ -44,7 +44,7 @@ and j_ItemPaintable__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ItemPaintable__m_paint_4__pOIII (this:int) (p_graphics:int) (p_currentIndex:int) (p_x:int) (p_y:int) : ML int =
+and j_ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_currentIndex:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_currentIndex = alloc p_currentIndex in

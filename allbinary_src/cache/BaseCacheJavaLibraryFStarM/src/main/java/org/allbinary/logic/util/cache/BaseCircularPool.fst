@@ -68,7 +68,7 @@ and j_BaseCircularPool__m_getNextInstance_0 (this:int) : ML int =
         !l_anyType
       )
     )
-and j_BaseCircularPool__m_init_1__pO (this:int) (p_allBinaryObjectFactoryInterface:int) : ML int =
+and j_BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface (this:int) (p_allBinaryObjectFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_allBinaryObjectFactoryInterface = alloc p_allBinaryObjectFactoryInterface in
     let l_allBinaryObjectFactoryInterface = alloc !p_allBinaryObjectFactoryInterface in

@@ -70,7 +70,7 @@ and j_RTSLayerCompositePaintable__new_1 (p_upgradableRTSLayerHudPaintable:int) :
     ) else (
       !this
     )
-and j_RTSLayerCompositePaintable__m_update_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
   let jres = alloc 0 in
@@ -101,7 +101,7 @@ and j_RTSLayerCompositePaintable__m_update_1__pO (this:int) (p_rtsLayer:int) : M
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_RTSLayerCompositePaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_RTSLayerCompositePaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

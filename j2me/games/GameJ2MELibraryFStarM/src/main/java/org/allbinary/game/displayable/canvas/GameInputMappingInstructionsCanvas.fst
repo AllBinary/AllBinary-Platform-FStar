@@ -112,7 +112,7 @@ and j_GameInputMappingInstructionsCanvas__new_2 (p_commandListener:int) (p_allBi
     ) else (
       !this
     )
-and j_GameInputMappingInstructionsCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -124,7 +124,7 @@ and j_GameInputMappingInstructionsCanvas__m_initCommands_1__pO (this:int) (p_cmd
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setCommandListener_1__hO !this !l_cmdListener);
+        jdrop (jm_setCommandListener_1__hO__xCommandListener !this !l_cmdListener);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -132,15 +132,15 @@ and j_GameInputMappingInstructionsCanvas__m_initCommands_1__pO (this:int) (p_cmd
         )
       )
     )
-and j_GameInputMappingInstructionsCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_GameInputMappingInstructionsCanvas__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_GameInputMappingInstructionsCanvas__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_1__hO (j_GameInputMappingInstructionsCanvas__uget_colorFillPaintable !this) !l_graphics);
+      jdrop (jm_paint_1__hO__xGraphics (j_GameInputMappingInstructionsCanvas__uget_colorFillPaintable !this) !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -164,7 +164,7 @@ and j_GameInputMappingInstructionsCanvas__m_paint_1__pO (this:int) (p_graphics:i
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  jdrop (j_GameCommandCanvas__m_paint_1__hO !this !l_graphics);
+                  jdrop (j_GameCommandCanvas__m_paint_1__hO__xGraphics !this !l_graphics);
                   if (!jexc <> 0) then (
                     0
                   ) else (

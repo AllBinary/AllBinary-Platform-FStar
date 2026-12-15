@@ -63,7 +63,7 @@ and j_BasicGeographicMapUtil__new_0 () : ML int =
 and j_BasicGeographicMapUtil__s_getInstance_0 () : ML int =
     jdrop (j_BasicGeographicMapUtil__clinit ());
     (j_BasicGeographicMapUtil__sget_instance ())
-and j_BasicGeographicMapUtil__m_getBorderingRow_2__pIO (this:int) (p_direction:int) (p_oldGeographicMapCellPosition:int) : ML int =
+and j_BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition (this:int) (p_direction:int) (p_oldGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_direction = alloc p_direction in
   let p_oldGeographicMapCellPosition = alloc p_oldGeographicMapCellPosition in
@@ -111,7 +111,7 @@ and j_BasicGeographicMapUtil__m_getBorderingRow_2__pIO (this:int) (p_direction:i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicGeographicMapUtil__m_getBorderingColumn_2__pIO (this:int) (p_direction:int) (p_oldGeographicMapCellPosition:int) : ML int =
+and j_BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition (this:int) (p_direction:int) (p_oldGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_direction = alloc p_direction in
   let p_oldGeographicMapCellPosition = alloc p_oldGeographicMapCellPosition in
@@ -159,7 +159,7 @@ and j_BasicGeographicMapUtil__m_getBorderingColumn_2__pIO (this:int) (p_directio
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicGeographicMapUtil__m_isSameCellPosition_2__pOO (this:int) (p_fromGeographicMapCellPosition:int) (p_toGeographicMapCellPosition:int) : ML int =
+and j_BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this:int) (p_fromGeographicMapCellPosition:int) (p_toGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_fromGeographicMapCellPosition = alloc p_fromGeographicMapCellPosition in
   let p_toGeographicMapCellPosition = alloc p_toGeographicMapCellPosition in
@@ -190,7 +190,7 @@ and j_BasicGeographicMapUtil__m_isSameCellPosition_2__pOO (this:int) (p_fromGeog
         )
       )
     )
-and j_BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA (this:int) (p_geographicMapInterfaceArray:int) : ML int =
+and j_BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA (this:int) (p_geographicMapInterfaceArray:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
     let l_geographicMapInterfaceArray = alloc !p_geographicMapInterfaceArray in
@@ -198,9 +198,9 @@ and j_BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA (this:int) 
     if (!jexc <> 0) then (
       0
     ) else (
-      (jm_getAllBinaryTiledLayerArray_3__hAAI !this !l_geographicMapInterfaceArray !l_tiledLayerArray 0)
+      (jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int !this !l_geographicMapInterfaceArray !l_tiledLayerArray 0)
     )
-and j_BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI (this:int) (p_geographicMapInterfaceArray:int) (p_tiledLayerArray:int) (p_startIndex:int) : ML int =
+and j_BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int (this:int) (p_geographicMapInterfaceArray:int) (p_tiledLayerArray:int) (p_startIndex:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_tiledLayerArray = alloc p_tiledLayerArray in
@@ -241,7 +241,7 @@ and j_BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI (this:int) (
     ) else (
       !l_tiledLayerArray
     )
-and j_BasicGeographicMapUtil__m_move_3__pAII (this:int) (p_geographicMapInterfaceArray:int) (p_dx:int) (p_dy:int) : ML int =
+and j_BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int (this:int) (p_geographicMapInterfaceArray:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_dx = alloc p_dx in
@@ -281,7 +281,7 @@ and j_BasicGeographicMapUtil__m_move_3__pAII (this:int) (p_geographicMapInterfac
     ) else (
       0
     )
-and j_BasicGeographicMapUtil__m_setPosition_3__pAII (this:int) (p_geographicMapInterfaceArray:int) (p_x:int) (p_y:int) : ML int =
+and j_BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int (this:int) (p_geographicMapInterfaceArray:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_x = alloc p_x in

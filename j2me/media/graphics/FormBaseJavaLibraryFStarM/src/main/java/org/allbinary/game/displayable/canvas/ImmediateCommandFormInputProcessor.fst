@@ -64,7 +64,7 @@ and j_ImmediateCommandFormInputProcessor__new_4 (p_gameKeyEventList:int) (p_play
     ) else (
       !this
     )
-and j_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
   let jres = alloc 0 in
@@ -74,7 +74,7 @@ and j_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO (this:int)
       let rec jloop1 () : ML unit =
         if true then (
           (
-            jdrop (j_CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO !this !l_gameKeyEvent);
+            jdrop (j_CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -109,7 +109,7 @@ and j_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO (this:int)
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
   let jres = alloc 0 in
@@ -119,7 +119,7 @@ and j_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO (this:int) 
       let rec jloop1 () : ML unit =
         if true then (
           (
-            jdrop (j_CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO !this !l_gameKeyEvent);
+            jdrop (j_CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -154,7 +154,7 @@ and j_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO (this:int) 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
   let jres = alloc 0 in
@@ -164,7 +164,7 @@ and j_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO (this:int) (p
       let rec jloop1 () : ML unit =
         if true then (
           (
-            jdrop (j_CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO !this !l_gameKeyEvent);
+            jdrop (j_CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -199,7 +199,7 @@ and j_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO (this:int) (p
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO (this:int) (p_motionGestureEvent:int) : ML int =
+and j_ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_motionGestureEvent:int) : ML int =
   let this = alloc this in
   let p_motionGestureEvent = alloc p_motionGestureEvent in
   let jres = alloc 0 in
@@ -209,7 +209,7 @@ and j_ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO (this:int
       let rec jloop1 () : ML unit =
         if true then (
           (
-            jdrop (j_CommandFormInputProcessor__m_onMotionGestureEvent_1__hO !this !l_motionGestureEvent);
+            jdrop (j_CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent !this !l_motionGestureEvent);
             (if (!jexc <> 0) then (
               raise JBreak
             ));

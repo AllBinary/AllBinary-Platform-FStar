@@ -89,7 +89,7 @@ and j_ProgressMidlet__m_exitProgress_1__pZ (this:int) (p_isProgress:int) : ML in
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_runTask_1__hO !l_primaryThreadPool !l_runnable);
+              jdrop (jm_runTask_1__hO__xRunnable !l_primaryThreadPool !l_runnable);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));

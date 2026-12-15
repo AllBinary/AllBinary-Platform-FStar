@@ -338,7 +338,7 @@ and j_ScrollMapPlayerGameInput__m_processInputKey_1__pI (this:int) (p_key:int) :
     ) else (
       0
     )
-and j_ScrollMapPlayerGameInput__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let jres = alloc 0 in
@@ -355,15 +355,15 @@ and j_ScrollMapPlayerGameInput__m_processInput_1__pO (this:int) (p_layerManager:
             let l_key = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N81940 = alloc true in
+              let jfirst_N82018 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N81940 then (
+                      (if not !jfirst_N82018 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N81940 := false;
+                      jfirst_N82018 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));

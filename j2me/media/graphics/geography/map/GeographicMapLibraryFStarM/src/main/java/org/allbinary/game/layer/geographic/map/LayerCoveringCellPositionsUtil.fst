@@ -63,7 +63,7 @@ and j_LayerCoveringCellPositionsUtil__new_0 () : ML int =
 and j_LayerCoveringCellPositionsUtil__s_getInstance_0 () : ML int =
     jdrop (j_LayerCoveringCellPositionsUtil__clinit ());
     (j_LayerCoveringCellPositionsUtil__sget_instance ())
-and j_LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO (this:int) (p_geographicMapInterface:int) (p_layerInterface:int) (p_x:int) (p_y:int) (p_reusableList:int) : ML int =
+and j_LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList (this:int) (p_geographicMapInterface:int) (p_layerInterface:int) (p_x:int) (p_y:int) (p_reusableList:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_layerInterface = alloc p_layerInterface in
@@ -79,9 +79,9 @@ and j_LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO (this:int) (p_geograp
     if (!jexc <> 0) then (
       0
     ) else (
-      (jm_getAll_4__hOOOO !this !l_geographicMapInterface !l_topLeftGeographicMapCellPosition !l_layerInterface !l_reusableList)
+      (jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList !this !l_geographicMapInterface !l_topLeftGeographicMapCellPosition !l_layerInterface !l_reusableList)
     )
-and j_LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO (this:int) (p_geographicMapInterface:int) (p_topLeftGeographicMapCellPosition:int) (p_layerInterface:int) (p_reusableList:int) : ML int =
+and j_LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList (this:int) (p_geographicMapInterface:int) (p_topLeftGeographicMapCellPosition:int) (p_layerInterface:int) (p_reusableList:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_topLeftGeographicMapCellPosition = alloc p_topLeftGeographicMapCellPosition in
@@ -109,7 +109,7 @@ and j_LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO (this:int) (p_geographic
           (if (!l_rows = 0) then (
             l_rows := 1
           ));
-          (jm_getAll_5__hOOIIO (j_LayerCoveringCellPositionsUtil__uget_cellPositionsUtil !this) !l_geographicMapInterface !l_topLeftGeographicMapCellPosition !l_columns !l_rows !l_reusableList)
+          (jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList (j_LayerCoveringCellPositionsUtil__uget_cellPositionsUtil !this) !l_geographicMapInterface !l_topLeftGeographicMapCellPosition !l_columns !l_rows !l_reusableList)
         )
       )
     )

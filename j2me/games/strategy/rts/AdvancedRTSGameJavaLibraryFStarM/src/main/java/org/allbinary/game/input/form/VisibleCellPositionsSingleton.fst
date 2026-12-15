@@ -99,7 +99,7 @@ and j_VisibleCellPositionsSingleton__new_0 () : ML int =
     ) else (
       !this
     )
-and j_VisibleCellPositionsSingleton__m_init_1__pO (this:int) (p_simpleTiledLayer:int) : ML int =
+and j_VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer (this:int) (p_simpleTiledLayer:int) : ML int =
   let this = alloc this in
   let p_simpleTiledLayer = alloc p_simpleTiledLayer in
     let l_simpleTiledLayer = alloc !p_simpleTiledLayer in
@@ -125,7 +125,7 @@ and j_VisibleCellPositionsSingleton__m_init_1__pO (this:int) (p_simpleTiledLayer
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_setSimpleTiledLayer_1__hO !this !l_simpleTiledLayer);
+              jdrop (jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer !this !l_simpleTiledLayer);
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -136,7 +136,7 @@ and j_VisibleCellPositionsSingleton__m_init_1__pO (this:int) (p_simpleTiledLayer
         )
       )
     )
-and j_VisibleCellPositionsSingleton__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -146,13 +146,13 @@ and j_VisibleCellPositionsSingleton__m_onEvent_1__pO (this:int) (p_eventObject:i
     ) else (
       0
     )
-and j_VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO (this:int) (p_event:int) : ML int =
+and j_VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent (this:int) (p_event:int) : ML int =
   let this = alloc this in
   let p_event = alloc p_event in
     let l_event = alloc !p_event in
     jdrop (j_VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer !this (j_VisibleCellPositionsSingleton__uget_simpleTiledLayer !this));
     0
-and j_VisibleCellPositionsSingleton__m_onMoveEvent_1__pO (this:int) (p_scrollMapEvent:int) : ML int =
+and j_VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent (this:int) (p_scrollMapEvent:int) : ML int =
   let this = alloc this in
   let p_scrollMapEvent = alloc p_scrollMapEvent in
     let l_scrollMapEvent = alloc !p_scrollMapEvent in
@@ -162,7 +162,7 @@ and j_VisibleCellPositionsSingleton__m_onMoveEvent_1__pO (this:int) (p_scrollMap
     ) else (
       0
     )
-and j_VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO (this:int) (p_list:int) : ML int =
+and j_VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -199,7 +199,7 @@ and j_VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO (this:in
     ) else (
       0
     )
-and j_VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO (this:int) (p_list:int) : ML int =
+and j_VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -309,7 +309,7 @@ and j_VisibleCellPositionsSingleton__m_shouldProcess_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_VisibleCellPositionsSingleton__m_addCellPositions_1__pO (this:int) (p_list:int) : ML int =
+and j_VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -346,7 +346,7 @@ and j_VisibleCellPositionsSingleton__m_addCellPositions_1__pO (this:int) (p_list
     ) else (
       0
     )
-and j_VisibleCellPositionsSingleton__m_isVisible_1__pO (this:int) (p_cellPosition:int) : ML int =
+and j_VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition (this:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
     let l_cellPosition = alloc !p_cellPosition in
@@ -367,7 +367,7 @@ and j_VisibleCellPositionsSingleton__m_move_2__pII (this:int) (p_dx:int) (p_dy:i
     ) else (
       0
     )
-and j_VisibleCellPositionsSingleton__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -377,7 +377,7 @@ and j_VisibleCellPositionsSingleton__m_paint_1__pO (this:int) (p_graphics:int) :
     ) else (
       0
     )
-and j_VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO (this:int) (p_simpleTiledLayer:int) : ML int =
+and j_VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer (this:int) (p_simpleTiledLayer:int) : ML int =
   let this = alloc this in
   let p_simpleTiledLayer = alloc p_simpleTiledLayer in
     let l_simpleTiledLayer = alloc !p_simpleTiledLayer in

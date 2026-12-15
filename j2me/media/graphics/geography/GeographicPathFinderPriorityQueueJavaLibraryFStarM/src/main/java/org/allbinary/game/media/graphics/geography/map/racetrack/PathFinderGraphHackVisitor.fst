@@ -57,7 +57,7 @@ and j_PathFinderGraphHackVisitor__new_4 (p_geographicMapInterface:int) (p_edgeMi
     ) else (
       !this
     )
-and j_PathFinderGraphHackVisitor__m_visit_3__pOOO (this:int) (p_graph:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) : ML int =
+and j_PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList (this:int) (p_graph:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) : ML int =
   let this = alloc this in
   let p_graph = alloc p_graph in
   let p_startPathFindingNodeList = alloc p_startPathFindingNodeList in
@@ -65,15 +65,15 @@ and j_PathFinderGraphHackVisitor__m_visit_3__pOOO (this:int) (p_graph:int) (p_st
     let l_graph = alloc !p_graph in
     let l_startPathFindingNodeList = alloc !p_startPathFindingNodeList in
     let l_endPathFindingNodeList = alloc !p_endPathFindingNodeList in
-    jdrop (jm_fixStart_2__hOO !this !l_graph !l_startPathFindingNodeList);
+    jdrop (jm_fixStart_2__hOO__xAny_BasicArrayList !this !l_graph !l_startPathFindingNodeList);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_fixEnd_2__hOO !this !l_graph !l_endPathFindingNodeList);
+      jdrop (jm_fixEnd_2__hOO__xAny_BasicArrayList !this !l_graph !l_endPathFindingNodeList);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_fixOverPassEdges_1__hO !this !l_graph);
+        jdrop (jm_fixOverPassEdges_1__hO__xAny !this !l_graph);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -81,26 +81,26 @@ and j_PathFinderGraphHackVisitor__m_visit_3__pOOO (this:int) (p_graph:int) (p_st
         )
       )
     )
-and j_PathFinderGraphHackVisitor__m_fixStart_2__pOO (this:int) (p_graph:int) (p_startPathFindingNodeList:int) : ML int =
+and j_PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList (this:int) (p_graph:int) (p_startPathFindingNodeList:int) : ML int =
   let this = alloc this in
   let p_graph = alloc p_graph in
   let p_startPathFindingNodeList = alloc p_startPathFindingNodeList in
     let l_graph = alloc !p_graph in
     let l_startPathFindingNodeList = alloc !p_startPathFindingNodeList in
     0
-and j_PathFinderGraphHackVisitor__m_fixEnd_2__pOO (this:int) (p_graph:int) (p_endPathFindingNodeList:int) : ML int =
+and j_PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList (this:int) (p_graph:int) (p_endPathFindingNodeList:int) : ML int =
   let this = alloc this in
   let p_graph = alloc p_graph in
   let p_endPathFindingNodeList = alloc p_endPathFindingNodeList in
     let l_graph = alloc !p_graph in
     let l_endPathFindingNodeList = alloc !p_endPathFindingNodeList in
     0
-and j_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO (this:int) (p_graph:int) : ML int =
+and j_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny (this:int) (p_graph:int) : ML int =
   let this = alloc this in
   let p_graph = alloc p_graph in
     let l_graph = alloc !p_graph in
     0
-and j_PathFinderGraphHackVisitor__m_fixPath_3__pOOO (this:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) (p_pathList:int) : ML int =
+and j_PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList (this:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) (p_pathList:int) : ML int =
   let this = alloc this in
   let p_startPathFindingNodeList = alloc p_startPathFindingNodeList in
   let p_endPathFindingNodeList = alloc p_endPathFindingNodeList in
@@ -109,12 +109,12 @@ and j_PathFinderGraphHackVisitor__m_fixPath_3__pOOO (this:int) (p_startPathFindi
     let l_endPathFindingNodeList = alloc !p_endPathFindingNodeList in
     let l_pathList = alloc !p_pathList in
     0
-and j_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO (this:int) (p_pathList:int) : ML int =
+and j_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList (this:int) (p_pathList:int) : ML int =
   let this = alloc this in
   let p_pathList = alloc p_pathList in
     let l_pathList = alloc !p_pathList in
     0
-and j_PathFinderGraphHackVisitor__m_isValid_1__pO (this:int) (p_graphPath:int) : ML int =
+and j_PathFinderGraphHackVisitor__m_isValid_1__pO__xAny (this:int) (p_graphPath:int) : ML int =
   let this = alloc this in
   let p_graphPath = alloc p_graphPath in
     let l_graphPath = alloc !p_graphPath in

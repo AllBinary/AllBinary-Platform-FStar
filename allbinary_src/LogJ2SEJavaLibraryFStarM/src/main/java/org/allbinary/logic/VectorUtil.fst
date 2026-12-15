@@ -57,13 +57,13 @@ and j_VectorUtil__new_0 () : ML int =
 and j_VectorUtil__s_getInstance_0 () : ML int =
     jdrop (j_VectorUtil__clinit ());
     (j_VectorUtil__sget_instance ())
-and j_VectorUtil__m_getSize_1__pO (this:int) (p_anyType:int) : ML int =
+and j_VectorUtil__m_getSize_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
     let l_vector = alloc !l_anyType in
     (jm_size_0 !l_vector)
-and j_VectorUtil__m_elementAt_2__pOI (this:int) (p_anyType:int) (p_index:int) : ML int =
+and j_VectorUtil__m_elementAt_2__pOI__xAny_int (this:int) (p_anyType:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let p_index = alloc p_index in

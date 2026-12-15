@@ -65,13 +65,13 @@ and j_TrackingEventCircularStaticPool__s_getInstance_0 () : ML int =
     (j_TrackingEventCircularStaticPool__sget_instance ())
 and j_TrackingEventCircularStaticPool__m_init_0 (this:int) : ML int =
   let this = alloc this in
-    jdrop (jm_initAllBinaryEventCircularPool_1__hO (j_TrackingEventCircularStaticPool__uget_EVENT_POOL !this) (j_TrackingEventFactory__new_0 ()));
+    jdrop (jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory (j_TrackingEventCircularStaticPool__uget_EVENT_POOL !this) (j_TrackingEventFactory__new_0 ()));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_TrackingEventCircularStaticPool__m_getNextInstance_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
@@ -79,7 +79,7 @@ and j_TrackingEventCircularStaticPool__m_getNextInstance_1__pO (this:int) (p_lay
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setLayerInterfaceForCircularStaticPool_1__hO !l_trackingEvent !l_layerInterface);
+      jdrop (jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer !l_trackingEvent !l_layerInterface);
       if (!jexc <> 0) then (
         0
       ) else (

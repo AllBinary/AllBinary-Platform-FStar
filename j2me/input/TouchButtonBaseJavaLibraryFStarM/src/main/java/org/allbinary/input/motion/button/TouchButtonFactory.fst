@@ -88,7 +88,7 @@ and j_TouchButtonFactory__m_defaultList_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_TouchButtonFactory__m_toggle_2__pZO (this:int) (p_save:int) (p_list:int) : ML int =
+and j_TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList (this:int) (p_save:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_save = alloc p_save in
   let p_list = alloc p_list in
@@ -114,7 +114,7 @@ and j_TouchButtonFactory__m_toggle_2__pZO (this:int) (p_save:int) (p_list:int) :
       ))
     ));
     0
-and j_TouchButtonFactory__m_setList_1__pO (this:int) (p_list:int) : ML int =
+and j_TouchButtonFactory__m_setList_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let jres = alloc 0 in

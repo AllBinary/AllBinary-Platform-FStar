@@ -151,7 +151,7 @@ and j_CaptionIndexedAnimation__m_getFrame_0 (this:int) : ML int =
 and j_CaptionIndexedAnimation__m_getSize_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getSize_0 (j_CaptionIndexedAnimation__uget_movieIndexedAnimationInterface !this))
-and j_CaptionIndexedAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_CaptionIndexedAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in
@@ -159,7 +159,7 @@ and j_CaptionIndexedAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) :
 and j_CaptionIndexedAnimation__m_getSequence_0 (this:int) : ML int =
   let this = alloc this in
     (j_PrimitiveIntUtil__s_getArrayInstance_0 ())
-and j_CaptionIndexedAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_CaptionIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -167,18 +167,18 @@ and j_CaptionIndexedAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_
     let l_graphics = alloc !p_graphics in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_paintXY_3__hOII (j_CaptionIndexedAnimation__uget_animationInterface !this) !l_graphics (ji (jw (!l_x + (j_CaptionIndexedAnimation__uget_captionDx !this)))) (ji (jw (!l_y + (j_CaptionIndexedAnimation__uget_captionDy !this)))));
+    jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_CaptionIndexedAnimation__uget_animationInterface !this) !l_graphics (ji (jw (!l_x + (j_CaptionIndexedAnimation__uget_captionDx !this)))) (ji (jw (!l_y + (j_CaptionIndexedAnimation__uget_captionDy !this)))));
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintXY_3__hOII (j_CaptionIndexedAnimation__uget_movieIndexedAnimationInterface !this) !l_graphics (ji (jw ((ji (jw (!l_x + (j_CaptionIndexedAnimation__uget_captionDx !this)))) + (j_CaptionIndexedAnimation__uget_dx !this)))) (ji (jw ((ji (jw (!l_y + (j_CaptionIndexedAnimation__uget_captionDy !this)))) + (j_CaptionIndexedAnimation__uget_dy !this)))));
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_CaptionIndexedAnimation__uget_movieIndexedAnimationInterface !this) !l_graphics (ji (jw ((ji (jw (!l_x + (j_CaptionIndexedAnimation__uget_captionDx !this)))) + (j_CaptionIndexedAnimation__uget_dx !this)))) (ji (jw ((ji (jw (!l_y + (j_CaptionIndexedAnimation__uget_captionDy !this)))) + (j_CaptionIndexedAnimation__uget_dy !this)))));
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -188,11 +188,11 @@ and j_CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII (this:int) (p_graphics:
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
     let l_z = alloc !p_z in
-    jdrop (jm_paintThreedXYZ_4__hOIII (j_CaptionIndexedAnimation__uget_animationInterface !this) !l_graphics (ji (jw (!l_x + (j_CaptionIndexedAnimation__uget_captionDx !this)))) (ji (jw (!l_y + (j_CaptionIndexedAnimation__uget_captionDy !this)))) !l_z);
+    jdrop (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (j_CaptionIndexedAnimation__uget_animationInterface !this) !l_graphics (ji (jw (!l_x + (j_CaptionIndexedAnimation__uget_captionDx !this)))) (ji (jw (!l_y + (j_CaptionIndexedAnimation__uget_captionDy !this)))) !l_z);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintThreedXYZ_4__hOIII (j_CaptionIndexedAnimation__uget_movieIndexedAnimationInterface !this) !l_graphics (ji (jw ((ji (jw (!l_x + (j_CaptionIndexedAnimation__uget_captionDx !this)))) + (j_CaptionIndexedAnimation__uget_dx !this)))) (ji (jw ((ji (jw (!l_y + (j_CaptionIndexedAnimation__uget_captionDy !this)))) + (j_CaptionIndexedAnimation__uget_dy !this)))) !l_z);
+      jdrop (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (j_CaptionIndexedAnimation__uget_movieIndexedAnimationInterface !this) !l_graphics (ji (jw ((ji (jw (!l_x + (j_CaptionIndexedAnimation__uget_captionDx !this)))) + (j_CaptionIndexedAnimation__uget_dx !this)))) (ji (jw ((ji (jw (!l_y + (j_CaptionIndexedAnimation__uget_captionDy !this)))) + (j_CaptionIndexedAnimation__uget_dy !this)))) !l_z);
       if (!jexc <> 0) then (
         0
       ) else (

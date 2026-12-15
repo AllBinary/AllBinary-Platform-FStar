@@ -87,7 +87,7 @@ and j_HelpPaintable__new_3 (p_title:int) (p_backgroundBasicColor:int) (p_basicCo
     ) else (
       !this
     )
-and j_HelpPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_HelpPaintable__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -141,7 +141,7 @@ and j_HelpPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML 
         )
       )
     )
-and j_HelpPaintable__m_setInputInfoP_1__pA (this:int) (p_inputInfo:int) : ML int =
+and j_HelpPaintable__m_setInputInfoP_1__pA__xStringA (this:int) (p_inputInfo:int) : ML int =
   let this = alloc this in
   let p_inputInfo = alloc p_inputInfo in
     let l_inputInfo = alloc !p_inputInfo in
@@ -153,11 +153,11 @@ and j_HelpPaintable__m_setInputInfoP_1__pA (this:int) (p_inputInfo:int) : ML int
       jdrop (j_HelpPaintable__uset_myFontProcessor !this (j_HelpPaintable__uget_updateMyFontProcessor !this));
       0
     )
-and j_HelpPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_HelpPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_HelpPaintable__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_HelpPaintable__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (

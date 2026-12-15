@@ -86,7 +86,7 @@ and j_ResourceUtil__m_setLoadingPaths_2__pSS (this:int) (p_path:int) (p_ext:int)
     ) else (
       0
     )
-and j_ResourceUtil__m_setClassLoader_1__pO (this:int) (p_classLoader:int) : ML int =
+and j_ResourceUtil__m_setClassLoader_1__pO__xClassLoader (this:int) (p_classLoader:int) : ML int =
   let this = alloc this in
   let p_classLoader = alloc p_classLoader in
     let l_classLoader = alloc !p_classLoader in
@@ -173,7 +173,7 @@ and j_ResourceUtil__m_getResourceAsStreamAtStart_2__pSI (this:int) (p_resource:i
         )
       )
     )
-and j_ResourceUtil__m_addResource_2__pSO (this:int) (p_resource:int) (p_value:int) : ML int =
+and j_ResourceUtil__m_addResource_2__pSO__xString_Integer (this:int) (p_resource:int) (p_value:int) : ML int =
   let this = alloc this in
   let p_resource = alloc p_resource in
   let p_value = alloc p_value in

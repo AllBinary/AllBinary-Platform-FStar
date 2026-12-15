@@ -85,49 +85,49 @@ and j_AdvancedPlayerOwnedRTSLayers__new_0 () : ML int =
     ) else (
       !this
     )
-and j_AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
-    jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_unitsList !this) !l_rtsLayer);
+    jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_unitsList !this) !l_rtsLayer);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
+      jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
-    jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_waypointsList !this) !l_rtsLayer);
+    jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_waypointsList !this) !l_rtsLayer);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
+      jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
-    jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_baseList !this) !l_rtsLayer);
+    jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_baseList !this) !l_rtsLayer);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_rtsLayer);
+      jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_rtsLayer);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
+        jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -135,19 +135,19 @@ and j_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO (this:int) (p_rtsLayer:int) 
         )
       )
     )
-and j_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
-    jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_garrisonList !this) !l_rtsLayer);
+    jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_garrisonList !this) !l_rtsLayer);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_rtsLayer);
+      jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_rtsLayer);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
+        jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -155,19 +155,19 @@ and j_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO (this:int) (p_rtsLayer:i
         )
       )
     )
-and j_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
-    jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_houseList !this) !l_rtsLayer);
+    jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_houseList !this) !l_rtsLayer);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_rtsLayer);
+      jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_rtsLayer);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
+        jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -175,19 +175,19 @@ and j_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO (this:int) (p_rtsLayer:int)
         )
       )
     )
-and j_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
-    jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_labList !this) !l_rtsLayer);
+    jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_labList !this) !l_rtsLayer);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_rtsLayer);
+      jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_rtsLayer);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
+        jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -195,19 +195,19 @@ and j_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO (this:int) (p_rtsLayer:int) :
         )
       )
     )
-and j_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
-    jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_factoryList !this) !l_rtsLayer);
+    jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_factoryList !this) !l_rtsLayer);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_rtsLayer);
+      jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_rtsLayer);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
+        jdrop (jm_add_1__hO__xRTSLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_rtsLayer);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -215,30 +215,30 @@ and j_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO (this:int) (p_rtsLayer:in
         )
       )
     )
-and j_AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO (this:int) (p_gameLayer:int) : ML int =
+and j_AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer (this:int) (p_gameLayer:int) : ML int =
   let this = alloc this in
   let p_gameLayer = alloc p_gameLayer in
     let l_gameLayer = alloc !p_gameLayer in
-    jdrop (jm_remove_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_unitsList !this) !l_gameLayer);
+    jdrop (jm_remove_1__hO__xAllBinaryGameLayer (j_AdvancedPlayerOwnedRTSLayers__uget_unitsList !this) !l_gameLayer);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_remove_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_gameLayer);
+      jdrop (jm_remove_1__hO__xAllBinaryGameLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_gameLayer);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO (this:int) (p_gameLayer:int) : ML int =
+and j_AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer (this:int) (p_gameLayer:int) : ML int =
   let this = alloc this in
   let p_gameLayer = alloc p_gameLayer in
     let l_gameLayer = alloc !p_gameLayer in
-    jdrop (jm_remove_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_waypointsList !this) !l_gameLayer);
+    jdrop (jm_remove_1__hO__xAllBinaryGameLayer (j_AdvancedPlayerOwnedRTSLayers__uget_waypointsList !this) !l_gameLayer);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_remove_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_gameLayer);
+      jdrop (jm_remove_1__hO__xAllBinaryGameLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_gameLayer);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -269,42 +269,42 @@ and j_AdvancedPlayerOwnedRTSLayers__m_getFactoryList_0 (this:int) : ML int =
 and j_AdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0 (this:int) : ML int =
   let this = alloc this in
     (ji (jw ((ji (jw ((ji (jw ((ji (jw ((jm_size_0 (j_AdvancedPlayerOwnedRTSLayers__uget_baseList !this)) + (jm_size_0 (j_AdvancedPlayerOwnedRTSLayers__uget_garrisonList !this))))) + (jm_size_0 (j_AdvancedPlayerOwnedRTSLayers__uget_houseList !this))))) + (jm_size_0 (j_AdvancedPlayerOwnedRTSLayers__uget_labList !this))))) + (jm_size_0 (j_AdvancedPlayerOwnedRTSLayers__uget_factoryList !this)))))
-and j_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let jres = alloc 0 in
   (try jres := (
     let l_layerInterface = alloc !p_layerInterface in
-    jdrop (jm_add_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_layerInterface);
+    jdrop (jm_add_1__hO__xAllBinaryGameLayer (j_AdvancedPlayerOwnedRTSLayers__uget_buildingList !this) !l_layerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
-      (if (jm_remove_1__hO (jm_getBaseList_0 !this) !l_layerInterface <> 0) then (
-        jdrop (jm_remove_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_layerInterface);
+      (if (jm_remove_1__hO__xAllBinaryGameLayer (jm_getBaseList_0 !this) !l_layerInterface <> 0) then (
+        jdrop (jm_remove_1__hO__xAllBinaryGameLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_layerInterface);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
       ) else (
-        (if (jm_remove_1__hO (jm_getFactoryList_0 !this) !l_layerInterface <> 0) then (
-          jdrop (jm_remove_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_layerInterface);
+        (if (jm_remove_1__hO__xAllBinaryGameLayer (jm_getFactoryList_0 !this) !l_layerInterface <> 0) then (
+          jdrop (jm_remove_1__hO__xAllBinaryGameLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_layerInterface);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
         ) else (
-          (if (jm_remove_1__hO (jm_getGarrisonList_0 !this) !l_layerInterface <> 0) then (
-            jdrop (jm_remove_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_layerInterface);
+          (if (jm_remove_1__hO__xAllBinaryGameLayer (jm_getGarrisonList_0 !this) !l_layerInterface <> 0) then (
+            jdrop (jm_remove_1__hO__xAllBinaryGameLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_layerInterface);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
           ) else (
-            (if (jm_remove_1__hO (jm_getLabList_0 !this) !l_layerInterface <> 0) then (
-              jdrop (jm_remove_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_layerInterface);
+            (if (jm_remove_1__hO__xAllBinaryGameLayer (jm_getLabList_0 !this) !l_layerInterface <> 0) then (
+              jdrop (jm_remove_1__hO__xAllBinaryGameLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_layerInterface);
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ))
             ) else (
-              (if (jm_remove_1__hO (jm_getHouseList_0 !this) !l_layerInterface <> 0) then (
-                jdrop (jm_remove_1__hO (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_layerInterface);
+              (if (jm_remove_1__hO__xAllBinaryGameLayer (jm_getHouseList_0 !this) !l_layerInterface <> 0) then (
+                jdrop (jm_remove_1__hO__xAllBinaryGameLayer (j_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList !this) !l_layerInterface);
                 (if (!jexc <> 0) then (
                   (jres := 0; raise JRet)
                 ))

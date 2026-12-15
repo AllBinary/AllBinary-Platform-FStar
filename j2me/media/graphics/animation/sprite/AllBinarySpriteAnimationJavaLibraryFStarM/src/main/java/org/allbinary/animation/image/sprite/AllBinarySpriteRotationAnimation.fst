@@ -85,26 +85,26 @@ and j_AllBinarySpriteRotationAnimation__m_previousRotation_0 (this:int) : ML int
         0
       )
     )
-and j_AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO (this:int) (p_direction:int) : ML int =
+and j_AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection (this:int) (p_direction:int) : ML int =
   let this = alloc this in
   let p_direction = alloc p_direction in
     let l_direction = alloc !p_direction in
-    let l_angle = alloc (jm_getFrameAngle_1__hO (j_AllBinarySpriteRotationAnimation__uget_directionUtil !this) !l_direction) in
+    let l_angle = alloc (jm_getFrameAngle_1__hO__xDirection (j_AllBinarySpriteRotationAnimation__uget_directionUtil !this) !l_direction) in
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_adjustFrameToAngle_1__hO !this !l_angle);
+      jdrop (jm_adjustFrameToAngle_1__hO__xAngle !this !l_angle);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO (this:int) (p_angle:int) : ML int =
+and j_AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle (this:int) (p_angle:int) : ML int =
   let this = alloc this in
   let p_angle = alloc p_angle in
     let l_angle = alloc !p_angle in
-    jdrop (jm_adjustFrameToAngle_1__hO !this !l_angle);
+    jdrop (jm_adjustFrameToAngle_1__hO__xAngle !this !l_angle);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -125,7 +125,7 @@ and j_AllBinarySpriteRotationAnimation__m_setFrame_1__pI (this:int) (p_index:int
         0
       )
     )
-and j_AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO (this:int) (p_angle:int) : ML int =
+and j_AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle (this:int) (p_angle:int) : ML int =
   let this = alloc this in
   let p_angle = alloc p_angle in
     let l_angle = alloc !p_angle in

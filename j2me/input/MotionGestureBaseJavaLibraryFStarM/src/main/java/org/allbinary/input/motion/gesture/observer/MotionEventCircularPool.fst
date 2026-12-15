@@ -52,7 +52,7 @@ and j_MotionEventCircularPool__init_1 (this:int) (p_id:int) : ML int =
       0
     ) else (
       jdrop (j_MotionEventCircularPool__initFields !this);
-      jdrop (jm_initAllBinaryEventCircularPool_1__hO (j_MotionEventCircularPool__uget_eventPool !this) (j_MotionEventFactory__new_2 (j_MotionEventCircularPool__uget_eventPool !this) !l_id));
+      jdrop (jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory (j_MotionEventCircularPool__uget_eventPool !this) (j_MotionEventFactory__new_2 (j_MotionEventCircularPool__uget_eventPool !this) !l_id));
       if (!jexc <> 0) then (
         0
       ) else (
@@ -69,7 +69,7 @@ and j_MotionEventCircularPool__new_1 (p_id:int) : ML int =
     ) else (
       !this
     )
-and j_MotionEventCircularPool__m_getInstance_1__pO (this:int) (p_motionGestureInput:int) : ML int =
+and j_MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput (this:int) (p_motionGestureInput:int) : ML int =
   let this = alloc this in
   let p_motionGestureInput = alloc p_motionGestureInput in
     let l_motionGestureInput = alloc !p_motionGestureInput in

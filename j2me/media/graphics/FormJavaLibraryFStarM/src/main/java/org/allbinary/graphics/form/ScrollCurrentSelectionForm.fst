@@ -96,7 +96,7 @@ and j_ScrollCurrentSelectionForm__new_8 (p_title:int) (p_items:int) (p_formPaint
     ) else (
       !this
     )
-and j_ScrollCurrentSelectionForm__m_init_2__pOO (this:int) (p_rectangle:int) (p_formType:int) : ML int =
+and j_ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType (this:int) (p_rectangle:int) (p_formType:int) : ML int =
   let this = alloc this in
   let p_rectangle = alloc p_rectangle in
   let p_formType = alloc p_formType in
@@ -104,7 +104,7 @@ and j_ScrollCurrentSelectionForm__m_init_2__pOO (this:int) (p_rectangle:int) (p_
   (try jres := (
     let l_rectangle = alloc !p_rectangle in
     let l_formType = alloc !p_formType in
-    jdrop (j_ScrollSelectionForm__m_init_2__hOO !this !l_rectangle !l_formType);
+    jdrop (j_ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType !this !l_rectangle !l_formType);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -159,7 +159,7 @@ and j_ScrollCurrentSelectionForm__m_init_2__pOO (this:int) (p_rectangle:int) (p_
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ScrollCurrentSelectionForm__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -188,15 +188,15 @@ and j_ScrollCurrentSelectionForm__m_processHorizontalForm_0 (this:int) : ML int 
       let l_item = alloc 0 in
       (
         let l_index = alloc 0 in
-        let jfirst_N75084 = alloc true in
+        let jfirst_N75104 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N75084 then (
+                (if not !jfirst_N75104 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N75084 := false;
+                jfirst_N75104 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -248,15 +248,15 @@ and j_ScrollCurrentSelectionForm__m_processVerticalForm_0 (this:int) : ML int =
       let l_item2 = alloc 0 in
       (
         let l_index = alloc 0 in
-        let jfirst_N75641 = alloc true in
+        let jfirst_N75661 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N75641 then (
+                (if not !jfirst_N75661 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N75641 := false;
+                jfirst_N75661 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -307,7 +307,7 @@ and j_ScrollCurrentSelectionForm__m_processVerticalForm_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+and j_ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_item = alloc p_item in
@@ -317,8 +317,8 @@ and j_ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII (this:int) (
     let l_item = alloc !p_item in
     let l_dx = alloc !p_dx in
     let l_dy = alloc !p_dy in
-    (jm_getDiffX_1__hO !this !l_item)
-and j_ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+    (jm_getDiffX_1__hO__xABCustomItem !this !l_item)
+and j_ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_item = alloc p_item in
@@ -329,7 +329,7 @@ and j_ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII (this:int) (p_in
     let l_dx = alloc !p_dx in
     let l_dy = alloc !p_dy in
     0
-and j_ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+and j_ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_item = alloc p_item in
@@ -339,8 +339,8 @@ and j_ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII (this:int) (p_inde
     let l_item = alloc !p_item in
     let l_dx = alloc !p_dx in
     let l_dy = alloc !p_dy in
-    (ji (jw ((jm_getDiffX_1__hO !this !l_item) + (j_ScrollCurrentSelectionForm__uget_halfBorder !this))))
-and j_ScrollCurrentSelectionForm__m_getDiffX_1__pO (this:int) (p_item:int) : ML int =
+    (ji (jw ((jm_getDiffX_1__hO__xABCustomItem !this !l_item) + (j_ScrollCurrentSelectionForm__uget_halfBorder !this))))
+and j_ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem (this:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_item = alloc p_item in
     let l_item = alloc !p_item in
@@ -351,7 +351,7 @@ and j_ScrollCurrentSelectionForm__m_getDx_0 (this:int) : ML int =
 and j_ScrollCurrentSelectionForm__m_getDy_0 (this:int) : ML int =
   let this = alloc this in
     (j_ScrollCurrentSelectionForm__uget_dy !this)
-and j_ScrollCurrentSelectionForm__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -385,15 +385,15 @@ and j_ScrollCurrentSelectionForm__m_paint_1__pO (this:int) (p_graphics:int) : ML
             let l_item = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N77097 = alloc true in
+              let jfirst_N77117 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N77097 then (
+                      (if not !jfirst_N77117 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N77097 := false;
+                      jfirst_N77117 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -401,25 +401,25 @@ and j_ScrollCurrentSelectionForm__m_paint_1__pO (this:int) (p_graphics:int) : ML
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      let l_diffX = alloc (jm_getDx_4__hIOII (j_ScrollCurrentSelectionForm__uget_preItemIndexDx !this) !l_index !l_item (j_ScrollCurrentSelectionForm__uget_dx !this) (j_ScrollCurrentSelectionForm__uget_dy !this)) in
+                      let l_diffX = alloc (jm_getDx_4__hIOII__xint_ABCustomItem_int_int (j_ScrollCurrentSelectionForm__uget_preItemIndexDx !this) !l_index !l_item (j_ScrollCurrentSelectionForm__uget_dx !this) (j_ScrollCurrentSelectionForm__uget_dy !this)) in
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
                       (if (!l_index = (jm_getSelectedIndex_0 !this)) then (
-                        l_delta := (jm_paintItem_5__hOIOII !this !l_graphics !l_index !l_item (ji (jw (!l_deltaX + !l_diffX))) !l_deltaY);
+                        l_delta := (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int !this !l_graphics !l_index !l_item (ji (jw (!l_deltaX + !l_diffX))) !l_deltaY);
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));
-                        jdrop (jm_paint_4__hOIII (j_ScrollCurrentSelectionForm__uget_paintable !this) !l_graphics !l_index (ji (jw (!l_deltaX + !l_diffX))) !l_deltaY);
+                        jdrop (jm_paint_4__hOIII__xGraphics_int_int_int (j_ScrollCurrentSelectionForm__uget_paintable !this) !l_graphics !l_index (ji (jw (!l_deltaX + !l_diffX))) !l_deltaY);
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ))
                       ) else (
-                        l_delta := (jm_paintUnselectedItem_5__hOIOII !this !l_graphics !l_index !l_item (ji (jw (!l_deltaX + !l_diffX))) !l_deltaY);
+                        l_delta := (jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int !this !l_graphics !l_index !l_item (ji (jw (!l_deltaX + !l_diffX))) !l_deltaY);
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));
-                        jdrop (jm_paint_4__hOIII (j_ScrollCurrentSelectionForm__uget_paintable !this) !l_graphics !l_index (ji (jw (!l_deltaX + !l_diffX))) !l_deltaY);
+                        jdrop (jm_paint_4__hOIII__xGraphics_int_int_int (j_ScrollCurrentSelectionForm__uget_paintable !this) !l_graphics !l_index (ji (jw (!l_deltaX + !l_diffX))) !l_deltaY);
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ))

@@ -84,11 +84,11 @@ and j_RaceTrackDropCellPositionGenerator__m_init_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
-    let l_raceTrackGeographicMapCellType = alloc (jm_getCellTypeAt_1__hO (j_RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap !this) !l_geographicMapCellPosition) in
+    let l_raceTrackGeographicMapCellType = alloc (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (j_RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap !this) !l_geographicMapCellPosition) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -99,7 +99,7 @@ and j_RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO (this:int) (p_
         0
       )
     )
-and j_RaceTrackDropCellPositionGenerator__m_update_2__pOO (this:int) (p_allBinaryGameLayerManager:int) (p_geographicMapInterface:int) : ML int =
+and j_RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this:int) (p_allBinaryGameLayerManager:int) (p_geographicMapInterface:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
@@ -152,11 +152,11 @@ and j_RaceTrackDropCellPositionGenerator__m_update_2__pOO (this:int) (p_allBinar
                         l_ahead := !l_index;
                         (try (
                           let rec jloop2 () : ML unit =
-                            if (jm_isDropAllowedAt_1__hO !this (jm_get_1__hI !l_trackedList !l_ahead) <> 0) then (
+                            if (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition !this (jm_get_1__hI !l_trackedList !l_ahead) <> 0) then (
                               (
                                 l_total := (ji (jw (!l_total + 1)));
                                 (if (!l_total > (j_RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY !this)) then (
-                                  jdrop (jm_add_1__hO (j_RaceTrackDropCellPositionGenerator__uget_list !this) !l_geographicMapCellPosition);
+                                  jdrop (jm_add_1__hO__xGeographicMapCellPosition (j_RaceTrackDropCellPositionGenerator__uget_list !this) !l_geographicMapCellPosition);
                                   (if (!jexc <> 0) then (
                                     raise JBreak
                                   ));
@@ -201,7 +201,7 @@ and j_RaceTrackDropCellPositionGenerator__m_update_2__pOO (this:int) (p_allBinar
                             (if not (!l_index >= 0) then (
                               raise JBreak
                             ));
-                            jdrop (jm_drop_2__hOI !this !l_allBinaryGameLayerManager !l_index);
+                            jdrop (jm_drop_2__hOI__xAllBinaryGameLayerManager_int !this !l_allBinaryGameLayerManager !l_index);
                             (if (!jexc <> 0) then (
                               raise JBreak
                             ))
@@ -223,7 +223,7 @@ and j_RaceTrackDropCellPositionGenerator__m_update_2__pOO (this:int) (p_allBinar
         )
       )
     )
-and j_RaceTrackDropCellPositionGenerator__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -234,7 +234,7 @@ and j_RaceTrackDropCellPositionGenerator__m_processTick_1__pO (this:int) (p_allB
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_drop_2__hOI !this !l_allBinaryLayerManager !l_index);
+      jdrop (jm_drop_2__hOI__xAllBinaryLayerManager_int !this !l_allBinaryLayerManager !l_index);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -242,7 +242,7 @@ and j_RaceTrackDropCellPositionGenerator__m_processTick_1__pO (this:int) (p_allB
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_RaceTrackDropCellPositionGenerator__m_drop_2__pOI (this:int) (p_allBinaryLayerManager:int) (p_index:int) : ML int =
+and j_RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int (this:int) (p_allBinaryLayerManager:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let p_index = alloc p_index in

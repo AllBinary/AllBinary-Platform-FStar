@@ -68,7 +68,7 @@ and j_ShaderUpdater__new_0 () : ML int =
 and j_ShaderUpdater__s_getInstance_0 () : ML int =
     jdrop (j_ShaderUpdater__clinit ());
     (j_ShaderUpdater__sget_instance ())
-and j_ShaderUpdater__m_onSurfaceCreated_2__pOO (this:int) (p_gl:int) (p_eglConfig:int) : ML int =
+and j_ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig (this:int) (p_gl:int) (p_eglConfig:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_eglConfig = alloc p_eglConfig in

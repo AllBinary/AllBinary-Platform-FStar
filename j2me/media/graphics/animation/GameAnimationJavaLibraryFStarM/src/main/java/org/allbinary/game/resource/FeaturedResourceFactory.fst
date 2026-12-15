@@ -256,15 +256,15 @@ and j_FeaturedResourceFactory__m_clear_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_FeaturedResourceFactory__m_add_1__pO (this:int) (p_featureInterface:int) : ML int =
+and j_FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface (this:int) (p_featureInterface:int) : ML int =
   let this = alloc this in
   let p_featureInterface = alloc p_featureInterface in
     let l_featureInterface = alloc !p_featureInterface in
-    jdrop (jm_putF_3__hSOS (j_FeaturedResourceFactory__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START_LABEL (j_CommonLabels__s_getInstance_0 ()))) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_featureInterface))) !this (jgetf_ADD (j_FeaturedResourceFactory__uget_commonStrings !this)));
+    jdrop (jm_putF_3__hSOS (j_FeaturedResourceFactory__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START_LABEL (j_CommonLabels__s_getInstance_0 ()))) (jm_toString_1__hO__xGameFeatureControlledInterface (j_StringUtil__s_getInstance_0 ()) !l_featureInterface))) !this (jgetf_ADD (j_FeaturedResourceFactory__uget_commonStrings !this)));
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_FeaturedResourceFactory__uget_list !this) !l_featureInterface);
+      jdrop (jm_add_1__hO__xGameFeatureControlledInterface (j_FeaturedResourceFactory__uget_list !this) !l_featureInterface);
       if (!jexc <> 0) then (
         0
       ) else (

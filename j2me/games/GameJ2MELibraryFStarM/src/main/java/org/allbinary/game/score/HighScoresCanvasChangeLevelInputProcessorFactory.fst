@@ -44,7 +44,7 @@ and j_HighScoresCanvasChangeLevelInputProcessorFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO (this:int) (p_highScoresCanvas:int) : ML int =
+and j_HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas (this:int) (p_highScoresCanvas:int) : ML int =
   let this = alloc this in
   let p_highScoresCanvas = alloc p_highScoresCanvas in
     let l_highScoresCanvas = alloc !p_highScoresCanvas in

@@ -163,31 +163,31 @@ and j_AbFile__m_deleteOnExit_0 (this:int) : ML int =
 and j_AbFile__m_list_0 (this:int) : ML int =
   let this = alloc this in
     (jm_list_0 (j_AbFile__uget_file !this))
-and j_AbFile__m_listWithFilter_1__pO (this:int) (p_filter:int) : ML int =
+and j_AbFile__m_listWithFilter_1__pO__xFilenameFilter (this:int) (p_filter:int) : ML int =
   let this = alloc this in
   let p_filter = alloc p_filter in
     let l_filter = alloc !p_filter in
-    (jm_list_1__hO (j_AbFile__uget_file !this) !l_filter)
+    (jm_list_1__hO__xFilenameFilter (j_AbFile__uget_file !this) !l_filter)
 and j_AbFile__m_listFiles_0 (this:int) : ML int =
   let this = alloc this in
     (jm_listFiles_0 (j_AbFile__uget_file !this))
-and j_AbFile__m_listFilesFileNameFilter_1__pO (this:int) (p_filter:int) : ML int =
+and j_AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter (this:int) (p_filter:int) : ML int =
   let this = alloc this in
   let p_filter = alloc p_filter in
     let l_filter = alloc !p_filter in
-    (jm_listFiles_1__hO (j_AbFile__uget_file !this) !l_filter)
-and j_AbFile__m_listFilesFileFilter_1__pO (this:int) (p_filter:int) : ML int =
+    (jm_listFiles_1__hO__xFilenameFilter (j_AbFile__uget_file !this) !l_filter)
+and j_AbFile__m_listFilesFileFilter_1__pO__xFileFilter (this:int) (p_filter:int) : ML int =
   let this = alloc this in
   let p_filter = alloc p_filter in
     let l_filter = alloc !p_filter in
-    (jm_listFiles_1__hO (j_AbFile__uget_file !this) !l_filter)
+    (jm_listFiles_1__hO__xFileFilter (j_AbFile__uget_file !this) !l_filter)
 and j_AbFile__m_mkdir_0 (this:int) : ML int =
   let this = alloc this in
     (jm_mkdir_0 (j_AbFile__uget_file !this))
 and j_AbFile__m_mkdirs_0 (this:int) : ML int =
   let this = alloc this in
     (jm_mkdirs_0 (j_AbFile__uget_file !this))
-and j_AbFile__m_renameTo_1__pO (this:int) (p_dest:int) : ML int =
+and j_AbFile__m_renameTo_1__pO__xAbFile (this:int) (p_dest:int) : ML int =
   let this = alloc this in
   let p_dest = alloc p_dest in
     let l_dest = alloc !p_dest in
@@ -248,12 +248,12 @@ and j_AbFile__m_getFreeSpace_0 (this:int) : ML int =
 and j_AbFile__m_getUsableSpace_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getUsableSpace_0 (j_AbFile__uget_file !this))
-and j_AbFile__m_compareTo_1__pO (this:int) (p_pathname:int) : ML int =
+and j_AbFile__m_compareTo_1__pO__xFile (this:int) (p_pathname:int) : ML int =
   let this = alloc this in
   let p_pathname = alloc p_pathname in
     let l_pathname = alloc !p_pathname in
-    (jm_compareTo_1__hO (j_AbFile__uget_file !this) !l_pathname)
-and j_AbFile__m_equals_1__pO (this:int) (p_obj:int) : ML int =
+    (jm_compareTo_1__hO__xFile (j_AbFile__uget_file !this) !l_pathname)
+and j_AbFile__m_equals_1__pO__xAny (this:int) (p_obj:int) : ML int =
   let this = alloc this in
   let p_obj = alloc p_obj in
     let l_obj = alloc !p_obj in

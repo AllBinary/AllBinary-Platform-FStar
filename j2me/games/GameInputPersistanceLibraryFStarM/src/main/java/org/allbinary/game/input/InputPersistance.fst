@@ -59,7 +59,7 @@ and j_InputPersistance__new_1 (p_name:int) : ML int =
     ) else (
       !this
     )
-and j_InputPersistance__m_loadAll_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let jres = alloc 0 in
@@ -70,7 +70,7 @@ and j_InputPersistance__m_loadAll_1__pO (this:int) (p_abeClientInformation:int) 
       let rec jloop1 () : ML unit =
         if true then (
           (
-            l_recordStore := (j_RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO !this !l_abeClientInformation) 1);
+            l_recordStore := (j_RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation) 1);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -122,7 +122,7 @@ and j_InputPersistance__m_loadAll_1__pO (this:int) (p_abeClientInformation:int) 
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    l_recordAsBytes := (jm_getRecord_2__hOI (j_InputPersistance__uget_tsUtil !this) !l_recordStore !l_id);
+                    l_recordAsBytes := (jm_getRecord_2__hOI__xRecordStore_int (j_InputPersistance__uget_tsUtil !this) !l_recordStore !l_id);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -226,7 +226,7 @@ and j_InputPersistance__m_loadAll_1__pO (this:int) (p_abeClientInformation:int) 
                               ) else (
                                 ()
                               ));
-                              jdrop (jm_put_2__hOO !l_hashtable !l_input !l_gameActionInput);
+                              jdrop (jm_put_2__hOO__xInput_Input !l_hashtable !l_input !l_gameActionInput);
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ))
@@ -238,7 +238,7 @@ and j_InputPersistance__m_loadAll_1__pO (this:int) (p_abeClientInformation:int) 
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_add_1__hO (j_InputPersistance__uget_valueList !this) !l_hashtable);
+                      jdrop (jm_add_1__hO__xABHashtable (j_InputPersistance__uget_valueList !this) !l_hashtable);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -271,7 +271,7 @@ and j_InputPersistance__m_loadAll_1__pO (this:int) (p_abeClientInformation:int) 
         (jres := 0; raise JRet)
       ))
     ));
-    let jsave_N72849 = alloc !jexc in
+    let jsave_N72892 = alloc !jexc in
     jexc := 0;
     (if (!l_recordStore <> 0) then (
       jdrop (j_PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (j_InputPersistance__uget_persistanceStrings !this)) !this (jgetf_LOAD_ALL (j_InputPersistance__uget_persistanceStrings !this)));
@@ -284,7 +284,7 @@ and j_InputPersistance__m_loadAll_1__pO (this:int) (p_abeClientInformation:int) 
       ))
     ));
     (if (!jexc = 0) then (
-      jexc := !jsave_N72849
+      jexc := !jsave_N72892
     ));
     if (!jexc <> 0) then (
       0
@@ -293,7 +293,7 @@ and j_InputPersistance__m_loadAll_1__pO (this:int) (p_abeClientInformation:int) 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_InputPersistance__m_save_2__pOO (this:int) (p_abeClientInformation:int) (p_hashtable:int) : ML int =
+and j_InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable (this:int) (p_abeClientInformation:int) (p_hashtable:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_hashtable = alloc p_hashtable in
@@ -310,11 +310,11 @@ and j_InputPersistance__m_save_2__pOO (this:int) (p_abeClientInformation:int) (p
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS !l_stringBuffer (jgetf_SAVING (j_InputPersistance__uget_persistanceStrings !this))) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_hashtable))) !this (jgetf_SAVE (j_InputPersistance__uget_commonStrings !this)));
+            jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS !l_stringBuffer (jgetf_SAVING (j_InputPersistance__uget_persistanceStrings !this))) (jm_toString_1__hO__xABHashtable (j_StringUtil__s_getInstance_0 ()) !l_hashtable))) !this (jgetf_SAVE (j_InputPersistance__uget_commonStrings !this)));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            l_recordStore := (j_RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO !this !l_abeClientInformation) 1);
+            l_recordStore := (j_RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation) 1);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -338,22 +338,22 @@ and j_InputPersistance__m_save_2__pOO (this:int) (p_abeClientInformation:int) (p
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            let l_inputObjectArray = alloc (jm_getKeysAsArray_1__hO (j_InputPersistance__uget_hashtableUtil !this) !l_hashtable) in
+            let l_inputObjectArray = alloc (jm_getKeysAsArray_1__hO__xABHashtable (j_InputPersistance__uget_hashtableUtil !this) !l_hashtable) in
             (if (!jexc <> 0) then (
               raise JBreak
             ));
             let l_size = alloc (jr_alen !l_inputObjectArray) in
             (
               let l_index = alloc 0 in
-              let jfirst_N76155 = alloc true in
+              let jfirst_N76198 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N76155 then (
+                      (if not !jfirst_N76198 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N76155 := false;
+                      jfirst_N76198 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -361,21 +361,21 @@ and j_InputPersistance__m_save_2__pOO (this:int) (p_abeClientInformation:int) (p
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      l_list := (jm_get_1__hO !l_hashtable (jr_aget !l_inputObjectArray !l_index));
+                      l_list := (jm_get_1__hO__xAny !l_hashtable (jr_aget !l_inputObjectArray !l_index));
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
                       (
                         let l_index2 = alloc 0 in
-                        let jfirst_N76292 = alloc true in
+                        let jfirst_N76335 = alloc true in
                         (try (
                           let rec jloop3 () : ML unit =
                             if true then (
                               (
-                                (if not !jfirst_N76292 then (
+                                (if not !jfirst_N76335 then (
                                   l_index2 := (ji (jw (!l_index2 + 1)))
                                 ));
-                                jfirst_N76292 := false;
+                                jfirst_N76335 := false;
                                 (if not (!l_index2 < (jm_size_0 !l_list)) then (
                                   raise JBreak
                                 ));
@@ -425,7 +425,7 @@ and j_InputPersistance__m_save_2__pOO (this:int) (p_abeClientInformation:int) (p
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_addRecord_3__hAII !l_recordStore !l_savedGameBytes 0 (jr_alen !l_savedGameBytes));
+            jdrop (jm_addRecord_3__hAII__xbyteA_int_int !l_recordStore !l_savedGameBytes 0 (jr_alen !l_savedGameBytes));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -443,7 +443,7 @@ and j_InputPersistance__m_save_2__pOO (this:int) (p_abeClientInformation:int) (p
         (jres := 0; raise JRet)
       ))
     ));
-    let jsave_N75367 = alloc !jexc in
+    let jsave_N75410 = alloc !jexc in
     jexc := 0;
     (if (!l_recordStore <> 0) then (
       jdrop (j_PreLogUtil__s_put_3__hSOS (jgetf_CLOSING_RECORDSTORE (j_InputPersistance__uget_persistanceStrings !this)) !this (jgetf_SAVE (j_InputPersistance__uget_commonStrings !this)));
@@ -456,7 +456,7 @@ and j_InputPersistance__m_save_2__pOO (this:int) (p_abeClientInformation:int) (p
       ))
     ));
     (if (!jexc = 0) then (
-      jexc := !jsave_N75367
+      jexc := !jsave_N75410
     ));
     if (!jexc <> 0) then (
       0

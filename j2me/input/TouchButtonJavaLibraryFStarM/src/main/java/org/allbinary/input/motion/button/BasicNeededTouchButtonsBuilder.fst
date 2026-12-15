@@ -98,19 +98,19 @@ and j_BasicNeededTouchButtonsBuilder__m_getList_0 (this:int) : ML int =
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_add_1__hO !l_list !l_UP);
+            jdrop (jm_add_1__hO__xTouchButton !l_list !l_UP);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_add_1__hO !l_list !l_DOWN);
+            jdrop (jm_add_1__hO__xTouchButton !l_list !l_DOWN);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_add_1__hO !l_list !l_LEFT);
+            jdrop (jm_add_1__hO__xTouchButton !l_list !l_LEFT);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_add_1__hO !l_list !l_RIGHT);
+            jdrop (jm_add_1__hO__xTouchButton !l_list !l_RIGHT);
             (if (!jexc <> 0) then (
               raise JBreak
             ));

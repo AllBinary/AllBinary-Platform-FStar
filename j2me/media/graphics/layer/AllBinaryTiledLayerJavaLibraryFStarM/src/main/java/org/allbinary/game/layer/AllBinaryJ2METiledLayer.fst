@@ -50,7 +50,7 @@ and j_AllBinaryJ2METiledLayer__init_4 (this:int) (p_dataId:int) (p_tiledLayer:in
       jdrop (j_AllBinaryJ2METiledLayer__initFields !this);
       jdrop (j_AllBinaryJ2METiledLayer__uset_tiledLayerP !this !l_tiledLayer);
       jdrop (j_AllBinaryJ2METiledLayer__uset_debugColor !this !l_debugColor);
-      jdrop (jm_setCells_1__hA !this !l_mapTwoDArray);
+      jdrop (jm_setCells_1__hA__xintAA !this !l_mapTwoDArray);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -70,17 +70,17 @@ and j_AllBinaryJ2METiledLayer__new_4 (p_dataId:int) (p_tiledLayer:int) (p_mapTwo
     ) else (
       !this
     )
-and j_AllBinaryJ2METiledLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_AllBinaryJ2METiledLayer__uget_tiledLayerP !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_AllBinaryJ2METiledLayer__uget_tiledLayerP !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_AllBinaryJ2METiledLayer__m_paintDebug_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -203,7 +203,7 @@ and j_AllBinaryJ2METiledLayer__m_paintDebug_1__pO (this:int) (p_graphics:int) : 
                           if (!jexc <> 0) then (
                             0
                           ) else (
-                            jdrop (jm_setFont_1__hO !l_graphics !l_font);
+                            jdrop (jm_setFont_1__hO__xFont !l_graphics !l_font);
                             if (!jexc <> 0) then (
                               0
                             ) else (

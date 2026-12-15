@@ -54,11 +54,11 @@ and j_BasicGravityConstantVelocityMovement__new_1 (p_speedBasicDecimal:int) : ML
     ) else (
       !this
     )
-and j_BasicGravityConstantVelocityMovement__m_process_1__pO (this:int) (p_layer:int) : ML int =
+and j_BasicGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
     let l_layer = alloc !p_layer in
-    jdrop (j_BasicConstantVelocityMovement__m_process_1__hO !this !l_layer);
+    jdrop (j_BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer !this !l_layer);
     if (!jexc <> 0) then (
       0
     ) else (

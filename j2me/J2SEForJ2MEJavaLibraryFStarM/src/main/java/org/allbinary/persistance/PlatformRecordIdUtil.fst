@@ -63,7 +63,7 @@ and j_PlatformRecordIdUtil__new_0 () : ML int =
 and j_PlatformRecordIdUtil__s_getInstance_0 () : ML int =
     jdrop (j_PlatformRecordIdUtil__clinit ());
     (j_PlatformRecordIdUtil__sget_instance ())
-and j_PlatformRecordIdUtil__m_getRecordId_2__pOS (this:int) (p_abeClientInformation:int) (p_baseRecordId:int) : ML int =
+and j_PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String (this:int) (p_abeClientInformation:int) (p_baseRecordId:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_baseRecordId = alloc p_baseRecordId in

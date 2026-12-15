@@ -48,7 +48,7 @@ and j_RectangleLayerBounds__new_1 (p_rectangle:int) : ML int =
     ) else (
       !this
     )
-and j_RectangleLayerBounds__m_visit_1__pO (this:int) (p_boundsVisitorInterface:int) : ML int =
+and j_RectangleLayerBounds__m_visit_1__pO__xBoundsVisitorInterface (this:int) (p_boundsVisitorInterface:int) : ML int =
   let this = alloc this in
   let p_boundsVisitorInterface = alloc p_boundsVisitorInterface in
   let jres = alloc 0 in

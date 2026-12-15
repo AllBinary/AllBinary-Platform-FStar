@@ -50,7 +50,7 @@ and j_PlayerTopViewCharacterBehavior__new_0 () : ML int =
     ) else (
       !this
     )
-and j_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO (this:int) (p_layer:int) (p_direction:int) (p_x:int) (p_y:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellPosition:int) : ML int =
+and j_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition (this:int) (p_layer:int) (p_direction:int) (p_x:int) (p_y:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
   let p_direction = alloc p_direction in
@@ -64,13 +64,13 @@ and j_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO (this:int) (p_la
     let l_y = alloc !p_y in
     let l_geographicMapInterfaceArray = alloc !p_geographicMapInterfaceArray in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
-    jdrop (jm_fireEvent_1__hU (j_TrackingEventHandler__s_getInstance_0 ()) (jm_getNextInstance_1__hO (j_TrackingEventCircularStaticPool__s_getInstance_0 ()) !l_layer));
+    jdrop (jm_fireEvent_1__hU (j_TrackingEventHandler__s_getInstance_0 ()) (jm_getNextInstance_1__hO__xAllBinaryLayer (j_TrackingEventCircularStaticPool__s_getInstance_0 ()) !l_layer));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII (this:int) (p_layer:int) (p_geographicMapInterfaceArray:int) (p_x:int) (p_y:int) : ML int =
+and j_PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int (this:int) (p_layer:int) (p_geographicMapInterfaceArray:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
@@ -84,14 +84,14 @@ and j_PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII (this:int) (p_layer
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setPosition_3__hAII !l_basicGeographicMapUtil !l_geographicMapInterfaceArray !l_x !l_y);
+      jdrop (jm_setPosition_3__hAII__xBasicGeographicMapA_int_int !l_basicGeographicMapUtil !l_geographicMapInterfaceArray !l_x !l_y);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII (this:int) (p_layer:int) (p_ax:int) (p_ay:int) : ML int =
+and j_PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII__xAllBinaryLayer_int_int (this:int) (p_layer:int) (p_ax:int) (p_ay:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
   let p_ax = alloc p_ax in
@@ -100,7 +100,7 @@ and j_PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII (this:int) (p_lay
     let l_ax = alloc !p_ax in
     let l_ay = alloc !p_ay in
     0
-and j_PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII (this:int) (p_terrainTiledLayer:int) (p_x:int) (p_y:int) : ML int =
+and j_PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledLayer_int_int (this:int) (p_terrainTiledLayer:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_terrainTiledLayer = alloc p_terrainTiledLayer in
   let p_x = alloc p_x in

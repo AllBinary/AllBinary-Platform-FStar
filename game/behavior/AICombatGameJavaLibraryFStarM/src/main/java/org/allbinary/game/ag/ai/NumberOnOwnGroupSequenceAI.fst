@@ -59,7 +59,7 @@ and j_NumberOnOwnGroupSequenceAI__new_4 (p_numberOnSameTeam:int) (p_artificialIn
     ) else (
       !this
     )
-and j_NumberOnOwnGroupSequenceAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -74,7 +74,7 @@ and j_NumberOnOwnGroupSequenceAI__m_processAI_1__pO (this:int) (p_allBinaryLayer
         0
       ) else (
         (if ((jr_alen (j_NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam !this)) > !l_index) then (
-          let l_size = alloc (jm_getGroupSizeFromInterface_1__hO (j_GroupLayerManagerListener__s_getInstance_0 ()) !l_layerInterface) in
+          let l_size = alloc (jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer (j_GroupLayerManagerListener__s_getInstance_0 ()) !l_layerInterface) in
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
@@ -85,7 +85,7 @@ and j_NumberOnOwnGroupSequenceAI__m_processAI_1__pO (this:int) (p_allBinaryLayer
             ))
           ))
         ));
-        jdrop (j_SequenceAI__m_processAI_1__hO !this !l_allBinaryLayerManager);
+        jdrop (j_SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager !this !l_allBinaryLayerManager);
         if (!jexc <> 0) then (
           0
         ) else (

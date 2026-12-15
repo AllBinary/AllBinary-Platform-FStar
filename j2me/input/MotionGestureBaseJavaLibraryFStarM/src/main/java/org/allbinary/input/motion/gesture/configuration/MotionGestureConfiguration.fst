@@ -86,13 +86,13 @@ and j_MotionGestureConfiguration__new_0 () : ML int =
     ) else (
       !this
     )
-and j_MotionGestureConfiguration__m_addMotionGestureAction_2__pOO (this:int) (p_list:int) (p_commandAction:int) : ML int =
+and j_MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent (this:int) (p_list:int) (p_commandAction:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let p_commandAction = alloc p_commandAction in
     let l_list = alloc !p_list in
     let l_commandAction = alloc !p_commandAction in
-    jdrop (jm_add_1__hO (j_MotionGestureConfiguration__uget_activeCommands !this) (j_MotionGestureToMotionGestureActionAssociation__new_2 !l_list !l_commandAction));
+    jdrop (jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation (j_MotionGestureConfiguration__uget_activeCommands !this) (j_MotionGestureToMotionGestureActionAssociation__new_2 !l_list !l_commandAction));
     if (!jexc <> 0) then (
       0
     ) else (
@@ -157,7 +157,7 @@ and j_MotionGestureConfiguration__m_setButton_1__pS (this:int) (p_button:int) : 
 and j_MotionGestureConfiguration__m_getColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_MotionGestureConfiguration__uget_color !this)
-and j_MotionGestureConfiguration__m_setColor_1__pO (this:int) (p_color:int) : ML int =
+and j_MotionGestureConfiguration__m_setColor_1__pO__xBasicColor (this:int) (p_color:int) : ML int =
   let this = alloc this in
   let p_color = alloc p_color in
     let l_color = alloc !p_color in

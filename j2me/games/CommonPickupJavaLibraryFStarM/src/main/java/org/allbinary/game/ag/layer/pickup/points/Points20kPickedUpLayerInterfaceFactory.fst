@@ -75,11 +75,11 @@ and j_Points20kPickedUpLayerInterfaceFactory__m_getTotal_0 (this:int) : ML int =
 and j_Points20kPickedUpLayerInterfaceFactory__s_getInstance_0 () : ML int =
     jdrop (j_Points20kPickedUpLayerInterfaceFactory__clinit ());
     (j_Points20kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface ())
-and j_Points20kPickedUpLayerInterfaceFactory__m_process_1__pO (this:int) (p_sourceLayerInterface:int) : ML int =
+and j_Points20kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer (this:int) (p_sourceLayerInterface:int) : ML int =
   let this = alloc this in
   let p_sourceLayerInterface = alloc p_sourceLayerInterface in
     let l_sourceLayerInterface = alloc !p_sourceLayerInterface in
-    jdrop (jm_visit_1__hO (j_Points20kPickedUpLayerInterfaceFactory__uget_pool !this) !l_sourceLayerInterface);
+    jdrop (jm_visit_1__hO__xAllBinaryLayer (j_Points20kPickedUpLayerInterfaceFactory__uget_pool !this) !l_sourceLayerInterface);
     if (!jexc <> 0) then (
       0
     ) else (

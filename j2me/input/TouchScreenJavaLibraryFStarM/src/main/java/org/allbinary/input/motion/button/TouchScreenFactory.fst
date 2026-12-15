@@ -134,7 +134,7 @@ and j_TouchScreenFactory__m_setMultiTouchDistinct_1__pZ (this:int) (p_multiTouch
 and j_TouchScreenFactory__m_isMultiTouchDistinct_0 (this:int) : ML int =
   let this = alloc this in
     (j_TouchScreenFactory__uget_multiTouchDistinct !this)
-and j_TouchScreenFactory__m_setTouchScreenType_1__pO (this:int) (p_touchScreenType:int) : ML int =
+and j_TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType (this:int) (p_touchScreenType:int) : ML int =
   let this = alloc this in
   let p_touchScreenType = alloc p_touchScreenType in
     let l_touchScreenType = alloc !p_touchScreenType in

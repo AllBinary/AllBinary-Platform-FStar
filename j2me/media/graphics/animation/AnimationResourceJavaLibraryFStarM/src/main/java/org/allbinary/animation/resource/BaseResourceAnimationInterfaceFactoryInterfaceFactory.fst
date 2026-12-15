@@ -95,14 +95,14 @@ and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI (this:
         )
       )
     )
-and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (this:int) (p_imageCache:int) (p_level:int) : ML int =
+and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (this:int) (p_imageCache:int) (p_level:int) : ML int =
   let this = alloc this in
   let p_imageCache = alloc p_imageCache in
   let p_level = alloc p_level in
     let l_imageCache = alloc !p_imageCache in
     let l_level = alloc !p_level in
     0
-and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO (this:int) (p_resource:int) (p_animationInterfaceFactoryInterface:int) : ML int =
+and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface (this:int) (p_resource:int) (p_animationInterfaceFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_resource = alloc p_resource in
   let p_animationInterfaceFactoryInterface = alloc p_animationInterfaceFactoryInterface in
@@ -110,13 +110,13 @@ and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO (this:
   (try jres := (
     let l_resource = alloc !p_resource in
     let l_animationInterfaceFactoryInterface = alloc !p_animationInterfaceFactoryInterface in
-    (if (jm_containsKey_1__hO (j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable !this) !l_resource <> 0) then (
+    (if (jm_containsKey_1__hO__xAny (j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable !this) !l_resource <> 0) then (
       jdrop (jthrow (j_Exception__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Resource Already Created: ")) !l_resource))));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
     ));
-    jdrop (jm_put_2__hSO (j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable !this) !l_resource !l_animationInterfaceFactoryInterface);
+    jdrop (jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface (j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable !this) !l_resource !l_animationInterfaceFactoryInterface);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -152,13 +152,13 @@ and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__p
         !l_rectangleCanBeNull
       )
     )
-and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO (this:int) (p_resource:int) (p_rectangle:int) : ML int =
+and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle (this:int) (p_resource:int) (p_rectangle:int) : ML int =
   let this = alloc this in
   let p_resource = alloc p_resource in
   let p_rectangle = alloc p_rectangle in
     let l_resource = alloc !p_resource in
     let l_rectangle = alloc !p_rectangle in
-    jdrop (jm_put_2__hSO (j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable !this) !l_resource !l_rectangle);
+    jdrop (jm_put_2__hSO__xString_Rectangle (j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable !this) !l_resource !l_rectangle);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -179,13 +179,13 @@ and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArray
         (j_RectangleFactory__sget_ARRAY_OF_ARRAYS ())
       )
     )
-and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA (this:int) (p_resource:int) (p_rectangleArrayOfArrays:int) : ML int =
+and j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA (this:int) (p_resource:int) (p_rectangleArrayOfArrays:int) : ML int =
   let this = alloc this in
   let p_resource = alloc p_resource in
   let p_rectangleArrayOfArrays = alloc p_rectangleArrayOfArrays in
     let l_resource = alloc !p_resource in
     let l_rectangleArrayOfArrays = alloc !p_rectangleArrayOfArrays in
-    jdrop (jm_put_2__hSA (j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable !this) !l_resource !l_rectangleArrayOfArrays);
+    jdrop (jm_put_2__hSA__xString_RectangleAA (j_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable !this) !l_resource !l_rectangleArrayOfArrays);
     if (!jexc <> 0) then (
       0
     ) else (

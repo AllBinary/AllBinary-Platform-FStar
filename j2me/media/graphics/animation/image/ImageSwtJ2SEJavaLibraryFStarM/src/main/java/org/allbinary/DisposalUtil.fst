@@ -63,7 +63,7 @@ and j_DisposalUtil__new_0 () : ML int =
 and j_DisposalUtil__s_getInstance_0 () : ML int =
     jdrop (j_DisposalUtil__clinit ());
     (j_DisposalUtil__sget_instance ())
-and j_DisposalUtil__m_disposeImage_1__pO (this:int) (p_image:int) : ML int =
+and j_DisposalUtil__m_disposeImage_1__pO__xImage (this:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
   let jres = alloc 0 in
@@ -74,7 +74,7 @@ and j_DisposalUtil__m_disposeImage_1__pO (this:int) (p_image:int) : ML int =
     ) else (
       (if (jm_isMutable_0 !l_image <> 0) then (
         let l_mutableImage = alloc !l_image in
-        jdrop (jm_disposeResource_1__hO !this (jm_getImage_0 !l_mutableImage));
+        jdrop (jm_disposeResource_1__hO__xResource !this (jm_getImage_0 !l_mutableImage));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -85,7 +85,7 @@ and j_DisposalUtil__m_disposeImage_1__pO (this:int) (p_image:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_DisposalUtil__m_disposeResource_1__pO (this:int) (p_resource:int) : ML int =
+and j_DisposalUtil__m_disposeResource_1__pO__xResource (this:int) (p_resource:int) : ML int =
   let this = alloc this in
   let p_resource = alloc p_resource in
   let jres = alloc 0 in

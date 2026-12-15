@@ -38,7 +38,7 @@ and j_HealLayerCircularStaticPool__init_2 (this:int) (p_allbinaryLayerFactoryInt
       0
     ) else (
       jdrop (j_HealLayerCircularStaticPool__initFields !this);
-      jdrop (j_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI !this !l_allbinaryLayerFactoryInterface !l_total);
+      jdrop (j_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int !this !l_allbinaryLayerFactoryInterface !l_total);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -56,7 +56,7 @@ and j_HealLayerCircularStaticPool__new_2 (p_allbinaryLayerFactoryInterface:int) 
     ) else (
       !this
     )
-and j_HealLayerCircularStaticPool__m_visit_1__pO (this:int) (p_sourceLayerInterface:int) : ML int =
+and j_HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer (this:int) (p_sourceLayerInterface:int) : ML int =
   let this = alloc this in
   let p_sourceLayerInterface = alloc p_sourceLayerInterface in
     let l_sourceLayerInterface = alloc !p_sourceLayerInterface in
@@ -69,7 +69,7 @@ and j_HealLayerCircularStaticPool__m_visit_1__pO (this:int) (p_sourceLayerInterf
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_visit_1__hO !l_healLayer !l_healthInterface);
+        jdrop (jm_visit_1__hO__xHealthInterface !l_healLayer !l_healthInterface);
         if (!jexc <> 0) then (
           0
         ) else (

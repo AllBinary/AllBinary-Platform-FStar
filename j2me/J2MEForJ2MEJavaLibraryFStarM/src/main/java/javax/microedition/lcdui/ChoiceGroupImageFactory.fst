@@ -131,7 +131,7 @@ and j_ChoiceGroupImageFactory__s_getInstance_0 () : ML int =
 and j_ChoiceGroupImageFactory__m_getImageArray_0 (this:int) : ML int =
   let this = alloc this in
     (j_ChoiceGroupImageFactory__uget_imageArray !this)
-and j_ChoiceGroupImageFactory__m_init_1__pA (this:int) (p_imageArray:int) : ML int =
+and j_ChoiceGroupImageFactory__m_init_1__pA__xImageA (this:int) (p_imageArray:int) : ML int =
   let this = alloc this in
   let p_imageArray = alloc p_imageArray in
     let l_imageArray = alloc !p_imageArray in

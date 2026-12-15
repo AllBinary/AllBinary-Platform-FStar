@@ -54,11 +54,11 @@ and j_InputPersistance__new_1 (p_name:int) : ML int =
     ) else (
       !this
     )
-and j_InputPersistance__m_loadAll_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
-    let l_recordStore = alloc (j_RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO !this !l_abeClientInformation) 1) in
+    let l_recordStore = alloc (j_RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation) 1) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -96,7 +96,7 @@ and j_InputPersistance__m_loadAll_1__pO (this:int) (p_abeClientInformation:int) 
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_add_1__hO (j_InputPersistance__uget_valueList !this) !l_hashtable);
+                    jdrop (jm_add_1__hO__xABHashtable (j_InputPersistance__uget_valueList !this) !l_hashtable);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -123,39 +123,39 @@ and j_InputPersistance__m_loadAll_1__pO (this:int) (p_abeClientInformation:int) 
         )
       )
     )
-and j_InputPersistance__m_save_2__pOO (this:int) (p_abeClientInformation:int) (p_hashtable:int) : ML int =
+and j_InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable (this:int) (p_abeClientInformation:int) (p_hashtable:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_hashtable = alloc p_hashtable in
     let l_abeClientInformation = alloc !p_abeClientInformation in
     let l_hashtable = alloc !p_hashtable in
-    jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_NOT_SAVING (j_InputPersistance__uget_persistanceStrings !this))) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_hashtable))) !this (jgetf_SAVE (j_InputPersistance__uget_commonStrings !this)));
+    jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_NOT_SAVING (j_InputPersistance__uget_persistanceStrings !this))) (jm_toString_1__hO__xABHashtable (j_StringUtil__s_getInstance_0 ()) !l_hashtable))) !this (jgetf_SAVE (j_InputPersistance__uget_commonStrings !this)));
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_recordStore = alloc (j_RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO !this !l_abeClientInformation) 1) in
+      let l_recordStore = alloc (j_RecordStore__s_openRecordStore_2__hUZ (jm_getRecordId_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation) 1) in
       if (!jexc <> 0) then (
         0
       ) else (
         let l_gameActionInput = alloc 0 in
         let l_list = alloc 0 in
         let l_input = alloc 0 in
-        let l_inputObjectArray = alloc (jm_getKeysAsArray_1__hO (j_InputPersistance__uget_hashtableUtil !this) !l_hashtable) in
+        let l_inputObjectArray = alloc (jm_getKeysAsArray_1__hO__xABHashtable (j_InputPersistance__uget_hashtableUtil !this) !l_hashtable) in
         if (!jexc <> 0) then (
           0
         ) else (
           let l_size = alloc (jr_alen !l_inputObjectArray) in
           (
             let l_index = alloc 0 in
-            let jfirst_N71295 = alloc true in
+            let jfirst_N71338 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N71295 then (
+                    (if not !jfirst_N71338 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N71295 := false;
+                    jfirst_N71338 := false;
                     (if not (!l_index < !l_size) then (
                       raise JBreak
                     ));
@@ -169,15 +169,15 @@ and j_InputPersistance__m_save_2__pOO (this:int) (p_abeClientInformation:int) (p
                     ));
                     (
                       let l_index2 = alloc 0 in
-                      let jfirst_N71420 = alloc true in
+                      let jfirst_N71463 = alloc true in
                       (try (
                         let rec jloop2 () : ML unit =
                           if true then (
                             (
-                              (if not !jfirst_N71420 then (
+                              (if not !jfirst_N71463 then (
                                 l_index2 := (ji (jw (!l_index2 + 1)))
                               ));
-                              jfirst_N71420 := false;
+                              jfirst_N71463 := false;
                               (if not (!l_index2 < (jm_size_0 !l_list)) then (
                                 raise JBreak
                               ));

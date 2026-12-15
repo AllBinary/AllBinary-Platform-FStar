@@ -73,12 +73,12 @@ and j_ImageModifierUtil__new_0 () : ML int =
 and j_ImageModifierUtil__s_getInstanceOrCreate_0 () : ML int =
     jdrop (j_ImageModifierUtil__clinit ());
     (j_ImageModifierUtil__sget_instance ())
-and j_ImageModifierUtil__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
     0
-and j_ImageModifierUtil__m_setColor_4__pOOIO (this:int) (p_unusedOriginalImage:int) (p_image:int) (p_imageIndex:int) (p_basicColor:int) : ML int =
+and j_ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor (this:int) (p_unusedOriginalImage:int) (p_image:int) (p_imageIndex:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_unusedOriginalImage = alloc p_unusedOriginalImage in
   let p_image = alloc p_image in
@@ -126,29 +126,29 @@ and j_ImageModifierUtil__m_setColor_4__pOOIO (this:int) (p_unusedOriginalImage:i
             let l_index3 = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N74799 = alloc true in
+              let jfirst_N75051 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N74799 then (
+                      (if not !jfirst_N75051 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N74799 := false;
+                      jfirst_N75051 := false;
                       (if not (!l_index < !l_width) then (
                         raise JBreak
                       ));
                       (
                         let l_index2 = alloc 0 in
-                        let jfirst_N74807 = alloc true in
+                        let jfirst_N75059 = alloc true in
                         (try (
                           let rec jloop2 () : ML unit =
                             if true then (
                               (
-                                (if not !jfirst_N74807 then (
+                                (if not !jfirst_N75059 then (
                                   l_index2 := (ji (jw (!l_index2 + 1)))
                                 ));
-                                jfirst_N74807 := false;
+                                jfirst_N75059 := false;
                                 (if not (!l_index2 < !l_height) then (
                                   raise JBreak
                                 ));
@@ -204,7 +204,7 @@ and j_ImageModifierUtil__m_setColor_4__pOOIO (this:int) (p_unusedOriginalImage:i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImageModifierUtil__m_changeColor_4__pOOIO (this:int) (p_unusedOriginalImage:int) (p_image:int) (p_imageIndex:int) (p_basicColor:int) : ML int =
+and j_ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor (this:int) (p_unusedOriginalImage:int) (p_image:int) (p_imageIndex:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_unusedOriginalImage = alloc p_unusedOriginalImage in
   let p_image = alloc p_image in
@@ -218,7 +218,7 @@ and j_ImageModifierUtil__m_changeColor_4__pOOIO (this:int) (p_unusedOriginalImag
     let l_basicColor = alloc !p_basicColor in
     (if (jm_isFeature_1__hU (j_ImageModifierUtil__uget_features !this) (jgetf_OPENGL (j_OpenGLFeatureFactory__s_getInstance_0 ())) <> 0) then (
       (if ((jm_getType_0 !l_image) >= (j_OpenGLESImage__sget_TYPE ())) then (
-        let l_openGLESImage = alloc (j_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO !l_image) in
+        let l_openGLESImage = alloc (j_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage !l_image) in
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -270,15 +270,15 @@ and j_ImageModifierUtil__m_changeColor_4__pOOIO (this:int) (p_unusedOriginalImag
         let l_size = alloc (jr_alen (jgetf_data !l_imageData)) in
         (
           let l_index = alloc 0 in
-          let jfirst_N76794 = alloc true in
+          let jfirst_N77046 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N76794 then (
+                  (if not !jfirst_N77046 then (
                     l_index := (ji (jw (!l_index + 4)))
                   ));
-                  jfirst_N76794 := false;
+                  jfirst_N77046 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -323,7 +323,7 @@ and j_ImageModifierUtil__m_changeColor_4__pOOIO (this:int) (p_unusedOriginalImag
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImageModifierUtil__m_setAlpha_4__pOOII (this:int) (p_unusedOriginalImage:int) (p_image:int) (p_imageIndex:int) (p_alphaInt:int) : ML int =
+and j_ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int (this:int) (p_unusedOriginalImage:int) (p_image:int) (p_imageIndex:int) (p_alphaInt:int) : ML int =
   let this = alloc this in
   let p_unusedOriginalImage = alloc p_unusedOriginalImage in
   let p_image = alloc p_image in
@@ -337,7 +337,7 @@ and j_ImageModifierUtil__m_setAlpha_4__pOOII (this:int) (p_unusedOriginalImage:i
     let l_alphaInt = alloc !p_alphaInt in
     (if (jm_isFeature_1__hU (j_ImageModifierUtil__uget_features !this) (jgetf_OPENGL (j_OpenGLFeatureFactory__s_getInstance_0 ())) <> 0) then (
       (if ((jm_getType_0 !l_image) >= (j_OpenGLESImage__sget_TYPE ())) then (
-        let l_openGLESImage = alloc (j_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO !l_image) in
+        let l_openGLESImage = alloc (j_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage !l_image) in
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -349,7 +349,7 @@ and j_ImageModifierUtil__m_setAlpha_4__pOOII (this:int) (p_unusedOriginalImage:i
         (jres := 0; raise JRet)
       ))
     ));
-    jdrop (jm_setAlphaSWT_2__hOI !this !l_image !l_alphaInt);
+    jdrop (jm_setAlphaSWT_2__hOI__xImage_int !this !l_image !l_alphaInt);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -357,7 +357,7 @@ and j_ImageModifierUtil__m_setAlpha_4__pOOII (this:int) (p_unusedOriginalImage:i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImageModifierUtil__m_setAlphaSWT_2__pOI (this:int) (p_image:int) (p_alphaInt:int) : ML int =
+and j_ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int (this:int) (p_image:int) (p_alphaInt:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
   let p_alphaInt = alloc p_alphaInt in
@@ -388,7 +388,7 @@ and j_ImageModifierUtil__m_setAlphaSWT_2__pOI (this:int) (p_image:int) (p_alphaI
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImageModifierUtil__m_getImageArray_1__pA (this:int) (p_originalImageArray:int) : ML int =
+and j_ImageModifierUtil__m_getImageArray_1__pA__xImageA (this:int) (p_originalImageArray:int) : ML int =
   let this = alloc this in
   let p_originalImageArray = alloc p_originalImageArray in
   let jres = alloc 0 in
@@ -406,15 +406,15 @@ and j_ImageModifierUtil__m_getImageArray_1__pA (this:int) (p_originalImageArray:
             let l_originalImage = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N78557 = alloc true in
+              let jfirst_N78809 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N78557 then (
+                      (if not !jfirst_N78809 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N78557 := false;
+                      jfirst_N78809 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -422,7 +422,7 @@ and j_ImageModifierUtil__m_getImageArray_1__pA (this:int) (p_originalImageArray:
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      let l_image = alloc (jm_createImage_1__hO (j_ImageModifierUtil__uget_imageCopyUtil !this) !l_originalImage) in
+                      let l_image = alloc (jm_createImage_1__hO__xImage (j_ImageModifierUtil__uget_imageCopyUtil !this) !l_originalImage) in
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -468,7 +468,7 @@ and j_ImageModifierUtil__m_getImageArray_1__pA (this:int) (p_originalImageArray:
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImageModifierUtil__m_handleImage_3__pAIO (this:int) (p_imageArray:int) (p_index:int) (p_image:int) : ML int =
+and j_ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image (this:int) (p_imageArray:int) (p_index:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_imageArray = alloc p_imageArray in
   let p_index = alloc p_index in

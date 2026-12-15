@@ -41,7 +41,7 @@ and j_OpenGLProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OpenGLProcessor__m_process_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLProcessor__m_process_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in

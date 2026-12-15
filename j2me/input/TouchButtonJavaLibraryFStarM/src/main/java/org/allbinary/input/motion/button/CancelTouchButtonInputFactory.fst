@@ -127,7 +127,7 @@ and j_CancelTouchButtonInputFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_CancelTouchButtonInputFactory__m_getCancel_1__pO (this:int) (p_touchButtonInput:int) : ML int =
+and j_CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput (this:int) (p_touchButtonInput:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
     let l_touchButtonInput = alloc !p_touchButtonInput in

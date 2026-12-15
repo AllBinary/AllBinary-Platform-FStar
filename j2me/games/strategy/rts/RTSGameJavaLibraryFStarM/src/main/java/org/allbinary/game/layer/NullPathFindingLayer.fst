@@ -94,7 +94,7 @@ and j_NullPathFindingLayer__m_getHudPaintable_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_NullPathFindingLayer__m_handleCost_1__pO (this:int) (p_ownerLayer:int) : ML int =
+and j_NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface (this:int) (p_ownerLayer:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
     let l_ownerLayer = alloc !p_ownerLayer in
@@ -120,7 +120,7 @@ and j_NullPathFindingLayer__m_getRTSLayer2LogHelper_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_NullPathFindingLayer__m_setTarget_1__pO (this:int) (p_targetGameLayer:int) : ML int =
+and j_NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface (this:int) (p_targetGameLayer:int) : ML int =
   let this = alloc this in
   let p_targetGameLayer = alloc p_targetGameLayer in
     let l_targetGameLayer = alloc !p_targetGameLayer in
@@ -130,7 +130,7 @@ and j_NullPathFindingLayer__m_setTarget_1__pO (this:int) (p_targetGameLayer:int)
     ) else (
       0
     )
-and j_NullPathFindingLayer__m_init_2__pOO (this:int) (p_geographicMapCellHistory:int) (p_geographicMapCellPositionBasicArrayList:int) : ML int =
+and j_NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList (this:int) (p_geographicMapCellHistory:int) (p_geographicMapCellPositionBasicArrayList:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellHistory = alloc p_geographicMapCellHistory in
   let p_geographicMapCellPositionBasicArrayList = alloc p_geographicMapCellPositionBasicArrayList in
@@ -142,7 +142,7 @@ and j_NullPathFindingLayer__m_init_2__pOO (this:int) (p_geographicMapCellHistory
     ) else (
       0
     )
-and j_NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
@@ -152,7 +152,7 @@ and j_NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO (this:int) (p_geog
     ) else (
       0
     )
-and j_NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO (this:int) (p_pathsList:int) : ML int =
+and j_NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList (this:int) (p_pathsList:int) : ML int =
   let this = alloc this in
   let p_pathsList = alloc p_pathsList in
     let l_pathsList = alloc !p_pathsList in
@@ -162,7 +162,7 @@ and j_NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO (this:int
     ) else (
       0
     )
-and j_NullPathFindingLayer__m_teleportTo_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
@@ -236,7 +236,7 @@ and j_NullPathFindingLayer__m_trackToDXY_2__pII (this:int) (p_dx:int) (p_dy:int)
     ) else (
       0
     )
-and j_NullPathFindingLayer__m_buildingChase_2__pOO (this:int) (p_allbinaryLayer:int) (p_cellPosition:int) : ML int =
+and j_NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this:int) (p_allbinaryLayer:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayer = alloc p_allbinaryLayer in
   let p_cellPosition = alloc p_cellPosition in

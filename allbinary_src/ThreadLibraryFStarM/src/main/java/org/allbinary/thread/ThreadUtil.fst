@@ -68,7 +68,7 @@ and j_ThreadUtil__new_0 () : ML int =
 and j_ThreadUtil__s_getInstance_0 () : ML int =
     jdrop (j_ThreadUtil__clinit ());
     (j_ThreadUtil__sget_instance ())
-and j_ThreadUtil__m_isRunning_1__pO (this:int) (p_thread:int) : ML int =
+and j_ThreadUtil__m_isRunning_1__pO__xThread (this:int) (p_thread:int) : ML int =
   let this = alloc this in
   let p_thread = alloc p_thread in
     let l_thread = alloc !p_thread in
@@ -77,13 +77,13 @@ and j_ThreadUtil__m_isRunning_1__pO (this:int) (p_thread:int) : ML int =
     ) else (
       0
     )
-and j_ThreadUtil__m_join_1__pO (this:int) (p_thread:int) : ML int =
+and j_ThreadUtil__m_join_1__pO__xThread (this:int) (p_thread:int) : ML int =
   let this = alloc this in
   let p_thread = alloc p_thread in
   let jres = alloc 0 in
   (try jres := (
     let l_thread = alloc !p_thread in
-    (if (jm_isRunning_1__hO (j_ThreadUtil__s_getInstance_0 ()) !l_thread <> 0) then (
+    (if (jm_isRunning_1__hO__xThread (j_ThreadUtil__s_getInstance_0 ()) !l_thread <> 0) then (
       jdrop (jm_putF_3__hSOS (j_ThreadUtil__uget_logUtil !this) (jr_str "Waiting for Thread To Join/End") !this (j_ThreadUtil__uget_JOIN !this));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)

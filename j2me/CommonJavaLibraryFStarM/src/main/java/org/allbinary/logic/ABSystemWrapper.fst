@@ -57,7 +57,7 @@ and j_ABSystemWrapper__new_0 () : ML int =
 and j_ABSystemWrapper__s_getInstance_0 () : ML int =
     jdrop (j_ABSystemWrapper__clinit ());
     (j_ABSystemWrapper__sget_instance ())
-and j_ABSystemWrapper__m_arraycopy_5__pOIOII (this:int) (p_src:int) (p_srcPos:int) (p_dest:int) (p_destPos:int) (p_length:int) : ML int =
+and j_ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int (this:int) (p_src:int) (p_srcPos:int) (p_dest:int) (p_destPos:int) (p_length:int) : ML int =
   let this = alloc this in
   let p_src = alloc p_src in
   let p_srcPos = alloc p_srcPos in

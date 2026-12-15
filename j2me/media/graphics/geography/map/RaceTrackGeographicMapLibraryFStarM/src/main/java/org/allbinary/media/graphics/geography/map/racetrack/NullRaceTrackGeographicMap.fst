@@ -86,7 +86,7 @@ and j_NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0 (this:int) : ML int
     ) else (
       0
     )
-and j_NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA (this:int) (p_layer:int) (p_currentCellPositionArray:int) (p_cellPositionArray:int) : ML int =
+and j_NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA (this:int) (p_layer:int) (p_currentCellPositionArray:int) (p_cellPositionArray:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
   let p_currentCellPositionArray = alloc p_currentCellPositionArray in
@@ -146,7 +146,7 @@ and j_NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII (this:int) (p_x:int) 
     ) else (
       0
     )
-and j_NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
@@ -196,7 +196,7 @@ and j_NullRaceTrackGeographicMap__m_getRaceTrackInfo_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO (this:int) (p_aRaceTrackInfo:int) : ML int =
+and j_NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo (this:int) (p_aRaceTrackInfo:int) : ML int =
   let this = alloc this in
   let p_aRaceTrackInfo = alloc p_aRaceTrackInfo in
     let l_aRaceTrackInfo = alloc !p_aRaceTrackInfo in
@@ -214,7 +214,7 @@ and j_NullRaceTrackGeographicMap__m_getRaceTrackData_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO (this:int) (p_raceTrackData:int) : ML int =
+and j_NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData (this:int) (p_raceTrackData:int) : ML int =
   let this = alloc this in
   let p_raceTrackData = alloc p_raceTrackData in
     let l_raceTrackData = alloc !p_raceTrackData in

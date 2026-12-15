@@ -58,7 +58,7 @@ and j_ScoreComparator__new_1 (p_isHighestBest:int) : ML int =
 and j_ScoreComparator__m_getBestScore_0 (this:int) : ML int =
   let this = alloc this in
     (if (j_ScoreComparator__uget_isHighestBest !this <> 0) then (j_Long__sget_MAX_VALUE ()) else 0)
-and j_ScoreComparator__m_compare_2__pAA (this:int) (p_recordOne:int) (p_recordTwo:int) : ML int =
+and j_ScoreComparator__m_compare_2__pAA__xbyteA_byteA (this:int) (p_recordOne:int) (p_recordTwo:int) : ML int =
   let this = alloc this in
   let p_recordOne = alloc p_recordOne in
   let p_recordTwo = alloc p_recordTwo in

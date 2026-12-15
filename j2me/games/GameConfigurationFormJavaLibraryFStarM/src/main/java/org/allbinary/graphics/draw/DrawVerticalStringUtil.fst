@@ -73,7 +73,7 @@ and j_DrawVerticalStringUtil__new_0 () : ML int =
 and j_DrawVerticalStringUtil__s_getInstance_0 () : ML int =
     jdrop (j_DrawVerticalStringUtil__clinit ());
     (j_DrawVerticalStringUtil__sget_instance ())
-and j_DrawVerticalStringUtil__m_updateMeasurement_2__pOS (this:int) (p_graphics:int) (p_string:int) : ML int =
+and j_DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String (this:int) (p_graphics:int) (p_string:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_string = alloc p_string in
@@ -154,7 +154,7 @@ and j_DrawVerticalStringUtil__m_updateMeasurement_2__pOS (this:int) (p_graphics:
         )
       )
     )
-and j_DrawVerticalStringUtil__m_paintVerticle_5__pOSIII (this:int) (p_graphics:int) (p_string:int) (p_x:int) (p_y:int) (p_anchor:int) : ML int =
+and j_DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int (this:int) (p_graphics:int) (p_string:int) (p_x:int) (p_y:int) (p_anchor:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_string = alloc p_string in
@@ -205,7 +205,7 @@ and j_DrawVerticalStringUtil__m_paintVerticle_5__pOSIII (this:int) (p_graphics:i
         0
       )
     )
-and j_DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII (this:int) (p_graphics:int) (p_string:int) (p_offset:int) (p_length:int) (p_x:int) (p_y:int) : ML int =
+and j_DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int (this:int) (p_graphics:int) (p_string:int) (p_offset:int) (p_length:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_string = alloc p_string in
@@ -255,7 +255,7 @@ and j_DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII (this:int) (p_graphi
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII (this:int) (p_graphics:int) (p_stringArray:int) (p_maxWidth:int) (p_x:int) (p_y:int) : ML int =
+and j_DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int (this:int) (p_graphics:int) (p_stringArray:int) (p_maxWidth:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_stringArray = alloc p_stringArray in
@@ -330,7 +330,7 @@ and j_DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII (this:int) (p_graphi
                             l_currentLength := !l_linePortion
                           ))
                         ));
-                        jdrop (jm_drawCenterString_6__hOSIIII !this !l_graphics !l_string !l_offset !l_currentLength !l_x (ji (jw (!l_y + (ji (jw ((ji (jw (!l_index + (let jt1 = !l_extraLines in l_extraLines := ji (jt1 + 1); jt1)))) * (j_DrawVerticalStringUtil__uget_charHeight !this))))))));
+                        jdrop (jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int !this !l_graphics !l_string !l_offset !l_currentLength !l_x (ji (jw (!l_y + (ji (jw ((ji (jw (!l_index + (let jt1 = !l_extraLines in l_extraLines := ji (jt1 + 1); jt1)))) * (j_DrawVerticalStringUtil__uget_charHeight !this))))))));
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));

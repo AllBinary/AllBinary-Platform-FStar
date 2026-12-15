@@ -55,7 +55,7 @@ and j_PropsTileMapPlacementVisitor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_PropsTileMapPlacementVisitor__m_visit_2__pOA (this:int) (p_lastMap:int) (p_mapData:int) : ML int =
+and j_PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (this:int) (p_lastMap:int) (p_mapData:int) : ML int =
   let this = alloc this in
   let p_lastMap = alloc p_lastMap in
   let p_mapData = alloc p_mapData in
@@ -77,36 +77,36 @@ and j_PropsTileMapPlacementVisitor__m_visit_2__pOA (this:int) (p_lastMap:int) (p
         ) else (
           (
             let l_index = alloc 0 in
-            let jfirst_N70340 = alloc true in
+            let jfirst_N70367 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N70340 then (
+                    (if not !jfirst_N70367 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N70340 := false;
+                    jfirst_N70367 := false;
                     (if not (!l_index < !l_size) then (
                       raise JBreak
                     ));
                     (
                       let l_index2 = alloc 0 in
-                      let jfirst_N70348 = alloc true in
+                      let jfirst_N70375 = alloc true in
                       (try (
                         let rec jloop2 () : ML unit =
                           if true then (
                             (
-                              (if not !jfirst_N70348 then (
+                              (if not !jfirst_N70375 then (
                                 l_index2 := (ji (jw (!l_index2 + 1)))
                               ));
-                              jfirst_N70348 := false;
+                              jfirst_N70375 := false;
                               (if not (!l_index2 < !l_size2) then (
                                 raise JBreak
                               ));
                               (if ((jr_aget (jr_aget !l_mapArray !l_index) !l_index2) = 14) then (
                                 ()
                               ) else (
-                                jdrop (jm_visit2_4__hAAII !this !l_mapArray !l_mapData !l_index !l_index2);
+                                jdrop (jm_visit2_4__hAAII__xintAA_intAA_int_int !this !l_mapArray !l_mapData !l_index !l_index2);
                                 (if (!jexc <> 0) then (
                                   raise JBreak
                                 ))
@@ -224,7 +224,7 @@ and j_PropsTileMapPlacementVisitor__m_visit_2__pOA (this:int) (p_lastMap:int) (p
         )
       )
     )
-and j_PropsTileMapPlacementVisitor__m_visit2_4__pAAII (this:int) (p_mapArray:int) (p_mapData:int) (p_index:int) (p_index2:int) : ML int =
+and j_PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int (this:int) (p_mapArray:int) (p_mapData:int) (p_index:int) (p_index2:int) : ML int =
   let this = alloc this in
   let p_mapArray = alloc p_mapArray in
   let p_mapData = alloc p_mapData in
@@ -244,15 +244,15 @@ and j_PropsTileMapPlacementVisitor__m_visit2_4__pAAII (this:int) (p_mapArray:int
       let l_countY = alloc 0 in
       let l_index3 = alloc (ji (jw (!l_index - 1))) in
       let l_index4 = alloc (ji (jw (!l_index2 - 1))) in
-      let jfirst_N71962 = alloc true in
+      let jfirst_N71989 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N71962 then (
+              (if not !jfirst_N71989 then (
                 l_index4 := (ji (jw (!l_index4 - 1)))
               ));
-              jfirst_N71962 := false;
+              jfirst_N71989 := false;
               (if not (!l_index4 > 0) then (
                 raise JBreak
               ));
@@ -264,29 +264,29 @@ and j_PropsTileMapPlacementVisitor__m_visit2_4__pAAII (this:int) (p_mapArray:int
                 (if (if (!l_countX > 10) then (!l_countY > 10) else false) then (
                   (
                     let l_index5 = alloc (ji (jw (!l_index3 + 1))) in
-                    let jfirst_N72182 = alloc true in
+                    let jfirst_N72209 = alloc true in
                     (try (
                       let rec jloop2 () : ML unit =
                         if true then (
                           (
-                            (if not !jfirst_N72182 then (
+                            (if not !jfirst_N72209 then (
                               l_index5 := (ji (jw (!l_index5 + 1)))
                             ));
-                            jfirst_N72182 := false;
+                            jfirst_N72209 := false;
                             (if not (!l_index5 < (ji (jw (!l_index - 1)))) then (
                               raise JBreak
                             ));
                             (
                               let l_index6 = alloc (ji (jw (!l_index4 + 1))) in
-                              let jfirst_N72190 = alloc true in
+                              let jfirst_N72217 = alloc true in
                               (try (
                                 let rec jloop3 () : ML unit =
                                   if true then (
                                     (
-                                      (if not !jfirst_N72190 then (
+                                      (if not !jfirst_N72217 then (
                                         l_index6 := (ji (jw (!l_index6 + 1)))
                                       ));
-                                      jfirst_N72190 := false;
+                                      jfirst_N72217 := false;
                                       (if not (!l_index6 < (ji (jw (!l_index2 - 1)))) then (
                                         raise JBreak
                                       ));

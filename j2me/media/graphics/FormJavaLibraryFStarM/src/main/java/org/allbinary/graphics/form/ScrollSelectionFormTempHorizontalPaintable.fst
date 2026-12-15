@@ -50,7 +50,7 @@ and j_ScrollSelectionFormTempHorizontalPaintable__new_1 (p_scrollSelectionForm:i
     ) else (
       !this
     )
-and j_ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+and j_ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_index = alloc p_index in
@@ -62,5 +62,5 @@ and j_ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII (this:int) (
     let l_item = alloc !p_item in
     let l_dx = alloc !p_dx in
     let l_dy = alloc !p_dy in
-    (jm_paintItemTempHorizontal_5__hOIOII (j_ScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm !this) !l_graphics !l_index !l_item !l_dx !l_dy)
+    (jm_paintItemTempHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int (j_ScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm !this) !l_graphics !l_index !l_item !l_dx !l_dy)
 

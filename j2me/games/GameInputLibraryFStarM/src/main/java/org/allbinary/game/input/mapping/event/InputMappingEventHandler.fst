@@ -58,14 +58,14 @@ and j_InputMappingEventHandler__new_0 () : ML int =
 and j_InputMappingEventHandler__s_getInstance_0 () : ML int =
     jdrop (j_InputMappingEventHandler__clinit ());
     (j_InputMappingEventHandler__sget_gameKeyEventHandler ())
-and j_InputMappingEventHandler__m_process_2__pOO (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
+and j_InputMappingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventObject = alloc !p_eventObject in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
     let l_inputMappingEventListenerInterface = alloc !l_eventListenerInterface in
-    jdrop (jm_onInputMappingEvent_1__hO !l_inputMappingEventListenerInterface !l_eventObject);
+    jdrop (jm_onInputMappingEvent_1__hO__xInputMappingEvent !l_inputMappingEventListenerInterface !l_eventObject);
     if (!jexc <> 0) then (
       0
     ) else (

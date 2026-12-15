@@ -47,19 +47,19 @@ and j_BaseDropCellPositionGenerator__new_0 () : ML int =
 and j_BaseDropCellPositionGenerator__m_getName_0 (this:int) : ML int =
   let this = alloc this in
     (jr_classNameOf !this)
-and j_BaseDropCellPositionGenerator__m_update_2__pOO (this:int) (p_allBinaryGameLayerManager:int) (p_geographicMapInterface:int) : ML int =
+and j_BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this:int) (p_allBinaryGameLayerManager:int) (p_geographicMapInterface:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
     let l_geographicMapInterface = alloc !p_geographicMapInterface in
     0
-and j_BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
     1
-and j_BaseDropCellPositionGenerator__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in

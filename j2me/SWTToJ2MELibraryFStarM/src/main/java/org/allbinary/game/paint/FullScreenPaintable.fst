@@ -69,7 +69,7 @@ and j_FullScreenPaintable__new_0 () : ML int =
     ) else (
       !this
     )
-and j_FullScreenPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_FullScreenPaintable__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -94,11 +94,11 @@ and j_FullScreenPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int)
         )
       )
     )
-and j_FullScreenPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_FullScreenPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_FullScreenPaintable__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_FullScreenPaintable__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (

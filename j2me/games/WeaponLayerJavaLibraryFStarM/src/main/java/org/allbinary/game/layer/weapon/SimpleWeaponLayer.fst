@@ -53,7 +53,7 @@ and j_SimpleWeaponLayer__init_8 (this:int) (p_name:int) (p_remoteInfo:int) (p_mu
       0
     ) else (
       jdrop (j_SimpleWeaponLayer__initFields !this);
-      jdrop (jm_setCollidableInferface_1__hO !this (j_CollidableWeaponBehavior__new_1 1));
+      jdrop (jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior !this (j_CollidableWeaponBehavior__new_1 1));
       if (!jexc <> 0) then (
         0
       ) else (

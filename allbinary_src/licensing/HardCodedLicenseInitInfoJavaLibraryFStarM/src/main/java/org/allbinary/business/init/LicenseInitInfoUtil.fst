@@ -84,7 +84,7 @@ and j_LicenseInitInfoUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_LicenseInitInfoUtil__m_write_1__pO (this:int) (p_initData:int) : ML int =
+and j_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo (this:int) (p_initData:int) : ML int =
   let this = alloc this in
   let p_initData = alloc p_initData in
     let l_initData = alloc !p_initData in

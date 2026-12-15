@@ -50,7 +50,7 @@ and j_NumberOnOwnGroupSequenceAIFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (this:int) (p_hashtable:int) (p_artificialIntelligenceInterface:int) (p_ownerLayerInterface:int) (p_gameInput:int) : ML int =
+and j_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput (this:int) (p_hashtable:int) (p_artificialIntelligenceInterface:int) (p_ownerLayerInterface:int) (p_gameInput:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
   let p_artificialIntelligenceInterface = alloc p_artificialIntelligenceInterface in
@@ -72,26 +72,26 @@ and j_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (this:int) (p_ha
       ) else (
         (
           let l_index = alloc 0 in
-          let jfirst_N71220 = alloc true in
+          let jfirst_N71278 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N71220 then (
+                  (if not !jfirst_N71278 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N71220 := false;
+                  jfirst_N71278 := false;
                   (if not (!l_index < (jr_alen !l_integerArray)) then (
                     raise JBreak
                   ));
-                  let l_integerCanBeNull = alloc (jm_get_1__hO !l_hashtable (jr_aget !l_integerArray !l_index)) in
+                  let l_integerCanBeNull = alloc (jm_get_1__hO__xAny !l_hashtable (jr_aget !l_integerArray !l_index)) in
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
                   (if (!l_integerCanBeNull = 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_add_1__hO !l_list !l_integerCanBeNull);
+                  jdrop (jm_add_1__hO__xAny !l_list !l_integerCanBeNull);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -154,15 +154,15 @@ and j_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO (this:int) (p_ha
                           ) else (
                             (
                               let l_index = alloc 0 in
-                              let jfirst_N71984 = alloc true in
+                              let jfirst_N72042 = alloc true in
                               (try (
                                 let rec jloop2 () : ML unit =
                                   if true then (
                                     (
-                                      (if not !jfirst_N71984 then (
+                                      (if not !jfirst_N72042 then (
                                         l_index := (ji (jw (!l_index + 1)))
                                       ));
-                                      jfirst_N71984 := false;
+                                      jfirst_N72042 := false;
                                       (if not (!l_index < (jr_alen !l_numberOnSameTeam)) then (
                                         raise JBreak
                                       ));

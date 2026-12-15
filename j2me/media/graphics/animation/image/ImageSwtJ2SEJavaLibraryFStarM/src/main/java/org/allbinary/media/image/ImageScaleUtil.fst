@@ -89,7 +89,7 @@ and j_ImageScaleUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ImageScaleUtil__m_createImage2_7__pOODDDDZ (this:int) (p_imageCache:int) (p_originalImage:int) (p_scaleNominatorX:int) (p_scaleDenominatorX:int) (p_scaleNominatorY:int) (p_scaleDenominatorY:int) (p_cached:int) : ML int =
+and j_ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean (this:int) (p_imageCache:int) (p_originalImage:int) (p_scaleNominatorX:int) (p_scaleDenominatorX:int) (p_scaleNominatorY:int) (p_scaleDenominatorY:int) (p_cached:int) : ML int =
   let this = alloc this in
   let p_imageCache = alloc p_imageCache in
   let p_originalImage = alloc p_originalImage in
@@ -105,8 +105,8 @@ and j_ImageScaleUtil__m_createImage2_7__pOODDDDZ (this:int) (p_imageCache:int) (
     let l_scaleNominatorY = alloc !p_scaleNominatorY in
     let l_scaleDenominatorY = alloc !p_scaleDenominatorY in
     let l_cached = alloc !p_cached in
-    (jm_createImage3_8__hOODDDDZZ !this !l_imageCache !l_originalImage !l_scaleNominatorX !l_scaleDenominatorX !l_scaleNominatorY !l_scaleDenominatorY !l_cached 1)
-and j_ImageScaleUtil__m_createImage3_8__pOODDDDZZ (this:int) (p_imageCache:int) (p_originalImage:int) (p_scaleNominatorX:int) (p_scaleDenominatorX:int) (p_scaleNominatorY:int) (p_scaleDenominatorY:int) (p_cached:int) (p_mutable:int) : ML int =
+    (jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean !this !l_imageCache !l_originalImage !l_scaleNominatorX !l_scaleDenominatorX !l_scaleNominatorY !l_scaleDenominatorY !l_cached 1)
+and j_ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean (this:int) (p_imageCache:int) (p_originalImage:int) (p_scaleNominatorX:int) (p_scaleDenominatorX:int) (p_scaleNominatorY:int) (p_scaleDenominatorY:int) (p_cached:int) (p_mutable:int) : ML int =
   let this = alloc this in
   let p_imageCache = alloc p_imageCache in
   let p_originalImage = alloc p_originalImage in
@@ -142,7 +142,7 @@ and j_ImageScaleUtil__m_createImage3_8__pOODDDDZZ (this:int) (p_imageCache:int) 
         ) else (
           let l_scaleX = alloc (jd2f (jr_ddiv !l_scaleNominatorX !l_scaleDenominatorX)) in
           let l_scaleY = alloc (jd2f (jr_ddiv !l_scaleNominatorY !l_scaleDenominatorY)) in
-          let l_scaledImage = alloc (jm_createImageWH_4__hOIIZ (j_ImageScaleUtil__uget_imageCopyUtil !this) !l_originalImage (jr_d2i (jd2f (jr_dmul !l_scaleX (jd2f (jl2d !l_width))))) (jr_d2i (jd2f (jr_dmul !l_scaleY (jd2f (jl2d !l_height))))) !l_mutable) in
+          let l_scaledImage = alloc (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean (j_ImageScaleUtil__uget_imageCopyUtil !this) !l_originalImage (jr_d2i (jd2f (jr_dmul !l_scaleX (jd2f (jl2d !l_width))))) (jr_d2i (jd2f (jr_dmul !l_scaleY (jd2f (jl2d !l_height))))) !l_mutable) in
           if (!jexc <> 0) then (
             0
           ) else (
@@ -151,7 +151,7 @@ and j_ImageScaleUtil__m_createImage3_8__pOODDDDZZ (this:int) (p_imageCache:int) 
         )
       )
     )
-and j_ImageScaleUtil__m_scale2_8__pOAAIDDDD (this:int) (p_originalImage:int) (p_originalImageArray:int) (p_ximageToShowArray:int) (p_unused:int) (p_scaleX:int) (p_scaleY:int) (p_maxScaleX:int) (p_maxScaleY:int) : ML int =
+and j_ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float (this:int) (p_originalImage:int) (p_originalImageArray:int) (p_ximageToShowArray:int) (p_unused:int) (p_scaleX:int) (p_scaleY:int) (p_maxScaleX:int) (p_maxScaleY:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
   let p_originalImageArray = alloc p_originalImageArray in
@@ -169,13 +169,13 @@ and j_ImageScaleUtil__m_scale2_8__pOAAIDDDD (this:int) (p_originalImage:int) (p_
     let l_scaleY = alloc !p_scaleY in
     let l_maxScaleX = alloc !p_maxScaleX in
     let l_maxScaleY = alloc !p_maxScaleY in
-    jdrop (jm_scale_9__hOAAIDDDDZ !this !l_originalImage !l_originalImageArray !l_ximageToShowArray !l_unused !l_scaleX !l_scaleY !l_maxScaleX !l_maxScaleY 1);
+    jdrop (jm_scale_9__hOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean !this !l_originalImage !l_originalImageArray !l_ximageToShowArray !l_unused !l_scaleX !l_scaleY !l_maxScaleX !l_maxScaleY 1);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ImageScaleUtil__m_scale_9__pOAAIDDDDZ (this:int) (p_originalImage:int) (p_originalImageArray:int) (p_ximageToShowArray:int) (p_unused:int) (p_scaleX:int) (p_scaleY:int) (p_maxScaleX:int) (p_maxScaleY:int) (p_mutable:int) : ML int =
+and j_ImageScaleUtil__m_scale_9__pOAAIDDDDZ__xImage_ImageA_ImageA_int_float_float_float_float_boolean (this:int) (p_originalImage:int) (p_originalImageArray:int) (p_ximageToShowArray:int) (p_unused:int) (p_scaleX:int) (p_scaleY:int) (p_maxScaleX:int) (p_maxScaleY:int) (p_mutable:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
   let p_originalImageArray = alloc p_originalImageArray in
@@ -203,7 +203,7 @@ and j_ImageScaleUtil__m_scale_9__pOAAIDDDDZ (this:int) (p_originalImage:int) (p_
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_scaledImage = alloc (jm_createImageWH_4__hOIIZ (j_ImageScaleUtil__uget_imageCopyUtil !this) !l_originalImage (jr_d2i (jd2f (jr_dmul !l_scaleX (jd2f (jl2d !l_width))))) (jr_d2i (jd2f (jr_dmul !l_scaleY (jd2f (jl2d !l_height))))) !l_mutable) in
+        let l_scaledImage = alloc (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean (j_ImageScaleUtil__uget_imageCopyUtil !this) !l_originalImage (jr_d2i (jd2f (jr_dmul !l_scaleX (jd2f (jl2d !l_width))))) (jr_d2i (jd2f (jr_dmul !l_scaleY (jd2f (jl2d !l_height))))) !l_mutable) in
         if (!jexc <> 0) then (
           0
         ) else (

@@ -58,7 +58,7 @@ and j_AboutPaintableFactory__init_0 (this:int) : ML int =
         0
       ) else (
         let l_DEVELOPERS = alloc (jr_arrayOf [jr_str "Developed By:"; jr_str "Travis Berthelot"]) in
-        jdrop (j_AboutPaintableFactory__uset_paintableArray !this (jm_getPaintableArrayInstance_0 (j_AboutPaintable__s_getInstance_2__hAA !l_INFO !l_DEVELOPERS)));
+        jdrop (j_AboutPaintableFactory__uset_paintableArray !this (jm_getPaintableArrayInstance_0 (j_AboutPaintable__s_getInstance_2__hAA__xStringA_StringA !l_INFO !l_DEVELOPERS)));
         if (!jexc <> 0) then (
           0
         ) else (

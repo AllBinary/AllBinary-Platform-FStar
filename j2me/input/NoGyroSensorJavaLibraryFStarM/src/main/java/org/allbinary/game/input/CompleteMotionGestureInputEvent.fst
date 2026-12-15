@@ -64,7 +64,7 @@ and j_CompleteMotionGestureInputEvent__init_2 (this:int) (p_name:int) (p_motionG
           let rec jloop1 () : ML unit =
             if true then (
               (
-                jdrop (jm_setMotionGestureInput_1__hO !this !l_motionGestureInput);
+                jdrop (jm_setMotionGestureInput_1__hO__xMotionGestureInput !this !l_motionGestureInput);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -115,7 +115,7 @@ and j_CompleteMotionGestureInputEvent__m_setName_1__pS (this:int) (p_name:int) :
 and j_CompleteMotionGestureInputEvent__m_getName_0 (this:int) : ML int =
   let this = alloc this in
     (j_CompleteMotionGestureInputEvent__uget_name !this)
-and j_CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO (this:int) (p_motionGestureInput:int) : ML int =
+and j_CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput (this:int) (p_motionGestureInput:int) : ML int =
   let this = alloc this in
   let p_motionGestureInput = alloc p_motionGestureInput in
     let l_motionGestureInput = alloc !p_motionGestureInput in

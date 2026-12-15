@@ -79,7 +79,7 @@ and j_VectorExplosionGenerator__new_0 () : ML int =
     ) else (
       !this
     )
-and j_VectorExplosionGenerator__m_createList_3__pOIO (this:int) (p_list:int) (p_howMuch:int) (p_type:int) : ML int =
+and j_VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType (this:int) (p_list:int) (p_howMuch:int) (p_type:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let p_howMuch = alloc p_howMuch in
@@ -131,11 +131,11 @@ and j_VectorExplosionGenerator__m_createList_3__pOIO (this:int) (p_list:int) (p_
         if (!jexc <> 0) then (
           0
         ) else (
-          (jm_createListFromPoints_4__hOAIO !this !l_list !l_points !l_howMuch !l_type)
+          (jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType !this !l_list !l_points !l_howMuch !l_type)
         )
       )
     )
-and j_VectorExplosionGenerator__m_getInstance_3__pAIO (this:int) (p_points:int) (p_howMuch:int) (p_type:int) : ML int =
+and j_VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType (this:int) (p_points:int) (p_howMuch:int) (p_type:int) : ML int =
   let this = alloc this in
   let p_points = alloc p_points in
   let p_howMuch = alloc p_howMuch in
@@ -143,7 +143,7 @@ and j_VectorExplosionGenerator__m_getInstance_3__pAIO (this:int) (p_points:int) 
     let l_points = alloc !p_points in
     let l_howMuch = alloc !p_howMuch in
     let l_type = alloc !p_type in
-    let l_pointsBasicArrayList = alloc (jm_getInstanceStartFrame_4__hAIOZ !this !l_points !l_howMuch !l_type 1) in
+    let l_pointsBasicArrayList = alloc (jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean !this !l_points !l_howMuch !l_type 1) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -151,7 +151,7 @@ and j_VectorExplosionGenerator__m_getInstance_3__pAIO (this:int) (p_points:int) 
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_newPoints = alloc (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI (j_VectorExplosionGenerator__uget_vectorAnimationUtil !this) !l_pointsBasicArrayList (jm_size_0 !l_tempBasicArrayList)) in
+        let l_newPoints = alloc (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int (j_VectorExplosionGenerator__uget_vectorAnimationUtil !this) !l_pointsBasicArrayList (jm_size_0 !l_tempBasicArrayList)) in
         if (!jexc <> 0) then (
           0
         ) else (
@@ -159,7 +159,7 @@ and j_VectorExplosionGenerator__m_getInstance_3__pAIO (this:int) (p_points:int) 
         )
       )
     )
-and j_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ (this:int) (p_points:int) (p_howMuch:int) (p_type:int) (p_startFrame:int) : ML int =
+and j_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean (this:int) (p_points:int) (p_howMuch:int) (p_type:int) (p_startFrame:int) : ML int =
   let this = alloc this in
   let p_points = alloc p_points in
   let p_howMuch = alloc p_howMuch in
@@ -179,7 +179,7 @@ and j_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ (this:int) (p_p
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_add_1__hO !l_pointsBasicArrayList (jm_createPointsBasicArrayList_1__hA !this !l_points));
+            jdrop (jm_add_1__hO !l_pointsBasicArrayList (jm_createPointsBasicArrayList_1__hA__xintAA !this !l_points));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -194,11 +194,11 @@ and j_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ (this:int) (p_p
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    l_pointBasicArrayList := (jm_createListFromPoints_4__hOAIO !this !l_tempBasicArrayList !l_points !l_howMuch !l_type);
+                    l_pointBasicArrayList := (jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType !this !l_tempBasicArrayList !l_points !l_howMuch !l_type);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_add_1__hO !l_pointsBasicArrayList !l_pointBasicArrayList);
+                    jdrop (jm_add_1__hO__xBasicArrayList !l_pointsBasicArrayList !l_pointBasicArrayList);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -238,7 +238,7 @@ and j_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ (this:int) (p_p
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO (this:int) (p_tempBasicArrayList:int) (p_points:int) (p_howMuch:int) (p_type:int) : ML int =
+and j_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType (this:int) (p_tempBasicArrayList:int) (p_points:int) (p_howMuch:int) (p_type:int) : ML int =
   let this = alloc this in
   let p_tempBasicArrayList = alloc p_tempBasicArrayList in
   let p_points = alloc p_points in
@@ -282,12 +282,12 @@ and j_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO (this:int) (p_te
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              l_sectionBasicArrayList := (j_RandomTranslation__s_getInstance_2__hOI !l_sectionBasicArrayList !l_howMuch);
+              l_sectionBasicArrayList := (j_RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int !l_sectionBasicArrayList !l_howMuch);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
               (if (!l_type = (j_VectorExplosionGenerator__uget_ROTATION !this)) then (
-                l_sectionBasicArrayList := (jm_getInstanceList_2__hOI (j_VectorExplosionGenerator__uget_randomRotationFactory !this) !l_sectionBasicArrayList !l_howMuch);
+                l_sectionBasicArrayList := (jm_getInstanceList_2__hOI__xBasicArrayList_int (j_VectorExplosionGenerator__uget_randomRotationFactory !this) !l_sectionBasicArrayList !l_howMuch);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -345,7 +345,7 @@ and j_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO (this:int) (p_te
         !l_pointBasicArrayList
       )
     )
-and j_VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA (this:int) (p_points:int) : ML int =
+and j_VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA (this:int) (p_points:int) : ML int =
   let this = alloc this in
   let p_points = alloc p_points in
   let jres = alloc 0 in

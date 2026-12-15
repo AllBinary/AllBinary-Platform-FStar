@@ -133,7 +133,7 @@ and j_InputFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_InputFactory__m_add_2__pIO (this:int) (p_id:int) (p_input:int) : ML int =
+and j_InputFactory__m_add_2__pIO__xint_Input (this:int) (p_id:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_id = alloc p_id in
   let p_input = alloc p_input in

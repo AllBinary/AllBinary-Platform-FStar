@@ -136,7 +136,7 @@ and j_MotionGestureRecognizer__new_1 (p_id:int) : ML int =
     ) else (
       !this
     )
-and j_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII (this:int) (p_current:int) (p_deviceId:int) (p_button:int) : ML int =
+and j_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int (this:int) (p_current:int) (p_deviceId:int) (p_button:int) : ML int =
   let this = alloc this in
   let p_current = alloc p_current in
   let p_deviceId = alloc p_deviceId in
@@ -154,11 +154,11 @@ and j_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII (this:int) (p
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setCurrentPoint_1__hO !l_event !l_current);
+        jdrop (jm_setCurrentPoint_1__hO__xGPoint !l_event !l_current);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_fireEvent_1__hO (j_MotionGestureRecognizer__uget_motionGesturesHandler !this) !l_event);
+          jdrop (jm_fireEvent_1__hO__xMotionGestureEvent (j_MotionGestureRecognizer__uget_motionGesturesHandler !this) !l_event);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -167,7 +167,7 @@ and j_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII (this:int) (p
         )
       )
     )
-and j_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII (this:int) (p_current:int) (p_deviceId:int) (p_button:int) : ML int =
+and j_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int (this:int) (p_current:int) (p_deviceId:int) (p_button:int) : ML int =
   let this = alloc this in
   let p_current = alloc p_current in
   let p_deviceId = alloc p_deviceId in
@@ -183,11 +183,11 @@ and j_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII (this:int) (
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setCurrentPoint_1__hO !l_event !l_current);
+        jdrop (jm_setCurrentPoint_1__hO__xGPoint !l_event !l_current);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_fireEvent_1__hO (j_MotionGestureRecognizer__uget_motionGesturesHandler !this) !l_event);
+          jdrop (jm_fireEvent_1__hO__xMotionGestureEvent (j_MotionGestureRecognizer__uget_motionGesturesHandler !this) !l_event);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -196,7 +196,7 @@ and j_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII (this:int) (
         )
       )
     )
-and j_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this:int) (p_current:int) (p_deviceId:int) (p_buttonMask:int) : ML int =
+and j_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int (this:int) (p_current:int) (p_deviceId:int) (p_buttonMask:int) : ML int =
   let this = alloc this in
   let p_current = alloc p_current in
   let p_deviceId = alloc p_deviceId in
@@ -215,7 +215,7 @@ and j_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this:int) (p
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setP2_1__hO (j_MotionGestureRecognizer__uget_line !this) !l_current);
+        jdrop (jm_setP2_1__hO__xGPoint (j_MotionGestureRecognizer__uget_line !this) !l_current);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -287,7 +287,7 @@ and j_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this:int) (p
                       ));
                       jdrop (j_MotionGestureRecognizer__uset_previous !this !l_current);
                       jdrop (j_MotionGestureRecognizer__uset_intermediate !this !l_current);
-                      let l_event = alloc (jm_getInstance_1__hO (j_MotionGestureRecognizer__uget_motionEventCircularPool !this) !l_newMotionGesture) in
+                      let l_event = alloc (jm_getInstance_1__hO__xMotionGestureInput (j_MotionGestureRecognizer__uget_motionEventCircularPool !this) !l_newMotionGesture) in
                       if (!jexc <> 0) then (
                         0
                       ) else (
@@ -295,11 +295,11 @@ and j_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this:int) (p
                         if (!jexc <> 0) then (
                           0
                         ) else (
-                          jdrop (jm_setCurrentPoint_1__hO !l_event !l_current);
+                          jdrop (jm_setCurrentPoint_1__hO__xGPoint !l_event !l_current);
                           if (!jexc <> 0) then (
                             0
                           ) else (
-                            jdrop (jm_fireEvent_1__hO (j_MotionGestureRecognizer__uget_motionGesturesHandler !this) !l_event);
+                            jdrop (jm_fireEvent_1__hO__xMotionGestureEvent (j_MotionGestureRecognizer__uget_motionGesturesHandler !this) !l_event);
                             if (!jexc <> 0) then (
                               0
                             ) else (
@@ -319,7 +319,7 @@ and j_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII (this:int) (p
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII (this:int) (p_current:int) (p_deviceId:int) (p_button:int) : ML int =
+and j_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int (this:int) (p_current:int) (p_deviceId:int) (p_button:int) : ML int =
   let this = alloc this in
   let p_current = alloc p_current in
   let p_deviceId = alloc p_deviceId in
@@ -335,11 +335,11 @@ and j_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII (this:int) (p_c
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setCurrentPoint_1__hO !l_event !l_current);
+        jdrop (jm_setCurrentPoint_1__hO__xGPoint !l_event !l_current);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_fireEvent_1__hO (j_MotionGestureRecognizer__uget_movedMotionGesturesHandler !this) !l_event);
+          jdrop (jm_fireEvent_1__hO__xMotionGestureEvent (j_MotionGestureRecognizer__uget_movedMotionGesturesHandler !this) !l_event);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -348,7 +348,7 @@ and j_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII (this:int) (p_c
         )
       )
     )
-and j_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII (this:int) (p_current:int) (p_deviceId:int) (p_button:int) : ML int =
+and j_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int (this:int) (p_current:int) (p_deviceId:int) (p_button:int) : ML int =
   let this = alloc this in
   let p_current = alloc p_current in
   let p_deviceId = alloc p_deviceId in
@@ -368,7 +368,7 @@ and j_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII (this:int) (
           l_newMotionGesture := (jgetf_SCROLL_DOWN !l_touchMotionGestureFactory)
         ))
       ));
-      let l_event = alloc (jm_getInstance_1__hO (j_MotionGestureRecognizer__uget_motionEventCircularPool !this) !l_newMotionGesture) in
+      let l_event = alloc (jm_getInstance_1__hO__xMotionGestureInput (j_MotionGestureRecognizer__uget_motionEventCircularPool !this) !l_newMotionGesture) in
       if (!jexc <> 0) then (
         0
       ) else (
@@ -376,11 +376,11 @@ and j_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII (this:int) (
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_setCurrentPoint_1__hO !l_event !l_current);
+          jdrop (jm_setCurrentPoint_1__hO__xGPoint !l_event !l_current);
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_fireEvent_1__hO (j_MotionGestureRecognizer__uget_scrolledMotionGesturesHandler !this) !l_event);
+            jdrop (jm_fireEvent_1__hO__xMotionGestureEvent (j_MotionGestureRecognizer__uget_scrolledMotionGesturesHandler !this) !l_event);
             if (!jexc <> 0) then (
               0
             ) else (

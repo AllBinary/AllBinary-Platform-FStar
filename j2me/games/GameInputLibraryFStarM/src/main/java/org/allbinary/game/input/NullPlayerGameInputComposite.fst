@@ -57,7 +57,7 @@ and j_NullPlayerGameInputComposite__new_0 () : ML int =
 and j_NullPlayerGameInputComposite__m_getName_0 (this:int) : ML int =
   let this = alloc this in
     (jgetf_EMPTY_STRING (j_StringUtil__s_getInstance_0 ()))
-and j_NullPlayerGameInputComposite__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
     let l_layerManager = alloc !p_layerManager in

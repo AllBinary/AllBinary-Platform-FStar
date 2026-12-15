@@ -113,7 +113,7 @@ and j_BufferedGameCanvasPaintHelper__m_process_0 (this:int) : ML int =
         )
       )
     )
-and j_BufferedGameCanvasPaintHelper__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

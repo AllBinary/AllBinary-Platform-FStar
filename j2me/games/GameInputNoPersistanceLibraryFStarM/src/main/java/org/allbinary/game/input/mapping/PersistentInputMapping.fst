@@ -116,7 +116,7 @@ and j_PersistentInputMapping__m_isDefaultNew_0 (this:int) : ML int =
 and j_PersistentInputMapping__m_getDefault_0 (this:int) : ML int =
   let this = alloc this in
     (j_InputToGameKeyMapping__s_getNullInstance_0 ())
-and j_PersistentInputMapping__m_setDefault_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
@@ -128,7 +128,7 @@ and j_PersistentInputMapping__m_setDefault_1__pO (this:int) (p_abeClientInformat
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_save_1__hO !this !l_abeClientInformation);
+        jdrop (jm_save_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -136,22 +136,22 @@ and j_PersistentInputMapping__m_setDefault_1__pO (this:int) (p_abeClientInformat
         )
       )
     )
-and j_PersistentInputMapping__m_update_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
-    jdrop (jm_deleteAll_1__hO (j_PersistentInputMapping__uget_inputPersistance !this) !l_abeClientInformation);
+    jdrop (jm_deleteAll_1__hO__xAbeClientInformationInterface (j_PersistentInputMapping__uget_inputPersistance !this) !l_abeClientInformation);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_save_1__hO !this !l_abeClientInformation);
+      jdrop (jm_save_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_PersistentInputMapping__m_save_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let jres = alloc 0 in
@@ -176,7 +176,7 @@ and j_PersistentInputMapping__m_save_1__pO (this:int) (p_abeClientInformation:in
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_PersistentInputMapping__m_init_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let jres = alloc 0 in
@@ -190,7 +190,7 @@ and j_PersistentInputMapping__m_init_1__pO (this:int) (p_abeClientInformation:in
         let rec jloop1 () : ML unit =
           if true then (
             (
-              jdrop (jm_loadAll_1__hO (j_PersistentInputMapping__uget_inputPersistance !this) !l_abeClientInformation);
+              jdrop (jm_loadAll_1__hO__xAbeClientInformationInterface (j_PersistentInputMapping__uget_inputPersistance !this) !l_abeClientInformation);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
@@ -207,15 +207,15 @@ and j_PersistentInputMapping__m_init_1__pO (this:int) (p_abeClientInformation:in
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_deleteRecoreStore_1__hO (j_PersistentInputMapping__uget_inputPersistance !this) !l_abeClientInformation);
+        jdrop (jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface (j_PersistentInputMapping__uget_inputPersistance !this) !l_abeClientInformation);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_setDefault_1__hO !this !l_abeClientInformation);
+        jdrop (jm_setDefault_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_loadAll_1__hO (j_PersistentInputMapping__uget_inputPersistance !this) !l_abeClientInformation);
+        jdrop (jm_loadAll_1__hO__xAbeClientInformationInterface (j_PersistentInputMapping__uget_inputPersistance !this) !l_abeClientInformation);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -238,15 +238,15 @@ and j_PersistentInputMapping__m_init_1__pO (this:int) (p_abeClientInformation:in
             let l_gameActionInput = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N72047 = alloc true in
+              let jfirst_N72090 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N72047 then (
+                      (if not !jfirst_N72090 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N72047 := false;
+                      jfirst_N72090 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -260,18 +260,18 @@ and j_PersistentInputMapping__m_init_1__pO (this:int) (p_abeClientInformation:in
                       ));
                       (try (
                         let rec jloop3 () : ML unit =
-                          if (jm_hasMoreElements_1__hO (j_PersistentInputMapping__uget_enumerationUtil !this) !l_enumeration <> 0) then (
+                          if (jm_hasMoreElements_1__hO__xEnumeration (j_PersistentInputMapping__uget_enumerationUtil !this) !l_enumeration <> 0) then (
                             (
-                              l_mappedToInput := (jm_nextElement_1__hO (j_PersistentInputMapping__uget_enumerationUtil !this) !l_enumeration);
+                              l_mappedToInput := (jm_nextElement_1__hO__xEnumeration (j_PersistentInputMapping__uget_enumerationUtil !this) !l_enumeration);
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ));
-                              l_gameActionInput := (jm_get_1__hO !l_hashtable !l_mappedToInput);
+                              l_gameActionInput := (jm_get_1__hO__xInput !l_hashtable !l_mappedToInput);
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ));
                               l_totalMappedTo := (ji (jw (!l_totalMappedTo + 1)));
-                              jdrop (jm_add_2__hOO (jm_getInputMapping_0 !this) !l_gameActionInput !l_mappedToInput);
+                              jdrop (jm_add_2__hOO__xInput_Input (jm_getInputMapping_0 !this) !l_gameActionInput !l_mappedToInput);
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ))
@@ -330,7 +330,7 @@ and j_PersistentInputMapping__m_init_1__pO (this:int) (p_abeClientInformation:in
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO (this:int) (p_inputMappingEventListenerInterface:int) : ML int =
+and j_PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface (this:int) (p_inputMappingEventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_inputMappingEventListenerInterface = alloc p_inputMappingEventListenerInterface in
     let l_inputMappingEventListenerInterface = alloc !p_inputMappingEventListenerInterface in
@@ -342,7 +342,7 @@ and j_PersistentInputMapping__m_getInputMappingEventListenerInterface_0 (this:in
 and j_PersistentInputMapping__m_getInputMapping_0 (this:int) : ML int =
   let this = alloc this in
     (j_PersistentInputMapping__uget_inputMapping !this)
-and j_PersistentInputMapping__m_isDelete_1__pO (this:int) (p_input:int) : ML int =
+and j_PersistentInputMapping__m_isDelete_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -352,7 +352,7 @@ and j_PersistentInputMapping__m_isDelete_1__pO (this:int) (p_input:int) : ML int
     ) else (
       0
     )
-and j_PersistentInputMapping__m_isSystemInput_1__pO (this:int) (p_input:int) : ML int =
+and j_PersistentInputMapping__m_isSystemInput_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in

@@ -50,7 +50,7 @@ and j_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 () : ML int =
     ) else (
       !this
     )
-and j_SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -60,7 +60,7 @@ and j_SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO (this
     ) else (
       0
     )
-and j_SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO (this:int) (p_completeMotionGestureInputEvent:int) : ML int =
+and j_SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (this:int) (p_completeMotionGestureInputEvent:int) : ML int =
   let this = alloc this in
   let p_completeMotionGestureInputEvent = alloc p_completeMotionGestureInputEvent in
   let jres = alloc 0 in
@@ -75,7 +75,7 @@ and j_SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGes
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_fireEvent_1__hO (j_PressGameKeyEventHandler__s_getInstance_0 ()) !l_gameKeyEvent);
+            jdrop (jm_fireEvent_1__hO__xGameKeyEvent (j_PressGameKeyEventHandler__s_getInstance_0 ()) !l_gameKeyEvent);
             (if (!jexc <> 0) then (
               raise JBreak
             ));

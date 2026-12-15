@@ -67,9 +67,9 @@ and j_KeyValueFactory__m_get_1__pS (this:int) (p_key:int) : ML int =
   let this = alloc this in
   let p_key = alloc p_key in
     let l_key = alloc !p_key in
-    if ((jm_containsKey_1__hO (j_KeyValueFactory__uget_MAP !this) !l_key) = 0) then (
+    if ((jm_containsKey_1__hO__xAny (j_KeyValueFactory__uget_MAP !this) !l_key) = 0) then (
       !l_key
     ) else (
-      (jm_get_1__hO (j_KeyValueFactory__uget_MAP !this) !l_key)
+      (jm_get_1__hO__xAny (j_KeyValueFactory__uget_MAP !this) !l_key)
     )
 

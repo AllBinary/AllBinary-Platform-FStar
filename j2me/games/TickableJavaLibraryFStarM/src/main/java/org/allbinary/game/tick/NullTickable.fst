@@ -63,7 +63,7 @@ and j_NullTickable__new_0 () : ML int =
 and j_NullTickable__s_getInstance_0 () : ML int =
     jdrop (j_NullTickable__clinit ());
     (j_NullTickable__sget_SINGLETON ())
-and j_NullTickable__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_NullTickable__m_processTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in

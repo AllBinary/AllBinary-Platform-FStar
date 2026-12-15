@@ -64,14 +64,14 @@ and j_GeographicMapEventHandler__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GeographicMapEventHandler__m_addListener_1__pO (this:int) (p_gameLayer:int) : ML int =
+and j_GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer (this:int) (p_gameLayer:int) : ML int =
   let this = alloc this in
   let p_gameLayer = alloc p_gameLayer in
   let jres = alloc 0 in
   (try jres := (
     let l_gameLayer = alloc !p_gameLayer in
-    (if ((jm_contains_1__hO (j_GeographicMapEventHandler__uget_list !this) !l_gameLayer) = 0) then (
-      jdrop (jm_add_1__hO (j_GeographicMapEventHandler__uget_list !this) !l_gameLayer);
+    (if ((jm_contains_1__hO__xAllBinaryGameLayer (j_GeographicMapEventHandler__uget_list !this) !l_gameLayer) = 0) then (
+      jdrop (jm_add_1__hO__xAllBinaryGameLayer (j_GeographicMapEventHandler__uget_list !this) !l_gameLayer);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -92,15 +92,15 @@ and j_GeographicMapEventHandler__m_removeAllListeners_0 (this:int) : ML int =
         0
       )
     )
-and j_GeographicMapEventHandler__m_removeListener_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (jm_remove_1__hO (j_GeographicMapEventHandler__uget_list !this) !l_eventListenerInterface);
+    jdrop (jm_remove_1__hO__xEventListenerInterface (j_GeographicMapEventHandler__uget_list !this) !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BasicEventHandler__m_removeListener_1__hO !this !l_eventListenerInterface);
+      jdrop (j_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface !this !l_eventListenerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -111,12 +111,12 @@ and j_GeographicMapEventHandler__m_fireEvent_0 (this:int) : ML int =
   let this = alloc this in
     (
       let l_index = alloc (jm_size_0 (j_GeographicMapEventHandler__uget_list !this)) in
-      let jfirst_N69961 = alloc true in
+      let jfirst_N69976 = alloc true in
       (try (
         let rec jloop2 () : ML unit =
           if true then (
             (
-              jfirst_N69961 := false;
+              jfirst_N69976 := false;
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));

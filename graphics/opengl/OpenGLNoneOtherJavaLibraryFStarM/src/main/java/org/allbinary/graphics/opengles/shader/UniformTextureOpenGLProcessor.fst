@@ -51,7 +51,7 @@ and j_UniformTextureOpenGLProcessor__new_2 (p_shaderComposite:int) (p_handleInde
     ) else (
       !this
     )
-and j_UniformTextureOpenGLProcessor__m_process_3__pOOI (this:int) (p_gl:int) (p_unused:int) (p_index:int) : ML int =
+and j_UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int (this:int) (p_gl:int) (p_unused:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_unused = alloc p_unused in

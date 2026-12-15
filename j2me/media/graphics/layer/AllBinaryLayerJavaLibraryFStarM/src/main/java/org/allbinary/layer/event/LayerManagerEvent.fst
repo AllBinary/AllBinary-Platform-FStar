@@ -61,7 +61,7 @@ and j_LayerManagerEvent__new_2 (p_layerManager:int) (p_crud:int) : ML int =
 and j_LayerManagerEvent__m_getLayerInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_LayerManagerEvent__uget_layerInterface !this)
-and j_LayerManagerEvent__m_setLayerInterface_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in

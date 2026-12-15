@@ -56,7 +56,7 @@ and j_AutoCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI (this:i
   let p_size = alloc p_size in
     let l_size = alloc !p_size in
     (jr_newArray !l_size)
-and j_AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA (this:int) (p_animationInterfaceArray:int) : ML int =
+and j_AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (this:int) (p_animationInterfaceArray:int) : ML int =
   let this = alloc this in
   let p_animationInterfaceArray = alloc p_animationInterfaceArray in
     let l_animationInterfaceArray = alloc !p_animationInterfaceArray in

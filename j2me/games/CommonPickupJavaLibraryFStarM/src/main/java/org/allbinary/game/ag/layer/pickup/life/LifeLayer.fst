@@ -45,12 +45,12 @@ and j_LifeLayer__new_0 () : ML int =
     ) else (
       !this
     )
-and j_LifeLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_LifeLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
     0
-and j_LifeLayer__m_visit_1__pO (this:int) (p_lifeInterface:int) : ML int =
+and j_LifeLayer__m_visit_1__pO__xLife (this:int) (p_lifeInterface:int) : ML int =
   let this = alloc this in
   let p_lifeInterface = alloc p_lifeInterface in
     let l_lifeInterface = alloc !p_lifeInterface in

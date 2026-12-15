@@ -71,11 +71,11 @@ and j_MultiSelectPaintable__new_0 () : ML int =
     ) else (
       !this
     )
-and j_MultiSelectPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_SelectionHudPaintable__m_updateMeasurement_1__hO !this !l_graphics);
+    jdrop (j_SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -96,7 +96,7 @@ and j_MultiSelectPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int
         )
       )
     )
-and j_MultiSelectPaintable__m_update_1__pO (this:int) (p_list:int) : ML int =
+and j_MultiSelectPaintable__m_update_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -114,15 +114,15 @@ and j_MultiSelectPaintable__m_update_1__pO (this:int) (p_list:int) : ML int =
         ) else (
           (
             let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-            let jfirst_N77804 = alloc true in
+            let jfirst_N77819 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N77804 then (
+                    (if not !jfirst_N77819 then (
                       l_index := (ji (jw (!l_index - 1)))
                     ));
-                    jfirst_N77804 := false;
+                    jfirst_N77819 := false;
                     (if not (!l_index >= 0) then (
                       raise JBreak
                     ));
@@ -155,15 +155,15 @@ and j_MultiSelectPaintable__m_update_1__pO (this:int) (p_list:int) : ML int =
               ) else (
                 (
                   let l_index = alloc (ji (jw ((jm_size_0 (j_MultiSelectPaintable__uget_rootNameList !this)) - 1))) in
-                  let jfirst_N78161 = alloc true in
+                  let jfirst_N78176 = alloc true in
                   (try (
                     let rec jloop2 () : ML unit =
                       if true then (
                         (
-                          (if not !jfirst_N78161 then (
+                          (if not !jfirst_N78176 then (
                             l_index := (ji (jw (!l_index - 1)))
                           ));
-                          jfirst_N78161 := false;
+                          jfirst_N78176 := false;
                           (if not (!l_index >= 0) then (
                             raise JBreak
                           ));
@@ -211,7 +211,7 @@ and j_MultiSelectPaintable__m_clear_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_MultiSelectPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MultiSelectPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

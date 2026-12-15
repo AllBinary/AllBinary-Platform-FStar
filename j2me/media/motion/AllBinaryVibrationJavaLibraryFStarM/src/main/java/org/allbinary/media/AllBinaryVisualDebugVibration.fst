@@ -70,7 +70,7 @@ and j_AllBinaryVisualDebugVibration__new_0 () : ML int =
     ) else (
       !this
     )
-and j_AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -100,7 +100,7 @@ and j_AllBinaryVisualDebugVibration__m_vibrate_3__pIII (this:int) (p_duration:in
     let l_volume = alloc !p_volume in
     jdrop (jsetf_delay (j_AllBinaryVisualDebugVibration__uget_timeDelayHelper !this) !l_duration);
     0
-and j_AllBinaryVisualDebugVibration__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -108,7 +108,7 @@ and j_AllBinaryVisualDebugVibration__m_paint_1__pO (this:int) (p_graphics:int) :
     let l_graphics = alloc !p_graphics in
     (if (jm_isTimeTNT_0 (j_AllBinaryVisualDebugVibration__uget_timeDelayHelper !this) <> 0) then (
       jdrop (jsetf_delay (j_AllBinaryVisualDebugVibration__uget_timeDelayHelper !this) (j_Integer__sget_MAX_VALUE ()));
-      jdrop (jm_process_1__hO (j_AllBinaryVisualDebugVibration__uget_myFontProcessor !this) !l_graphics);
+      jdrop (jm_process_1__hO__xGraphics (j_AllBinaryVisualDebugVibration__uget_myFontProcessor !this) !l_graphics);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));

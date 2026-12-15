@@ -73,7 +73,7 @@ and j_WaypointSelectedLogHelper__new_0 () : ML int =
 and j_WaypointSelectedLogHelper__s_getInstance_0 () : ML int =
     jdrop (j_WaypointSelectedLogHelper__clinit ());
     (j_WaypointSelectedLogHelper__sget_instanceC ())
-and j_WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_advancedRTSGameLayer:int) : ML int =
+and j_WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_advancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_advancedRTSGameLayer = alloc p_advancedRTSGameLayer in
@@ -119,7 +119,7 @@ and j_WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO (this:int) (p_associat
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_advancedRTSGameLayer:int) : ML int =
+and j_WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_advancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_advancedRTSGameLayer = alloc p_advancedRTSGameLayer in
@@ -165,7 +165,7 @@ and j_WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO (this:int) (p_
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_advancedRTSGameLayer:int) (p_list:int) : ML int =
+and j_WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_advancedRTSGameLayer:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_advancedRTSGameLayer = alloc p_advancedRTSGameLayer in
@@ -185,7 +185,7 @@ and j_WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO (this:int
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO (j_WaypointSelectedLogHelper__uget_stringUtil !this) !l_list));
+          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xBasicArrayList (j_WaypointSelectedLogHelper__uget_stringUtil !this) !l_list));
           if (!jexc <> 0) then (
             0
           ) else (
@@ -199,7 +199,7 @@ and j_WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO (this:int
         )
       )
     )
-and j_WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_index:int) (p_rtsLayer:int) (p_waypointName:int) : ML int =
+and j_WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_index:int) (p_rtsLayer:int) (p_waypointName:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_index = alloc p_index in
@@ -250,7 +250,7 @@ and j_WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS (this:int) (p_associa
         )
       )
     )
-and j_WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_index:int) (p_rtsLayer:int) (p_waypointName:int) (p_list:int) : ML int =
+and j_WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_index:int) (p_rtsLayer:int) (p_waypointName:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_index = alloc p_index in
@@ -290,7 +290,7 @@ and j_WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO (this:int) (p_as
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO (j_WaypointSelectedLogHelper__uget_stringUtil !this) !l_list));
+                  jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xBasicArrayList (j_WaypointSelectedLogHelper__uget_stringUtil !this) !l_list));
                   if (!jexc <> 0) then (
                     0
                   ) else (
@@ -308,7 +308,7 @@ and j_WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO (this:int) (p_as
         )
       )
     )
-and j_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_pathsList:int) : ML int =
+and j_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_pathsList:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_pathsList = alloc p_pathsList in
@@ -342,7 +342,7 @@ and j_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO 
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO (j_WaypointSelectedLogHelper__uget_stringUtil !this) !l_pathsList));
+                  jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xBasicArrayList (j_WaypointSelectedLogHelper__uget_stringUtil !this) !l_pathsList));
                   if (!jexc <> 0) then (
                     0
                   ) else (
@@ -360,7 +360,7 @@ and j_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO 
         )
       )
     )
-and j_WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -370,7 +370,7 @@ and j_WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO (this:int) (p_asso
     ) else (
       0
     )
-and j_WaypointSelectedLogHelper__m_needToMove_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_unitWaypointBehavior:int) : ML int =
+and j_WaypointSelectedLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_unitWaypointBehavior:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_unitWaypointBehavior = alloc p_unitWaypointBehavior in
@@ -382,7 +382,7 @@ and j_WaypointSelectedLogHelper__m_needToMove_2__pOO (this:int) (p_associatedAdv
     ) else (
       0
     )
-and j_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -392,7 +392,7 @@ and j_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO (this
     ) else (
       0
     )
-and j_WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_existingCurrentPathGeographicMapCellPosition:int) (p_currentPathGeographicMapCellPosition:int) : ML int =
+and j_WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_existingCurrentPathGeographicMapCellPosition:int) (p_currentPathGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_existingCurrentPathGeographicMapCellPosition = alloc p_existingCurrentPathGeographicMapCellPosition in
@@ -403,7 +403,7 @@ and j_WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pO
     let l_existingCurrentPathGeographicMapCellPosition = alloc !p_existingCurrentPathGeographicMapCellPosition in
     let l_currentPathGeographicMapCellPosition = alloc !p_currentPathGeographicMapCellPosition in
     (if (!l_existingCurrentPathGeographicMapCellPosition = 0) then (
-      jdrop (jm_putF_3__hSOS (j_WaypointSelectedLogHelper__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jm_getName_0 !l_associatedAdvancedRTSGameLayer)) (jr_str " currentPathGeographicMapCellPosition: ")) (jm_toString_1__hO (j_WaypointSelectedLogHelper__uget_stringUtil !this) !l_currentPathGeographicMapCellPosition))) !this (jr_str "setCurrentPathGeographicMapCellPosition"));
+      jdrop (jm_putF_3__hSOS (j_WaypointSelectedLogHelper__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jm_getName_0 !l_associatedAdvancedRTSGameLayer)) (jr_str " currentPathGeographicMapCellPosition: ")) (jm_toString_1__hO__xGeographicMapCellPosition (j_WaypointSelectedLogHelper__uget_stringUtil !this) !l_currentPathGeographicMapCellPosition))) !this (jr_str "setCurrentPathGeographicMapCellPosition"));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -411,7 +411,7 @@ and j_WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pO
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_existingNextUnvisitedPathGeographicMapCellPosition:int) (p_nextUnvisitedPathGeographicMapCellPosition:int) : ML int =
+and j_WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_existingNextUnvisitedPathGeographicMapCellPosition:int) (p_nextUnvisitedPathGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_existingNextUnvisitedPathGeographicMapCellPosition = alloc p_existingNextUnvisitedPathGeographicMapCellPosition in
@@ -422,7 +422,7 @@ and j_WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition
     let l_existingNextUnvisitedPathGeographicMapCellPosition = alloc !p_existingNextUnvisitedPathGeographicMapCellPosition in
     let l_nextUnvisitedPathGeographicMapCellPosition = alloc !p_nextUnvisitedPathGeographicMapCellPosition in
     (if (!l_existingNextUnvisitedPathGeographicMapCellPosition <> !l_nextUnvisitedPathGeographicMapCellPosition) then (
-      jdrop (jm_putF_3__hSOS (j_WaypointSelectedLogHelper__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jm_getName_0 !l_associatedAdvancedRTSGameLayer)) (jr_str " nextUnvisitedPathGeographicMapCellPosition: ")) (jm_toString_1__hO (j_WaypointSelectedLogHelper__uget_stringUtil !this) !l_nextUnvisitedPathGeographicMapCellPosition))) !this (jr_str "setNextUnvisitedPathGeographicMapCellPosition"));
+      jdrop (jm_putF_3__hSOS (j_WaypointSelectedLogHelper__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jm_getName_0 !l_associatedAdvancedRTSGameLayer)) (jr_str " nextUnvisitedPathGeographicMapCellPosition: ")) (jm_toString_1__hO__xGeographicMapCellPosition (j_WaypointSelectedLogHelper__uget_stringUtil !this) !l_nextUnvisitedPathGeographicMapCellPosition))) !this (jr_str "setNextUnvisitedPathGeographicMapCellPosition"));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))

@@ -120,7 +120,7 @@ and j_BooleanUtil__m_isStringBoolean_1__pS (this:int) (p_booleanString:int) : ML
         )
       )
     )
-and j_BooleanUtil__m_toStringFromBooleanArray_1__pA (this:int) (p_booleanArray:int) : ML int =
+and j_BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA (this:int) (p_booleanArray:int) : ML int =
   let this = alloc this in
   let p_booleanArray = alloc p_booleanArray in
     let l_booleanArray = alloc !p_booleanArray in

@@ -57,7 +57,7 @@ and j_ResizableListenerHandler__new_0 () : ML int =
 and j_ResizableListenerHandler__s_getInstance_0 () : ML int =
     jdrop (j_ResizableListenerHandler__clinit ());
     (j_ResizableListenerHandler__sget_instance ())
-and j_ResizableListenerHandler__m_setListener_1__pO (this:int) (p_resizableListenerInterface:int) : ML int =
+and j_ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface (this:int) (p_resizableListenerInterface:int) : ML int =
   let this = alloc this in
   let p_resizableListenerInterface = alloc p_resizableListenerInterface in
     let l_resizableListenerInterface = alloc !p_resizableListenerInterface in

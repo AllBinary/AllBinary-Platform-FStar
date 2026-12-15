@@ -94,7 +94,7 @@ and j_BasicCrypt__new_1 (p_keyAsString:int) : ML int =
     ) else (
       !this
     )
-and j_BasicCrypt__m_encrypt_1__pA (this:int) (p_array:int) : ML int =
+and j_BasicCrypt__m_encrypt_1__pA__xbyteA (this:int) (p_array:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
   let jres = alloc 0 in
@@ -104,7 +104,7 @@ and j_BasicCrypt__m_encrypt_1__pA (this:int) (p_array:int) : ML int =
       let rec jloop1 () : ML unit =
         if true then (
           (
-            (jres := (jm_mutilate_1__hA !this !l_array); raise JRet)
+            (jres := (jm_mutilate_1__hA__xbyteA !this !l_array); raise JRet)
           );
           jloop1 ()
         ) in
@@ -128,7 +128,7 @@ and j_BasicCrypt__m_encrypt_1__pA (this:int) (p_array:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicCrypt__m_decrypt_1__pA (this:int) (p_array:int) : ML int =
+and j_BasicCrypt__m_decrypt_1__pA__xbyteA (this:int) (p_array:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
   let jres = alloc 0 in
@@ -138,7 +138,7 @@ and j_BasicCrypt__m_decrypt_1__pA (this:int) (p_array:int) : ML int =
       let rec jloop1 () : ML unit =
         if true then (
           (
-            (jres := (jm_mutilate_1__hA !this !l_array); raise JRet)
+            (jres := (jm_mutilate_1__hA__xbyteA !this !l_array); raise JRet)
           );
           jloop1 ()
         ) in
@@ -162,7 +162,7 @@ and j_BasicCrypt__m_decrypt_1__pA (this:int) (p_array:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicCrypt__m_mutilate_1__pA (this:int) (p_array:int) : ML int =
+and j_BasicCrypt__m_mutilate_1__pA__xbyteA (this:int) (p_array:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
     let l_array = alloc !p_array in
@@ -185,7 +185,7 @@ and j_BasicCrypt__m_mutilate_1__pA (this:int) (p_array:int) : ML int =
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              l_array := (jm_xor_2__hAI (j_BasicCrypt__uget_byteUtil !this) !l_array !l_value);
+              l_array := (jm_xor_2__hAI__xbyteA_byte (j_BasicCrypt__uget_byteUtil !this) !l_array !l_value);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))

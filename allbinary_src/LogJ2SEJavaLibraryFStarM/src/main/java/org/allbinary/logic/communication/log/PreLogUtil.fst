@@ -91,7 +91,7 @@ and j_PreLogUtil__s_putOE_4__pSOSO (p_specialMessage:int) (p_anyType:int) (p_fun
           (jres := 0; raise JRet)
         ))
       ));
-      let l_message = alloc (jm_get_4__hSSSO (j_LogFormatUtil__s_getInstance_0 ()) !l_className !l_functionName !l_specialMessage !l_exception) in
+      let l_message = alloc (jm_get_4__hSSSO__xString_String_String_Any (j_LogFormatUtil__s_getInstance_0 ()) !l_className !l_functionName !l_specialMessage !l_exception) in
       if (!jexc <> 0) then (
         0
       ) else (
@@ -134,7 +134,7 @@ and j_PreLogUtil__s_putSE_4__pSSSO (p_specialMessage:int) (p_className:int) (p_f
     let l_className = alloc !p_className in
     let l_functionName = alloc !p_functionName in
     let l_exception = alloc !p_exception in
-    let l_message = alloc (jm_get_4__hSSSO (j_LogFormatUtil__s_getInstance_0 ()) !l_className !l_functionName !l_specialMessage !l_exception) in
+    let l_message = alloc (jm_get_4__hSSSO__xString_String_String_Any (j_LogFormatUtil__s_getInstance_0 ()) !l_className !l_functionName !l_specialMessage !l_exception) in
     if (!jexc <> 0) then (
       0
     ) else (

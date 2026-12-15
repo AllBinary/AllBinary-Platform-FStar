@@ -133,7 +133,7 @@ and j_NullGL10__m_glColorMask_4__pZZZZ (this:int) (p_red:int) (p_green:int) (p_b
     let l_blue = alloc !p_blue in
     let l_alpha = alloc !p_alpha in
     0
-and j_NullGL10__m_glColorPointer_4__pIIIO (this:int) (p_size:int) (p_type:int) (p_stride:int) (p_pointer:int) : ML int =
+and j_NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer (this:int) (p_size:int) (p_type:int) (p_stride:int) (p_pointer:int) : ML int =
   let this = alloc this in
   let p_size = alloc p_size in
   let p_type = alloc p_type in
@@ -144,7 +144,7 @@ and j_NullGL10__m_glColorPointer_4__pIIIO (this:int) (p_size:int) (p_type:int) (
     let l_stride = alloc !p_stride in
     let l_pointer = alloc !p_pointer in
     0
-and j_NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO (this:int) (p_target:int) (p_level:int) (p_internalformat:int) (p_width:int) (p_height:int) (p_border:int) (p_imageSize:int) (p_data:int) : ML int =
+and j_NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer (this:int) (p_target:int) (p_level:int) (p_internalformat:int) (p_width:int) (p_height:int) (p_border:int) (p_imageSize:int) (p_data:int) : ML int =
   let this = alloc this in
   let p_target = alloc p_target in
   let p_level = alloc p_level in
@@ -163,7 +163,7 @@ and j_NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO (this:int) (p_target:int) 
     let l_imageSize = alloc !p_imageSize in
     let l_data = alloc !p_data in
     0
-and j_NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO (this:int) (p_target:int) (p_level:int) (p_xoffset:int) (p_yoffset:int) (p_width:int) (p_height:int) (p_format:int) (p_imageSize:int) (p_data:int) : ML int =
+and j_NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (this:int) (p_target:int) (p_level:int) (p_xoffset:int) (p_yoffset:int) (p_width:int) (p_height:int) (p_format:int) (p_imageSize:int) (p_data:int) : ML int =
   let this = alloc this in
   let p_target = alloc p_target in
   let p_level = alloc p_level in
@@ -227,7 +227,7 @@ and j_NullGL10__m_glCullFace_1__pI (this:int) (p_mode:int) : ML int =
   let p_mode = alloc p_mode in
     let l_mode = alloc !p_mode in
     0
-and j_NullGL10__m_glDeleteTextures_3__pIAI (this:int) (p_n:int) (p_textures:int) (p_offset:int) : ML int =
+and j_NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int (this:int) (p_n:int) (p_textures:int) (p_offset:int) : ML int =
   let this = alloc this in
   let p_n = alloc p_n in
   let p_textures = alloc p_textures in
@@ -236,7 +236,7 @@ and j_NullGL10__m_glDeleteTextures_3__pIAI (this:int) (p_n:int) (p_textures:int)
     let l_textures = alloc !p_textures in
     let l_offset = alloc !p_offset in
     0
-and j_NullGL10__m_glDeleteTextures_2__pIO (this:int) (p_n:int) (p_textures:int) : ML int =
+and j_NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer (this:int) (p_n:int) (p_textures:int) : ML int =
   let this = alloc this in
   let p_n = alloc p_n in
   let p_textures = alloc p_textures in
@@ -279,7 +279,7 @@ and j_NullGL10__m_glDrawArrays_3__pIII (this:int) (p_mode:int) (p_first:int) (p_
     let l_first = alloc !p_first in
     let l_count = alloc !p_count in
     0
-and j_NullGL10__m_glDrawElements_4__pIIIO (this:int) (p_mode:int) (p_count:int) (p_type:int) (p_indices:int) : ML int =
+and j_NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer (this:int) (p_mode:int) (p_count:int) (p_type:int) (p_indices:int) : ML int =
   let this = alloc this in
   let p_mode = alloc p_mode in
   let p_count = alloc p_count in
@@ -313,7 +313,7 @@ and j_NullGL10__m_glFogf_2__pID (this:int) (p_pname:int) (p_param:int) : ML int 
     let l_pname = alloc !p_pname in
     let l_param = alloc !p_param in
     0
-and j_NullGL10__m_glFogfv_3__pIAI (this:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
+and j_NullGL10__m_glFogfv_3__pIAI__xint_floatA_int (this:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
   let this = alloc this in
   let p_pname = alloc p_pname in
   let p_params = alloc p_params in
@@ -322,7 +322,7 @@ and j_NullGL10__m_glFogfv_3__pIAI (this:int) (p_pname:int) (p_params:int) (p_off
     let l_params = alloc !p_params in
     let l_offset = alloc !p_offset in
     0
-and j_NullGL10__m_glFogfv_2__pIO (this:int) (p_pname:int) (p_params:int) : ML int =
+and j_NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer (this:int) (p_pname:int) (p_params:int) : ML int =
   let this = alloc this in
   let p_pname = alloc p_pname in
   let p_params = alloc p_params in
@@ -349,7 +349,7 @@ and j_NullGL10__m_glFrustumf_6__pDDDDDD (this:int) (p_left:int) (p_right:int) (p
     let l_zNear = alloc !p_zNear in
     let l_zFar = alloc !p_zFar in
     0
-and j_NullGL10__m_glGenTextures_3__pIAI (this:int) (p_n:int) (p_textures:int) (p_offset:int) : ML int =
+and j_NullGL10__m_glGenTextures_3__pIAI__xint_intA_int (this:int) (p_n:int) (p_textures:int) (p_offset:int) : ML int =
   let this = alloc this in
   let p_n = alloc p_n in
   let p_textures = alloc p_textures in
@@ -358,7 +358,7 @@ and j_NullGL10__m_glGenTextures_3__pIAI (this:int) (p_n:int) (p_textures:int) (p
     let l_textures = alloc !p_textures in
     let l_offset = alloc !p_offset in
     0
-and j_NullGL10__m_glGenTextures_2__pIO (this:int) (p_n:int) (p_textures:int) : ML int =
+and j_NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer (this:int) (p_n:int) (p_textures:int) : ML int =
   let this = alloc this in
   let p_n = alloc p_n in
   let p_textures = alloc p_textures in
@@ -368,7 +368,7 @@ and j_NullGL10__m_glGenTextures_2__pIO (this:int) (p_n:int) (p_textures:int) : M
 and j_NullGL10__m_glGetError_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_NullGL10__m_glGetIntegerv_3__pIAI (this:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
+and j_NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int (this:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
   let this = alloc this in
   let p_pname = alloc p_pname in
   let p_params = alloc p_params in
@@ -377,7 +377,7 @@ and j_NullGL10__m_glGetIntegerv_3__pIAI (this:int) (p_pname:int) (p_params:int) 
     let l_params = alloc !p_params in
     let l_offset = alloc !p_offset in
     0
-and j_NullGL10__m_glGetIntegerv_2__pIO (this:int) (p_pname:int) (p_params:int) : ML int =
+and j_NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer (this:int) (p_pname:int) (p_params:int) : ML int =
   let this = alloc this in
   let p_pname = alloc p_pname in
   let p_params = alloc p_params in
@@ -403,7 +403,7 @@ and j_NullGL10__m_glLightModelf_2__pID (this:int) (p_pname:int) (p_param:int) : 
     let l_pname = alloc !p_pname in
     let l_param = alloc !p_param in
     0
-and j_NullGL10__m_glLightModelfv_3__pIAI (this:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
+and j_NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int (this:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
   let this = alloc this in
   let p_pname = alloc p_pname in
   let p_params = alloc p_params in
@@ -412,7 +412,7 @@ and j_NullGL10__m_glLightModelfv_3__pIAI (this:int) (p_pname:int) (p_params:int)
     let l_params = alloc !p_params in
     let l_offset = alloc !p_offset in
     0
-and j_NullGL10__m_glLightModelfv_2__pIO (this:int) (p_pname:int) (p_params:int) : ML int =
+and j_NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer (this:int) (p_pname:int) (p_params:int) : ML int =
   let this = alloc this in
   let p_pname = alloc p_pname in
   let p_params = alloc p_params in
@@ -428,7 +428,7 @@ and j_NullGL10__m_glLightf_3__pIID (this:int) (p_light:int) (p_pname:int) (p_par
     let l_pname = alloc !p_pname in
     let l_param = alloc !p_param in
     0
-and j_NullGL10__m_glLightfv_4__pIIAI (this:int) (p_light:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
+and j_NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int (this:int) (p_light:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
   let this = alloc this in
   let p_light = alloc p_light in
   let p_pname = alloc p_pname in
@@ -439,7 +439,7 @@ and j_NullGL10__m_glLightfv_4__pIIAI (this:int) (p_light:int) (p_pname:int) (p_p
     let l_params = alloc !p_params in
     let l_offset = alloc !p_offset in
     0
-and j_NullGL10__m_glLightfv_3__pIIO (this:int) (p_light:int) (p_pname:int) (p_params:int) : ML int =
+and j_NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer (this:int) (p_light:int) (p_pname:int) (p_params:int) : ML int =
   let this = alloc this in
   let p_light = alloc p_light in
   let p_pname = alloc p_pname in
@@ -456,14 +456,14 @@ and j_NullGL10__m_glLineWidth_1__pD (this:int) (p_width:int) : ML int =
 and j_NullGL10__m_glLoadIdentity_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_NullGL10__m_glLoadMatrixf_2__pAI (this:int) (p_m:int) (p_offset:int) : ML int =
+and j_NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int (this:int) (p_m:int) (p_offset:int) : ML int =
   let this = alloc this in
   let p_m = alloc p_m in
   let p_offset = alloc p_offset in
     let l_m = alloc !p_m in
     let l_offset = alloc !p_offset in
     0
-and j_NullGL10__m_glLoadMatrixf_1__pO (this:int) (p_m:int) : ML int =
+and j_NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer (this:int) (p_m:int) : ML int =
   let this = alloc this in
   let p_m = alloc p_m in
     let l_m = alloc !p_m in
@@ -482,7 +482,7 @@ and j_NullGL10__m_glMaterialf_3__pIID (this:int) (p_face:int) (p_pname:int) (p_p
     let l_pname = alloc !p_pname in
     let l_param = alloc !p_param in
     0
-and j_NullGL10__m_glMaterialfv_4__pIIAI (this:int) (p_face:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
+and j_NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int (this:int) (p_face:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
   let this = alloc this in
   let p_face = alloc p_face in
   let p_pname = alloc p_pname in
@@ -493,7 +493,7 @@ and j_NullGL10__m_glMaterialfv_4__pIIAI (this:int) (p_face:int) (p_pname:int) (p
     let l_params = alloc !p_params in
     let l_offset = alloc !p_offset in
     0
-and j_NullGL10__m_glMaterialfv_3__pIIO (this:int) (p_face:int) (p_pname:int) (p_params:int) : ML int =
+and j_NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer (this:int) (p_face:int) (p_pname:int) (p_params:int) : ML int =
   let this = alloc this in
   let p_face = alloc p_face in
   let p_pname = alloc p_pname in
@@ -507,14 +507,14 @@ and j_NullGL10__m_glMatrixMode_1__pI (this:int) (p_mode:int) : ML int =
   let p_mode = alloc p_mode in
     let l_mode = alloc !p_mode in
     0
-and j_NullGL10__m_glMultMatrixf_2__pAI (this:int) (p_m:int) (p_offset:int) : ML int =
+and j_NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int (this:int) (p_m:int) (p_offset:int) : ML int =
   let this = alloc this in
   let p_m = alloc p_m in
   let p_offset = alloc p_offset in
     let l_m = alloc !p_m in
     let l_offset = alloc !p_offset in
     0
-and j_NullGL10__m_glMultMatrixf_1__pO (this:int) (p_m:int) : ML int =
+and j_NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer (this:int) (p_m:int) : ML int =
   let this = alloc this in
   let p_m = alloc p_m in
     let l_m = alloc !p_m in
@@ -541,7 +541,7 @@ and j_NullGL10__m_glNormal3f_3__pDDD (this:int) (p_nx:int) (p_ny:int) (p_nz:int)
     let l_ny = alloc !p_ny in
     let l_nz = alloc !p_nz in
     0
-and j_NullGL10__m_glNormalPointer_3__pIIO (this:int) (p_type:int) (p_stride:int) (p_pointer:int) : ML int =
+and j_NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer (this:int) (p_type:int) (p_stride:int) (p_pointer:int) : ML int =
   let this = alloc this in
   let p_type = alloc p_type in
   let p_stride = alloc p_stride in
@@ -590,7 +590,7 @@ and j_NullGL10__m_glPopMatrix_0 (this:int) : ML int =
 and j_NullGL10__m_glPushMatrix_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_NullGL10__m_glReadPixels_7__pIIIIIIO (this:int) (p_x:int) (p_y:int) (p_width:int) (p_height:int) (p_format:int) (p_type:int) (p_pixels:int) : ML int =
+and j_NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer (this:int) (p_x:int) (p_y:int) (p_width:int) (p_height:int) (p_format:int) (p_type:int) (p_pixels:int) : ML int =
   let this = alloc this in
   let p_x = alloc p_x in
   let p_y = alloc p_y in
@@ -693,7 +693,7 @@ and j_NullGL10__m_glStencilOp_3__pIII (this:int) (p_fail:int) (p_zfail:int) (p_z
     let l_zfail = alloc !p_zfail in
     let l_zpass = alloc !p_zpass in
     0
-and j_NullGL10__m_glTexCoordPointer_4__pIIIO (this:int) (p_size:int) (p_type:int) (p_stride:int) (p_pointer:int) : ML int =
+and j_NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer (this:int) (p_size:int) (p_type:int) (p_stride:int) (p_pointer:int) : ML int =
   let this = alloc this in
   let p_size = alloc p_size in
   let p_type = alloc p_type in
@@ -713,7 +713,7 @@ and j_NullGL10__m_glTexEnvf_3__pIID (this:int) (p_target:int) (p_pname:int) (p_p
     let l_pname = alloc !p_pname in
     let l_param = alloc !p_param in
     0
-and j_NullGL10__m_glTexEnvfv_4__pIIAI (this:int) (p_target:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
+and j_NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int (this:int) (p_target:int) (p_pname:int) (p_params:int) (p_offset:int) : ML int =
   let this = alloc this in
   let p_target = alloc p_target in
   let p_pname = alloc p_pname in
@@ -724,7 +724,7 @@ and j_NullGL10__m_glTexEnvfv_4__pIIAI (this:int) (p_target:int) (p_pname:int) (p
     let l_params = alloc !p_params in
     let l_offset = alloc !p_offset in
     0
-and j_NullGL10__m_glTexEnvfv_3__pIIO (this:int) (p_target:int) (p_pname:int) (p_params:int) : ML int =
+and j_NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer (this:int) (p_target:int) (p_pname:int) (p_params:int) : ML int =
   let this = alloc this in
   let p_target = alloc p_target in
   let p_pname = alloc p_pname in
@@ -733,7 +733,7 @@ and j_NullGL10__m_glTexEnvfv_3__pIIO (this:int) (p_target:int) (p_pname:int) (p_
     let l_pname = alloc !p_pname in
     let l_params = alloc !p_params in
     0
-and j_NullGL10__m_glTexImage2D_9__pIIIIIIIIO (this:int) (p_target:int) (p_level:int) (p_internalformat:int) (p_width:int) (p_height:int) (p_border:int) (p_format:int) (p_type:int) (p_pixels:int) : ML int =
+and j_NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (this:int) (p_target:int) (p_level:int) (p_internalformat:int) (p_width:int) (p_height:int) (p_border:int) (p_format:int) (p_type:int) (p_pixels:int) : ML int =
   let this = alloc this in
   let p_target = alloc p_target in
   let p_level = alloc p_level in
@@ -772,7 +772,7 @@ and j_NullGL10__m_glTexParameteri_3__pIII (this:int) (p_target:int) (p_pname:int
     let l_pname = alloc !p_pname in
     let l_param = alloc !p_param in
     0
-and j_NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO (this:int) (p_target:int) (p_level:int) (p_xoffset:int) (p_yoffset:int) (p_width:int) (p_height:int) (p_format:int) (p_type:int) (p_pixels:int) : ML int =
+and j_NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer (this:int) (p_target:int) (p_level:int) (p_xoffset:int) (p_yoffset:int) (p_width:int) (p_height:int) (p_format:int) (p_type:int) (p_pixels:int) : ML int =
   let this = alloc this in
   let p_target = alloc p_target in
   let p_level = alloc p_level in
@@ -802,7 +802,7 @@ and j_NullGL10__m_glTranslatef_3__pDDD (this:int) (p_x:int) (p_y:int) (p_z:int) 
     let l_y = alloc !p_y in
     let l_z = alloc !p_z in
     0
-and j_NullGL10__m_glVertexPointer_4__pIIIO (this:int) (p_size:int) (p_type:int) (p_stride:int) (p_pointer:int) : ML int =
+and j_NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer (this:int) (p_size:int) (p_type:int) (p_stride:int) (p_pointer:int) : ML int =
   let this = alloc this in
   let p_size = alloc p_size in
   let p_type = alloc p_type in

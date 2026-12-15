@@ -73,24 +73,24 @@ and j_DropCellPositionHistory__new_0 () : ML int =
 and j_DropCellPositionHistory__s_getInstance_0 () : ML int =
     jdrop (j_DropCellPositionHistory__clinit ());
     (j_DropCellPositionHistory__sget_SINGLETON ())
-and j_DropCellPositionHistory__m_add_2__pOO (this:int) (p_cellPosition:int) (p_layerInterface:int) : ML int =
+and j_DropCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer (this:int) (p_cellPosition:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
   let p_layerInterface = alloc p_layerInterface in
     let l_cellPosition = alloc !p_cellPosition in
     let l_layerInterface = alloc !p_layerInterface in
-    jdrop (jm_add_1__hO (j_DropCellPositionHistory__uget_positionList !this) !l_cellPosition);
+    jdrop (jm_add_1__hO__xCellPosition (j_DropCellPositionHistory__uget_positionList !this) !l_cellPosition);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_DropCellPositionHistory__uget_layerList !this) !l_layerInterface);
+      jdrop (jm_add_1__hO__xAllBinaryLayer (j_DropCellPositionHistory__uget_layerList !this) !l_layerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_DropCellPositionHistory__m_addAll_2__pOO (this:int) (p_list:int) (p_layerInterface:int) : ML int =
+and j_DropCellPositionHistory__m_addAll_2__pOO__xBasicArrayList_AllBinaryLayer (this:int) (p_list:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let p_layerInterface = alloc p_layerInterface in
@@ -98,19 +98,19 @@ and j_DropCellPositionHistory__m_addAll_2__pOO (this:int) (p_list:int) (p_layerI
     let l_layerInterface = alloc !p_layerInterface in
     (
       let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-      let jfirst_N69148 = alloc true in
+      let jfirst_N69163 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N69148 then (
+              (if not !jfirst_N69163 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N69148 := false;
+              jfirst_N69163 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
-              jdrop (jm_add_2__hOO !this (jm_get_1__hI !l_list !l_index) !l_layerInterface);
+              jdrop (jm_add_2__hOO__xCellPosition_AllBinaryLayer !this (jm_get_1__hI !l_list !l_index) !l_layerInterface);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -125,13 +125,13 @@ and j_DropCellPositionHistory__m_addAll_2__pOO (this:int) (p_list:int) (p_layerI
     ) else (
       0
     )
-and j_DropCellPositionHistory__m_remove_1__pO (this:int) (p_cellPosition:int) : ML int =
+and j_DropCellPositionHistory__m_remove_1__pO__xCellPosition (this:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
   let jres = alloc 0 in
   (try jres := (
     let l_cellPosition = alloc !p_cellPosition in
-    let l_index = alloc (jm_indexOf_1__hO (j_DropCellPositionHistory__uget_positionList !this) !l_cellPosition) in
+    let l_index = alloc (jm_indexOf_1__hO__xCellPosition (j_DropCellPositionHistory__uget_positionList !this) !l_cellPosition) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -149,7 +149,7 @@ and j_DropCellPositionHistory__m_remove_1__pO (this:int) (p_cellPosition:int) : 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_DropCellPositionHistory__m_removeAll_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_DropCellPositionHistory__m_removeAll_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
@@ -158,7 +158,7 @@ and j_DropCellPositionHistory__m_removeAll_1__pO (this:int) (p_layerInterface:in
       let rec jloop1 () : ML unit =
         if (!l_index <> (-1)) then (
           (
-            l_index := (jm_indexOf_1__hO (j_DropCellPositionHistory__uget_layerList !this) !l_layerInterface);
+            l_index := (jm_indexOf_1__hO__xAllBinaryLayer (j_DropCellPositionHistory__uget_layerList !this) !l_layerInterface);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -195,31 +195,31 @@ and j_DropCellPositionHistory__m_clear_0 (this:int) : ML int =
         0
       )
     )
-and j_DropCellPositionHistory__m_isCellPositionWithDrop_1__pO (this:int) (p_cellPosition:int) : ML int =
+and j_DropCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition (this:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
     let l_cellPosition = alloc !p_cellPosition in
-    (jm_contains_1__hO (j_DropCellPositionHistory__uget_positionList !this) !l_cellPosition)
-and j_DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO (this:int) (p_list:int) : ML int =
+    (jm_contains_1__hO__xCellPosition (j_DropCellPositionHistory__uget_positionList !this) !l_cellPosition)
+and j_DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let jres = alloc 0 in
   (try jres := (
     let l_list = alloc !p_list in
     let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-    let jfirst_N69994 = alloc true in
+    let jfirst_N70009 = alloc true in
     (try (
       let rec jloop1 () : ML unit =
         if true then (
           (
-            (if not !jfirst_N69994 then (
+            (if not !jfirst_N70009 then (
               l_index := (ji (jw (!l_index - 1)))
             ));
-            jfirst_N69994 := false;
+            jfirst_N70009 := false;
             (if not (!l_index >= 0) then (
               raise JBreak
             ));
-            (if (jm_isCellPositionWithDrop_1__hO !this (jm_get_1__hI !l_list !l_index) <> 0) then (
+            (if (jm_isCellPositionWithDrop_1__hO__xCellPosition !this (jm_get_1__hI !l_list !l_index) <> 0) then (
               (jres := 1; raise JRet)
             ))
           );
@@ -234,7 +234,7 @@ and j_DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO (this:int) (p_lis
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_DropCellPositionHistory__m_getCellPositionWithDrop_1__pO (this:int) (p_list:int) : ML int =
+and j_DropCellPositionHistory__m_getCellPositionWithDrop_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let jres = alloc 0 in
@@ -242,15 +242,15 @@ and j_DropCellPositionHistory__m_getCellPositionWithDrop_1__pO (this:int) (p_lis
     let l_list = alloc !p_list in
     let l_cellPosition = alloc 0 in
     let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-    let jfirst_N70245 = alloc true in
+    let jfirst_N70260 = alloc true in
     (try (
       let rec jloop1 () : ML unit =
         if true then (
           (
-            (if not !jfirst_N70245 then (
+            (if not !jfirst_N70260 then (
               l_index := (ji (jw (!l_index - 1)))
             ));
-            jfirst_N70245 := false;
+            jfirst_N70260 := false;
             (if not (!l_index >= 0) then (
               raise JBreak
             ));
@@ -258,7 +258,7 @@ and j_DropCellPositionHistory__m_getCellPositionWithDrop_1__pO (this:int) (p_lis
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            (if (jm_isCellPositionWithDrop_1__hO !this !l_cellPosition <> 0) then (
+            (if (jm_isCellPositionWithDrop_1__hO__xCellPosition !this !l_cellPosition <> 0) then (
               (jres := !l_cellPosition; raise JRet)
             ))
           );
@@ -273,11 +273,11 @@ and j_DropCellPositionHistory__m_getCellPositionWithDrop_1__pO (this:int) (p_lis
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_DropCellPositionHistory__m_getLayerInterface_1__pO (this:int) (p_cellPosition:int) : ML int =
+and j_DropCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition (this:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_cellPosition = alloc p_cellPosition in
     let l_cellPosition = alloc !p_cellPosition in
-    let l_index = alloc (jm_indexOf_1__hO (j_DropCellPositionHistory__uget_positionList !this) !l_cellPosition) in
+    let l_index = alloc (jm_indexOf_1__hO__xCellPosition (j_DropCellPositionHistory__uget_positionList !this) !l_cellPosition) in
     if (!jexc <> 0) then (
       0
     ) else (

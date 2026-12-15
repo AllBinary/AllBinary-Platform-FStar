@@ -67,7 +67,7 @@ and j_AdConfiguration__new_1 (p_advertIdArray:int) : ML int =
 and j_AdConfiguration__m_getValidAdSpots_0 (this:int) : ML int =
   let this = alloc this in
     (jr_newArray 0)
-and j_AdConfiguration__m_process_1__pO (this:int) (p_gameState:int) : ML int =
+and j_AdConfiguration__m_process_1__pO__xGameState (this:int) (p_gameState:int) : ML int =
   let this = alloc this in
   let p_gameState = alloc p_gameState in
     let l_gameState = alloc !p_gameState in

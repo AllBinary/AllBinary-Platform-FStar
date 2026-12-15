@@ -54,12 +54,12 @@ and j_BaseSecretComposite__new_0 () : ML int =
     ) else (
       !this
     )
-and j_BaseSecretComposite__m_encrypt_1__pA (this:int) (p_array:int) : ML int =
+and j_BaseSecretComposite__m_encrypt_1__pA__xbyteA (this:int) (p_array:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
     let l_array = alloc !p_array in
     (jgetf_NULL_BYTE_ARRAY (j_NullUtil__s_getInstance_0 ()))
-and j_BaseSecretComposite__m_decrypt_1__pA (this:int) (p_array:int) : ML int =
+and j_BaseSecretComposite__m_decrypt_1__pA__xbyteA (this:int) (p_array:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
     let l_array = alloc !p_array in

@@ -54,7 +54,7 @@ and j_TouchJ2ME__init_0 (this:int) : ML int =
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_addListenerInterface_1__hO !l_motionGesturesHandler (j_GameMotionGestureListener__new_1 (j_MotionGestureReceiveInterfaceFactory__s_getInstance_0 ())));
+        jdrop (jm_addListenerInterface_1__hO__xGameMotionGestureListener !l_motionGesturesHandler (j_GameMotionGestureListener__new_1 (j_MotionGestureReceiveInterfaceFactory__s_getInstance_0 ())));
         if (!jexc <> 0) then (
           0
         ) else (

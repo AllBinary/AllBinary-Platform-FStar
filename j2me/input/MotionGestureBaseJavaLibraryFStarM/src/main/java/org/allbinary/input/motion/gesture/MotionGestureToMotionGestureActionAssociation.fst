@@ -57,7 +57,7 @@ and j_MotionGestureToMotionGestureActionAssociation__new_2 (p_list:int) (p_comma
 and j_MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0 (this:int) : ML int =
   let this = alloc this in
     (j_MotionGestureToMotionGestureActionAssociation__uget_list !this)
-and j_MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO (this:int) (p_list:int) : ML int =
+and j_MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -66,13 +66,13 @@ and j_MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO (
 and j_MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0 (this:int) : ML int =
   let this = alloc this in
     (j_MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction !this)
-and j_MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO (this:int) (p_commandAction:int) : ML int =
+and j_MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent (this:int) (p_commandAction:int) : ML int =
   let this = alloc this in
   let p_commandAction = alloc p_commandAction in
     let l_commandAction = alloc !p_commandAction in
     jdrop (j_MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction !this !l_commandAction);
     0
-and j_MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO (this:int) (p_aList:int) : ML int =
+and j_MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList (this:int) (p_aList:int) : ML int =
   let this = alloc this in
   let p_aList = alloc p_aList in
   let jres = alloc 0 in

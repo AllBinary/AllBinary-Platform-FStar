@@ -60,14 +60,14 @@ and j_CaptionAnimationHelperBase__m_isShowing_0 (this:int) : ML int =
 and j_CaptionAnimationHelperBase__m_tick_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_CaptionAnimationHelperBase__m_update_2__pSO (this:int) (p_message:int) (p_basicColor:int) : ML int =
+and j_CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor (this:int) (p_message:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_message = alloc p_message in
   let p_basicColor = alloc p_basicColor in
     let l_message = alloc !p_message in
     let l_basicColor = alloc !p_basicColor in
     0
-and j_CaptionAnimationHelperBase__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in

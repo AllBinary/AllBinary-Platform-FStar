@@ -119,12 +119,12 @@ and j_DirectionUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_DirectionUtil__m_getAngle_1__pO (this:int) (p_direction:int) : ML int =
+and j_DirectionUtil__m_getAngle_1__pO__xDirection (this:int) (p_direction:int) : ML int =
   let this = alloc this in
   let p_direction = alloc p_direction in
     let l_direction = alloc !p_direction in
     (jr_aget (j_DirectionUtil__uget_directionArray2 !this) (jm_getValue_0 !l_direction))
-and j_DirectionUtil__m_getFrameAngle_1__pO (this:int) (p_direction:int) : ML int =
+and j_DirectionUtil__m_getFrameAngle_1__pO__xDirection (this:int) (p_direction:int) : ML int =
   let this = alloc this in
   let p_direction = alloc p_direction in
     let l_direction = alloc !p_direction in

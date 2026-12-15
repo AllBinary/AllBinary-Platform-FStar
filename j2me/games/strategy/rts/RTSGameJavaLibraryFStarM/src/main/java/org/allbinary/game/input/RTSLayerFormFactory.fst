@@ -44,7 +44,7 @@ and j_RTSLayerFormFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_RTSLayerFormFactory__m_getInstance_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in

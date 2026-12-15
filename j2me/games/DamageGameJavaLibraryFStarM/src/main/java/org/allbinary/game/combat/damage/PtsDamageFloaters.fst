@@ -88,15 +88,15 @@ and j_PtsDamageFloaters__init_1 (this:int) (p_layerInterface:int) : ML int =
         ) else (
           (
             let l_index = alloc (ji (jw ((jr_alen (j_PtsDamageFloaters__uget_lastDamageString !this)) - 1))) in
-            let jfirst_N70656 = alloc true in
+            let jfirst_N70671 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N70656 then (
+                    (if not !jfirst_N70671 then (
                       l_index := (ji (jw (!l_index - 1)))
                     ));
-                    jfirst_N70656 := false;
+                    jfirst_N70671 := false;
                     (if not (!l_index >= 0) then (
                       raise JBreak
                     ));
@@ -158,7 +158,7 @@ and j_PtsDamageFloaters__m_add_1__pI (this:int) (p_damage:int) : ML int =
         )
       )
     )
-and j_PtsDamageFloaters__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PtsDamageFloaters__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -176,15 +176,15 @@ and j_PtsDamageFloaters__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         ) else (
           (
             let l_index = alloc (ji (jw ((jr_alen (j_PtsDamageFloaters__uget_lastDamage !this)) - 1))) in
-            let jfirst_N71316 = alloc true in
+            let jfirst_N71331 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N71316 then (
+                    (if not !jfirst_N71331 then (
                       l_index := (ji (jw (!l_index - 1)))
                     ));
-                    jfirst_N71316 := false;
+                    jfirst_N71331 := false;
                     (if not (!l_index >= 0) then (
                       raise JBreak
                     ));

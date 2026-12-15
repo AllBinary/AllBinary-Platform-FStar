@@ -60,7 +60,7 @@ and j_GameNotificationEvent__init_5 (this:int) (p_anyType:int) (p_string:int) (p
         0
       ) else (
         jdrop (j_GameNotificationEvent__uset_seconds !this !l_seconds);
-        jdrop (jm_setBasicColorP_1__hO !this !l_basicColor);
+        jdrop (jm_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -101,7 +101,7 @@ and j_GameNotificationEvent__m_setString_1__pS (this:int) (p_string:int) : ML in
     let l_string = alloc !p_string in
     jdrop (j_GameNotificationEvent__uset_string !this !l_string);
     0
-and j_GameNotificationEvent__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in

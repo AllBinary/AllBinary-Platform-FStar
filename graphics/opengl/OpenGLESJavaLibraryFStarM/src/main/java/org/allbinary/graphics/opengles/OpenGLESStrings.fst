@@ -44,7 +44,7 @@ and j_OpenGLESStrings__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OpenGLESStrings__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLESStrings__m_set_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
@@ -54,21 +54,7 @@ and j_OpenGLESStrings__m_set_1__pO (this:int) (p_gl:int) : ML int =
     ) else (
       0
     )
-and j_OpenGLESStrings__m_initFont_3__pOII (this:int) (p_gl:int) (p_width:int) (p_height:int) : ML int =
-  let this = alloc this in
-  let p_gl = alloc p_gl in
-  let p_width = alloc p_width in
-  let p_height = alloc p_height in
-    let l_gl = alloc !p_gl in
-    let l_width = alloc !p_width in
-    let l_height = alloc !p_height in
-    jdrop (jthrow (j_RuntimeException__new_0 ()));
-    if (!jexc <> 0) then (
-      0
-    ) else (
-      0
-    )
-and j_OpenGLESStrings__m_update_3__pOII (this:int) (p_gl:int) (p_width:int) (p_height:int) : ML int =
+and j_OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int (this:int) (p_gl:int) (p_width:int) (p_height:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_width = alloc p_width in
@@ -82,7 +68,21 @@ and j_OpenGLESStrings__m_update_3__pOII (this:int) (p_gl:int) (p_width:int) (p_h
     ) else (
       0
     )
-and j_OpenGLESStrings__m_drawChar_6__pOOCIII (this:int) (p_gl:int) (p_graphics:int) (p_character:int) (p_x:int) (p_y:int) (p_anchor:int) : ML int =
+and j_OpenGLESStrings__m_update_3__pOII__xGL10_int_int (this:int) (p_gl:int) (p_width:int) (p_height:int) : ML int =
+  let this = alloc this in
+  let p_gl = alloc p_gl in
+  let p_width = alloc p_width in
+  let p_height = alloc p_height in
+    let l_gl = alloc !p_gl in
+    let l_width = alloc !p_width in
+    let l_height = alloc !p_height in
+    jdrop (jthrow (j_RuntimeException__new_0 ()));
+    if (!jexc <> 0) then (
+      0
+    ) else (
+      0
+    )
+and j_OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int (this:int) (p_gl:int) (p_graphics:int) (p_character:int) (p_x:int) (p_y:int) (p_anchor:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_graphics = alloc p_graphics in
@@ -102,7 +102,7 @@ and j_OpenGLESStrings__m_drawChar_6__pOOCIII (this:int) (p_gl:int) (p_graphics:i
     ) else (
       0
     )
-and j_OpenGLESStrings__m_drawChars_8__pOOAIIIII (this:int) (p_gl:int) (p_graphics:int) (p_data:int) (p_offset:int) (p_length:int) (p_x:int) (p_y:int) (p_anchor:int) : ML int =
+and j_OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int (this:int) (p_gl:int) (p_graphics:int) (p_data:int) (p_offset:int) (p_length:int) (p_x:int) (p_y:int) (p_anchor:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_graphics = alloc p_graphics in
@@ -126,7 +126,7 @@ and j_OpenGLESStrings__m_drawChars_8__pOOAIIIII (this:int) (p_gl:int) (p_graphic
     ) else (
       0
     )
-and j_OpenGLESStrings__m_drawString_6__pOOSIII (this:int) (p_gl:int) (p_graphics:int) (p_string:int) (p_x:int) (p_y:int) (p_anchor:int) : ML int =
+and j_OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int (this:int) (p_gl:int) (p_graphics:int) (p_string:int) (p_x:int) (p_y:int) (p_anchor:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_graphics = alloc p_graphics in
@@ -146,7 +146,7 @@ and j_OpenGLESStrings__m_drawString_6__pOOSIII (this:int) (p_gl:int) (p_graphics
     ) else (
       0
     )
-and j_OpenGLESStrings__m_drawSubstring_8__pOOSIIIII (this:int) (p_gl:int) (p_graphics:int) (p_string:int) (p_offset:int) (p_len:int) (p_x:int) (p_y:int) (p_anchor:int) : ML int =
+and j_OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int (this:int) (p_gl:int) (p_graphics:int) (p_string:int) (p_offset:int) (p_len:int) (p_x:int) (p_y:int) (p_anchor:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_graphics = alloc p_graphics in
@@ -180,7 +180,7 @@ and j_OpenGLESStrings__m_charWidth_1__pC (this:int) (p_ch:int) : ML int =
     ) else (
       0
     )
-and j_OpenGLESStrings__m_charsWidth_3__pAII (this:int) (p_ch:int) (p_offset:int) (p_length:int) : ML int =
+and j_OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int (this:int) (p_ch:int) (p_offset:int) (p_length:int) : ML int =
   let this = alloc this in
   let p_ch = alloc p_ch in
   let p_offset = alloc p_offset in

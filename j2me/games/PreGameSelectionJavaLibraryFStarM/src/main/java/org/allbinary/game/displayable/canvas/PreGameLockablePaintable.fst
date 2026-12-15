@@ -58,7 +58,7 @@ and j_PreGameLockablePaintable__new_2 (p_paintableForm:int) (p_lockedIndex:int) 
     ) else (
       !this
     )
-and j_PreGameLockablePaintable__m_paint_4__pOIII (this:int) (p_graphics:int) (p_currentIndex:int) (p_x:int) (p_y:int) : ML int =
+and j_PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_currentIndex:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_currentIndex = alloc p_currentIndex in
@@ -71,7 +71,7 @@ and j_PreGameLockablePaintable__m_paint_4__pOIII (this:int) (p_graphics:int) (p_
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
     (if (if (jm_isLocked_0 (j_LockedUtil__s_getInstance_0 ()) <> 0) then ((jm_getSelectedIndex_0 (jm_getPaintableForm_0 !this)) >= (jm_getLockedIndex_0 !this)) else false) then (
-      jdrop (jm_paintXY_3__hOII (jm_getAnimation_0 !this) !l_graphics (ji (jw ((jm_getDx_0 (jm_getPaintableForm_0 !this)) - (j_PreGameLockablePaintable__uget_halfWidth !this)))) (ji (jw ((jm_getDy_0 (jm_getPaintableForm_0 !this)) + 34))));
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimation_0 !this) !l_graphics (ji (jw ((jm_getDx_0 (jm_getPaintableForm_0 !this)) - (j_PreGameLockablePaintable__uget_halfWidth !this)))) (ji (jw ((jm_getDy_0 (jm_getPaintableForm_0 !this)) + 34))));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))

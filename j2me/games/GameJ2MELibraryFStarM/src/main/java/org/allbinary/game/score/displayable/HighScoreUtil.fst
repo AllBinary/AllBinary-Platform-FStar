@@ -102,7 +102,7 @@ and j_HighScoreUtil__new_7 (p_highScoresFactoryInterface:int) (p_highScoresHelpe
     ) else (
       !this
     )
-and j_HighScoreUtil__m_setHighScoresArray_1__pA (this:int) (p_highScoresArray:int) : ML int =
+and j_HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA (this:int) (p_highScoresArray:int) : ML int =
   let this = alloc this in
   let p_highScoresArray = alloc p_highScoresArray in
     let l_highScoresArray = alloc !p_highScoresArray in
@@ -153,15 +153,15 @@ and j_HighScoreUtil__m_saveHighScore_0 (this:int) : ML int =
         let l_highScoresAsString = alloc 0 in
         (
           let l_index = alloc 0 in
-          let jfirst_N80081 = alloc true in
+          let jfirst_N80167 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N80081 then (
+                  (if not !jfirst_N80167 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N80081 := false;
+                  jfirst_N80167 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -199,7 +199,7 @@ and j_HighScoreUtil__m_saveHighScore_0 (this:int) : ML int =
         )
       )
     )
-and j_HighScoreUtil__m_submit_1__pO (this:int) (p_myCanvas:int) : ML int =
+and j_HighScoreUtil__m_submit_1__pO__xMyCanvas (this:int) (p_myCanvas:int) : ML int =
   let this = alloc this in
   let p_myCanvas = alloc p_myCanvas in
     let l_myCanvas = alloc !p_myCanvas in

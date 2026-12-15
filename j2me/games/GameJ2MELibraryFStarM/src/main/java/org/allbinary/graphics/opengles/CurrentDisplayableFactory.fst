@@ -154,22 +154,22 @@ and j_CurrentDisplayableFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_CurrentDisplayableFactory__m_setMyCanvas_1__pO (this:int) (p_displayable:int) : ML int =
+and j_CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas (this:int) (p_displayable:int) : ML int =
   let this = alloc this in
   let p_displayable = alloc p_displayable in
   let jres = alloc 0 in
   (try jres := (
     let l_displayable = alloc !p_displayable in
     (if jisa (jclass (j_CurrentDisplayableFactory__uget_displayable !this)) jcid_MyCanvas then (
-      (if (jm_hasChild_1__hO !l_displayable (j_CurrentDisplayableFactory__uget_displayable !this) <> 0) then (
-        jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Child Displayable is already set for: ")) (jm_toString_1__hO (j_CurrentDisplayableFactory__uget_stringUtil !this) !l_displayable))) !this (j_CurrentDisplayableFactory__uget_SET_DISPLAYABLE !this));
+      (if (jm_hasChild_1__hO__xMyCanvas !l_displayable (j_CurrentDisplayableFactory__uget_displayable !this) <> 0) then (
+        jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Child Displayable is already set for: ")) (jm_toString_1__hO__xMyCanvas (j_CurrentDisplayableFactory__uget_stringUtil !this) !l_displayable))) !this (j_CurrentDisplayableFactory__uget_SET_DISPLAYABLE !this));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
         (jres := 0; raise JRet)
       ))
     ));
-    jdrop (jm_setDisplayable_1__hO !this !l_displayable);
+    jdrop (jm_setDisplayable_1__hO__xMyCanvas !this !l_displayable);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -177,18 +177,18 @@ and j_CurrentDisplayableFactory__m_setMyCanvas_1__pO (this:int) (p_displayable:i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CurrentDisplayableFactory__m_setDisplayable_1__pO (this:int) (p_displayable:int) : ML int =
+and j_CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable (this:int) (p_displayable:int) : ML int =
   let this = alloc this in
   let p_displayable = alloc p_displayable in
     let l_displayable = alloc !p_displayable in
     jdrop (j_CurrentDisplayableFactory__uset_displayable !this !l_displayable);
-    jdrop (jm_setOpenGlReadydisplayable_1__hO !this !l_displayable);
+    jdrop (jm_setOpenGlReadydisplayable_1__hO__xDisplayable !this !l_displayable);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO (this:int) (p_openGlReadydisplayable:int) : ML int =
+and j_CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable (this:int) (p_openGlReadydisplayable:int) : ML int =
   let this = alloc this in
   let p_openGlReadydisplayable = alloc p_openGlReadydisplayable in
     let l_openGlReadydisplayable = alloc !p_openGlReadydisplayable in
@@ -202,13 +202,13 @@ and j_CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO (this:int) (p
 and j_CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0 (this:int) : ML int =
   let this = alloc this in
     (j_CurrentDisplayableFactory__uget_openGlReadydisplayable !this)
-and j_CurrentDisplayableFactory__m_setRunnable_1__pO (this:int) (p_runnable:int) : ML int =
+and j_CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable (this:int) (p_runnable:int) : ML int =
   let this = alloc this in
   let p_runnable = alloc p_runnable in
   let jres = alloc 0 in
   (try jres := (
     let l_runnable = alloc !p_runnable in
-    jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (j_CurrentDisplayableFactory__uget_RUNNABLE !this)) (jm_toString_1__hO (j_CurrentDisplayableFactory__uget_stringUtil !this) !l_runnable))) !this (j_CurrentDisplayableFactory__uget_SET_RUNNABLE !this));
+    jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (j_CurrentDisplayableFactory__uget_RUNNABLE !this)) (jm_toString_1__hO__xGameRunnable (j_CurrentDisplayableFactory__uget_stringUtil !this) !l_runnable))) !this (j_CurrentDisplayableFactory__uget_SET_RUNNABLE !this));
     if (!jexc <> 0) then (
       0
     ) else (
@@ -219,7 +219,7 @@ and j_CurrentDisplayableFactory__m_setRunnable_1__pO (this:int) (p_runnable:int)
           (jres := 0; raise JRet)
         ))
       ) else (
-        jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (j_CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE !this)) (jm_toString_1__hO (j_CurrentDisplayableFactory__uget_stringUtil !this) !l_runnable))) !this (j_CurrentDisplayableFactory__uget_SET_RUNNABLE !this));
+        jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (j_CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE !this)) (jm_toString_1__hO__xGameRunnable (j_CurrentDisplayableFactory__uget_stringUtil !this) !l_runnable))) !this (j_CurrentDisplayableFactory__uget_SET_RUNNABLE !this));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -315,11 +315,11 @@ and j_CurrentDisplayableFactory__m_getDisplayable_0 (this:int) : ML int =
 and j_CurrentDisplayableFactory__m_getUsedRunnable_0 (this:int) : ML int =
   let this = alloc this in
     (j_CurrentDisplayableFactory__uget_usedRunnable !this)
-and j_CurrentDisplayableFactory__m_setUsedRunnable_1__pO (this:int) (p_usedRunnable:int) : ML int =
+and j_CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable (this:int) (p_usedRunnable:int) : ML int =
   let this = alloc this in
   let p_usedRunnable = alloc p_usedRunnable in
     let l_usedRunnable = alloc !p_usedRunnable in
-    jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (j_CurrentDisplayableFactory__uget_RUNNABLE !this)) (jm_toString_1__hO (j_CurrentDisplayableFactory__uget_stringUtil !this) (j_CurrentDisplayableFactory__uget_runnable !this))) (jgetf_COLON_SEP (j_CommonSeps__s_getInstance_0 ()))) (jm_toString_1__hO (j_CurrentDisplayableFactory__uget_stringUtil !this) !l_usedRunnable))) !this (j_CurrentDisplayableFactory__uget_SET_USED_RUNNABLE !this));
+    jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (j_CurrentDisplayableFactory__uget_RUNNABLE !this)) (jm_toString_1__hO (j_CurrentDisplayableFactory__uget_stringUtil !this) (j_CurrentDisplayableFactory__uget_runnable !this))) (jgetf_COLON_SEP (j_CommonSeps__s_getInstance_0 ()))) (jm_toString_1__hO__xGameRunnable (j_CurrentDisplayableFactory__uget_stringUtil !this) !l_usedRunnable))) !this (j_CurrentDisplayableFactory__uget_SET_USED_RUNNABLE !this));
     if (!jexc <> 0) then (
       0
     ) else (

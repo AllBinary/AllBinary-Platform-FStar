@@ -91,13 +91,13 @@ and j_TouchButtonRecognizer__new_0 () : ML int =
     ) else (
       !this
     )
-and j_TouchButtonRecognizer__m_processRelease_2__pOI (this:int) (p_touchButtonInput:int) (p_deviceId:int) : ML int =
+and j_TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int (this:int) (p_touchButtonInput:int) (p_deviceId:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
   let p_deviceId = alloc p_deviceId in
     let l_touchButtonInput = alloc !p_touchButtonInput in
     let l_deviceId = alloc !p_deviceId in
-    jdrop (jm_release_2__hOI (j_TouchButtonRecognizer__uget_releaseHelper !this) !l_touchButtonInput !l_deviceId);
+    jdrop (jm_release_2__hOI__xTouchButtonInput_int (j_TouchButtonRecognizer__uget_releaseHelper !this) !l_touchButtonInput !l_deviceId);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -105,15 +105,15 @@ and j_TouchButtonRecognizer__m_processRelease_2__pOI (this:int) (p_touchButtonIn
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_fireEvent_1__hO (j_TouchButtonRecognizer__uget_upGameKeyEventHandler !this) !l_gameKeyEvent);
+        jdrop (jm_fireEvent_1__hO__xGameKeyEvent (j_TouchButtonRecognizer__uget_upGameKeyEventHandler !this) !l_gameKeyEvent);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (j_TouchButtonRecognizer__uget_upGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
+          jdrop (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (j_TouchButtonRecognizer__uget_upGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_remove_1__hO (j_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton !this) !l_touchButtonInput);
+            jdrop (jm_remove_1__hO__xTouchButtonInput (j_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton !this) !l_touchButtonInput);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -134,12 +134,12 @@ and j_TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII (this:int) (p_x:i
     let l_y = alloc !p_y in
     let l_deviceId = alloc !p_deviceId in
     let l_touchButtonInput = alloc (j_TouchButtonRecognizer__uget_lastPressedTouchButtonInput !this) in
-    if (jm_contains_1__hO (j_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton !this) !l_touchButtonInput <> 0) then (
+    if (jm_contains_1__hO__xTouchButtonInput (j_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton !this) !l_touchButtonInput <> 0) then (
       jdrop (j_TouchButtonRecognizer__uset_lastPressedTouchButtonInput !this (jgetf_NONE (j_BasicTouchInputFactory__s_getInstance_0 ())));
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_processRelease_2__hOI !this !l_touchButtonInput !l_deviceId);
+        jdrop (jm_processRelease_2__hOI__xTouchButtonInput_int !this !l_touchButtonInput !l_deviceId);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -155,15 +155,15 @@ and j_TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII (this:int) (p_x:i
         let l_point = alloc 0 in
         let l_touchButton = alloc 0 in
         let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-        let jfirst_N70813 = alloc true in
+        let jfirst_N70825 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N70813 then (
+                (if not !jfirst_N70825 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N70813 := false;
+                jfirst_N70825 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -184,7 +184,7 @@ and j_TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII (this:int) (p_x:i
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_processRelease_2__hOI !this !l_touchButtonInput !l_deviceId);
+                  jdrop (jm_processRelease_2__hOI__xTouchButtonInput_int !this !l_touchButtonInput !l_deviceId);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
@@ -224,15 +224,15 @@ and j_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII (this:int) (p_x:int
       let l_touchButtonInput = alloc 0 in
       let l_gameKeyEvent = alloc 0 in
       let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-      let jfirst_N71611 = alloc true in
+      let jfirst_N71623 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N71611 then (
+              (if not !jfirst_N71623 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N71611 := false;
+              jfirst_N71623 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
@@ -253,13 +253,13 @@ and j_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII (this:int) (p_x:int
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                (if ((jm_contains_1__hO (j_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton !this) !l_touchButtonInput) = 0) then (
-                  jdrop (jm_release_2__hOI (j_TouchButtonRecognizer__uget_releaseHelper !this) !l_touchButtonInput !l_deviceId);
+                (if ((jm_contains_1__hO__xTouchButtonInput (j_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton !this) !l_touchButtonInput) = 0) then (
+                  jdrop (jm_release_2__hOI__xTouchButtonInput_int (j_TouchButtonRecognizer__uget_releaseHelper !this) !l_touchButtonInput !l_deviceId);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
                   jdrop (j_TouchButtonRecognizer__uset_lastPressedTouchButtonInput !this !l_touchButtonInput);
-                  jdrop (jm_add_1__hO (j_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton !this) !l_touchButtonInput);
+                  jdrop (jm_add_1__hO__xTouchButtonInput (j_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton !this) !l_touchButtonInput);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
@@ -267,11 +267,11 @@ and j_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII (this:int) (p_x:int
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_fireEvent_1__hO (j_TouchButtonRecognizer__uget_downGameKeyEventHandler !this) !l_gameKeyEvent);
+                  jdrop (jm_fireEvent_1__hO__xGameKeyEvent (j_TouchButtonRecognizer__uget_downGameKeyEventHandler !this) !l_gameKeyEvent);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (j_TouchButtonRecognizer__uget_downGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
+                  jdrop (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (j_TouchButtonRecognizer__uget_downGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))

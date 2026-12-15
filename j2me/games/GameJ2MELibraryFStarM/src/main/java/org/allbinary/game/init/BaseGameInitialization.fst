@@ -89,7 +89,7 @@ and j_BaseGameInitialization__m_initKey_1__pI (this:int) (p_portion:int) : ML in
   let p_portion = alloc p_portion in
     let l_portion = alloc !p_portion in
     0
-and j_BaseGameInitialization__m_initKeyMapping_2__pOI (this:int) (p_abeClientInformation:int) (p_portion:int) : ML int =
+and j_BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int (this:int) (p_abeClientInformation:int) (p_portion:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_portion = alloc p_portion in
@@ -98,7 +98,7 @@ and j_BaseGameInitialization__m_initKeyMapping_2__pOI (this:int) (p_abeClientInf
     let l_abeClientInformation = alloc !p_abeClientInformation in
     let l_portion = alloc !p_portion in
     (if (jm_isChangedFeature_1__hU (j_ChangedGameFeatureListener__s_getInstance_0 ()) (jgetf_INPUT_MAPPING (j_InputFeatureFactory__s_getInstance_0 ())) <> 0) then (
-      jdrop (jm_init_1__hO (jm_getPersistentInputMappingInstance_0 (j_PlatformInputMappingFactory__s_getInstance_0 ())) !l_abeClientInformation);
+      jdrop (jm_init_1__hO__xAbeClientInformationInterface (jm_getPersistentInputMappingInstance_0 (j_PlatformInputMappingFactory__s_getInstance_0 ())) !l_abeClientInformation);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -114,7 +114,7 @@ and j_BaseGameInitialization__m_initKeyMapping_2__pOI (this:int) (p_abeClientInf
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BaseGameInitialization__m_init_3__pOOI (this:int) (p_abeClientInformation:int) (p_commandListener:int) (p_level:int) : ML int =
+and j_BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int (this:int) (p_abeClientInformation:int) (p_commandListener:int) (p_level:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_commandListener = alloc p_commandListener in
@@ -141,7 +141,7 @@ and j_BaseGameInitialization__m_init_3__pOOI (this:int) (p_abeClientInformation:
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_initKeyMapping_2__hOI !this !l_abeClientInformation (jm_getPortion_0 !this));
+        jdrop (jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int !this !l_abeClientInformation (jm_getPortion_0 !this));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));

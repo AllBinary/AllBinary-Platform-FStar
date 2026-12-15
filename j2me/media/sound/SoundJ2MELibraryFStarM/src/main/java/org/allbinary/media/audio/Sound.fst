@@ -61,7 +61,7 @@ and j_Sound__m_getResource_0 (this:int) : ML int =
 and j_Sound__m_getPlayerP_0 (this:int) : ML int =
   let this = alloc this in
     (j_Sound__uget_player !this)
-and j_Sound__m_setPlayerP_1__pO (this:int) (p_player:int) : ML int =
+and j_Sound__m_setPlayerP_1__pO__xPlayer (this:int) (p_player:int) : ML int =
   let this = alloc this in
   let p_player = alloc p_player in
     let l_player = alloc !p_player in

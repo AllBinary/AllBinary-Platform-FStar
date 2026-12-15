@@ -81,15 +81,15 @@ and j_ChoiceGroupImageUtil__m_init_0 (this:int) : ML int =
             let l_size = alloc (jr_alen !l_imageArray) in
             (
               let l_index = alloc 0 in
-              let jfirst_N71876 = alloc true in
+              let jfirst_N71903 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N71876 then (
+                      (if not !jfirst_N71903 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N71876 := false;
+                      jfirst_N71903 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -106,7 +106,7 @@ and j_ChoiceGroupImageUtil__m_init_0 (this:int) : ML int =
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            jdrop (jm_init_1__hA !l_choiceGroupFactory !l_imageArray);
+            jdrop (jm_init_1__hA__xImageA !l_choiceGroupFactory !l_imageArray);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -117,7 +117,7 @@ and j_ChoiceGroupImageUtil__m_init_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ChoiceGroupImageUtil__m_update_1__pO (this:int) (p_gl:int) : ML int =
+and j_ChoiceGroupImageUtil__m_update_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let jres = alloc 0 in
@@ -143,15 +143,15 @@ and j_ChoiceGroupImageUtil__m_update_1__pO (this:int) (p_gl:int) : ML int =
             let l_size = alloc (jr_alen !l_imageArray) in
             (
               let l_index = alloc 0 in
-              let jfirst_N72379 = alloc true in
+              let jfirst_N72406 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N72379 then (
+                      (if not !jfirst_N72406 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N72379 := false;
+                      jfirst_N72406 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -169,7 +169,7 @@ and j_ChoiceGroupImageUtil__m_update_1__pO (this:int) (p_gl:int) : ML int =
               (jres := 0; raise JRet)
             ))
           ));
-          jdrop (jm_init_1__hA !l_choiceGroupFactory !l_imageArray);
+          jdrop (jm_init_1__hA__xImageA !l_choiceGroupFactory !l_imageArray);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -180,7 +180,7 @@ and j_ChoiceGroupImageUtil__m_update_1__pO (this:int) (p_gl:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ChoiceGroupImageUtil__m_update_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ChoiceGroupImageUtil__m_update_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -206,15 +206,15 @@ and j_ChoiceGroupImageUtil__m_update_1__pO (this:int) (p_graphics:int) : ML int 
             let l_size = alloc (jr_alen !l_imageArray) in
             (
               let l_index = alloc 0 in
-              let jfirst_N72885 = alloc true in
+              let jfirst_N72912 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N72885 then (
+                      (if not !jfirst_N72912 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N72885 := false;
+                      jfirst_N72912 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -232,7 +232,7 @@ and j_ChoiceGroupImageUtil__m_update_1__pO (this:int) (p_graphics:int) : ML int 
               (jres := 0; raise JRet)
             ))
           ));
-          jdrop (jm_init_1__hA !l_choiceGroupFactory !l_imageArray);
+          jdrop (jm_init_1__hA__xImageA !l_choiceGroupFactory !l_imageArray);
           if (!jexc <> 0) then (
             0
           ) else (

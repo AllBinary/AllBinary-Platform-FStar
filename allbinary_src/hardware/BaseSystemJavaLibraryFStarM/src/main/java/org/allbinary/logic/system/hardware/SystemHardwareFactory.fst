@@ -74,7 +74,7 @@ and j_SystemHardwareFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_SystemHardwareFactory__m_getInstance_1__pO (this:int) (p_operatingSystemInterface:int) : ML int =
+and j_SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem (this:int) (p_operatingSystemInterface:int) : ML int =
   let this = alloc this in
   let p_operatingSystemInterface = alloc p_operatingSystemInterface in
   let jres = alloc 0 in
@@ -85,7 +85,7 @@ and j_SystemHardwareFactory__m_getInstance_1__pO (this:int) (p_operatingSystemIn
         if true then (
           (
             (if ((j_SystemHardwareFactory__uget_hardwareInterface !this) = (j_NoHardware__s_getInstance_0 ())) then (
-              jdrop (j_SystemHardwareFactory__uset_hardwareInterface !this (jm_getInstance_1__hO (j_HardwareFactory__s_getInstance_0 ()) !l_operatingSystemInterface));
+              jdrop (j_SystemHardwareFactory__uset_hardwareInterface !this (jm_getInstance_1__hO__xGenericOperatingSystem (j_HardwareFactory__s_getInstance_0 ()) !l_operatingSystemInterface));
               (if (!jexc <> 0) then (
                 raise JBreak
               ))

@@ -42,7 +42,7 @@ and j_GameScrollMenuPaintable__init_4 (this:int) (p_mainDemoStatePaintable:int) 
       0
     ) else (
       jdrop (j_GameScrollMenuPaintable__initFields !this);
-      jdrop (jm_setColor_1__hO !this !l_basicColor);
+      jdrop (jm_setColor_1__hO__xBasicColor !this !l_basicColor);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -77,12 +77,12 @@ and j_GameScrollMenuPaintable__m_setState_1__pI (this:int) (p_state:int) : ML in
     ) else (
       0
     )
-and j_GameScrollMenuPaintable__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
     0
-and j_GameScrollMenuPaintable__m_setColor_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
@@ -98,11 +98,11 @@ and j_GameScrollMenuPaintable__m_setColor_1__pO (this:int) (p_basicColor:int) : 
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_setBasicColorP_1__hO (jm_getOwnershipPaintableInterface_0 !l_mainGameDemoStatePaintable) !l_basicColor);
+          jdrop (jm_setBasicColorP_1__hO__xBasicColor (jm_getOwnershipPaintableInterface_0 !l_mainGameDemoStatePaintable) !l_basicColor);
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_setButtonBasicColor_1__hO !l_scrollSelectionForm !l_basicColor);
+            jdrop (jm_setButtonBasicColor_1__hO__xBasicColor !l_scrollSelectionForm !l_basicColor);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -110,15 +110,15 @@ and j_GameScrollMenuPaintable__m_setColor_1__pO (this:int) (p_basicColor:int) : 
               let l_stringComponent = alloc 0 in
               (
                 let l_index = alloc (ji (jw ((jm_size_0 !l_scrollSelectionForm) - 1))) in
-                let jfirst_N74560 = alloc true in
+                let jfirst_N74595 = alloc true in
                 (try (
                   let rec jloop1 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N74560 then (
+                        (if not !jfirst_N74595 then (
                           l_index := (ji (jw (!l_index - 1)))
                         ));
-                        jfirst_N74560 := false;
+                        jfirst_N74595 := false;
                         (if not (!l_index >= 0) then (
                           raise JBreak
                         ));
@@ -131,7 +131,7 @@ and j_GameScrollMenuPaintable__m_setColor_1__pO (this:int) (p_basicColor:int) : 
                           raise JBreak
                         ));
                         (if (!l_stringComponent <> 0) then (
-                          jdrop (jm_setForegroundBasicColor_1__hO !l_stringComponent !l_basicColor);
+                          jdrop (jm_setForegroundBasicColor_1__hO__xBasicColor !l_stringComponent !l_basicColor);
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ))

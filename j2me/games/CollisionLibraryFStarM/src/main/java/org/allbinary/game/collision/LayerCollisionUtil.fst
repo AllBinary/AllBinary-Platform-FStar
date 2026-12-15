@@ -84,11 +84,11 @@ and j_LayerCollisionUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_LayerCollisionUtil__m_isCollision_2__pOO (this:int) (p_myLayer:int) (p_myLayer2:int) : ML int =
+and j_LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer (this:int) (p_myLayer:int) (p_myLayer2:int) : ML int =
   let this = alloc this in
   let p_myLayer = alloc p_myLayer in
   let p_myLayer2 = alloc p_myLayer2 in
     let l_myLayer = alloc !p_myLayer in
     let l_myLayer2 = alloc !p_myLayer2 in
-    (jm_isCollision_2__hOO (j_LayerCollisionUtil__uget_collisionProcessor !this) !l_myLayer !l_myLayer2)
+    (jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer (j_LayerCollisionUtil__uget_collisionProcessor !this) !l_myLayer !l_myLayer2)
 

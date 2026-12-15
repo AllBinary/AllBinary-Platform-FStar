@@ -43,7 +43,7 @@ and j_OpenGLGLUUtils__new_0 () : ML int =
 and j_OpenGLGLUUtils__s_getInstance_0 () : ML int =
     jdrop (j_OpenGLGLUUtils__clinit ());
     (j_OpenGLGLUUtils__sget_instance ())
-and j_OpenGLGLUUtils__m_makeByteBuffer_2__pOZ (this:int) (p_bmp:int) (p_flip:int) : ML int =
+and j_OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean (this:int) (p_bmp:int) (p_flip:int) : ML int =
   let this = alloc this in
   let p_bmp = alloc p_bmp in
   let p_flip = alloc p_flip in
@@ -55,7 +55,7 @@ and j_OpenGLGLUUtils__m_makeByteBuffer_2__pOZ (this:int) (p_bmp:int) (p_flip:int
     ) else (
       0
     )
-and j_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ (this:int) (p_gl:int) (p_glVersion:int) (p_target:int) (p_level:int) (p_generateMipMap:int) (p_openGLESImage:int) (p_border:int) (p_flip:int) : ML int =
+and j_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean (this:int) (p_gl:int) (p_glVersion:int) (p_target:int) (p_level:int) (p_generateMipMap:int) (p_openGLESImage:int) (p_border:int) (p_flip:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_glVersion = alloc p_glVersion in
@@ -79,7 +79,7 @@ and j_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ (this:int) (p_gl:int) (p_glVersi
     ) else (
       0
     )
-and j_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ (this:int) (p_gl:int) (p_glVersion:int) (p_target:int) (p_level:int) (p_generateMipMap:int) (p_bitmap:int) (p_border:int) (p_flip:int) : ML int =
+and j_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean (this:int) (p_gl:int) (p_glVersion:int) (p_target:int) (p_level:int) (p_generateMipMap:int) (p_bitmap:int) (p_border:int) (p_flip:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_glVersion = alloc p_glVersion in

@@ -57,7 +57,7 @@ and j_ImageArrayBaseRotationAnimation__init_3 (this:int) (p_originalImageArray:i
     ) else (
       jdrop (j_ImageArrayBaseRotationAnimation__initFields !this);
       jdrop (j_ImageArrayBaseRotationAnimation__uset_originalImageArray !this !l_originalImageArray);
-      jdrop (jm_setImageArray_1__hU !this (jm_getImageArray_1__hA (j_ImageArrayBaseRotationAnimation__uget_imageModifierUtil !this) !l_originalImageArray));
+      jdrop (jm_setImageArray_1__hU !this (jm_getImageArray_1__hA__xImageA (j_ImageArrayBaseRotationAnimation__uget_imageModifierUtil !this) !l_originalImageArray));
       if (!jexc <> 0) then (
         0
       ) else (
@@ -182,7 +182,7 @@ and j_ImageArrayBaseRotationAnimation__m_setFrame_1__pI (this:int) (p_index2:int
         )
       )
     )
-and j_ImageArrayBaseRotationAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in
@@ -190,7 +190,7 @@ and j_ImageArrayBaseRotationAnimation__m_setSequence_1__pA (this:int) (p_sequenc
 and j_ImageArrayBaseRotationAnimation__m_getSequence_0 (this:int) : ML int =
   let this = alloc this in
     (j_PrimitiveIntUtil__s_getArrayInstance_0 ())
-and j_ImageArrayBaseRotationAnimation__m_setImageArray_1__pA (this:int) (p_imageArray:int) : ML int =
+and j_ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA (this:int) (p_imageArray:int) : ML int =
   let this = alloc this in
   let p_imageArray = alloc p_imageArray in
     let l_imageArray = alloc !p_imageArray in
@@ -202,7 +202,7 @@ and j_ImageArrayBaseRotationAnimation__m_setImageArray_1__pA (this:int) (p_image
     ) else (
       0
     )
-and j_ImageArrayBaseRotationAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -225,15 +225,15 @@ and j_ImageArrayBaseRotationAnimation__m_close_0 (this:int) : ML int =
       let l_size2 = alloc (jr_alen (j_ImageArrayBaseRotationAnimation__uget_imageArray !this)) in
       (
         let l_index = alloc 0 in
-        let jfirst_N75155 = alloc true in
+        let jfirst_N75182 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N75155 then (
+                (if not !jfirst_N75182 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N75155 := false;
+                jfirst_N75182 := false;
                 (if not (!l_index < !l_size2) then (
                   raise JBreak
                 ));
@@ -253,15 +253,15 @@ and j_ImageArrayBaseRotationAnimation__m_close_0 (this:int) : ML int =
         let l_size = alloc (jr_alen (j_ImageArrayBaseRotationAnimation__uget_originalImageArray !this)) in
         (
           let l_index = alloc 0 in
-          let jfirst_N75324 = alloc true in
+          let jfirst_N75351 = alloc true in
           (try (
             let rec jloop2 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N75324 then (
+                  (if not !jfirst_N75351 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N75324 := false;
+                  jfirst_N75351 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -296,15 +296,15 @@ and j_ImageArrayBaseRotationAnimation__m_finalize_0 (this:int) : ML int =
       let l_size2 = alloc (jr_alen (j_ImageArrayBaseRotationAnimation__uget_imageArray !this)) in
       (
         let l_index = alloc 0 in
-        let jfirst_N75613 = alloc true in
+        let jfirst_N75640 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N75613 then (
+                (if not !jfirst_N75640 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N75613 := false;
+                jfirst_N75640 := false;
                 (if not (!l_index < !l_size2) then (
                   raise JBreak
                 ));
@@ -324,15 +324,15 @@ and j_ImageArrayBaseRotationAnimation__m_finalize_0 (this:int) : ML int =
         let l_size = alloc (jr_alen (j_ImageArrayBaseRotationAnimation__uget_originalImageArray !this)) in
         (
           let l_index = alloc 0 in
-          let jfirst_N75782 = alloc true in
+          let jfirst_N75809 = alloc true in
           (try (
             let rec jloop2 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N75782 then (
+                  (if not !jfirst_N75809 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N75782 := false;
+                  jfirst_N75809 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));

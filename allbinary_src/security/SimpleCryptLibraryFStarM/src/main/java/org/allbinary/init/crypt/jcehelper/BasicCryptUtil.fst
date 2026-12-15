@@ -73,7 +73,7 @@ and j_BasicCryptUtil__new_0 () : ML int =
 and j_BasicCryptUtil__s_getInstance_0 () : ML int =
     jdrop (j_BasicCryptUtil__clinit ());
     (j_BasicCryptUtil__sget_instance ())
-and j_BasicCryptUtil__m_getDecryptedInputStream_2__pOO (this:int) (p_inputStream:int) (p_cryptInterface:int) : ML int =
+and j_BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface (this:int) (p_inputStream:int) (p_cryptInterface:int) : ML int =
   let this = alloc this in
   let p_inputStream = alloc p_inputStream in
   let p_cryptInterface = alloc p_cryptInterface in

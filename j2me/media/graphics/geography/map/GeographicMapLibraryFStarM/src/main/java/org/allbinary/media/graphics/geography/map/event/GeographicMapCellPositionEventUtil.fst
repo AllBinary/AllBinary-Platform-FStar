@@ -59,7 +59,7 @@ and j_GeographicMapCellPositionEventUtil__new_1 (p_anyType:int) : ML int =
     ) else (
       !this
     )
-and j_GeographicMapCellPositionEventUtil__m_update_1__pO (this:int) (p_geographicMapCellPositionTracking:int) : ML int =
+and j_GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking (this:int) (p_geographicMapCellPositionTracking:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPositionTracking = alloc p_geographicMapCellPositionTracking in
     let l_geographicMapCellPositionTracking = alloc !p_geographicMapCellPositionTracking in
@@ -74,7 +74,7 @@ and j_GeographicMapCellPositionEventUtil__m_update_1__pO (this:int) (p_geographi
         0
       )
     )
-and j_GeographicMapCellPositionEventUtil__m_remove_1__pO (this:int) (p_geographicMapCellPositionTracking:int) : ML int =
+and j_GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking (this:int) (p_geographicMapCellPositionTracking:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPositionTracking = alloc p_geographicMapCellPositionTracking in
     let l_geographicMapCellPositionTracking = alloc !p_geographicMapCellPositionTracking in

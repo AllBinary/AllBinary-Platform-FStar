@@ -65,7 +65,7 @@ and j_TouchButtonsPaintable__new_1 (p_basicColor:int) : ML int =
     ) else (
       !this
     )
-and j_TouchButtonsPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_TouchButtonsPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -80,12 +80,12 @@ and j_TouchButtonsPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int 
         let l_touchButton = alloc 0 in
         (
           let l_index = alloc (jm_size_0 !l_list) in
-          let jfirst_N68955 = alloc true in
+          let jfirst_N68982 = alloc true in
           (try (
             let rec jloop3 () : ML unit =
               if true then (
                 (
-                  jfirst_N68955 := false;
+                  jfirst_N68982 := false;
                   (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                     raise JBreak
                   ));
@@ -93,7 +93,7 @@ and j_TouchButtonsPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int 
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_paint_1__hO !l_touchButton !l_graphics);
+                  jdrop (jm_paint_1__hO__xGraphics !l_touchButton !l_graphics);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -108,12 +108,12 @@ and j_TouchButtonsPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int 
         ) else (
           (
             let l_index = alloc (jm_size_0 !l_list) in
-            let jfirst_N69114 = alloc true in
+            let jfirst_N69141 = alloc true in
             (try (
               let rec jloop4 () : ML unit =
                 if true then (
                   (
-                    jfirst_N69114 := false;
+                    jfirst_N69141 := false;
                     (if not ((let jt2 = ji (!l_index - 1) in l_index := jt2; jt2) >= 0) then (
                       raise JBreak
                     ));
@@ -121,7 +121,7 @@ and j_TouchButtonsPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int 
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_paintHint_1__hO !l_touchButton !l_graphics);
+                    jdrop (jm_paintHint_1__hO__xGraphics !l_touchButton !l_graphics);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))

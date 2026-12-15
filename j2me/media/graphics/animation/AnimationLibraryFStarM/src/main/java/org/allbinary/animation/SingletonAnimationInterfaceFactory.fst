@@ -55,12 +55,12 @@ and j_SingletonAnimationInterfaceFactory__m_getInstance_1__pI (this:int) (p_inst
   let p_instanceId = alloc p_instanceId in
     let l_instanceId = alloc !p_instanceId in
     (j_SingletonAnimationInterfaceFactory__uget_animationInterface !this)
-and j_SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO (this:int) (p_animationInterface:int) : ML int =
+and j_SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation (this:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_animationInterface = alloc p_animationInterface in
     let l_animationInterface = alloc !p_animationInterface in
     (j_SingletonAnimationInterfaceFactory__uget_animationInterface !this)
-and j_SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO (this:int) (p_scaleProperties:int) : ML int =
+and j_SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this:int) (p_scaleProperties:int) : ML int =
   let this = alloc this in
   let p_scaleProperties = alloc p_scaleProperties in
     let l_scaleProperties = alloc !p_scaleProperties in

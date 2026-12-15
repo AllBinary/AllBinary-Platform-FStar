@@ -54,7 +54,7 @@ and j_DragVelocityBehavior__new_0 () : ML int =
     ) else (
       !this
     )
-and j_DragVelocityBehavior__m_reduce_3__pOII (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
+and j_DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
   let p_nominator = alloc p_nominator in
@@ -95,7 +95,7 @@ and j_DragVelocityBehavior__m_reduce_3__pOII (this:int) (p_velocityProperties:in
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_DragVelocityBehavior__m_reduceX_3__pOII (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
+and j_DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
   let p_nominator = alloc p_nominator in
@@ -123,7 +123,7 @@ and j_DragVelocityBehavior__m_reduceX_3__pOII (this:int) (p_velocityProperties:i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_DragVelocityBehavior__m_reduceY_3__pOII (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
+and j_DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
   let p_nominator = alloc p_nominator in

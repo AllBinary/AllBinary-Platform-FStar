@@ -63,7 +63,7 @@ and j_BasicTerrainInfo__new_1 (p_angle:int) : ML int =
 and j_BasicTerrainInfo__m_getAngle_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicTerrainInfo__uget_angle !this)
-and j_BasicTerrainInfo__m_setAngle_1__pO (this:int) (p_angle:int) : ML int =
+and j_BasicTerrainInfo__m_setAngle_1__pO__xAngle (this:int) (p_angle:int) : ML int =
   let this = alloc this in
   let p_angle = alloc p_angle in
     let l_angle = alloc !p_angle in

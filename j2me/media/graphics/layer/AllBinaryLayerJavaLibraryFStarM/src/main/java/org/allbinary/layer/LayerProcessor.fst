@@ -55,7 +55,7 @@ and j_LayerProcessor__new_1 (p_layerManager:int) : ML int =
     ) else (
       !this
     )
-and j_LayerProcessor__m_processAt_3__pOOI (this:int) (p_allBinaryLayerManager:int) (p_layerInterface:int) (p_index:int) : ML int =
+and j_LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this:int) (p_allBinaryLayerManager:int) (p_layerInterface:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let p_layerInterface = alloc p_layerInterface in
@@ -69,7 +69,7 @@ and j_LayerProcessor__m_processAt_3__pOOI (this:int) (p_allBinaryLayerManager:in
     ) else (
       0
     )
-and j_LayerProcessor__m_isProcessorLayer_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
@@ -82,7 +82,7 @@ and j_LayerProcessor__m_isProcessorLayer_1__pO (this:int) (p_layerInterface:int)
 and j_LayerProcessor__m_getLayerManager_0 (this:int) : ML int =
   let this = alloc this in
     (j_LayerProcessor__uget_layerManager !this)
-and j_LayerProcessor__m_process_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_LayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
@@ -96,19 +96,19 @@ and j_LayerProcessor__m_process_1__pO (this:int) (p_allBinaryLayerManager:int) :
       ) else (
         (
           let l_index = alloc 0 in
-          let jfirst_N69925 = alloc true in
+          let jfirst_N69940 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N69925 then (
+                  (if not !jfirst_N69940 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N69925 := false;
+                  jfirst_N69940 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
-                  jdrop (jm_processAt_3__hOOI !this !l_allBinaryLayerManager (jm_getLayerAt_1__hI !l_layerManager !l_index) !l_index);
+                  jdrop (jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int !this !l_allBinaryLayerManager (jm_getLayerAt_1__hI !l_layerManager !l_index) !l_index);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))

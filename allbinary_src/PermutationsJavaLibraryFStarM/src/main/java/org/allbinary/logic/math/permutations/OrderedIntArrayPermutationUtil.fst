@@ -69,7 +69,7 @@ and j_OrderedIntArrayPermutationUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OrderedIntArrayPermutationUtil__m_getNext_1__pA (this:int) (p_data:int) : ML int =
+and j_OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA (this:int) (p_data:int) : ML int =
   let this = alloc this in
   let p_data = alloc p_data in
     let l_data = alloc !p_data in
@@ -102,7 +102,7 @@ and j_OrderedIntArrayPermutationUtil__m_getNext_1__pA (this:int) (p_data:int) : 
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_swap_3__hAII !this !l_data (ji (jw (!l_i - 1))) (ji (jw (!l_j - 1))));
+        jdrop (jm_swap_3__hAII__xintA_int_int !this !l_data (ji (jw (!l_i - 1))) (ji (jw (!l_j - 1))));
         if (!jexc <> 0) then (
           0
         ) else (
@@ -112,7 +112,7 @@ and j_OrderedIntArrayPermutationUtil__m_getNext_1__pA (this:int) (p_data:int) : 
             let rec jloop3 () : ML unit =
               if (!l_i < !l_j) then (
                 (
-                  jdrop (jm_swap_3__hAII !this !l_data (ji (jw (!l_i - 1))) (ji (jw (!l_j - 1))));
+                  jdrop (jm_swap_3__hAII__xintA_int_int !this !l_data (ji (jw (!l_i - 1))) (ji (jw (!l_j - 1))));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
@@ -131,7 +131,7 @@ and j_OrderedIntArrayPermutationUtil__m_getNext_1__pA (this:int) (p_data:int) : 
         )
       )
     )
-and j_OrderedIntArrayPermutationUtil__m_swap_3__pAII (this:int) (p_data:int) (p_a:int) (p_b:int) : ML int =
+and j_OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int (this:int) (p_data:int) (p_a:int) (p_b:int) : ML int =
   let this = alloc this in
   let p_data = alloc p_data in
   let p_a = alloc p_a in
@@ -184,7 +184,7 @@ and j_OrderedIntArrayPermutationUtil__m_factorial_1__pI (this:int) (p_dataLength
       )
     ));
     !l_temp
-and j_OrderedIntArrayPermutationUtil__m_generate_2__pAO (this:int) (p_data:int) (p_visitor:int) : ML int =
+and j_OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor (this:int) (p_data:int) (p_visitor:int) : ML int =
   let this = alloc this in
   let p_data = alloc p_data in
   let p_visitor = alloc p_visitor in
@@ -216,7 +216,7 @@ and j_OrderedIntArrayPermutationUtil__m_generate_2__pAO (this:int) (p_data:int) 
                     (if not (!l_count < (jlsub !l_iterations 1)) then (
                       raise JBreak
                     ));
-                    jdrop (jm_getNext_1__hA !this !l_data);
+                    jdrop (jm_getNext_1__hA__xintA !this !l_data);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -288,11 +288,11 @@ and j_OrderedIntArrayPermutationUtil__s_main_1__pA (p_args:int) : ML int =
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_print_2__hAO !l_permutationVisitor !l_data (j_StringMaker__new_0 ()));
+            jdrop (jm_print_2__hAO__xintA_StringMaker !l_permutationVisitor !l_data (j_StringMaker__new_0 ()));
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_generate_2__hAO (j_OrderedIntArrayPermutationUtil__s_getInstance_0 ()) !l_data !l_permutationVisitor);
+              jdrop (jm_generate_2__hAO__xintA_IntPermutationVisitor (j_OrderedIntArrayPermutationUtil__s_getInstance_0 ()) !l_data !l_permutationVisitor);
               if (!jexc <> 0) then (
                 0
               ) else (

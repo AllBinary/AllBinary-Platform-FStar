@@ -276,7 +276,7 @@ and j_NullVehicleLayer__m_getRotationAnimationInterface_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_NullVehicleLayer__m_setRotationAnimationInterface_1__pO (this:int) (p_animationInterface:int) : ML int =
+and j_NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation (this:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_animationInterface = alloc p_animationInterface in
     let l_animationInterface = alloc !p_animationInterface in
@@ -334,7 +334,7 @@ and j_NullVehicleLayer__m_getGeographicMapCellHistoryArray_0 (this:int) : ML int
     ) else (
       0
     )
-and j_NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA (this:int) (p_geographicMapCellHistory:int) : ML int =
+and j_NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA (this:int) (p_geographicMapCellHistory:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellHistory = alloc p_geographicMapCellHistory in
     let l_geographicMapCellHistory = alloc !p_geographicMapCellHistory in
@@ -344,12 +344,12 @@ and j_NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA (this:int) (p_g
     ) else (
       0
     )
-and j_NullVehicleLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_NullVehicleLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
     0
-and j_NullVehicleLayer__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_NullVehicleLayer__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

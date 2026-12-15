@@ -68,11 +68,11 @@ and j_GameOptionsForm__init_4 (this:int) (p_commandListener:int) (p_title:int) (
               if (!jexc <> 0) then (
                 0
               ) else (
-                jdrop (jm_initCommands_1__hO !this !l_commandListener);
+                jdrop (jm_initCommands_1__hO__xCommandListener !this !l_commandListener);
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  jdrop (jm_setItemStateListener_1__hO !this (j_GameFeatureItemStateListener__new_1 !this));
+                  jdrop (jm_setItemStateListener_1__hO__xGameFeatureItemStateListener !this (j_GameFeatureItemStateListener__new_1 !this));
                   if (!jexc <> 0) then (
                     0
                   ) else (
@@ -103,7 +103,7 @@ and j_GameOptionsForm__new_4 (p_commandListener:int) (p_title:int) (p_backgrounB
     ) else (
       !this
     )
-and j_GameOptionsForm__m_closeClientInformation_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
@@ -111,7 +111,7 @@ and j_GameOptionsForm__m_closeClientInformation_1__pO (this:int) (p_abeClientInf
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_save_1__hO !this !l_abeClientInformation);
+      jdrop (jm_save_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -160,7 +160,7 @@ and j_GameOptionsForm__m_addTextFields_0 (this:int) : ML int =
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_objectArray = alloc (jm_getKeysAsArray_1__hO (j_HashtableUtil__s_getInstance_0 ()) !l_hashtable) in
+        let l_objectArray = alloc (jm_getKeysAsArray_1__hO__xABHashtable (j_HashtableUtil__s_getInstance_0 ()) !l_hashtable) in
         if (!jexc <> 0) then (
           0
         ) else (
@@ -168,19 +168,19 @@ and j_GameOptionsForm__m_addTextFields_0 (this:int) : ML int =
           let l_textField = alloc 0 in
           (
             let l_index = alloc 0 in
-            let jfirst_N82421 = alloc true in
+            let jfirst_N83527 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N82421 then (
+                    (if not !jfirst_N83527 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N82421 := false;
+                    jfirst_N83527 := false;
                     (if not (!l_index < !l_size) then (
                       raise JBreak
                     ));
-                    l_gameConfigurationTextInput := (jm_get_1__hO !l_hashtable (jr_aget !l_objectArray !l_index));
+                    l_gameConfigurationTextInput := (jm_get_1__hO__xAny !l_hashtable (jr_aget !l_objectArray !l_index));
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -230,15 +230,15 @@ and j_GameOptionsForm__m_addConfiguration_0 (this:int) : ML int =
             let l_gauge = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N83059 = alloc true in
+              let jfirst_N84165 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N83059 then (
+                      (if not !jfirst_N84165 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N83059 := false;
+                      jfirst_N84165 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -258,11 +258,11 @@ and j_GameOptionsForm__m_addConfiguration_0 (this:int) : ML int =
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_setDefaultCommand_1__hO !l_gauge !l_GAUGE_CHANGE);
+                      jdrop (jm_setDefaultCommand_1__hO__xCommand !l_gauge !l_GAUGE_CHANGE);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_setItemCommandListener_1__hO !l_gauge (j_GameFeatureItemCommandListener__new_1 !this));
+                      jdrop (jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener !l_gauge (j_GameFeatureItemCommandListener__new_1 !this));
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -285,7 +285,7 @@ and j_GameOptionsForm__m_addConfiguration_0 (this:int) : ML int =
         )
       )
     )
-and j_GameOptionsForm__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_GameOptionsForm__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -305,7 +305,7 @@ and j_GameOptionsForm__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML 
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_setCommandListener_1__hO !this !l_cmdListener);
+            jdrop (jm_setCommandListener_1__hO__xCommandListener !this !l_cmdListener);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -315,7 +315,7 @@ and j_GameOptionsForm__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML 
         )
       )
     )
-and j_GameOptionsForm__m_save_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
@@ -326,15 +326,15 @@ and j_GameOptionsForm__m_save_1__pO (this:int) (p_abeClientInformation:int) : ML
       let l_item = alloc 0 in
       (
         let l_index = alloc 0 in
-        let jfirst_N83800 = alloc true in
+        let jfirst_N84906 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N83800 then (
+                (if not !jfirst_N84906 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N83800 := false;
+                jfirst_N84906 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -343,13 +343,13 @@ and j_GameOptionsForm__m_save_1__pO (this:int) (p_abeClientInformation:int) : ML
                   raise JBreak
                 ));
                 (if jisa (jclass !l_item) jcid_GameConfigurationGauge then (
-                  jdrop (jm_update_1__hO (j_GameConfigurationUtil__s_getInstance_0 ()) !l_item);
+                  jdrop (jm_update_1__hO__xGameConfigurationGauge (j_GameConfigurationUtil__s_getInstance_0 ()) !l_item);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
                 ) else (
                   (if jisa (jclass !l_item) jcid_TextField then (
-                    jdrop (j_GameConfigurationTextInput__s_update_1__hO !l_item);
+                    jdrop (j_GameConfigurationTextInput__s_update_1__hO__xTextField !l_item);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))
@@ -388,7 +388,7 @@ and j_GameOptionsForm__m_save_1__pO (this:int) (p_abeClientInformation:int) : ML
                   if (!jexc <> 0) then (
                     0
                   ) else (
-                    jdrop (jm_loadAll_1__hO !l_keyValuePersistance !l_abeClientInformation);
+                    jdrop (jm_loadAll_1__hO__xAbeClientInformationInterface !l_keyValuePersistance !l_abeClientInformation);
                     if (!jexc <> 0) then (
                       0
                     ) else (
@@ -396,7 +396,7 @@ and j_GameOptionsForm__m_save_1__pO (this:int) (p_abeClientInformation:int) : ML
                       if (!jexc <> 0) then (
                         0
                       ) else (
-                        jdrop (jm_save_2__hOO !l_keyValuePersistance !l_abeClientInformation !l_hashtable);
+                        jdrop (jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable !l_keyValuePersistance !l_abeClientInformation !l_hashtable);
                         if (!jexc <> 0) then (
                           0
                         ) else (
@@ -407,15 +407,15 @@ and j_GameOptionsForm__m_save_1__pO (this:int) (p_abeClientInformation:int) : ML
                             let l_integer = alloc 0 in
                             (
                               let l_index = alloc 0 in
-                              let jfirst_N84577 = alloc true in
+                              let jfirst_N85683 = alloc true in
                               (try (
                                 let rec jloop2 () : ML unit =
                                   if true then (
                                     (
-                                      (if not !jfirst_N84577 then (
+                                      (if not !jfirst_N85683 then (
                                         l_index := (ji (jw (!l_index + 1)))
                                       ));
-                                      jfirst_N84577 := false;
+                                      jfirst_N85683 := false;
                                       (if not (!l_index < !l_size2) then (
                                         raise JBreak
                                       ));
@@ -423,7 +423,7 @@ and j_GameOptionsForm__m_save_1__pO (this:int) (p_abeClientInformation:int) : ML
                                       (if (!jexc <> 0) then (
                                         raise JBreak
                                       ));
-                                      jdrop (jm_delete_2__hOI !l_keyValuePersistance !l_abeClientInformation (jm_intValue_0 !l_integer));
+                                      jdrop (jm_delete_2__hOI__xAbeClientInformationInterface_int !l_keyValuePersistance !l_abeClientInformation (jm_intValue_0 !l_integer));
                                       (if (!jexc <> 0) then (
                                         raise JBreak
                                       ))

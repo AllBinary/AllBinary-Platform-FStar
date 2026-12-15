@@ -76,11 +76,11 @@ and j_LivesHudWidget__new_4 (p_animationInterface:int) (p_lifeInterface:int) (p_
     ) else (
       !this
     )
-and j_LivesHudWidget__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_LivesHudWidget__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_BasicHud__m_updateMeasurement_1__hO !this !l_graphics);
+    jdrop (j_BasicHud__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -119,11 +119,11 @@ and j_LivesHudWidget__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML
         )
       )
     )
-and j_LivesHudWidget__m_onDisplayChangeEvent_1__pO (this:int) (p_displayChangeEvent:int) : ML int =
+and j_LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this:int) (p_displayChangeEvent:int) : ML int =
   let this = alloc this in
   let p_displayChangeEvent = alloc p_displayChangeEvent in
     let l_displayChangeEvent = alloc !p_displayChangeEvent in
-    jdrop (j_BasicHud__m_onDisplayChangeEvent_1__hO !this !l_displayChangeEvent);
+    jdrop (j_BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent !this !l_displayChangeEvent);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -141,11 +141,11 @@ and j_LivesHudWidget__m_setX_1__pI (this:int) (p_x:int) : ML int =
       jdrop (j_LivesHudWidget__uset_myFontProcessor !this (j_LivesHudWidget__uget_updateMyFontProcessor !this));
       0
     )
-and j_LivesHudWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_LivesHudWidget__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_LivesHudWidget__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_LivesHudWidget__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -160,7 +160,7 @@ and j_LivesHudWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
                 (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_paintXY_3__hOII (j_LivesHudWidget__uget_animationInterface !this) !l_graphics (jr_aget (j_LivesHudWidget__uget_xArray !this) !l_index) (jm_getY_0 !this));
+                jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_LivesHudWidget__uget_animationInterface !this) !l_graphics (jr_aget (j_LivesHudWidget__uget_xArray !this) !l_index) (jm_getY_0 !this));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -176,7 +176,7 @@ and j_LivesHudWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         0
       )
     )
-and j_LivesHudWidget__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_LivesHudWidget__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

@@ -96,7 +96,7 @@ and j_RaceTrackGeographicMapCellTypeFactory__m_getEndType_0 (this:int) : ML int 
 and j_RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getType_0 (j_RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE !this))
-and j_RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO (this:int) (p_cellType:int) : ML int =
+and j_RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this:int) (p_cellType:int) : ML int =
   let this = alloc this in
   let p_cellType = alloc p_cellType in
     let l_cellType = alloc !p_cellType in

@@ -51,7 +51,7 @@ and j_UniformLightColorOpenGLProcessor__new_2 (p_shaderComposite:int) (p_handleI
     ) else (
       !this
     )
-and j_UniformLightColorOpenGLProcessor__m_process_2__pOO (this:int) (p_gl:int) (p_unused:int) : ML int =
+and j_UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any (this:int) (p_gl:int) (p_unused:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_unused = alloc p_unused in

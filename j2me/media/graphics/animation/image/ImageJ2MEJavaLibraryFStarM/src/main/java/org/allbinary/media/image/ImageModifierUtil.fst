@@ -57,7 +57,7 @@ and j_ImageModifierUtil__new_0 () : ML int =
 and j_ImageModifierUtil__s_getInstanceOrCreate_0 () : ML int =
     jdrop (j_ImageModifierUtil__clinit ());
     (j_ImageModifierUtil__sget_instance ())
-and j_ImageModifierUtil__m_setColor_4__pOOIO (this:int) (p_unusedOriginalImage:int) (p_image:int) (p_imageIndex:int) (p_basicColor:int) : ML int =
+and j_ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor (this:int) (p_unusedOriginalImage:int) (p_image:int) (p_imageIndex:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_unusedOriginalImage = alloc p_unusedOriginalImage in
   let p_image = alloc p_image in
@@ -68,7 +68,7 @@ and j_ImageModifierUtil__m_setColor_4__pOOIO (this:int) (p_unusedOriginalImage:i
     let l_imageIndex = alloc !p_imageIndex in
     let l_basicColor = alloc !p_basicColor in
     0
-and j_ImageModifierUtil__m_changeColor_4__pOOIO (this:int) (p_unusedOriginalImage:int) (p_image:int) (p_imageIndex:int) (p_basicColor:int) : ML int =
+and j_ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor (this:int) (p_unusedOriginalImage:int) (p_image:int) (p_imageIndex:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_unusedOriginalImage = alloc p_unusedOriginalImage in
   let p_image = alloc p_image in
@@ -79,7 +79,7 @@ and j_ImageModifierUtil__m_changeColor_4__pOOIO (this:int) (p_unusedOriginalImag
     let l_imageIndex = alloc !p_imageIndex in
     let l_basicColor = alloc !p_basicColor in
     0
-and j_ImageModifierUtil__m_setAlpha_4__pOOII (this:int) (p_originalImage:int) (p_image:int) (p_imageIndex:int) (p_alphaInt:int) : ML int =
+and j_ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int (this:int) (p_originalImage:int) (p_image:int) (p_imageIndex:int) (p_alphaInt:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
   let p_image = alloc p_image in
@@ -90,12 +90,12 @@ and j_ImageModifierUtil__m_setAlpha_4__pOOII (this:int) (p_originalImage:int) (p
     let l_imageIndex = alloc !p_imageIndex in
     let l_alphaInt = alloc !p_alphaInt in
     0
-and j_ImageModifierUtil__m_getImageArray_1__pA (this:int) (p_originalImageArray:int) : ML int =
+and j_ImageModifierUtil__m_getImageArray_1__pA__xImageA (this:int) (p_originalImageArray:int) : ML int =
   let this = alloc this in
   let p_originalImageArray = alloc p_originalImageArray in
     let l_originalImageArray = alloc !p_originalImageArray in
     !l_originalImageArray
-and j_ImageModifierUtil__m_handleImage_3__pAIO (this:int) (p_imageArray:int) (p_index:int) (p_image:int) : ML int =
+and j_ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image (this:int) (p_imageArray:int) (p_index:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_imageArray = alloc p_imageArray in
   let p_index = alloc p_index in

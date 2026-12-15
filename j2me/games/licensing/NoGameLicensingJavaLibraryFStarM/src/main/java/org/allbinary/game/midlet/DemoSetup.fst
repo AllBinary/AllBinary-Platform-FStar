@@ -44,7 +44,7 @@ and j_DemoSetup__new_0 () : ML int =
     ) else (
       !this
     )
-and j_DemoSetup__m_init_1__pO (this:int) (p_gameMidlet:int) : ML int =
+and j_DemoSetup__m_init_1__pO__xGameMidlet (this:int) (p_gameMidlet:int) : ML int =
   let this = alloc this in
   let p_gameMidlet = alloc p_gameMidlet in
     let l_gameMidlet = alloc !p_gameMidlet in

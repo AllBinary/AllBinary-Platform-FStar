@@ -83,7 +83,7 @@ and j_VectorInfo__m_setHeight_1__pI (this:int) (p_height:int) : ML int =
 and j_VectorInfo__m_getPoints_0 (this:int) : ML int =
   let this = alloc this in
     (j_VectorInfo__uget_points !this)
-and j_VectorInfo__m_setPoints_1__pA (this:int) (p_points:int) : ML int =
+and j_VectorInfo__m_setPoints_1__pA__xintAA (this:int) (p_points:int) : ML int =
   let this = alloc this in
   let p_points = alloc p_points in
     let l_points = alloc !p_points in

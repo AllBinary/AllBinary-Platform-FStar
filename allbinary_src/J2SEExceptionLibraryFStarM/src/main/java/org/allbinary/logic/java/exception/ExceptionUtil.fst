@@ -74,7 +74,7 @@ and j_ExceptionUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ExceptionUtil__m_getStackTrace_1__pO (this:int) (p_e:int) : ML int =
+and j_ExceptionUtil__m_getStackTrace_1__pO__xThrowable (this:int) (p_e:int) : ML int =
   let this = alloc this in
   let p_e = alloc p_e in
     let l_e = alloc !p_e in
@@ -87,7 +87,7 @@ and j_ExceptionUtil__m_getStackTrace_1__pO (this:int) (p_e:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_printStackTrace_1__hO !l_e !l_printStream);
+          jdrop (jm_printStackTrace_1__hO__xPrintStream !l_e !l_printStream);
           if (!jexc <> 0) then (
             0
           ) else (

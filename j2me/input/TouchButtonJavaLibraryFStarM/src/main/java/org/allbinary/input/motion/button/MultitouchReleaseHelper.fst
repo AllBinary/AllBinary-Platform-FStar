@@ -48,13 +48,13 @@ and j_MultitouchReleaseHelper__new_1 (p_touchButtonRecognizer:int) : ML int =
     ) else (
       !this
     )
-and j_MultitouchReleaseHelper__m_release_2__pOI (this:int) (p_touchButtonInput:int) (p_deviceId:int) : ML int =
+and j_MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int (this:int) (p_touchButtonInput:int) (p_deviceId:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
   let p_deviceId = alloc p_deviceId in
     let l_touchButtonInput = alloc !p_touchButtonInput in
     let l_deviceId = alloc !p_deviceId in
-    let l_cancelTouchButtonInput = alloc (jm_getCancel_1__hO (j_CancelTouchButtonInputFactory__s_getInstance_0 ()) !l_touchButtonInput) in
+    let l_cancelTouchButtonInput = alloc (jm_getCancel_1__hO__xTouchButtonInput (j_CancelTouchButtonInputFactory__s_getInstance_0 ()) !l_touchButtonInput) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -83,11 +83,11 @@ and j_MultitouchReleaseHelper__m_release_2__pOI (this:int) (p_touchButtonInput:i
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_fireEvent_1__hO (jgetf_upGameKeyEventHandler (j_MultitouchReleaseHelper__uget_touchButtonRecognizer !this)) !l_gameKeyEvent);
+                  jdrop (jm_fireEvent_1__hO__xGameKeyEvent (jgetf_upGameKeyEventHandler (j_MultitouchReleaseHelper__uget_touchButtonRecognizer !this)) !l_gameKeyEvent);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (j_MultitouchReleaseHelper__uget_touchButtonRecognizer !this)) !l_deviceId) !l_gameKeyEvent);
+                  jdrop (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (jgetf_upGameKeyEventHandler (j_MultitouchReleaseHelper__uget_touchButtonRecognizer !this)) !l_deviceId) !l_gameKeyEvent);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));

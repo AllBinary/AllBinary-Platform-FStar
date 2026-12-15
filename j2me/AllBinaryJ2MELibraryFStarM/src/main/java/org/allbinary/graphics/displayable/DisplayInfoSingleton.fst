@@ -472,7 +472,7 @@ and j_DisplayInfoSingleton__m_add_1__pS (this:int) (p_reason:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_putF_3__hOOS (j_DisplayInfoSingleton__uget_logUtil !this) (jm_toStringAppend_1__hO !this !l_stringMaker) !this (j_DisplayInfoSingleton__uget_FIRE_METHOD_NAME !this));
+          jdrop (jm_putF_3__hOOS (j_DisplayInfoSingleton__uget_logUtil !this) (jm_toStringAppend_1__hO__xStringMaker !this !l_stringMaker) !this (j_DisplayInfoSingleton__uget_FIRE_METHOD_NAME !this));
           if (!jexc <> 0) then (
             0
           ) else (
@@ -574,7 +574,7 @@ and j_DisplayInfoSingleton__m_processForced_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_DisplayInfoSingleton__m_update_2__pOS (this:int) (p_displayable:int) (p_reason:int) : ML int =
+and j_DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String (this:int) (p_displayable:int) (p_reason:int) : ML int =
   let this = alloc this in
   let p_displayable = alloc p_displayable in
   let p_reason = alloc p_reason in
@@ -750,9 +750,9 @@ and j_DisplayInfoSingleton__m_toString_0 (this:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      (jm_toStringAppend_1__hO !this !l_stringBuffer)
+      (jm_toStringAppend_1__hO__xStringMaker !this !l_stringBuffer)
     )
-and j_DisplayInfoSingleton__m_toStringAppend_1__pO (this:int) (p_stringBuffer:int) : ML int =
+and j_DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker (this:int) (p_stringBuffer:int) : ML int =
   let this = alloc this in
   let p_stringBuffer = alloc p_stringBuffer in
   let jres = alloc 0 in
@@ -930,7 +930,7 @@ and j_DisplayInfoSingleton__m_setCustom_2__pII (this:int) (p_width:int) (p_heigh
         )
       )
     )
-and j_DisplayInfoSingleton__m_setScalableListener_1__pO (this:int) (p_scalableListener:int) : ML int =
+and j_DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable (this:int) (p_scalableListener:int) : ML int =
   let this = alloc this in
   let p_scalableListener = alloc p_scalableListener in
     let l_scalableListener = alloc !p_scalableListener in

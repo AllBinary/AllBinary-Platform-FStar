@@ -72,7 +72,7 @@ and j_BasicProjectileWeaponPart__new_6 (p_animationInterface:int) (p_sourceLayer
     ) else (
       !this
     )
-and j_BasicProjectileWeaponPart__m_processScore_5__pOIIOO (this:int) (p_allbinaryLayerManager:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreableInterface:int) : ML int =
+and j_BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface (this:int) (p_allbinaryLayerManager:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreableInterface:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_angle = alloc p_angle in

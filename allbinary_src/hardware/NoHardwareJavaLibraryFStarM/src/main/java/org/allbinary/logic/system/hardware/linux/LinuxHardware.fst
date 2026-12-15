@@ -168,12 +168,12 @@ and j_LinuxHardware__m_getComponent_1__pI (this:int) (p_index:int) : ML int =
 and j_LinuxHardware__m_toString_0 (this:int) : ML int =
   let this = alloc this in
     (jgetf_EMPTY_STRING (j_StringUtil__s_getInstance_0 ()))
-and j_LinuxHardware__m_compareTo_1__pO (this:int) (p_hardwareInterface:int) : ML int =
+and j_LinuxHardware__m_compareTo_1__pO__xHardwareInterface (this:int) (p_hardwareInterface:int) : ML int =
   let this = alloc this in
   let p_hardwareInterface = alloc p_hardwareInterface in
     let l_hardwareInterface = alloc !p_hardwareInterface in
     1
-and j_LinuxHardware__m_difference_1__pO (this:int) (p_hardwareInterface:int) : ML int =
+and j_LinuxHardware__m_difference_1__pO__xHardwareInterface (this:int) (p_hardwareInterface:int) : ML int =
   let this = alloc this in
   let p_hardwareInterface = alloc p_hardwareInterface in
     let l_hardwareInterface = alloc !p_hardwareInterface in

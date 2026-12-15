@@ -71,18 +71,18 @@ and j_LayerManager__new_1 (p_layerManagerLogging:int) : ML int =
     ) else (
       !this
     )
-and j_LayerManager__m_contains_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_LayerManager__m_contains_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
-    (jm_contains_1__hO (j_LayerManager__uget_list !this) !l_layerInterface)
-and j_LayerManager__m_update_1__pO (this:int) (p_layerInterface:int) : ML int =
+    (jm_contains_1__hO__xAllBinaryLayer (j_LayerManager__uget_list !this) !l_layerInterface)
+and j_LayerManager__m_update_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let jres = alloc 0 in
   (try jres := (
     let l_layerInterface = alloc !p_layerInterface in
-    let l_had = alloc (jm_remove_1__hO (j_LayerManager__uget_list !this) !l_layerInterface) in
+    let l_had = alloc (jm_remove_1__hO__xAllBinaryLayer (j_LayerManager__uget_list !this) !l_layerInterface) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -94,15 +94,15 @@ and j_LayerManager__m_update_1__pO (this:int) (p_layerInterface:int) : ML int =
         ));
         (
           let l_index = alloc 0 in
-          let jfirst_N71513 = alloc true in
+          let jfirst_N71528 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N71513 then (
+                  (if not !jfirst_N71528 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N71513 := false;
+                  jfirst_N71528 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -111,7 +111,7 @@ and j_LayerManager__m_update_1__pO (this:int) (p_layerInterface:int) : ML int =
                     raise JBreak
                   ));
                   (if ((jm_getZP_0 !l_layerInterface) > (jm_getZP_0 !l_nextLayerInterface)) then (
-                    jdrop (jm_addAt_2__hIO (j_LayerManager__uget_list !this) !l_index !l_layerInterface);
+                    jdrop (jm_addAt_2__hIO__xint_AllBinaryLayer (j_LayerManager__uget_list !this) !l_index !l_layerInterface);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -126,7 +126,7 @@ and j_LayerManager__m_update_1__pO (this:int) (p_layerInterface:int) : ML int =
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_add_1__hO (j_LayerManager__uget_list !this) !l_layerInterface);
+        jdrop (jm_add_1__hO__xAllBinaryLayer (j_LayerManager__uget_list !this) !l_layerInterface);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -135,7 +135,7 @@ and j_LayerManager__m_update_1__pO (this:int) (p_layerInterface:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_LayerManager__m_insert_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_LayerManager__m_insert_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let jres = alloc 0 in
@@ -147,15 +147,15 @@ and j_LayerManager__m_insert_1__pO (this:int) (p_layerInterface:int) : ML int =
       0
     ) else (
       let l_index = alloc 0 in
-      let jfirst_N71915 = alloc true in
+      let jfirst_N71930 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N71915 then (
+              (if not !jfirst_N71930 then (
                 l_index := (ji (jw (!l_index + 1)))
               ));
-              jfirst_N71915 := false;
+              jfirst_N71930 := false;
               (if not (!l_index < !l_size) then (
                 raise JBreak
               ));
@@ -164,7 +164,7 @@ and j_LayerManager__m_insert_1__pO (this:int) (p_layerInterface:int) : ML int =
                 raise JBreak
               ));
               (if ((jm_getZP_0 !l_layerInterface) > (jm_getZP_0 !l_nextLayerInterface)) then (
-                jdrop (jm_appendAt_2__hOI !this !l_layerInterface !l_index);
+                jdrop (jm_appendAt_2__hOI__xAllBinaryLayer_int !this !l_layerInterface !l_index);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -178,7 +178,7 @@ and j_LayerManager__m_insert_1__pO (this:int) (p_layerInterface:int) : ML int =
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_append_1__hO !this !l_layerInterface);
+        jdrop (jm_append_1__hO__xAllBinaryLayer !this !l_layerInterface);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -188,47 +188,47 @@ and j_LayerManager__m_insert_1__pO (this:int) (p_layerInterface:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_LayerManager__m_append_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_LayerManager__m_append_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
-    jdrop (jm_append_1__hO (j_LayerManager__uget_layerManagerLogging !this) !l_layerInterface);
+    jdrop (jm_append_1__hO__xAllBinaryLayer (j_LayerManager__uget_layerManagerLogging !this) !l_layerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_LayerManager__uget_list !this) !l_layerInterface);
+      jdrop (jm_add_1__hO__xAllBinaryLayer (j_LayerManager__uget_list !this) !l_layerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_LayerManager__m_appendAt_2__pOI (this:int) (p_layerInterface:int) (p_index:int) : ML int =
+and j_LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int (this:int) (p_layerInterface:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let p_index = alloc p_index in
     let l_layerInterface = alloc !p_layerInterface in
     let l_index = alloc !p_index in
-    jdrop (jm_appendAt_2__hOI (j_LayerManager__uget_layerManagerLogging !this) !l_layerInterface !l_index);
+    jdrop (jm_appendAt_2__hOI__xAllBinaryLayer_int (j_LayerManager__uget_layerManagerLogging !this) !l_layerInterface !l_index);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_addAt_2__hIO (j_LayerManager__uget_list !this) !l_index !l_layerInterface);
+      jdrop (jm_addAt_2__hIO__xint_AllBinaryLayer (j_LayerManager__uget_list !this) !l_index !l_layerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_LayerManager__m_remove_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_LayerManager__m_remove_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
-    jdrop (jm_remove_1__hO (j_LayerManager__uget_layerManagerLogging !this) !l_layerInterface);
+    jdrop (jm_remove_1__hO__xAllBinaryLayer (j_LayerManager__uget_layerManagerLogging !this) !l_layerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_result = alloc (jm_remove_1__hO (j_LayerManager__uget_list !this) !l_layerInterface) in
+      let l_result = alloc (jm_remove_1__hO__xAllBinaryLayer (j_LayerManager__uget_list !this) !l_layerInterface) in
       if (!jexc <> 0) then (
         0
       ) else (
@@ -271,7 +271,7 @@ and j_LayerManager__m_cleanup_0 (this:int) : ML int =
         )
       )
     )
-and j_LayerManager__m_paint_3__pOII (this:int) (p_g:int) (p_x:int) (p_y:int) : ML int =
+and j_LayerManager__m_paint_3__pOII__xGraphics_int_int (this:int) (p_g:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_g = alloc p_g in
   let p_x = alloc p_x in
@@ -282,12 +282,12 @@ and j_LayerManager__m_paint_3__pOII (this:int) (p_g:int) (p_x:int) (p_y:int) : M
     let l_comp = alloc 0 in
     (
       let l_index = alloc (jm_size_0 (j_LayerManager__uget_list !this)) in
-      let jfirst_N73086 = alloc true in
+      let jfirst_N73101 = alloc true in
       (try (
         let rec jloop2 () : ML unit =
           if true then (
             (
-              jfirst_N73086 := false;
+              jfirst_N73101 := false;
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
@@ -296,7 +296,7 @@ and j_LayerManager__m_paint_3__pOII (this:int) (p_g:int) (p_x:int) (p_y:int) : M
                 raise JBreak
               ));
               (if (if (!l_comp <> 0) then (jm_isVisible_0 !l_comp <> 0) else false) then (
-                jdrop (jm_paint_1__hO !l_comp !l_g);
+                jdrop (jm_paint_1__hO__xGraphics !l_comp !l_g);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

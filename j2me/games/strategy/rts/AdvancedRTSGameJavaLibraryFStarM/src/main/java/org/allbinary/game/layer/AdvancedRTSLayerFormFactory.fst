@@ -58,7 +58,7 @@ and j_AdvancedRTSLayerFormFactory__init_2 (this:int) (p_label:int) (p_itemArrayF
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                l_scrollSelectionForm := (j_RTSScrollSelectionFormFactory__s_getInstance_2__hSA !l_label !l_items);
+                l_scrollSelectionForm := (j_RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA !l_label !l_items);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -101,7 +101,7 @@ and j_AdvancedRTSLayerFormFactory__new_2 (p_label:int) (p_itemArrayFactoryInterf
     ) else (
       !this
     )
-and j_AdvancedRTSLayerFormFactory__m_getInstance_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in

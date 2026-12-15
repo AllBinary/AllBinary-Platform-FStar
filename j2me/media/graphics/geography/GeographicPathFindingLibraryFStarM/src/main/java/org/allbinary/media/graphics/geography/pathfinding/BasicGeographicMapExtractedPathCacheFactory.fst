@@ -68,7 +68,7 @@ and j_BasicGeographicMapExtractedPathCacheFactory__m_init_2__pII (this:int) (p_m
                 (if not (!l_index >= (j_BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths !this)) then (
                   raise JBreak
                 ));
-                jdrop (jm_add_1__hO (j_BasicGeographicMapExtractedPathCacheFactory__uget_list !this) (j_BasicArrayListS__new_1 !l_maxPaths));
+                jdrop (jm_add_1__hO__xBasicArrayListS (j_BasicGeographicMapExtractedPathCacheFactory__uget_list !this) (j_BasicArrayListS__new_1 !l_maxPaths));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -94,7 +94,7 @@ and j_BasicGeographicMapExtractedPathCacheFactory__m_getPath_0 (this:int) : ML i
     ) else (
       (j_BasicArrayListS__new_1 (j_BasicGeographicMapExtractedPathCacheFactory__uget_maxPaths !this))
     )
-and j_BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO (this:int) (p_list:int) : ML int =
+and j_BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -102,7 +102,7 @@ and j_BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO (this:int) (p
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_BasicGeographicMapExtractedPathCacheFactory__uget_list !this) !l_list);
+      jdrop (jm_add_1__hO__xBasicArrayList (j_BasicGeographicMapExtractedPathCacheFactory__uget_list !this) !l_list);
       if (!jexc <> 0) then (
         0
       ) else (

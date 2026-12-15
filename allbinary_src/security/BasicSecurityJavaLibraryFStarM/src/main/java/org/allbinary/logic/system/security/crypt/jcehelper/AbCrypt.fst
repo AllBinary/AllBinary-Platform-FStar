@@ -78,7 +78,7 @@ and j_AbCrypt__m_init_1__pS (this:int) (p_keyAsString:int) : ML int =
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      jdrop (j_Security__s_addProvider_1__hO (j_BouncyCastleProvider__new_0 ()));
+                      jdrop (j_Security__s_addProvider_1__hO__xBouncyCastleProvider (j_BouncyCastleProvider__new_0 ()));
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -103,7 +103,7 @@ and j_AbCrypt__m_init_1__pS (this:int) (p_keyAsString:int) : ML int =
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              let l_keySpec = alloc (jm_getInstance_2__hSA (j_KeySpecFactory__s_getInstance_0 ()) (j_AbCrypt__uget_algorithm !this) !l_key) in
+              let l_keySpec = alloc (jm_getInstance_2__hSA__xString_byteA (j_KeySpecFactory__s_getInstance_0 ()) (j_AbCrypt__uget_algorithm !this) !l_key) in
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
@@ -111,7 +111,7 @@ and j_AbCrypt__m_init_1__pS (this:int) (p_keyAsString:int) : ML int =
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              let l_secretKey = alloc (jm_generateSecret_1__hO !l_keyFactory !l_keySpec) in
+              let l_secretKey = alloc (jm_generateSecret_1__hO__xKeySpec !l_keyFactory !l_keySpec) in
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
@@ -145,7 +145,7 @@ and j_AbCrypt__m_init_1__pS (this:int) (p_keyAsString:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AbCrypt__m_encrypt_1__pA (this:int) (p_array:int) : ML int =
+and j_AbCrypt__m_encrypt_1__pA__xbyteA (this:int) (p_array:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
   let jres = alloc 0 in
@@ -155,7 +155,7 @@ and j_AbCrypt__m_encrypt_1__pA (this:int) (p_array:int) : ML int =
       let rec jloop1 () : ML unit =
         if true then (
           (
-            (jres := (jm_encrypt_1__hA (j_AbCrypt__uget_secretComposite !this) !l_array); raise JRet)
+            (jres := (jm_encrypt_1__hA__xbyteA (j_AbCrypt__uget_secretComposite !this) !l_array); raise JRet)
           );
           jloop1 ()
         ) in
@@ -179,7 +179,7 @@ and j_AbCrypt__m_encrypt_1__pA (this:int) (p_array:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AbCrypt__m_decrypt_1__pA (this:int) (p_array:int) : ML int =
+and j_AbCrypt__m_decrypt_1__pA__xbyteA (this:int) (p_array:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
   let jres = alloc 0 in
@@ -189,7 +189,7 @@ and j_AbCrypt__m_decrypt_1__pA (this:int) (p_array:int) : ML int =
       let rec jloop1 () : ML unit =
         if true then (
           (
-            (jres := (jm_decrypt_1__hA (j_AbCrypt__uget_secretComposite !this) !l_array); raise JRet)
+            (jres := (jm_decrypt_1__hA__xbyteA (j_AbCrypt__uget_secretComposite !this) !l_array); raise JRet)
           );
           jloop1 ()
         ) in

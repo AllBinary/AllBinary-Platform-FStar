@@ -56,7 +56,7 @@ and j_BasicArrayListPool__m_clear_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_BasicArrayListPool__m_remove_1__pO (this:int) (p_key:int) : ML int =
+and j_BasicArrayListPool__m_remove_1__pO__xAny (this:int) (p_key:int) : ML int =
   let this = alloc this in
   let p_key = alloc p_key in
     let l_key = alloc !p_key in
@@ -67,10 +67,10 @@ and j_BasicArrayListPool__m_remove_1__pO (this:int) (p_key:int) : ML int =
       if (!l_size > 0) then (
         (jm_removeAt_1__hI (j_BasicArrayListPool__uget_buffers !this) (ji (jw (!l_size - 1))))
       ) else (
-        (jm_getInstance_1__hO (j_BasicArrayListPool__uget_cacheableInterfaceFactoryInterface !this) !l_key)
+        (jm_getInstance_1__hO__xAny (j_BasicArrayListPool__uget_cacheableInterfaceFactoryInterface !this) !l_key)
       )
     )
-and j_BasicArrayListPool__m_addAll_1__pO (this:int) (p_usedList:int) : ML int =
+and j_BasicArrayListPool__m_addAll_1__pO__xBasicArrayList (this:int) (p_usedList:int) : ML int =
   let this = alloc this in
   let p_usedList = alloc p_usedList in
     let l_usedList = alloc !p_usedList in
@@ -89,7 +89,7 @@ and j_BasicArrayListPool__m_addAll_1__pO (this:int) (p_usedList:int) : ML int =
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_add_1__hO !this !l_anyType);
+              jdrop (jm_add_1__hO__xCacheableInterface !this !l_anyType);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -109,7 +109,7 @@ and j_BasicArrayListPool__m_addAll_1__pO (this:int) (p_usedList:int) : ML int =
         0
       )
     )
-and j_BasicArrayListPool__m_releaseUsedBackToPool_1__pO (this:int) (p_usedList:int) : ML int =
+and j_BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList (this:int) (p_usedList:int) : ML int =
   let this = alloc this in
   let p_usedList = alloc p_usedList in
     let l_usedList = alloc !p_usedList in
@@ -133,7 +133,7 @@ and j_BasicArrayListPool__m_releaseUsedBackToPool_1__pO (this:int) (p_usedList:i
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_add_1__hO !this !l_list);
+                jdrop (jm_add_1__hO__xBasicArrayListCacheable !this !l_list);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

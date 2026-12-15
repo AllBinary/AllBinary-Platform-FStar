@@ -58,7 +58,7 @@ and j_VectorAnimationUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI (this:int) (p_vector:int) (p_pointsPerFrame:int) : ML int =
+and j_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int (this:int) (p_vector:int) (p_pointsPerFrame:int) : ML int =
   let this = alloc this in
   let p_vector = alloc p_vector in
   let p_pointsPerFrame = alloc p_pointsPerFrame in
@@ -92,7 +92,7 @@ and j_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFra
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  l_framePoints := (jm_toFrameArrayFromPointBasicArrayList_1__hO !this !l_nextBasicArrayList);
+                  l_framePoints := (jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList !this !l_nextBasicArrayList);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
@@ -140,7 +140,7 @@ and j_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFra
         )
       )
     )
-and j_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO (this:int) (p_vector:int) : ML int =
+and j_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList (this:int) (p_vector:int) : ML int =
   let this = alloc this in
   let p_vector = alloc p_vector in
     let l_vector = alloc !p_vector in
@@ -172,7 +172,7 @@ and j_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO (this:int
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  l_framePoints := (jm_toFrameArrayFromPointBasicArrayList_1__hO !this !l_nextBasicArrayList);
+                  l_framePoints := (jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList !this !l_nextBasicArrayList);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
@@ -224,7 +224,7 @@ and j_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO (this:int
         )
       )
     )
-and j_VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO (this:int) (p_list:int) : ML int =
+and j_VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in

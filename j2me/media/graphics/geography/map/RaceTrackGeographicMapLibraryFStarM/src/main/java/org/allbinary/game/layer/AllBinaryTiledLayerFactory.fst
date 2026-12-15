@@ -44,14 +44,14 @@ and j_AllBinaryTiledLayerFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_AllBinaryTiledLayerFactory__m_getInstance_2__pOO (this:int) (p_raceTrackInfo:int) (p_raceTrackData:int) : ML int =
+and j_AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData (this:int) (p_raceTrackInfo:int) (p_raceTrackData:int) : ML int =
   let this = alloc this in
   let p_raceTrackInfo = alloc p_raceTrackInfo in
   let p_raceTrackData = alloc p_raceTrackData in
     let l_raceTrackInfo = alloc !p_raceTrackInfo in
     let l_raceTrackData = alloc !p_raceTrackData in
     let l_allbinaryTiledLayer = alloc 0 in
-    let l_tiledLayer = alloc (jm_getInstance_1__hO (j_TiledLayerFactory__new_0 ()) !l_raceTrackData) in
+    let l_tiledLayer = alloc (jm_getInstance_1__hO__xRaceTrackData (j_TiledLayerFactory__new_0 ()) !l_raceTrackData) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -67,7 +67,7 @@ and j_AllBinaryTiledLayerFactory__m_getInstance_2__pOO (this:int) (p_raceTrackIn
         )
       )
     )
-and j_AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO (this:int) (p_raceTrackData:int) : ML int =
+and j_AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData (this:int) (p_raceTrackData:int) : ML int =
   let this = alloc this in
   let p_raceTrackData = alloc p_raceTrackData in
     let l_raceTrackData = alloc !p_raceTrackData in
@@ -75,7 +75,7 @@ and j_AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO (this:int) (p_raceTrac
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_tiledLayer = alloc (jm_getMiniInstance_1__hO (j_TiledLayerFactory__new_0 ()) !l_raceTrackData) in
+      let l_tiledLayer = alloc (jm_getMiniInstance_1__hO__xRaceTrackData (j_TiledLayerFactory__new_0 ()) !l_raceTrackData) in
       if (!jexc <> 0) then (
         0
       ) else (

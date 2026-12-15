@@ -35,7 +35,7 @@ and j_ARectangleFilledAnimation__new_0 () : ML int =
 and j_ARectangleFilledAnimation__m_nextFrame_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_ARectangleFilledAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_unusedX:int) (p_unusedY:int) : ML int =
+and j_ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_unusedX:int) (p_unusedY:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_unusedX = alloc p_unusedX in
@@ -43,7 +43,7 @@ and j_ARectangleFilledAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (
     let l_graphics = alloc !p_graphics in
     let l_unusedX = alloc !p_unusedX in
     let l_unusedY = alloc !p_unusedY in
-    jdrop (j_RectangleFilledAnimation__m_paintXY_3__hOII !this !l_graphics (j_ARectangleFilledAnimation__uget_x !this) (j_ARectangleFilledAnimation__uget_y !this));
+    jdrop (j_RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int !this !l_graphics (j_ARectangleFilledAnimation__uget_x !this) (j_ARectangleFilledAnimation__uget_y !this));
     if (!jexc <> 0) then (
       0
     ) else (

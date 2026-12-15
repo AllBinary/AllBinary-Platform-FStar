@@ -88,13 +88,13 @@ and j_GameConfigurationUtil__new_0 () : ML int =
 and j_GameConfigurationUtil__s_getInstance_0 () : ML int =
     jdrop (j_GameConfigurationUtil__clinit ());
     (j_GameConfigurationUtil__sget_instance ())
-and j_GameConfigurationUtil__m_change_2__pOO (this:int) (p_gameOptionsForm:int) (p_gauge:int) : ML int =
+and j_GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge (this:int) (p_gameOptionsForm:int) (p_gauge:int) : ML int =
   let this = alloc this in
   let p_gameOptionsForm = alloc p_gameOptionsForm in
   let p_gauge = alloc p_gauge in
     let l_gameOptionsForm = alloc !p_gameOptionsForm in
     let l_gauge = alloc !p_gauge in
-    jdrop (jm_update_1__hO !this !l_gauge);
+    jdrop (jm_update_1__hO__xGameConfigurationGauge !this !l_gauge);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -106,7 +106,7 @@ and j_GameConfigurationUtil__m_change_2__pOO (this:int) (p_gameOptionsForm:int) 
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_updateChallange_2__hOO !this !l_gameOptionsForm !l_gameConfiguration);
+          jdrop (jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration !this !l_gameOptionsForm !l_gameConfiguration);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -115,7 +115,7 @@ and j_GameConfigurationUtil__m_change_2__pOO (this:int) (p_gameOptionsForm:int) 
         )
       )
     )
-and j_GameConfigurationUtil__m_update_1__pO (this:int) (p_gauge:int) : ML int =
+and j_GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge (this:int) (p_gauge:int) : ML int =
   let this = alloc this in
   let p_gauge = alloc p_gauge in
     let l_gauge = alloc !p_gauge in
@@ -167,7 +167,7 @@ and j_GameConfigurationUtil__m_update_1__pO (this:int) (p_gauge:int) : ML int =
                           if (!jexc <> 0) then (
                             0
                           ) else (
-                            jdrop (jm_setValue_1__hO !l_gameConfiguration !l_value);
+                            jdrop (jm_setValue_1__hO__xInteger !l_gameConfiguration !l_value);
                             if (!jexc <> 0) then (
                               0
                             ) else (
@@ -185,7 +185,7 @@ and j_GameConfigurationUtil__m_update_1__pO (this:int) (p_gauge:int) : ML int =
         )
       )
     )
-and j_GameConfigurationUtil__m_setDefault_1__pO (this:int) (p_gauge:int) : ML int =
+and j_GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge (this:int) (p_gauge:int) : ML int =
   let this = alloc this in
   let p_gauge = alloc p_gauge in
     let l_gauge = alloc !p_gauge in
@@ -240,7 +240,7 @@ and j_GameConfigurationUtil__m_setDefault_1__pO (this:int) (p_gauge:int) : ML in
         )
       )
     )
-and j_GameConfigurationUtil__m_updateChallange_2__pOO (this:int) (p_gameOptionsForm:int) (p_gameConfiguration:int) : ML int =
+and j_GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration (this:int) (p_gameOptionsForm:int) (p_gameConfiguration:int) : ML int =
   let this = alloc this in
   let p_gameOptionsForm = alloc p_gameOptionsForm in
   let p_gameConfiguration = alloc p_gameConfiguration in
@@ -283,15 +283,15 @@ and j_GameConfigurationUtil__m_updateChallange_2__pOO (this:int) (p_gameOptionsF
           ));
           (
             let l_index = alloc 0 in
-            let jfirst_N79827 = alloc true in
+            let jfirst_N81035 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N79827 then (
+                    (if not !jfirst_N81035 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N79827 := false;
+                    jfirst_N81035 := false;
                     (if not (!l_index < !l_size) then (
                       raise JBreak
                     ));

@@ -73,7 +73,7 @@ and j_RTSLayerUtil__new_0 () : ML int =
 and j_RTSLayerUtil__s_getInstance_0 () : ML int =
     jdrop (j_RTSLayerUtil__clinit ());
     (j_RTSLayerUtil__sget_instance ())
-and j_RTSLayerUtil__m_createWeaponProperties_3__pOII (this:int) (p_weaponProperties:int) (p_currentLevel:int) (p_lastLevel:int) : ML int =
+and j_RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int (this:int) (p_weaponProperties:int) (p_currentLevel:int) (p_lastLevel:int) : ML int =
   let this = alloc this in
   let p_weaponProperties = alloc p_weaponProperties in
   let p_currentLevel = alloc p_currentLevel in
@@ -99,7 +99,7 @@ and j_RTSLayerUtil__m_createWeaponProperties_3__pOII (this:int) (p_weaponPropert
         !l_newWeaponProperties
       )
     )
-and j_RTSLayerUtil__m_downgrade_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_RTSLayerUtil__m_downgrade_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
@@ -115,12 +115,12 @@ and j_RTSLayerUtil__m_downgrade_1__pO (this:int) (p_rtsLayer:int) : ML int =
         let l_partInterface = alloc 0 in
         (
           let l_index = alloc !l_size in
-          let jfirst_N80758 = alloc true in
+          let jfirst_N80816 = alloc true in
           (try (
             let rec jloop2 () : ML unit =
               if true then (
                 (
-                  jfirst_N80758 := false;
+                  jfirst_N80816 := false;
                   (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                     raise JBreak
                   ));
@@ -150,7 +150,7 @@ and j_RTSLayerUtil__m_downgrade_1__pO (this:int) (p_rtsLayer:int) : ML int =
         )
       )
     )
-and j_RTSLayerUtil__m_upgrade_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_RTSLayerUtil__m_upgrade_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
@@ -166,12 +166,12 @@ and j_RTSLayerUtil__m_upgrade_1__pO (this:int) (p_rtsLayer:int) : ML int =
         let l_partInterface = alloc 0 in
         (
           let l_index = alloc !l_size in
-          let jfirst_N81212 = alloc true in
+          let jfirst_N81270 = alloc true in
           (try (
             let rec jloop2 () : ML unit =
               if true then (
                 (
-                  jfirst_N81212 := false;
+                  jfirst_N81270 := false;
                   (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                     raise JBreak
                   ));
@@ -206,7 +206,7 @@ and j_RTSLayerUtil__m_getCostExponential_1__pL (this:int) (p_cost:int) : ML int 
   let p_cost = alloc p_cost in
     let l_cost = alloc !p_cost in
     (jldiv (jlmul (jlmul !l_cost !l_cost) !l_cost) (jlmul !l_cost 1000))
-and j_RTSLayerUtil__m_getWeaponPropertiesCost_1__pO (this:int) (p_weaponProperties:int) : ML int =
+and j_RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties (this:int) (p_weaponProperties:int) : ML int =
   let this = alloc this in
   let p_weaponProperties = alloc p_weaponProperties in
     let l_weaponProperties = alloc !p_weaponProperties in
@@ -221,7 +221,7 @@ and j_RTSLayerUtil__m_getWeaponPropertiesCost_1__pO (this:int) (p_weaponProperti
         (ji !l_cost)
       )
     )
-and j_RTSLayerUtil__m_getCost_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_RTSLayerUtil__m_getCost_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
@@ -235,15 +235,15 @@ and j_RTSLayerUtil__m_getCost_1__pO (this:int) (p_rtsLayer:int) : ML int =
       let l_weaponProperties = alloc 0 in
       (
         let l_index = alloc (ji (jw (!l_size - 1))) in
-        let jfirst_N82102 = alloc true in
+        let jfirst_N82160 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N82102 then (
+                (if not !jfirst_N82160 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N82102 := false;
+                jfirst_N82160 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -255,7 +255,7 @@ and j_RTSLayerUtil__m_getCost_1__pO (this:int) (p_rtsLayer:int) : ML int =
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                l_total := (ji (jw (!l_total + (jm_getWeaponPropertiesCost_1__hO !this !l_weaponProperties))));
+                l_total := (ji (jw (!l_total + (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties !this !l_weaponProperties))));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -271,7 +271,7 @@ and j_RTSLayerUtil__m_getCost_1__pO (this:int) (p_rtsLayer:int) : ML int =
         !l_total
       )
     )
-and j_RTSLayerUtil__m_getDowngradeCost_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
@@ -287,15 +287,15 @@ and j_RTSLayerUtil__m_getDowngradeCost_1__pO (this:int) (p_rtsLayer:int) : ML in
       let l_currentWeaponCost = alloc 0 in
       (
         let l_index = alloc (ji (jw (!l_size - 1))) in
-        let jfirst_N82592 = alloc true in
+        let jfirst_N82650 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N82592 then (
+                (if not !jfirst_N82650 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N82592 := false;
+                jfirst_N82650 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -307,11 +307,11 @@ and j_RTSLayerUtil__m_getDowngradeCost_1__pO (this:int) (p_rtsLayer:int) : ML in
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                l_downgradeWeaponCost := (jm_getWeaponPropertiesCost_1__hO !this (jm_createWeaponProperties_3__hOII !this !l_weaponProperties (ji (jw ((jm_getLevel_0 !l_rtsLayer) - 1))) (jm_getLevel_0 !l_rtsLayer)));
+                l_downgradeWeaponCost := (jm_getWeaponPropertiesCost_1__hO !this (jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int !this !l_weaponProperties (ji (jw ((jm_getLevel_0 !l_rtsLayer) - 1))) (jm_getLevel_0 !l_rtsLayer)));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                l_currentWeaponCost := (jm_getWeaponPropertiesCost_1__hO !this !l_weaponProperties);
+                l_currentWeaponCost := (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties !this !l_weaponProperties);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -334,7 +334,7 @@ and j_RTSLayerUtil__m_getDowngradeCost_1__pO (this:int) (p_rtsLayer:int) : ML in
         )
       )
     )
-and j_RTSLayerUtil__m_getUpgradeCost_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
@@ -350,15 +350,15 @@ and j_RTSLayerUtil__m_getUpgradeCost_1__pO (this:int) (p_rtsLayer:int) : ML int 
       let l_currentWeaponCost = alloc 0 in
       (
         let l_index = alloc (ji (jw (!l_size - 1))) in
-        let jfirst_N83355 = alloc true in
+        let jfirst_N83413 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N83355 then (
+                (if not !jfirst_N83413 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N83355 := false;
+                jfirst_N83413 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -370,11 +370,11 @@ and j_RTSLayerUtil__m_getUpgradeCost_1__pO (this:int) (p_rtsLayer:int) : ML int 
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                l_upgradedWeaponCost := (jm_getWeaponPropertiesCost_1__hO !this (jm_createWeaponProperties_3__hOII !this !l_weaponProperties (ji (jw ((jm_getLevel_0 !l_rtsLayer) + 1))) (jm_getLevel_0 !l_rtsLayer)));
+                l_upgradedWeaponCost := (jm_getWeaponPropertiesCost_1__hO !this (jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int !this !l_weaponProperties (ji (jw ((jm_getLevel_0 !l_rtsLayer) + 1))) (jm_getLevel_0 !l_rtsLayer)));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                l_currentWeaponCost := (jm_getWeaponPropertiesCost_1__hO !this !l_weaponProperties);
+                l_currentWeaponCost := (jm_getWeaponPropertiesCost_1__hO__xWeaponProperties !this !l_weaponProperties);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -396,22 +396,22 @@ and j_RTSLayerUtil__m_getUpgradeCost_1__pO (this:int) (p_rtsLayer:int) : ML int 
         )
       )
     )
-and j_RTSLayerUtil__m_destroyAndClear_1__pO (this:int) (p_list:int) : ML int =
+and j_RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
     let l_rtsLayer = alloc 0 in
     (
       let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-      let jfirst_N83874 = alloc true in
+      let jfirst_N83932 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N83874 then (
+              (if not !jfirst_N83932 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N83874 := false;
+              jfirst_N83932 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
@@ -439,7 +439,7 @@ and j_RTSLayerUtil__m_destroyAndClear_1__pO (this:int) (p_list:int) : ML int =
         0
       )
     )
-and j_RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (this:int) (p_baseRaceTrackGeographicMap:int) : ML int =
+and j_RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap (this:int) (p_baseRaceTrackGeographicMap:int) : ML int =
   let this = alloc this in
   let p_baseRaceTrackGeographicMap = alloc p_baseRaceTrackGeographicMap in
     let l_baseRaceTrackGeographicMap = alloc !p_baseRaceTrackGeographicMap in
@@ -451,7 +451,7 @@ and j_RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (this:int) (p_baseRaceTr
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setGeographicMapInterface_1__hA !l_layerManager (jr_arrayOf [!l_baseRaceTrackGeographicMap]));
+        jdrop (jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA !l_layerManager (jr_arrayOf [!l_baseRaceTrackGeographicMap]));
         if (!jexc <> 0) then (
           0
         ) else (

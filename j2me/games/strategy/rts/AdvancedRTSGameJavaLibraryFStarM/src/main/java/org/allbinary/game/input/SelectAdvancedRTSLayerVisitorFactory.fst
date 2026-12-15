@@ -58,7 +58,7 @@ and j_SelectAdvancedRTSLayerVisitorFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO (this:int) (p_selectedRTSLayersPlayerGameInput:int) : ML int =
+and j_SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput (this:int) (p_selectedRTSLayersPlayerGameInput:int) : ML int =
   let this = alloc this in
   let p_selectedRTSLayersPlayerGameInput = alloc p_selectedRTSLayersPlayerGameInput in
     let l_selectedRTSLayersPlayerGameInput = alloc !p_selectedRTSLayersPlayerGameInput in

@@ -44,7 +44,7 @@ and j_AnalogLocationInputProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_AnalogLocationInputProcessor__m_process_2__pOO (this:int) (p_allbinaryLayerManager:int) (p_analogLocationInput:int) : ML int =
+and j_AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput (this:int) (p_allbinaryLayerManager:int) (p_analogLocationInput:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_analogLocationInput = alloc p_analogLocationInput in

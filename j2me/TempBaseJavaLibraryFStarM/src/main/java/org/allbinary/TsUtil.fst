@@ -67,12 +67,12 @@ and j_TsUtil__m_intBitsToFloat_1__pI (this:int) (p_bits:int) : ML int =
   let p_bits = alloc p_bits in
     let l_bits = alloc !p_bits in
     (j_Float__s_intBitsToFloat_1__hI !l_bits)
-and j_TsUtil__m_hashCode_1__pO (this:int) (p_anyType:int) : ML int =
+and j_TsUtil__m_hashCode_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
     (jm_hashCode_0 !l_anyType)
-and j_TsUtil__m_waitFor_2__pOL (this:int) (p_any:int) (p_timeoutMillis:int) : ML int =
+and j_TsUtil__m_waitFor_2__pOL__xAny_long (this:int) (p_any:int) (p_timeoutMillis:int) : ML int =
   let this = alloc this in
   let p_any = alloc p_any in
   let p_timeoutMillis = alloc p_timeoutMillis in

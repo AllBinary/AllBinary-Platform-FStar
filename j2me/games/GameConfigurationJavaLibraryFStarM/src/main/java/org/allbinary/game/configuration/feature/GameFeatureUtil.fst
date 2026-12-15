@@ -83,7 +83,7 @@ and j_GameFeatureUtil__new_0 () : ML int =
 and j_GameFeatureUtil__s_getInstance_0 () : ML int =
     jdrop (j_GameFeatureUtil__clinit ());
     (j_GameFeatureUtil__sget_instance ())
-and j_GameFeatureUtil__m_setDefault_1__pO (this:int) (p_choiceGroup:int) : ML int =
+and j_GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup (this:int) (p_choiceGroup:int) : ML int =
   let this = alloc this in
   let p_choiceGroup = alloc p_choiceGroup in
     let l_choiceGroup = alloc !p_choiceGroup in
@@ -98,7 +98,7 @@ and j_GameFeatureUtil__m_setDefault_1__pO (this:int) (p_choiceGroup:int) : ML in
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_total = alloc (jm_getSelectedFlags_1__hA !l_choiceGroup !l_selectedArray_return) in
+        let l_total = alloc (jm_getSelectedFlags_1__hA__xbooleanA !l_choiceGroup !l_selectedArray_return) in
         if (!jexc <> 0) then (
           0
         ) else (
@@ -120,15 +120,15 @@ and j_GameFeatureUtil__m_setDefault_1__pO (this:int) (p_choiceGroup:int) : ML in
                 ) else (
                   (
                     let l_index = alloc 0 in
-                    let jfirst_N75207 = alloc true in
+                    let jfirst_N75258 = alloc true in
                     (try (
                       let rec jloop1 () : ML unit =
                         if true then (
                           (
-                            (if not !jfirst_N75207 then (
+                            (if not !jfirst_N75258 then (
                               l_index := (ji (jw (!l_index + 1)))
                             ));
-                            jfirst_N75207 := false;
+                            jfirst_N75258 := false;
                             (if not (!l_index < (jr_alen !l_selectedArray_return)) then (
                               raise JBreak
                             ));
@@ -168,8 +168,8 @@ and j_GameFeatureUtil__m_setDefault_1__pO (this:int) (p_choiceGroup:int) : ML in
                             (if (!jexc <> 0) then (
                               raise JBreak
                             ));
-                            (if (jm_isDefault_1__hO !l_features !l_gameFeature <> 0) then (
-                              jdrop (jm_add_1__hO !l_features !l_gameFeature);
+                            (if (jm_isDefault_1__hO__xFeature !l_features !l_gameFeature <> 0) then (
+                              jdrop (jm_add_1__hO__xFeature !l_features !l_gameFeature);
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ));
@@ -178,7 +178,7 @@ and j_GameFeatureUtil__m_setDefault_1__pO (this:int) (p_choiceGroup:int) : ML in
                                 raise JBreak
                               ))
                             ) else (
-                              jdrop (jm_remove_1__hO !l_features !l_gameFeature);
+                              jdrop (jm_remove_1__hO__xFeature !l_features !l_gameFeature);
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ));
@@ -205,7 +205,7 @@ and j_GameFeatureUtil__m_setDefault_1__pO (this:int) (p_choiceGroup:int) : ML in
         )
       )
     )
-and j_GameFeatureUtil__m_updateMultiple_1__pO (this:int) (p_choiceGroup:int) : ML int =
+and j_GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup (this:int) (p_choiceGroup:int) : ML int =
   let this = alloc this in
   let p_choiceGroup = alloc p_choiceGroup in
     let l_choiceGroup = alloc !p_choiceGroup in
@@ -220,7 +220,7 @@ and j_GameFeatureUtil__m_updateMultiple_1__pO (this:int) (p_choiceGroup:int) : M
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_total = alloc (jm_getSelectedFlags_1__hA !l_choiceGroup !l_selectedArray_return) in
+        let l_total = alloc (jm_getSelectedFlags_1__hA__xbooleanA !l_choiceGroup !l_selectedArray_return) in
         if (!jexc <> 0) then (
           0
         ) else (
@@ -242,15 +242,15 @@ and j_GameFeatureUtil__m_updateMultiple_1__pO (this:int) (p_choiceGroup:int) : M
                 ) else (
                   (
                     let l_index = alloc 0 in
-                    let jfirst_N76309 = alloc true in
+                    let jfirst_N76360 = alloc true in
                     (try (
                       let rec jloop1 () : ML unit =
                         if true then (
                           (
-                            (if not !jfirst_N76309 then (
+                            (if not !jfirst_N76360 then (
                               l_index := (ji (jw (!l_index + 1)))
                             ));
-                            jfirst_N76309 := false;
+                            jfirst_N76360 := false;
                             (if not (!l_index < (jr_alen !l_selectedArray_return)) then (
                               raise JBreak
                             ));
@@ -290,14 +290,14 @@ and j_GameFeatureUtil__m_updateMultiple_1__pO (this:int) (p_choiceGroup:int) : M
                             (if (!jexc <> 0) then (
                               raise JBreak
                             ));
-                            (if (if (!l_isSelected = 0) then (jm_isFeature_1__hO !l_features !l_gameFeature <> 0) else false) then (
-                              jdrop (jm_remove_1__hO !l_features !l_gameFeature);
+                            (if (if (!l_isSelected = 0) then (jm_isFeature_1__hO__xFeature !l_features !l_gameFeature <> 0) else false) then (
+                              jdrop (jm_remove_1__hO__xFeature !l_features !l_gameFeature);
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ))
                             ) else (
-                              (if (if (!l_isSelected <> 0) then ((jm_isFeature_1__hO !l_features !l_gameFeature) = 0) else false) then (
-                                jdrop (jm_add_1__hO !l_features !l_gameFeature);
+                              (if (if (!l_isSelected <> 0) then ((jm_isFeature_1__hO__xFeature !l_features !l_gameFeature) = 0) else false) then (
+                                jdrop (jm_add_1__hO__xFeature !l_features !l_gameFeature);
                                 (if (!jexc <> 0) then (
                                   raise JBreak
                                 ))
@@ -321,7 +321,7 @@ and j_GameFeatureUtil__m_updateMultiple_1__pO (this:int) (p_choiceGroup:int) : M
         )
       )
     )
-and j_GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (this:int) (p_choiceGroup:int) : ML int =
+and j_GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup (this:int) (p_choiceGroup:int) : ML int =
   let this = alloc this in
   let p_choiceGroup = alloc p_choiceGroup in
     let l_choiceGroup = alloc !p_choiceGroup in
@@ -336,7 +336,7 @@ and j_GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (this:int) (p_choic
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_total = alloc (jm_getSelectedFlags_1__hA !l_choiceGroup !l_selectedArray_return) in
+        let l_total = alloc (jm_getSelectedFlags_1__hA__xbooleanA !l_choiceGroup !l_selectedArray_return) in
         if (!jexc <> 0) then (
           0
         ) else (
@@ -354,15 +354,15 @@ and j_GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO (this:int) (p_choic
               ) else (
                 (
                   let l_index = alloc 0 in
-                  let jfirst_N77365 = alloc true in
+                  let jfirst_N77416 = alloc true in
                   (try (
                     let rec jloop1 () : ML unit =
                       if true then (
                         (
-                          (if not !jfirst_N77365 then (
+                          (if not !jfirst_N77416 then (
                             l_index := (ji (jw (!l_index + 1)))
                           ));
-                          jfirst_N77365 := false;
+                          jfirst_N77416 := false;
                           (if not (!l_index < (jr_alen !l_selectedArray_return)) then (
                             raise JBreak
                           ));
@@ -434,9 +434,9 @@ and j_GameFeatureUtil__m_isExclusive_1__pS (this:int) (p_itemLabel:int) : ML int
       let l_name = alloc 0 in
       (try (
         let rec jloop1 () : ML unit =
-          if (jm_hasMoreElements_1__hO (j_GameFeatureUtil__uget_enumerationUtil !this) !l_enumeration <> 0) then (
+          if (jm_hasMoreElements_1__hO__xEnumeration (j_GameFeatureUtil__uget_enumerationUtil !this) !l_enumeration <> 0) then (
             (
-              l_name := (jm_nextElement_1__hO (j_GameFeatureUtil__uget_enumerationUtil !this) !l_enumeration);
+              l_name := (jm_nextElement_1__hO__xEnumeration (j_GameFeatureUtil__uget_enumerationUtil !this) !l_enumeration);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
@@ -472,7 +472,7 @@ and j_GameFeatureUtil__m_updateExclusive_1__pS (this:int) (p_selectedChoiceLabel
         if (!jexc <> 0) then (
           0
         ) else (
-          let l_objectArray = alloc (jm_getKeysAsArray_1__hO (j_HashtableUtil__s_getInstance_0 ()) !l_hashtable) in
+          let l_objectArray = alloc (jm_getKeysAsArray_1__hO__xABHashtable (j_HashtableUtil__s_getInstance_0 ()) !l_hashtable) in
           if (!jexc <> 0) then (
             0
           ) else (
@@ -481,15 +481,15 @@ and j_GameFeatureUtil__m_updateExclusive_1__pS (this:int) (p_selectedChoiceLabel
             let l_size = alloc (jr_alen !l_objectArray) in
             (
               let l_index = alloc 0 in
-              let jfirst_N78590 = alloc true in
+              let jfirst_N78641 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N78590 then (
+                      (if not !jfirst_N78641 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N78590 := false;
+                      jfirst_N78641 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -497,11 +497,11 @@ and j_GameFeatureUtil__m_updateExclusive_1__pS (this:int) (p_selectedChoiceLabel
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      l_basicArrayList := (jm_get_1__hO !l_hashtable !l_anyType);
+                      l_basicArrayList := (jm_get_1__hO__xAny !l_hashtable !l_anyType);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_updateExclusiveList_2__hOO !this !l_gameFeature !l_basicArrayList);
+                      jdrop (jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList !this !l_gameFeature !l_basicArrayList);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))
@@ -520,7 +520,7 @@ and j_GameFeatureUtil__m_updateExclusive_1__pS (this:int) (p_selectedChoiceLabel
         )
       )
     )
-and j_GameFeatureUtil__m_updateExclusiveList_2__pOO (this:int) (p_gameFeature:int) (p_list:int) : ML int =
+and j_GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList (this:int) (p_gameFeature:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
   let p_list = alloc p_list in
@@ -528,12 +528,12 @@ and j_GameFeatureUtil__m_updateExclusiveList_2__pOO (this:int) (p_gameFeature:in
   (try jres := (
     let l_gameFeature = alloc !p_gameFeature in
     let l_list = alloc !p_list in
-    (if (jm_contains_1__hO !l_list !l_gameFeature <> 0) then (
+    (if (jm_contains_1__hO__xFeature !l_list !l_gameFeature <> 0) then (
       let l_features = alloc (j_Features__s_getInstance_0 ()) in
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      let l_addIndex = alloc (jm_indexOf_1__hO !l_list !l_gameFeature) in
+      let l_addIndex = alloc (jm_indexOf_1__hO__xFeature !l_list !l_gameFeature) in
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -543,25 +543,25 @@ and j_GameFeatureUtil__m_updateExclusiveList_2__pOO (this:int) (p_gameFeature:in
       ));
       (
         let l_index = alloc 0 in
-        let jfirst_N79033 = alloc true in
+        let jfirst_N79084 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N79033 then (
+                (if not !jfirst_N79084 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N79033 := false;
+                jfirst_N79084 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
                 (if (!l_addIndex <> !l_index) then (
-                  jdrop (jm_remove_1__hO !l_features (jr_aget (jgetf_objectArray !l_list) !l_index));
+                  jdrop (jm_remove_1__hO__xFeature !l_features (jr_aget (jgetf_objectArray !l_list) !l_index));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
                 ) else (
-                  jdrop (jm_add_1__hO !l_features (jr_aget (jgetf_objectArray !l_list) !l_index));
+                  jdrop (jm_add_1__hO__xFeature !l_features (jr_aget (jgetf_objectArray !l_list) !l_index));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))

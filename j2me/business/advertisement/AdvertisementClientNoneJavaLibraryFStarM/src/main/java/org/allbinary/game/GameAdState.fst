@@ -53,16 +53,16 @@ and j_GameAdState__new_1 (p_adConfiguration:int) : ML int =
     ) else (
       !this
     )
-and j_GameAdState__m_onVirtualKeyboardEvent_1__pO (this:int) (p_virtualKeyboardEvent:int) : ML int =
+and j_GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent (this:int) (p_virtualKeyboardEvent:int) : ML int =
   let this = alloc this in
   let p_virtualKeyboardEvent = alloc p_virtualKeyboardEvent in
     let l_virtualKeyboardEvent = alloc !p_virtualKeyboardEvent in
     0
-and j_GameAdState__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_GameAdState__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
-    jdrop (j_GameAdStateBase__m_onEvent_1__hO !this !l_eventObject);
+    jdrop (j_GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject !this !l_eventObject);
     if (!jexc <> 0) then (
       0
     ) else (

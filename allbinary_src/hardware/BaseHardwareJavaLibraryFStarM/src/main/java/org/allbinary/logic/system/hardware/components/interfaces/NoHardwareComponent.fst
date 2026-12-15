@@ -57,7 +57,7 @@ and j_NoHardwareComponent__new_0 () : ML int =
 and j_NoHardwareComponent__s_getInstance_0 () : ML int =
     jdrop (j_NoHardwareComponent__clinit ());
     (j_NoHardwareComponent__sget_instance ())
-and j_NoHardwareComponent__m_compareTo_1__pO (this:int) (p_componentInterface:int) : ML int =
+and j_NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface (this:int) (p_componentInterface:int) : ML int =
   let this = alloc this in
   let p_componentInterface = alloc p_componentInterface in
     let l_componentInterface = alloc !p_componentInterface in

@@ -44,7 +44,7 @@ and j_TiledLayerFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_TiledLayerFactory__m_getInstance_1__pO (this:int) (p_raceTrackData:int) : ML int =
+and j_TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData (this:int) (p_raceTrackData:int) : ML int =
   let this = alloc this in
   let p_raceTrackData = alloc p_raceTrackData in
     let l_raceTrackData = alloc !p_raceTrackData in
@@ -54,7 +54,7 @@ and j_TiledLayerFactory__m_getInstance_1__pO (this:int) (p_raceTrackData:int) : 
     ) else (
       (j_TiledLayer__new_5 (jr_alen (jr_aget !l_mapArray 0)) (jr_alen !l_mapArray) (jm_getTileSetImage_0 !l_raceTrackData) (jm_getCellWidth_0 !l_raceTrackData) (jm_getCellHeight_0 !l_raceTrackData))
     )
-and j_TiledLayerFactory__m_getMiniInstance_1__pO (this:int) (p_raceTrackData:int) : ML int =
+and j_TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData (this:int) (p_raceTrackData:int) : ML int =
   let this = alloc this in
   let p_raceTrackData = alloc p_raceTrackData in
     let l_raceTrackData = alloc !p_raceTrackData in

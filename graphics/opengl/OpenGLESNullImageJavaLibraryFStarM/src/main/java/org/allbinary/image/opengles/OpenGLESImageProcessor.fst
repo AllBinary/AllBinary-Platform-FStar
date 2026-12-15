@@ -57,7 +57,7 @@ and j_OpenGLESImageProcessor__new_0 () : ML int =
 and j_OpenGLESImageProcessor__s_getInstance_0 () : ML int =
     jdrop (j_OpenGLESImageProcessor__clinit ());
     (j_OpenGLESImageProcessor__sget_instance ())
-and j_OpenGLESImageProcessor__m_translate_3__pODD (this:int) (p_gl:int) (p_translateX:int) (p_translateY:int) : ML int =
+and j_OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float (this:int) (p_gl:int) (p_translateX:int) (p_translateY:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_translateX = alloc p_translateX in
@@ -66,14 +66,14 @@ and j_OpenGLESImageProcessor__m_translate_3__pODD (this:int) (p_gl:int) (p_trans
     let l_translateX = alloc !p_translateX in
     let l_translateY = alloc !p_translateY in
     0
-and j_OpenGLESImageProcessor__m_rotate_2__pOD (this:int) (p_gl:int) (p_angle:int) : ML int =
+and j_OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float (this:int) (p_gl:int) (p_angle:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_angle = alloc p_angle in
     let l_gl = alloc !p_gl in
     let l_angle = alloc !p_angle in
     0
-and j_OpenGLESImageProcessor__m_scale_3__pODD (this:int) (p_gl:int) (p_scaleX:int) (p_scaleY:int) : ML int =
+and j_OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float (this:int) (p_gl:int) (p_scaleX:int) (p_scaleY:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_scaleX = alloc p_scaleX in
@@ -82,7 +82,7 @@ and j_OpenGLESImageProcessor__m_scale_3__pODD (this:int) (p_gl:int) (p_scaleX:in
     let l_scaleX = alloc !p_scaleX in
     let l_scaleY = alloc !p_scaleY in
     0
-and j_OpenGLESImageProcessor__m_colorMask_5__pODDDD (this:int) (p_gl:int) (p_red:int) (p_green:int) (p_blue:int) (p_alpha:int) : ML int =
+and j_OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float (this:int) (p_gl:int) (p_red:int) (p_green:int) (p_blue:int) (p_alpha:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_red = alloc p_red in

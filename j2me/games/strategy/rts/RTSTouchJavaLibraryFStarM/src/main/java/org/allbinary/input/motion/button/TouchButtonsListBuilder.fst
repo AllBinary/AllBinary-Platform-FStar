@@ -50,7 +50,7 @@ and j_TouchButtonsListBuilder__new_0 () : ML int =
     ) else (
       !this
     )
-and j_TouchButtonsListBuilder__m_addList_1__pO (this:int) (p_list:int) : ML int =
+and j_TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -93,11 +93,11 @@ and j_TouchButtonsListBuilder__m_addList_1__pO (this:int) (p_list:int) : ML int 
         0
       )
     )
-and j_TouchButtonsListBuilder__m_add_1__pO (this:int) (p_baseTouchInput:int) : ML int =
+and j_TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput (this:int) (p_baseTouchInput:int) : ML int =
   let this = alloc this in
   let p_baseTouchInput = alloc p_baseTouchInput in
     let l_baseTouchInput = alloc !p_baseTouchInput in
-    jdrop (jm_add_1__hO (j_TouchButtonsListBuilder__uget_baseTouchInputList !this) !l_baseTouchInput);
+    jdrop (jm_add_1__hO__xBaseTouchInput (j_TouchButtonsListBuilder__uget_baseTouchInputList !this) !l_baseTouchInput);
     if (!jexc <> 0) then (
       0
     ) else (

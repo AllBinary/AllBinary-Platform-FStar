@@ -66,22 +66,22 @@ and j_DemoGameBehavior__s_getInstance_0 () : ML int =
 and j_DemoGameBehavior__m_init_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_DemoGameBehavior__m_pause_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
     0
-and j_DemoGameBehavior__m_unPause_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
     0
-and j_DemoGameBehavior__m_updateTouch_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
     0
-and j_DemoGameBehavior__m_updateScreenButtonPaintable_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
@@ -91,27 +91,27 @@ and j_DemoGameBehavior__m_updateScreenButtonPaintable_1__pO (this:int) (p_allBin
     ) else (
       0
     )
-and j_DemoGameBehavior__m_setGameState_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
     0
-and j_DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
     0
-and j_DemoGameBehavior__m_updateEndGameProcessor_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
     0
-and j_DemoGameBehavior__m_buildGame_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
     0
-and j_DemoGameBehavior__m_run_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
@@ -126,7 +126,7 @@ and j_DemoGameBehavior__m_run_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML 
         0
       )
     )
-and j_DemoGameBehavior__m_setHighScore_6__pOOSLZZ (this:int) (p_abeClientInformation:int) (p_allBinaryGameCanvas:int) (p_name:int) (p_score:int) (p_autoSubmit:int) (p_isLast:int) : ML int =
+and j_DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean (this:int) (p_abeClientInformation:int) (p_allBinaryGameCanvas:int) (p_name:int) (p_score:int) (p_autoSubmit:int) (p_isLast:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in

@@ -224,7 +224,7 @@ and j_MultipassWaypointPathRunnable__m_processFirstRunnable_0 (this:int) : ML in
                 raise JBreak
               ))
             ));
-            jdrop (j_MultipassWaypointPathRunnable__uset_pathFindingInfo !this (jm_getPathFindingInfo_1__hO (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (j_MultipassWaypointPathRunnable__uget_targetPathFindingLayer !this))) !l_geographicMapCellPosition));
+            jdrop (j_MultipassWaypointPathRunnable__uset_pathFindingInfo !this (jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (j_MultipassWaypointPathRunnable__uget_targetPathFindingLayer !this))) !l_geographicMapCellPosition));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -384,7 +384,7 @@ and j_MultipassWaypointPathRunnable__m_processEndRunnable_0 (this:int) : ML int 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-// jclass FirstRunnable extends WaypointPathRunnableBase
+// jclass FirstRunnable extends ARunnable
 // jfield FirstRunnable jouter multipassWaypointPathRunnable
 // jouter FirstRunnable MultipassWaypointPathRunnable
 let j_FirstRunnable__sinit : ref int = alloc 0
@@ -393,43 +393,46 @@ and j_FirstRunnable__clinit () : ML int =
       0
     ) else (
       j_FirstRunnable__sinit := 1;
-      jdrop (j_WaypointPathRunnableBase__clinit ());
+      jdrop (j_ARunnable__clinit ());
       0
     )
 and j_FirstRunnable__initFields (this:int) : ML int =
   let this = alloc this in
     0
-and j_MultipassWaypointPathRunnable__init_1 (this:int) (p_multipassWaypointPathRunnable:int) : ML int =
+and j_FirstRunnable__init_2 (this:int) (p_jouter:int) (p_multipassWaypointPathRunnable:int) : ML int =
   let this = alloc this in
+  let p_jouter = alloc p_jouter in
   let p_multipassWaypointPathRunnable = alloc p_multipassWaypointPathRunnable in
+    jdrop (j_FirstRunnable__uset_jouter !this !p_jouter);
     let l_multipassWaypointPathRunnable = alloc !p_multipassWaypointPathRunnable in
-    jdrop (j_WaypointPathRunnableBase__init_0 !this);
+    jdrop (j_ARunnable__init_0 !this);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_MultipassWaypointPathRunnable__initFields !this);
-      jdrop (j_MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable !this !l_multipassWaypointPathRunnable);
+      jdrop (j_FirstRunnable__initFields !this);
+      jdrop (j_FirstRunnable__uset_multipassWaypointPathRunnable !this !l_multipassWaypointPathRunnable);
       0
     )
-and j_MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable:int) : ML int =
+and j_FirstRunnable__new_2 (p_jouter:int) (p_multipassWaypointPathRunnable:int) : ML int =
+  let p_jouter = alloc p_jouter in
   let p_multipassWaypointPathRunnable = alloc p_multipassWaypointPathRunnable in
-    jdrop (j_MultipassWaypointPathRunnable__clinit ());
-    let this = alloc (jnew jcid_MultipassWaypointPathRunnable jsize_MultipassWaypointPathRunnable) in
-    jdrop (j_MultipassWaypointPathRunnable__init_1 !this !p_multipassWaypointPathRunnable);
+    jdrop (j_FirstRunnable__clinit ());
+    let this = alloc (jnew jcid_FirstRunnable jsize_FirstRunnable) in
+    jdrop (j_FirstRunnable__init_2 !this !p_jouter !p_multipassWaypointPathRunnable);
     if (!jexc <> 0) then (
       0
     ) else (
       !this
     )
-and j_MultipassWaypointPathRunnable__m_run_0 (this:int) : ML int =
+and j_FirstRunnable__m_run_0 (this:int) : ML int =
   let this = alloc this in
-    jdrop (jm_processFirstRunnable_0 (j_MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable !this));
+    jdrop (jm_processFirstRunnable_0 (j_FirstRunnable__uget_multipassWaypointPathRunnable !this));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-// jclass SecondRunnable extends WaypointPathRunnableBase
+// jclass SecondRunnable extends ARunnable
 // jfield SecondRunnable jouter multipassWaypointPathRunnable
 // jouter SecondRunnable MultipassWaypointPathRunnable
 let j_SecondRunnable__sinit : ref int = alloc 0
@@ -438,43 +441,46 @@ and j_SecondRunnable__clinit () : ML int =
       0
     ) else (
       j_SecondRunnable__sinit := 1;
-      jdrop (j_WaypointPathRunnableBase__clinit ());
+      jdrop (j_ARunnable__clinit ());
       0
     )
 and j_SecondRunnable__initFields (this:int) : ML int =
   let this = alloc this in
     0
-and j_MultipassWaypointPathRunnable__init_1 (this:int) (p_multipassWaypointPathRunnable:int) : ML int =
+and j_SecondRunnable__init_2 (this:int) (p_jouter:int) (p_multipassWaypointPathRunnable:int) : ML int =
   let this = alloc this in
+  let p_jouter = alloc p_jouter in
   let p_multipassWaypointPathRunnable = alloc p_multipassWaypointPathRunnable in
+    jdrop (j_SecondRunnable__uset_jouter !this !p_jouter);
     let l_multipassWaypointPathRunnable = alloc !p_multipassWaypointPathRunnable in
-    jdrop (j_WaypointPathRunnableBase__init_0 !this);
+    jdrop (j_ARunnable__init_0 !this);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_MultipassWaypointPathRunnable__initFields !this);
-      jdrop (j_MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable !this !l_multipassWaypointPathRunnable);
+      jdrop (j_SecondRunnable__initFields !this);
+      jdrop (j_SecondRunnable__uset_multipassWaypointPathRunnable !this !l_multipassWaypointPathRunnable);
       0
     )
-and j_MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable:int) : ML int =
+and j_SecondRunnable__new_2 (p_jouter:int) (p_multipassWaypointPathRunnable:int) : ML int =
+  let p_jouter = alloc p_jouter in
   let p_multipassWaypointPathRunnable = alloc p_multipassWaypointPathRunnable in
-    jdrop (j_MultipassWaypointPathRunnable__clinit ());
-    let this = alloc (jnew jcid_MultipassWaypointPathRunnable jsize_MultipassWaypointPathRunnable) in
-    jdrop (j_MultipassWaypointPathRunnable__init_1 !this !p_multipassWaypointPathRunnable);
+    jdrop (j_SecondRunnable__clinit ());
+    let this = alloc (jnew jcid_SecondRunnable jsize_SecondRunnable) in
+    jdrop (j_SecondRunnable__init_2 !this !p_jouter !p_multipassWaypointPathRunnable);
     if (!jexc <> 0) then (
       0
     ) else (
       !this
     )
-and j_MultipassWaypointPathRunnable__m_run_0 (this:int) : ML int =
+and j_SecondRunnable__m_run_0 (this:int) : ML int =
   let this = alloc this in
-    jdrop (jm_processSecondRunnable_0 (j_MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable !this));
+    jdrop (jm_processSecondRunnable_0 (j_SecondRunnable__uget_multipassWaypointPathRunnable !this));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-// jclass EndRunnable extends WaypointPathRunnableBase
+// jclass EndRunnable extends ARunnable
 // jfield EndRunnable jouter multipassWaypointPathRunnable
 // jouter EndRunnable MultipassWaypointPathRunnable
 let j_EndRunnable__sinit : ref int = alloc 0
@@ -483,37 +489,40 @@ and j_EndRunnable__clinit () : ML int =
       0
     ) else (
       j_EndRunnable__sinit := 1;
-      jdrop (j_WaypointPathRunnableBase__clinit ());
+      jdrop (j_ARunnable__clinit ());
       0
     )
 and j_EndRunnable__initFields (this:int) : ML int =
   let this = alloc this in
     0
-and j_MultipassWaypointPathRunnable__init_1 (this:int) (p_multipassWaypointPathRunnable:int) : ML int =
+and j_EndRunnable__init_2 (this:int) (p_jouter:int) (p_multipassWaypointPathRunnable:int) : ML int =
   let this = alloc this in
+  let p_jouter = alloc p_jouter in
   let p_multipassWaypointPathRunnable = alloc p_multipassWaypointPathRunnable in
+    jdrop (j_EndRunnable__uset_jouter !this !p_jouter);
     let l_multipassWaypointPathRunnable = alloc !p_multipassWaypointPathRunnable in
-    jdrop (j_WaypointPathRunnableBase__init_0 !this);
+    jdrop (j_ARunnable__init_0 !this);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_MultipassWaypointPathRunnable__initFields !this);
-      jdrop (j_MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable !this !l_multipassWaypointPathRunnable);
+      jdrop (j_EndRunnable__initFields !this);
+      jdrop (j_EndRunnable__uset_multipassWaypointPathRunnable !this !l_multipassWaypointPathRunnable);
       0
     )
-and j_MultipassWaypointPathRunnable__new_1 (p_multipassWaypointPathRunnable:int) : ML int =
+and j_EndRunnable__new_2 (p_jouter:int) (p_multipassWaypointPathRunnable:int) : ML int =
+  let p_jouter = alloc p_jouter in
   let p_multipassWaypointPathRunnable = alloc p_multipassWaypointPathRunnable in
-    jdrop (j_MultipassWaypointPathRunnable__clinit ());
-    let this = alloc (jnew jcid_MultipassWaypointPathRunnable jsize_MultipassWaypointPathRunnable) in
-    jdrop (j_MultipassWaypointPathRunnable__init_1 !this !p_multipassWaypointPathRunnable);
+    jdrop (j_EndRunnable__clinit ());
+    let this = alloc (jnew jcid_EndRunnable jsize_EndRunnable) in
+    jdrop (j_EndRunnable__init_2 !this !p_jouter !p_multipassWaypointPathRunnable);
     if (!jexc <> 0) then (
       0
     ) else (
       !this
     )
-and j_MultipassWaypointPathRunnable__m_run_0 (this:int) : ML int =
+and j_EndRunnable__m_run_0 (this:int) : ML int =
   let this = alloc this in
-    jdrop (jm_processEndRunnable_0 (j_MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable !this));
+    jdrop (jm_processEndRunnable_0 (j_EndRunnable__uget_multipassWaypointPathRunnable !this));
     if (!jexc <> 0) then (
       0
     ) else (

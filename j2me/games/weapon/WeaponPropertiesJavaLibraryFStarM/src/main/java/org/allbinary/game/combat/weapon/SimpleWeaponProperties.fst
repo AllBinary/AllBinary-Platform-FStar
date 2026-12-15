@@ -45,7 +45,7 @@ and j_SimpleWeaponProperties__new_0 () : ML int =
     ) else (
       !this
     )
-and j_SimpleWeaponProperties__m_set_1__pO (this:int) (p_simpleWeaponProperties:int) : ML int =
+and j_SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties (this:int) (p_simpleWeaponProperties:int) : ML int =
   let this = alloc this in
   let p_simpleWeaponProperties = alloc p_simpleWeaponProperties in
     let l_simpleWeaponProperties = alloc !p_simpleWeaponProperties in

@@ -57,7 +57,7 @@ and j_ItemIndexPaintable__new_0 () : ML int =
 and j_ItemIndexPaintable__s_getInstance_0 () : ML int =
     jdrop (j_ItemIndexPaintable__clinit ());
     (j_ItemIndexPaintable__sget_instance ())
-and j_ItemIndexPaintable__m_paint_5__pOIOII (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+and j_ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_index = alloc p_index in

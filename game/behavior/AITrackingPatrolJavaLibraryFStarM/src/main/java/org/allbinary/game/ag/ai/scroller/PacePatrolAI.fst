@@ -70,7 +70,7 @@ and j_PacePatrolAI__new_3 (p_hashtable:int) (p_ownerLayerInterface:int) (p_gameI
     ) else (
       !this
     )
-and j_PacePatrolAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -150,15 +150,15 @@ and j_PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 (this:int) : ML int
         ) else (
           (
             let l_index = alloc 0 in
-            let jfirst_N79276 = alloc true in
+            let jfirst_N79412 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N79276 then (
+                    (if not !jfirst_N79412 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N79276 := false;
+                    jfirst_N79412 := false;
                     (if not (!l_index < !l_size) then (
                       raise JBreak
                     ));
@@ -226,7 +226,7 @@ and j_PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 (this:int) : ML int
 and j_PacePatrolAI__m_disable_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_PacePatrolAI__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -236,7 +236,7 @@ and j_PacePatrolAI__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
     ) else (
       0
     )
-and j_PacePatrolAI__m_onMovement_1__pO (this:int) (p_trackingEvent:int) : ML int =
+and j_PacePatrolAI__m_onMovement_1__pO__xTrackingEvent (this:int) (p_trackingEvent:int) : ML int =
   let this = alloc this in
   let p_trackingEvent = alloc p_trackingEvent in
     let l_trackingEvent = alloc !p_trackingEvent in
@@ -244,7 +244,7 @@ and j_PacePatrolAI__m_onMovement_1__pO (this:int) (p_trackingEvent:int) : ML int
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_PacePatrolAI__uget_trackingList !this) !l_trackingEvent);
+      jdrop (jm_add_1__hO__xTrackingEvent (j_PacePatrolAI__uget_trackingList !this) !l_trackingEvent);
       if (!jexc <> 0) then (
         0
       ) else (

@@ -44,7 +44,7 @@ and j_RaceTrackGeographicMap__init_7 (this:int) (p_raceTrackInfo:int) (p_raceTra
     let l_geographicMapCellPositionBaseFactory = alloc !p_geographicMapCellPositionBaseFactory in
     let l_geographicMapCellTypeFactory = alloc !p_geographicMapCellTypeFactory in
     let l_customMapGeneratorBaseFactory = alloc !p_customMapGeneratorBaseFactory in
-    jdrop (j_BaseRaceTrackGeographicMap__init_7 !this !l_raceTrackInfo !l_raceTrackData (jm_getInstance_2__hOO !l_tiledLayerFactoryInterface !l_raceTrackInfo !l_raceTrackData) (jm_getInstance_5__hOOOOO (j_BasicGeographicMapFactory__new_0 ()) !l_raceTrackInfo !l_raceTrackData !l_tiledLayerFactoryInterface !l_geographicMapCellPositionFactoryInterface !l_geographicMapCellTypeFactory) !l_geographicMapCellPositionFactoryInterface !l_geographicMapCellPositionBaseFactory !l_geographicMapCellTypeFactory);
+    jdrop (j_BaseRaceTrackGeographicMap__init_7 !this !l_raceTrackInfo !l_raceTrackData (jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData !l_tiledLayerFactoryInterface !l_raceTrackInfo !l_raceTrackData) (jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory (j_BasicGeographicMapFactory__new_0 ()) !l_raceTrackInfo !l_raceTrackData !l_tiledLayerFactoryInterface !l_geographicMapCellPositionFactoryInterface !l_geographicMapCellTypeFactory) !l_geographicMapCellPositionFactoryInterface !l_geographicMapCellPositionBaseFactory !l_geographicMapCellTypeFactory);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -75,7 +75,7 @@ and j_RaceTrackGeographicMap__new_7 (p_raceTrackInfo:int) (p_raceTrackData:int) 
 and j_RaceTrackGeographicMap__m_getCustomMapGenerator_0 (this:int) : ML int =
   let this = alloc this in
     (j_RaceTrackGeographicMap__uget_customMapGenerator !this)
-and j_RaceTrackGeographicMap__m_isValid_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in

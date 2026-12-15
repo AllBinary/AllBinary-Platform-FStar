@@ -80,17 +80,17 @@ and j_BasicPersitance__new_1 (p_recordId:int) : ML int =
     ) else (
       !this
     )
-and j_BasicPersitance__m_deleteRecoreStore_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
-    jdrop (j_RecordStore__s_deleteRecordStore_1__hO (jm_getRecordId_1__hO !this !l_abeClientInformation));
+    jdrop (j_RecordStore__s_deleteRecordStore_1__hO (jm_getRecordId_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_BasicPersitance__m_deleteAll_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
@@ -116,7 +116,7 @@ and j_BasicPersitance__m_deleteAll_1__pO (this:int) (p_abeClientInformation:int)
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_delete_2__hOI !this !l_abeClientInformation (jm_intValue_0 !l_integer));
+                jdrop (jm_delete_2__hOI__xAbeClientInformationInterface_int !this !l_abeClientInformation (jm_intValue_0 !l_integer));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -137,7 +137,7 @@ and j_BasicPersitance__m_deleteAll_1__pO (this:int) (p_abeClientInformation:int)
         )
       )
     )
-and j_BasicPersitance__m_delete_2__pOI (this:int) (p_abeClientInformation:int) (p_deleteId:int) : ML int =
+and j_BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int (this:int) (p_abeClientInformation:int) (p_deleteId:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_deleteId = alloc p_deleteId in
@@ -154,7 +154,7 @@ and j_BasicPersitance__m_delete_2__pOI (this:int) (p_abeClientInformation:int) (
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            l_recordStore := (j_RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO !this !l_abeClientInformation) 1);
+            l_recordStore := (j_RecordStore__s_openRecordStore_2__hOZ (jm_getRecordId_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation) 1);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -198,11 +198,11 @@ and j_BasicPersitance__m_delete_2__pOI (this:int) (p_abeClientInformation:int) (
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicPersitance__m_getRecordId_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
-    (jm_getRecordId_2__hOS (j_BasicPersitance__uget_platformRecordIdUtil !this) !l_abeClientInformation (j_BasicPersitance__uget_recordId !this))
+    (jm_getRecordId_2__hOS__xAbeClientInformationInterface_String (j_BasicPersitance__uget_platformRecordIdUtil !this) !l_abeClientInformation (j_BasicPersitance__uget_recordId !this))
 and j_BasicPersitance__m_getList_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicPersitance__uget_valueList !this)

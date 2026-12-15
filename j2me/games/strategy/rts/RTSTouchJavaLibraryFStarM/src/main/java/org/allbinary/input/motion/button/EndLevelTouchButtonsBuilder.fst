@@ -78,7 +78,7 @@ and j_EndLevelTouchButtonsBuilder__m_getList_0 (this:int) : ML int =
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_addList_1__hO !this !l_list);
+            jdrop (jm_addList_1__hO__xBasicArrayList !this !l_list);
             (if (!jexc <> 0) then (
               raise JBreak
             ));

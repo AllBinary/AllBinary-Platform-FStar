@@ -56,7 +56,7 @@ and j_TerrainPatrolAI__init_3 (this:int) (p_hashtable:int) (p_ownerLayerInterfac
       0
     ) else (
       jdrop (j_TerrainPatrolAI__initFields !this);
-      jdrop (jm_addListener_1__hO (j_TerrainEventHandler__s_getInstance_1__hO !l_ownerLayerInterface) (j_TerrainPatrolAI__uget_terrainEventListener !this));
+      jdrop (jm_addListener_1__hO (j_TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer !l_ownerLayerInterface) (j_TerrainPatrolAI__uget_terrainEventListener !this));
       if (!jexc <> 0) then (
         0
       ) else (
@@ -105,15 +105,15 @@ and j_TerrainPatrolAI__m_changeDirectionIfCliffReached_0 (this:int) : ML int =
       ) else (
         (
           let l_index = alloc 0 in
-          let jfirst_N71593 = alloc true in
+          let jfirst_N71651 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N71593 then (
+                  (if not !jfirst_N71651 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N71593 := false;
+                  jfirst_N71651 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));

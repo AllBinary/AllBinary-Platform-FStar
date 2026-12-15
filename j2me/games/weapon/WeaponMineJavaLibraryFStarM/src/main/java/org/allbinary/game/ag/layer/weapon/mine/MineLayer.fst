@@ -76,7 +76,7 @@ and j_MineLayer__m_initXYZ_3__pIII (this:int) (p_x:int) (p_y:int) (p_z:int) : ML
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_addListener_1__hO (j_MineLayer__uget_viewPositionEventHandler !this) !this);
+      jdrop (jm_addListener_1__hO__xAllBinaryLayer (j_MineLayer__uget_viewPositionEventHandler !this) !this);
       if (!jexc <> 0) then (
         0
       ) else (

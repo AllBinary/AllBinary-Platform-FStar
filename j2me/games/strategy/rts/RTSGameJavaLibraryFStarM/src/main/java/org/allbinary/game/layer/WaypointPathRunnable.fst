@@ -77,7 +77,7 @@ and j_WaypointPathRunnable__m_run_0 (this:int) : ML int =
                 raise JBreak
               ))
             ));
-            jdrop (jm_setWaypointPathsList_1__hU !l_waypointBehavior (jm_getPathsListRunnable_1__hO (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (j_WaypointPathRunnable__uget_targetPathFindingLayer !this))) !l_geographicMapCellPosition));
+            jdrop (jm_setWaypointPathsList_1__hU !l_waypointBehavior (jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition (jm_getWaypoint_0 (jm_getWaypointBehavior_0 (j_WaypointPathRunnable__uget_targetPathFindingLayer !this))) !l_geographicMapCellPosition));
             (if (!jexc <> 0) then (
               raise JBreak
             ));

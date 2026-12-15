@@ -64,7 +64,7 @@ and j_Globals__new_0 () : ML int =
     ) else (
       !this
     )
-and j_Globals__m_init_2__pOS (this:int) (p_classLoader:int) (p_pathString:int) : ML int =
+and j_Globals__m_init_2__pOS__xClassLoader_String (this:int) (p_classLoader:int) (p_pathString:int) : ML int =
   let this = alloc this in
   let p_classLoader = alloc p_classLoader in
   let p_pathString = alloc p_pathString in
@@ -84,11 +84,11 @@ and j_Globals__m_init_2__pOS (this:int) (p_classLoader:int) (p_pathString:int) :
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (j_URLGLOBALS__s_init_1__hO !l_appUrlGlobals);
+          jdrop (j_URLGLOBALS__s_init_1__hO__xAppUrlGlobals !l_appUrlGlobals);
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (j_WebappClassLoaderInfo__s_setLoader_1__hO !l_classLoader);
+            jdrop (j_WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader !l_classLoader);
             if (!jexc <> 0) then (
               0
             ) else (

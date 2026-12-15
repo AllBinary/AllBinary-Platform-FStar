@@ -383,14 +383,14 @@ and j_OpenGLConfiguration__m_write_0 (this:int) : ML int =
         (jres := 0; raise JRet)
       ))
     ));
-    let jsave_N75077 = alloc !jexc in
+    let jsave_N75197 = alloc !jexc in
     jexc := 0;
-    jdrop (jm_close_1__hO (j_StreamUtil__s_getInstance_0 ()) !l_closeable);
+    jdrop (jm_close_1__hO__xCloseable (j_StreamUtil__s_getInstance_0 ()) !l_closeable);
     if (!jexc <> 0) then (
       0
     ) else (
       (if (!jexc = 0) then (
-        jexc := !jsave_N75077
+        jexc := !jsave_N75197
       ));
       if (!jexc <> 0) then (
         0
@@ -486,7 +486,7 @@ and j_OpenGLConfiguration__m_init_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLConfiguration__m_update_2__pOZ (this:int) (p_gameFeature:int) (p_colorLocked:int) : ML int =
+and j_OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean (this:int) (p_gameFeature:int) (p_colorLocked:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
   let p_colorLocked = alloc p_colorLocked in
@@ -504,7 +504,7 @@ and j_OpenGLConfiguration__m_update_2__pOZ (this:int) (p_gameFeature:int) (p_col
       ) else (
         let l_modified = alloc 0 in
         (if (!l_gameFeature = (jgetf_OPENGL !l_openGLFeatureFactory)) then (
-          (if (jm_isFeature_1__hO !l_features !l_gameFeature <> 0) then (
+          (if (jm_isFeature_1__hO__xFeature !l_features !l_gameFeature <> 0) then (
             (if ((jm_isOpenGL_0 !this) = 0) then (
               jdrop (jm_setOpenGL_1__hZ !this 1);
               (if (!jexc <> 0) then (
@@ -523,9 +523,9 @@ and j_OpenGLConfiguration__m_update_2__pOZ (this:int) (p_gameFeature:int) (p_col
           ))
         ));
         (if (if (!l_gameFeature = (jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS !l_openGLFeatureFactory)) then true else (!l_gameFeature = (jgetf_OPENGL_AS_GAME_THREAD !l_openGLFeatureFactory))) then (
-          (if (jm_isFeature_1__hO !l_features !l_gameFeature <> 0) then (
+          (if (jm_isFeature_1__hO__xFeature !l_features !l_gameFeature <> 0) then (
             (if (!l_gameFeature <> (jm_getType_0 !this)) then (
-              jdrop (jm_setType_1__hO !this !l_gameFeature);
+              jdrop (jm_setType_1__hO__xOpenGLFeature !this !l_gameFeature);
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));
@@ -534,9 +534,9 @@ and j_OpenGLConfiguration__m_update_2__pOZ (this:int) (p_gameFeature:int) (p_col
           ))
         ));
         (if (if (if (!l_gameFeature = (jgetf_IMAGE_COLOR_DEPTH_4444 !l_openGLFeatureFactory)) then true else (!l_gameFeature = (jgetf_IMAGE_COLOR_DEPTH_565 !l_openGLFeatureFactory))) then true else (!l_gameFeature = (jgetf_IMAGE_COLOR_DEPTH_8888 !l_openGLFeatureFactory))) then (
-          (if (jm_isFeature_1__hO !l_features !l_gameFeature <> 0) then (
+          (if (jm_isFeature_1__hO__xFeature !l_features !l_gameFeature <> 0) then (
             (if ((jm_getImageColor_0 !this) <> !l_gameFeature) then (
-              jdrop (jm_setImageColor_1__hO !this !l_gameFeature);
+              jdrop (jm_setImageColor_1__hO__xOpenGLFeature !this !l_gameFeature);
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));
@@ -567,9 +567,9 @@ and j_OpenGLConfiguration__m_update_2__pOZ (this:int) (p_gameFeature:int) (p_col
           ))
         ));
         (if (if (if (!l_gameFeature = (jgetf_OPENGL_COLOR_DEPTH_4444 !l_openGLFeatureFactory)) then true else (!l_gameFeature = (jgetf_OPENGL_COLOR_DEPTH_565 !l_openGLFeatureFactory))) then true else (!l_gameFeature = (jgetf_OPENGL_COLOR_DEPTH_8888 !l_openGLFeatureFactory))) then (
-          (if (jm_isFeature_1__hO !l_features !l_gameFeature <> 0) then (
+          (if (jm_isFeature_1__hO__xFeature !l_features !l_gameFeature <> 0) then (
             (if ((jm_getColor_0 !this) <> !l_gameFeature) then (
-              jdrop (jm_setColor_1__hO !this !l_gameFeature);
+              jdrop (jm_setColor_1__hO__xOpenGLFeature !this !l_gameFeature);
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));
@@ -578,8 +578,8 @@ and j_OpenGLConfiguration__m_update_2__pOZ (this:int) (p_gameFeature:int) (p_col
           ))
         ));
         (if (if (!l_gameFeature = (jgetf_OPENGL_AUTO_SELECT !l_openGLFeatureFactory)) then true else (!l_gameFeature = (jgetf_OPENGL_MINIMUM !l_openGLFeatureFactory))) then (
-          (if (jm_isFeature_1__hO !l_features !l_gameFeature <> 0) then (
-            jdrop (jm_setVersionSelector_1__hO !this !l_gameFeature);
+          (if (jm_isFeature_1__hO__xFeature !l_features !l_gameFeature <> 0) then (
+            jdrop (jm_setVersionSelector_1__hO__xOpenGLFeature !this !l_gameFeature);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -606,7 +606,7 @@ and j_OpenGLConfiguration__m_setOpenGL_1__pZ (this:int) (p_opengl:int) : ML int 
 and j_OpenGLConfiguration__m_isOpenGL_0 (this:int) : ML int =
   let this = alloc this in
     (j_OpenGLConfiguration__uget_opengl !this)
-and j_OpenGLConfiguration__m_setImageColor_1__pO (this:int) (p_imageColor:int) : ML int =
+and j_OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature (this:int) (p_imageColor:int) : ML int =
   let this = alloc this in
   let p_imageColor = alloc p_imageColor in
     let l_imageColor = alloc !p_imageColor in
@@ -615,7 +615,7 @@ and j_OpenGLConfiguration__m_setImageColor_1__pO (this:int) (p_imageColor:int) :
 and j_OpenGLConfiguration__m_getImageColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_OpenGLConfiguration__uget_imageColor !this)
-and j_OpenGLConfiguration__m_setColor_1__pO (this:int) (p_color:int) : ML int =
+and j_OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature (this:int) (p_color:int) : ML int =
   let this = alloc this in
   let p_color = alloc p_color in
     let l_color = alloc !p_color in
@@ -624,7 +624,7 @@ and j_OpenGLConfiguration__m_setColor_1__pO (this:int) (p_color:int) : ML int =
 and j_OpenGLConfiguration__m_getColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_OpenGLConfiguration__uget_color !this)
-and j_OpenGLConfiguration__m_setVersionSelector_1__pO (this:int) (p_versionSelector:int) : ML int =
+and j_OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature (this:int) (p_versionSelector:int) : ML int =
   let this = alloc this in
   let p_versionSelector = alloc p_versionSelector in
     let l_versionSelector = alloc !p_versionSelector in
@@ -633,7 +633,7 @@ and j_OpenGLConfiguration__m_setVersionSelector_1__pO (this:int) (p_versionSelec
 and j_OpenGLConfiguration__m_getVersionSelector_0 (this:int) : ML int =
   let this = alloc this in
     (j_OpenGLConfiguration__uget_versionSelector !this)
-and j_OpenGLConfiguration__m_setType_1__pO (this:int) (p_type:int) : ML int =
+and j_OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature (this:int) (p_type:int) : ML int =
   let this = alloc this in
   let p_type = alloc p_type in
     let l_type = alloc !p_type in

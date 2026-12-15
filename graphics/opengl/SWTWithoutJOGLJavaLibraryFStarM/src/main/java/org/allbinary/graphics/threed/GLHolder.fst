@@ -51,12 +51,12 @@ and j_GLHolder__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GLHolder__m_runOnSurfaceCreated_1__pO (this:int) (p_renderer:int) : ML int =
+and j_GLHolder__m_runOnSurfaceCreated_1__pO__xAny (this:int) (p_renderer:int) : ML int =
   let this = alloc this in
   let p_renderer = alloc p_renderer in
     let l_renderer = alloc !p_renderer in
     0
-and j_GLHolder__m_runOnSurfaceChanged_3__pOII (this:int) (p_renderer:int) (p_width:int) (p_height:int) : ML int =
+and j_GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int (this:int) (p_renderer:int) (p_width:int) (p_height:int) : ML int =
   let this = alloc this in
   let p_renderer = alloc p_renderer in
   let p_width = alloc p_width in
@@ -65,7 +65,7 @@ and j_GLHolder__m_runOnSurfaceChanged_3__pOII (this:int) (p_renderer:int) (p_wid
     let l_width = alloc !p_width in
     let l_height = alloc !p_height in
     0
-and j_GLHolder__m_run_1__pO (this:int) (p_renderer:int) : ML int =
+and j_GLHolder__m_run_1__pO__xAny (this:int) (p_renderer:int) : ML int =
   let this = alloc this in
   let p_renderer = alloc p_renderer in
     let l_renderer = alloc !p_renderer in

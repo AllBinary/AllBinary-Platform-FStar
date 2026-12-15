@@ -42,12 +42,12 @@ and j_OpenGLESGraphics__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OpenGLESGraphics__m_updateGL_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLESGraphics__m_updateGL_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
     0
-and j_OpenGLESGraphics__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLESGraphics__m_set_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
@@ -67,7 +67,7 @@ and j_OpenGLESGraphics__m_setCameraMode_0 (this:int) : ML int =
 and j_OpenGLESGraphics__m_getGlP_0 (this:int) : ML int =
   let this = alloc this in
     (j_OpenGLESGraphics__uget_gl !this)
-and j_OpenGLESGraphics__m_setFontDebug_2__pOO (this:int) (p_font:int) (p_fontDebug:int) : ML int =
+and j_OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase (this:int) (p_font:int) (p_fontDebug:int) : ML int =
   let this = alloc this in
   let p_font = alloc p_font in
   let p_fontDebug = alloc p_fontDebug in

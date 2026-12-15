@@ -58,7 +58,7 @@ and j_OnDemandLoader__new_3 (p_onDemandResourcesFactory:int) (p_gameLayerPlaceme
     ) else (
       !this
     )
-and j_OnDemandLoader__m_init_3__pOIS (this:int) (p_imageCache:int) (p_level:int) (p_loadingString:int) : ML int =
+and j_OnDemandLoader__m_init_3__pOIS__xImageCache_int_String (this:int) (p_imageCache:int) (p_level:int) (p_loadingString:int) : ML int =
   let this = alloc this in
   let p_imageCache = alloc p_imageCache in
   let p_level = alloc p_level in
@@ -76,7 +76,7 @@ and j_OnDemandLoader__m_init_3__pOIS (this:int) (p_imageCache:int) (p_level:int)
         (if (jm_isInitialized_0 (j_OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory !this) <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_initAll_2__hOS !this !l_imageCache !l_loadingString);
+        jdrop (jm_initAll_2__hOS__xImageCache_String !this !l_imageCache !l_loadingString);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -86,7 +86,7 @@ and j_OnDemandLoader__m_init_3__pOIS (this:int) (p_imageCache:int) (p_level:int)
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          jdrop (jm_initLevel_4__hOOIS !this !l_layerPlacementInterfaceBasicArrayListFactoryInterface !l_imageCache !l_level !l_loadingString);
+          jdrop (jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String !this !l_layerPlacementInterfaceBasicArrayListFactoryInterface !l_imageCache !l_level !l_loadingString);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -96,7 +96,7 @@ and j_OnDemandLoader__m_init_3__pOIS (this:int) (p_imageCache:int) (p_level:int)
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OnDemandLoader__m_initAll_2__pOS (this:int) (p_imageCache:int) (p_loadingString:int) : ML int =
+and j_OnDemandLoader__m_initAll_2__pOS__xImageCache_String (this:int) (p_imageCache:int) (p_loadingString:int) : ML int =
   let this = alloc this in
   let p_imageCache = alloc p_imageCache in
   let p_loadingString = alloc p_loadingString in
@@ -107,12 +107,12 @@ and j_OnDemandLoader__m_initAll_2__pOS (this:int) (p_imageCache:int) (p_loadingS
     let l_onDemandResources = alloc 0 in
     (
       let l_onDemandIndex = alloc (jm_size_0 (j_OnDemandLoader__uget_onDemandResourcesFactory !this)) in
-      let jfirst_N70714 = alloc true in
+      let jfirst_N70819 = alloc true in
       (try (
         let rec jloop2 () : ML unit =
           if true then (
             (
-              jfirst_N70714 := false;
+              jfirst_N70819 := false;
               (if not ((let jt1 = ji (!l_onDemandIndex - 1) in l_onDemandIndex := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
@@ -137,7 +137,7 @@ and j_OnDemandLoader__m_initAll_2__pOS (this:int) (p_imageCache:int) (p_loadingS
     ) else (
       0
     )
-and j_OnDemandLoader__m_initLevel_4__pOOIS (this:int) (p_layerPlacementInterfaceBasicArrayListFactoryInterface:int) (p_imageCache:int) (p_level:int) (p_loadingString:int) : ML int =
+and j_OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String (this:int) (p_layerPlacementInterfaceBasicArrayListFactoryInterface:int) (p_imageCache:int) (p_level:int) (p_loadingString:int) : ML int =
   let this = alloc this in
   let p_layerPlacementInterfaceBasicArrayListFactoryInterface = alloc p_layerPlacementInterfaceBasicArrayListFactoryInterface in
   let p_imageCache = alloc p_imageCache in
@@ -164,12 +164,12 @@ and j_OnDemandLoader__m_initLevel_4__pOOIS (this:int) (p_layerPlacementInterface
           let l_onDemandResources = alloc 0 in
           (
             let l_onDemandIndex = alloc (jr_alen !l_onDemandArray) in
-            let jfirst_N71338 = alloc true in
+            let jfirst_N71443 = alloc true in
             (try (
               let rec jloop2 () : ML unit =
                 if true then (
                   (
-                    jfirst_N71338 := false;
+                    jfirst_N71443 := false;
                     (if not ((let jt1 = ji (!l_onDemandIndex - 1) in l_onDemandIndex := jt1; jt1) >= 0) then (
                       raise JBreak
                     ));

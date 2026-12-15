@@ -94,18 +94,18 @@ and j_Features__new_0 () : ML int =
     ) else (
       !this
     )
-and j_Features__m_addDefault_1__pO (this:int) (p_gameFeature:int) : ML int =
+and j_Features__m_addDefault_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
   let jres = alloc 0 in
   (try jres := (
     let l_gameFeature = alloc !p_gameFeature in
-    jdrop (jm_add_1__hO !this !l_gameFeature);
+    jdrop (jm_add_1__hO__xFeature !this !l_gameFeature);
     if (!jexc <> 0) then (
       0
     ) else (
-      (if ((jm_contains_1__hO (j_Features__uget_defaultList !this) !l_gameFeature) = 0) then (
-        jdrop (jm_add_1__hO (j_Features__uget_defaultList !this) !l_gameFeature);
+      (if ((jm_contains_1__hO__xFeature (j_Features__uget_defaultList !this) !l_gameFeature) = 0) then (
+        jdrop (jm_add_1__hO__xFeature (j_Features__uget_defaultList !this) !l_gameFeature);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -114,22 +114,22 @@ and j_Features__m_addDefault_1__pO (this:int) (p_gameFeature:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_Features__m_add_1__pO (this:int) (p_gameFeature:int) : ML int =
+and j_Features__m_add_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
   let jres = alloc 0 in
   (try jres := (
     let l_gameFeature = alloc !p_gameFeature in
-    (if ((jm_contains_1__hO (j_Features__uget_list !this) !l_gameFeature) = 0) then (
+    (if ((jm_contains_1__hO__xFeature (j_Features__uget_list !this) !l_gameFeature) = 0) then (
       jdrop (jm_putF_3__hSOS (j_Features__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START_LABEL (j_CommonLabels__s_getInstance_0 ()))) (jm_toString_0 !l_gameFeature))) !this (jgetf_ADD (j_Features__uget_commonStrings !this)));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_1__hO (j_Features__uget_list !this) !l_gameFeature);
+      jdrop (jm_add_1__hO__xFeature (j_Features__uget_list !this) !l_gameFeature);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_fireEvent_1__hO (j_GameFeatureEventHandler__s_getInstance_0 ()) (j_GameFeatureEvent__new_2 !l_gameFeature (jm_toString_0 !l_gameFeature)));
+      jdrop (jm_fireEvent_1__hO__xGameFeatureEvent (j_GameFeatureEventHandler__s_getInstance_0 ()) (j_GameFeatureEvent__new_2 !l_gameFeature (jm_toString_0 !l_gameFeature)));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -137,7 +137,7 @@ and j_Features__m_add_1__pO (this:int) (p_gameFeature:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_Features__m_removeDefault_1__pO (this:int) (p_gameFeature:int) : ML int =
+and j_Features__m_removeDefault_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
     let l_gameFeature = alloc !p_gameFeature in
@@ -145,11 +145,11 @@ and j_Features__m_removeDefault_1__pO (this:int) (p_gameFeature:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_remove_1__hO !this !l_gameFeature);
+      jdrop (jm_remove_1__hO__xFeature !this !l_gameFeature);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_remove_1__hO (j_Features__uget_defaultList !this) !l_gameFeature);
+        jdrop (jm_remove_1__hO__xFeature (j_Features__uget_defaultList !this) !l_gameFeature);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -157,22 +157,22 @@ and j_Features__m_removeDefault_1__pO (this:int) (p_gameFeature:int) : ML int =
         )
       )
     )
-and j_Features__m_remove_1__pO (this:int) (p_gameFeature:int) : ML int =
+and j_Features__m_remove_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
   let jres = alloc 0 in
   (try jres := (
     let l_gameFeature = alloc !p_gameFeature in
-    (if (jm_contains_1__hO (j_Features__uget_list !this) !l_gameFeature <> 0) then (
+    (if (jm_contains_1__hO__xFeature (j_Features__uget_list !this) !l_gameFeature <> 0) then (
       jdrop (jm_putF_3__hSOS (j_Features__uget_logUtil !this) (jgetf_START (j_Features__uget_commonStrings !this)) !this (jgetf_REMOVE (j_Features__uget_commonStrings !this)));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_remove_1__hO (j_Features__uget_list !this) !l_gameFeature);
+      jdrop (jm_remove_1__hO__xFeature (j_Features__uget_list !this) !l_gameFeature);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_fireEvent_1__hO (j_GameFeatureEventHandler__s_getInstance_0 ()) (j_GameFeatureEvent__new_2 !l_gameFeature (jm_toString_0 !l_gameFeature)));
+      jdrop (jm_fireEvent_1__hO__xGameFeatureEvent (j_GameFeatureEventHandler__s_getInstance_0 ()) (j_GameFeatureEvent__new_2 !l_gameFeature (jm_toString_0 !l_gameFeature)));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -292,29 +292,29 @@ and j_Features__m_init_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_Features__m_isDefault_1__pO (this:int) (p_gameFeature:int) : ML int =
+and j_Features__m_isDefault_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
     let l_gameFeature = alloc !p_gameFeature in
-    (jm_contains_1__hO (j_Features__uget_defaultList !this) !l_gameFeature)
-and j_Features__m_isFeature_1__pO (this:int) (p_gameFeature:int) : ML int =
+    (jm_contains_1__hO__xFeature (j_Features__uget_defaultList !this) !l_gameFeature)
+and j_Features__m_isFeature_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
     let l_gameFeature = alloc !p_gameFeature in
-    (jm_contains_1__hO (j_Features__uget_list !this) !l_gameFeature)
-and j_Features__m_toggle_1__pO (this:int) (p_gameFeature:int) : ML int =
+    (jm_contains_1__hO__xFeature (j_Features__uget_list !this) !l_gameFeature)
+and j_Features__m_toggle_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
   let jres = alloc 0 in
   (try jres := (
     let l_gameFeature = alloc !p_gameFeature in
-    (if (jm_isFeature_1__hO !this !l_gameFeature <> 0) then (
-      jdrop (jm_remove_1__hO !this !l_gameFeature);
+    (if (jm_isFeature_1__hO__xFeature !this !l_gameFeature <> 0) then (
+      jdrop (jm_remove_1__hO__xFeature !this !l_gameFeature);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
     ) else (
-      jdrop (jm_add_1__hO !this !l_gameFeature);
+      jdrop (jm_add_1__hO__xFeature !this !l_gameFeature);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))

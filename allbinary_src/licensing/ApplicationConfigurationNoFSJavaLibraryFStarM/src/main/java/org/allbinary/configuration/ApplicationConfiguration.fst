@@ -135,7 +135,7 @@ and j_ApplicationConfiguration__m_read_0 (this:int) : ML int =
 and j_ApplicationConfiguration__m_write_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_ApplicationConfiguration__m_update_1__pO (this:int) (p_gameFeature:int) : ML int =
+and j_ApplicationConfiguration__m_update_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
   let jres = alloc 0 in
@@ -146,7 +146,7 @@ and j_ApplicationConfiguration__m_update_1__pO (this:int) (p_gameFeature:int) : 
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      (if (jm_isFeature_1__hO !l_features !l_gameFeature <> 0) then (
+      (if (jm_isFeature_1__hO__xFeature !l_features !l_gameFeature <> 0) then (
         (if ((jm_isFullscreen_0 !this) = 0) then (
           jdrop (jm_setFullscreen_1__hZ !this 1);
           (if (!jexc <> 0) then (

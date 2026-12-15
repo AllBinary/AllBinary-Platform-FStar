@@ -57,11 +57,11 @@ and j_PostGameCommandFactory__new_0 () : ML int =
 and j_PostGameCommandFactory__s_getInstance_0 () : ML int =
     jdrop (j_PostGameCommandFactory__clinit ());
     (j_PostGameCommandFactory__sget_instance ())
-and j_PostGameCommandFactory__m_addCommands_1__pO (this:int) (p_canvas:int) : ML int =
+and j_PostGameCommandFactory__m_addCommands_1__pO__xCanvas (this:int) (p_canvas:int) : ML int =
   let this = alloc this in
   let p_canvas = alloc p_canvas in
     let l_canvas = alloc !p_canvas in
-    jdrop (jm_addCommands_1__hO (j_MultiPlayerGameFeatureFactory__s_getInstance_0 ()) !l_canvas);
+    jdrop (jm_addCommands_1__hO__xCanvas (j_MultiPlayerGameFeatureFactory__s_getInstance_0 ()) !l_canvas);
     if (!jexc <> 0) then (
       0
     ) else (

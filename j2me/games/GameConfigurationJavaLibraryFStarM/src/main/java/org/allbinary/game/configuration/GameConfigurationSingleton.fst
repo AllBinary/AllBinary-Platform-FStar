@@ -77,11 +77,11 @@ and j_GameConfigurationSingleton__m_getInstanceByName_1__pS (this:int) (p_name:i
 and j_GameConfigurationSingleton__m_getOptionsBasicArrayList_0 (this:int) : ML int =
   let this = alloc this in
     (j_GameConfigurationSingleton__uget_list !this)
-and j_GameConfigurationSingleton__m_add_1__pO (this:int) (p_gameConfiguration:int) : ML int =
+and j_GameConfigurationSingleton__m_add_1__pO__xGameConfiguration (this:int) (p_gameConfiguration:int) : ML int =
   let this = alloc this in
   let p_gameConfiguration = alloc p_gameConfiguration in
     let l_gameConfiguration = alloc !p_gameConfiguration in
-    jdrop (jm_add_1__hO (j_GameConfigurationSingleton__uget_list !this) !l_gameConfiguration);
+    jdrop (jm_add_1__hO__xGameConfiguration (j_GameConfigurationSingleton__uget_list !this) !l_gameConfiguration);
     if (!jexc <> 0) then (
       0
     ) else (

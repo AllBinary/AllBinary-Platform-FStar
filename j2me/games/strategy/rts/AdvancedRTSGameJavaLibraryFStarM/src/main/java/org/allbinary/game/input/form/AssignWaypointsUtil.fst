@@ -68,7 +68,7 @@ and j_AssignWaypointsUtil__new_0 () : ML int =
 and j_AssignWaypointsUtil__s_getInstance_0 () : ML int =
     jdrop (j_AssignWaypointsUtil__clinit ());
     (j_AssignWaypointsUtil__sget_instance ())
-and j_AssignWaypointsUtil__m_set_2__pOO (this:int) (p_unitLayer:int) (p_ownerAdvancedRTSGameLayer:int) : ML int =
+and j_AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer (this:int) (p_unitLayer:int) (p_ownerAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_unitLayer = alloc p_unitLayer in
   let p_ownerAdvancedRTSGameLayer = alloc p_ownerAdvancedRTSGameLayer in
@@ -90,15 +90,15 @@ and j_AssignWaypointsUtil__m_set_2__pOO (this:int) (p_unitLayer:int) (p_ownerAdv
             ));
             (
               let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-              let jfirst_N79143 = alloc true in
+              let jfirst_N79158 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N79143 then (
+                      (if not !jfirst_N79158 then (
                         l_index := (ji (jw (!l_index - 1)))
                       ));
-                      jfirst_N79143 := false;
+                      jfirst_N79158 := false;
                       (if not (!l_index >= 0) then (
                         raise JBreak
                       ));
@@ -106,7 +106,7 @@ and j_AssignWaypointsUtil__m_set_2__pOO (this:int) (p_unitLayer:int) (p_ownerAdv
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_setRtsLayer_1__hO (j_AssignWaypointsUtil__uget_WAYPOINT_EVENT !this) !l_ownedWaypointLayer);
+                      jdrop (jm_setRtsLayer_1__hO__xRTSLayer (j_AssignWaypointsUtil__uget_WAYPOINT_EVENT !this) !l_ownedWaypointLayer);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -128,7 +128,7 @@ and j_AssignWaypointsUtil__m_set_2__pOO (this:int) (p_unitLayer:int) (p_ownerAdv
               raise JBreak
             ));
             (if (!l_waypointLayer <> (j_NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER ())) then (
-              jdrop (jm_setRtsLayer_1__hO (j_AssignWaypointsUtil__uget_WAYPOINT_EVENT !this) !l_waypointLayer);
+              jdrop (jm_setRtsLayer_1__hO__xPathFindingLayerInterface (j_AssignWaypointsUtil__uget_WAYPOINT_EVENT !this) !l_waypointLayer);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));

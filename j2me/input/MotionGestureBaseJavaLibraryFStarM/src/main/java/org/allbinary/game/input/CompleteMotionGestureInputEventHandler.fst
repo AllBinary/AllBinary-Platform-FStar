@@ -64,14 +64,14 @@ and j_CompleteMotionGestureInputEventHandler__new_0 () : ML int =
     ) else (
       !this
     )
-and j_CompleteMotionGestureInputEventHandler__m_addListener_1__pO (this:int) (p_completeMotionGestureInputEventListener:int) : ML int =
+and j_CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener (this:int) (p_completeMotionGestureInputEventListener:int) : ML int =
   let this = alloc this in
   let p_completeMotionGestureInputEventListener = alloc p_completeMotionGestureInputEventListener in
   let jres = alloc 0 in
   (try jres := (
     let l_completeMotionGestureInputEventListener = alloc !p_completeMotionGestureInputEventListener in
-    (if ((jm_contains_1__hO (j_CompleteMotionGestureInputEventHandler__uget_list !this) !l_completeMotionGestureInputEventListener) = 0) then (
-      jdrop (jm_add_1__hO (j_CompleteMotionGestureInputEventHandler__uget_list !this) !l_completeMotionGestureInputEventListener);
+    (if ((jm_contains_1__hO__xCompleteMotionGestureInputEventListener (j_CompleteMotionGestureInputEventHandler__uget_list !this) !l_completeMotionGestureInputEventListener) = 0) then (
+      jdrop (jm_add_1__hO__xCompleteMotionGestureInputEventListener (j_CompleteMotionGestureInputEventHandler__uget_list !this) !l_completeMotionGestureInputEventListener);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -92,22 +92,22 @@ and j_CompleteMotionGestureInputEventHandler__m_removeAllListeners_0 (this:int) 
         0
       )
     )
-and j_CompleteMotionGestureInputEventHandler__m_removeListener_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (jm_remove_1__hO (j_CompleteMotionGestureInputEventHandler__uget_list !this) !l_eventListenerInterface);
+    jdrop (jm_remove_1__hO__xEventListenerInterface (j_CompleteMotionGestureInputEventHandler__uget_list !this) !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BasicEventHandler__m_removeListener_1__hO !this !l_eventListenerInterface);
+      jdrop (j_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface !this !l_eventListenerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -130,7 +130,7 @@ and j_CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO (this:int) (p_ev
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_onCompleteMotionGestureInputEvent_1__hO !l_completeMotionGestureInputEventListener !l_eventObject);
+                      jdrop (jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent !l_completeMotionGestureInputEventListener !l_eventObject);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -160,21 +160,21 @@ and j_CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO (this:int) (p_ev
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BasicEventHandler__m_fireEvent_1__hO !this !l_eventObject);
+      jdrop (j_BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject !this !l_eventObject);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_CompleteMotionGestureInputEventHandler__m_process_2__pOO (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
+and j_CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventObject = alloc !p_eventObject in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
     let l_completeMotionGestureInputEventListenerInterface = alloc !l_eventListenerInterface in
-    jdrop (jm_onCompleteMotionGestureInputEvent_1__hO !l_completeMotionGestureInputEventListenerInterface !l_eventObject);
+    jdrop (jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent !l_completeMotionGestureInputEventListenerInterface !l_eventObject);
     if (!jexc <> 0) then (
       0
     ) else (

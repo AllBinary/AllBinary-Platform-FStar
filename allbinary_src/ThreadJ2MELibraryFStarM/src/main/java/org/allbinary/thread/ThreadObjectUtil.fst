@@ -49,7 +49,7 @@ and j_ThreadObjectUtil__new_0 () : ML int =
 and j_ThreadObjectUtil__s_getInstance_0 () : ML int =
     jdrop (j_ThreadObjectUtil__clinit ());
     (j_ThreadObjectUtil__sget_instance ())
-and j_ThreadObjectUtil__m_notifyObject_1__pO (this:int) (p_anyType:int) : ML int =
+and j_ThreadObjectUtil__m_notifyObject_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
@@ -59,7 +59,7 @@ and j_ThreadObjectUtil__m_notifyObject_1__pO (this:int) (p_anyType:int) : ML int
     ) else (
       0
     )
-and j_ThreadObjectUtil__m_waitObject_1__pO (this:int) (p_anyType:int) : ML int =
+and j_ThreadObjectUtil__m_waitObject_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
@@ -69,19 +69,19 @@ and j_ThreadObjectUtil__m_waitObject_1__pO (this:int) (p_anyType:int) : ML int =
     ) else (
       0
     )
-and j_ThreadObjectUtil__m_waitObjectFor_2__pOL (this:int) (p_anyType:int) (p_delay:int) : ML int =
+and j_ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long (this:int) (p_anyType:int) (p_delay:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let p_delay = alloc p_delay in
     let l_anyType = alloc !p_anyType in
     let l_delay = alloc !p_delay in
-    jdrop (jm_waitFor_2__hOL (j_TsUtil__s_getInstance_0 ()) !l_anyType !l_delay);
+    jdrop (jm_waitFor_2__hOL__xAny_long (j_TsUtil__s_getInstance_0 ()) !l_anyType !l_delay);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ThreadObjectUtil__m_processThread_1__pO (this:int) (p_runnable:int) : ML int =
+and j_ThreadObjectUtil__m_processThread_1__pO__xRunnable (this:int) (p_runnable:int) : ML int =
   let this = alloc this in
   let p_runnable = alloc p_runnable in
     let l_runnable = alloc !p_runnable in

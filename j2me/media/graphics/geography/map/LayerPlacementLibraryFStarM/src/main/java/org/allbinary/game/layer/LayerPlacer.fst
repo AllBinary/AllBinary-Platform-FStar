@@ -59,7 +59,7 @@ and j_LayerPlacer__new_2 (p_layerInterfaceVisitor:int) (p_dimension:int) : ML in
     ) else (
       !this
     )
-and j_LayerPlacer__m_processList_1__pO (this:int) (p_list:int) : ML int =
+and j_LayerPlacer__m_processList_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -70,15 +70,15 @@ and j_LayerPlacer__m_processList_1__pO (this:int) (p_list:int) : ML int =
       let l_layerPlacementInterface = alloc 0 in
       (
         let l_index = alloc 0 in
-        let jfirst_N70008 = alloc true in
+        let jfirst_N70066 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N70008 then (
+                (if not !jfirst_N70066 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N70008 := false;
+                jfirst_N70066 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -86,7 +86,7 @@ and j_LayerPlacer__m_processList_1__pO (this:int) (p_list:int) : ML int =
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_process_1__hO !this !l_layerPlacementInterface);
+                jdrop (jm_process_1__hO__xLayerPlacementInterface !this !l_layerPlacementInterface);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -102,11 +102,11 @@ and j_LayerPlacer__m_processList_1__pO (this:int) (p_list:int) : ML int =
         0
       )
     )
-and j_LayerPlacer__m_process_1__pO (this:int) (p_layerPlacementInterface:int) : ML int =
+and j_LayerPlacer__m_process_1__pO__xLayerPlacementInterface (this:int) (p_layerPlacementInterface:int) : ML int =
   let this = alloc this in
   let p_layerPlacementInterface = alloc p_layerPlacementInterface in
     let l_layerPlacementInterface = alloc !p_layerPlacementInterface in
-    let l_relativePoint = alloc (jm_getPoint_1__hO !this !l_layerPlacementInterface) in
+    let l_relativePoint = alloc (jm_getPoint_1__hO__xLayerPlacementInterface !this !l_layerPlacementInterface) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -130,13 +130,13 @@ and j_LayerPlacer__m_process_1__pO (this:int) (p_layerPlacementInterface:int) : 
             let l_layerInterface = alloc 0 in
             (try (
               let rec jloop1 () : ML unit =
-                if (jm_hasMoreElements_1__hO (j_LayerPlacer__uget_enumerationUtil !this) !l_enumeration <> 0) then (
+                if (jm_hasMoreElements_1__hO__xEnumeration (j_LayerPlacer__uget_enumerationUtil !this) !l_enumeration <> 0) then (
                   (
-                    l_point := (jm_nextElement_1__hO (j_LayerPlacer__uget_enumerationUtil !this) !l_enumeration);
+                    l_point := (jm_nextElement_1__hO__xEnumeration (j_LayerPlacer__uget_enumerationUtil !this) !l_enumeration);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    l_layerHashtable := (jm_get_1__hO !l_hashtable !l_point);
+                    l_layerHashtable := (jm_get_1__hO__xGPoint !l_hashtable !l_point);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -152,11 +152,11 @@ and j_LayerPlacer__m_process_1__pO (this:int) (p_layerPlacementInterface:int) : 
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    l_layerInterface := (jm_getNexInstance_4__hOIII !l_layerInterfaceFactory !l_layerHashtable !l_x !l_y !l_z);
+                    l_layerInterface := (jm_getNexInstance_4__hOIII__xABHashtable_int_int_int !l_layerInterfaceFactory !l_layerHashtable !l_x !l_y !l_z);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_visit_1__hO (j_LayerPlacer__uget_layerInterfaceVisitor !this) !l_layerInterface);
+                    jdrop (jm_visit_1__hO__xAllBinaryLayer (j_LayerPlacer__uget_layerInterfaceVisitor !this) !l_layerInterface);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))
@@ -174,7 +174,7 @@ and j_LayerPlacer__m_process_1__pO (this:int) (p_layerPlacementInterface:int) : 
         )
       )
     )
-and j_LayerPlacer__m_getPoint_1__pO (this:int) (p_layerPlacementInterface:int) : ML int =
+and j_LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface (this:int) (p_layerPlacementInterface:int) : ML int =
   let this = alloc this in
   let p_layerPlacementInterface = alloc p_layerPlacementInterface in
     let l_layerPlacementInterface = alloc !p_layerPlacementInterface in

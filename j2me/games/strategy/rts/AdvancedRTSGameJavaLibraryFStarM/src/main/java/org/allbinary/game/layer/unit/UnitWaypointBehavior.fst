@@ -145,7 +145,7 @@ and j_UnitWaypointBehavior__m_initRange_1__pI (this:int) (p_weaponRange:int) : M
     let l_weaponRange = alloc !p_weaponRange in
     jdrop (j_UnitWaypointBehavior__uset_longWeaponRange !this (jidiv !l_weaponRange 2));
     0
-and j_UnitWaypointBehavior__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_UnitWaypointBehavior__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -155,7 +155,7 @@ and j_UnitWaypointBehavior__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML 
     ) else (
       0
     )
-and j_UnitWaypointBehavior__m_onWaypointEvent_1__pO (this:int) (p_event:int) : ML int =
+and j_UnitWaypointBehavior__m_onWaypointEvent_1__pO__xRTSLayerEvent (this:int) (p_event:int) : ML int =
   let this = alloc this in
   let p_event = alloc p_event in
   let jres = alloc 0 in
@@ -170,13 +170,13 @@ and j_UnitWaypointBehavior__m_onWaypointEvent_1__pO (this:int) (p_event:int) : M
         0
       ) else (
         (if (jm_isSelected_0 (j_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer !this) <> 0) then (
-          jdrop (jm_addWaypointFromUser_1__hO !this !l_advancedRTSGameLayer);
+          jdrop (jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer !this !l_advancedRTSGameLayer);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
         ) else (
           (if (jm_shouldAddWaypointFromBuilding_0 !l_advancedRTSGameLayer <> 0) then (
-            jdrop (jm_addWaypointFromBuilding_1__hO !this !l_advancedRTSGameLayer);
+            jdrop (jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer !this !l_advancedRTSGameLayer);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -187,19 +187,19 @@ and j_UnitWaypointBehavior__m_onWaypointEvent_1__pO (this:int) (p_event:int) : M
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitWaypointBehavior__m_addWaypointFromUser_1__pO (this:int) (p_advancedRTSGameLayer:int) : ML int =
+and j_UnitWaypointBehavior__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer (this:int) (p_advancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_advancedRTSGameLayer = alloc p_advancedRTSGameLayer in
     let l_advancedRTSGameLayer = alloc !p_advancedRTSGameLayer in
     0
-and j_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO (this:int) (p_advancedRTSGameLayer:int) : ML int =
+and j_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO__xAdvancedRTSGameLayer (this:int) (p_advancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_advancedRTSGameLayer = alloc p_advancedRTSGameLayer in
   let jres = alloc 0 in
   (try jres := (
     let l_advancedRTSGameLayer = alloc !p_advancedRTSGameLayer in
     (if (if (!l_advancedRTSGameLayer = (jm_getWaypointLayer_0 (j_PrimaryWaypointHelper__s_getInstance_0 ()))) then true else ((jm_getParentLayer_0 !l_advancedRTSGameLayer) = (jm_getParentLayer_0 (j_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer !this)))) then (
-      (if ((jm_contains_1__hO (j_UnitWaypointBehavior__uget_targetList !this) !l_advancedRTSGameLayer) = 0) then (
+      (if ((jm_contains_1__hO__xAdvancedRTSGameLayer (j_UnitWaypointBehavior__uget_targetList !this) !l_advancedRTSGameLayer) = 0) then (
         jdrop (jm_addWaypointFromBuilding_2__hOO (jgetf_waypointLogHelperP (j_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer !this)) (j_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer !this) !l_advancedRTSGameLayer);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
@@ -210,7 +210,7 @@ and j_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO (this:int) (p_advanc
             (jres := 0; raise JRet)
           ))
         ));
-        jdrop (jm_add_1__hO (j_UnitWaypointBehavior__uget_targetList !this) !l_advancedRTSGameLayer);
+        jdrop (jm_add_1__hO__xAdvancedRTSGameLayer (j_UnitWaypointBehavior__uget_targetList !this) !l_advancedRTSGameLayer);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -226,7 +226,7 @@ and j_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO (this:int) (p_advanc
 and j_UnitWaypointBehavior__m_isWaypointListEmptyOrOnlyTargets_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_UnitWaypointBehavior__m_insertWaypoint_2__pIO (this:int) (p_index:int) (p_rtsLayer:int) : ML int =
+and j_UnitWaypointBehavior__m_insertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer (this:int) (p_index:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_rtsLayer = alloc p_rtsLayer in
@@ -234,7 +234,7 @@ and j_UnitWaypointBehavior__m_insertWaypoint_2__pIO (this:int) (p_index:int) (p_
   (try jres := (
     let l_index = alloc !p_index in
     let l_rtsLayer = alloc !p_rtsLayer in
-    if (jm_canInsertWaypoint_2__hIO !this !l_index !l_rtsLayer <> 0) then (
+    if (jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer !this !l_index !l_rtsLayer <> 0) then (
       jdrop (jm_insertWaypoint_4__hOIOS (jgetf_waypointLogHelperP (j_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer !this)) (j_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer !this) !l_index !l_rtsLayer (jm_getName_0 !this));
       if (!jexc <> 0) then (
         0
@@ -245,7 +245,7 @@ and j_UnitWaypointBehavior__m_insertWaypoint_2__pIO (this:int) (p_index:int) (p_
             (jres := 0; raise JRet)
           ))
         ));
-        jdrop (jm_addAt_2__hIO (j_UnitWaypointBehavior__uget_targetList !this) !l_index !l_rtsLayer);
+        jdrop (jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer (j_UnitWaypointBehavior__uget_targetList !this) !l_index !l_rtsLayer);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -285,7 +285,7 @@ and j_UnitWaypointBehavior__m_move_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO (this:int) (p_pathsList:int) : ML int =
+and j_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO__xBasicArrayList (this:int) (p_pathsList:int) : ML int =
   let this = alloc this in
   let p_pathsList = alloc p_pathsList in
   let jres = alloc 0 in
@@ -300,11 +300,11 @@ and j_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO (this:int)
         0
       ) else (
         (if (!l_size > 0) then (
-          let l_geographicMapCellPositionBasicArrayList = alloc (jm_getRandom_1__hO (j_BasicArrayListUtil__s_getInstance_0 ()) !l_pathsList) in
+          let l_geographicMapCellPositionBasicArrayList = alloc (jm_getRandom_1__hO__xBasicArrayList (j_BasicArrayListUtil__s_getInstance_0 ()) !l_pathsList) in
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          jdrop (jm_setGeographicMapCellHistoryPath_1__hO !this !l_geographicMapCellPositionBasicArrayList);
+          jdrop (jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList !this !l_geographicMapCellPositionBasicArrayList);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -314,7 +314,7 @@ and j_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO (this:int)
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO (this:int) (p_geographicMapCellPositionBasicArrayList:int) : ML int =
+and j_UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList (this:int) (p_geographicMapCellPositionBasicArrayList:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPositionBasicArrayList = alloc p_geographicMapCellPositionBasicArrayList in
   let jres = alloc 0 in
@@ -350,7 +350,7 @@ and j_UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO (this:int) (
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO (this:int) (p_index:int) (p_rtsLayer:int) : ML int =
+and j_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer (this:int) (p_index:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_rtsLayer = alloc p_rtsLayer in
@@ -361,7 +361,7 @@ and j_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO (this:int) (p_index:int) 
     (if ((jm_size_0 (j_UnitWaypointBehavior__uget_targetList !this)) > 4) then (
       ()
     ) else (
-      (if (jm_contains_1__hO (j_UnitWaypointBehavior__uget_targetList !this) !l_rtsLayer <> 0) then (
+      (if (jm_contains_1__hO__xCollidableDestroyableDamageableLayer (j_UnitWaypointBehavior__uget_targetList !this) !l_rtsLayer <> 0) then (
         ()
       ) else (
         (jres := 1; raise JRet)
@@ -370,14 +370,14 @@ and j_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO (this:int) (p_index:int) 
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitWaypointBehavior__m_addBuildingChase_2__pOO (this:int) (p_allbinaryLayer:int) (p_cellPosition:int) : ML int =
+and j_UnitWaypointBehavior__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this:int) (p_allbinaryLayer:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayer = alloc p_allbinaryLayer in
   let p_cellPosition = alloc p_cellPosition in
     let l_allbinaryLayer = alloc !p_allbinaryLayer in
     let l_cellPosition = alloc !p_cellPosition in
     0
-and j_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO (this:int) (p_buildingLayer:int) : ML int =
+and j_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO__xBuildingLayer (this:int) (p_buildingLayer:int) : ML int =
   let this = alloc this in
   let p_buildingLayer = alloc p_buildingLayer in
   let jres = alloc 0 in
@@ -391,21 +391,21 @@ and j_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO (this:int) (p_buildingL
       if (!jexc <> 0) then (
         0
       ) else (
-        (if (jm_contains_1__hO !l_list !l_geographicMapCellPosition <> 0) then (
+        (if (jm_contains_1__hO__xGeographicMapCellPosition !l_list !l_geographicMapCellPosition <> 0) then (
           (if (jm_insertWaypoint_2__hIO !this 0 (j_UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER !this) <> 0) then (
             jdrop (jm_moveAwayFromBuilding_1__hO (jgetf_waypointLogHelperP (j_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer !this)) (j_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer !this));
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            jdrop (jm_setCurrentTargetLayerInterface_1__hO !this (j_UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER !this));
+            jdrop (jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer !this (j_UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER !this));
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            let l_pathsList = alloc (jm_getMoveOutOfBuildAreaPath_1__hO !l_buildingLayer !l_geographicMapCellPosition) in
+            let l_pathsList = alloc (jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition !l_buildingLayer !l_geographicMapCellPosition) in
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            jdrop (jm_setClosestGeographicMapCellHistory_1__hO (j_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer !this) !l_pathsList);
+            jdrop (jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList (j_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer !this) !l_pathsList);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -516,7 +516,7 @@ and j_UnitWaypointBehavior__m_setMovingFromStopped_1__pZ (this:int) (p_movingFro
     let l_movingFromStopped = alloc !p_movingFromStopped in
     jdrop (j_UnitWaypointBehavior__uset_movingFromStopped !this !l_movingFromStopped);
     0
-and j_UnitWaypointBehavior__m_setWaypointPathsList_1__pO (this:int) (p_waypointPathsList:int) : ML int =
+and j_UnitWaypointBehavior__m_setWaypointPathsList_1__pO__xBasicArrayList (this:int) (p_waypointPathsList:int) : ML int =
   let this = alloc this in
   let p_waypointPathsList = alloc p_waypointPathsList in
     let l_waypointPathsList = alloc !p_waypointPathsList in
@@ -540,7 +540,7 @@ and j_UnitWaypointBehavior__m_isTrackingWaypoint_0 (this:int) : ML int =
 and j_UnitWaypointBehavior__m_getPossibleTargetList_0 (this:int) : ML int =
   let this = alloc this in
     (j_UnitWaypointBehavior__uget_possibleTargetList !this)
-and j_UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO (this:int) (p_lastPathGeographicMapCellPosition:int) : ML int =
+and j_UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this:int) (p_lastPathGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_lastPathGeographicMapCellPosition = alloc p_lastPathGeographicMapCellPosition in
     let l_lastPathGeographicMapCellPosition = alloc !p_lastPathGeographicMapCellPosition in
@@ -549,7 +549,7 @@ and j_UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO (this:i
 and j_UnitWaypointBehavior__m_getLastPathGeographicMapCellPosition_0 (this:int) : ML int =
   let this = alloc this in
     (j_UnitWaypointBehavior__uget_lastPathGeographicMapCellPosition !this)
-and j_UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO (this:int) (p_currentPathGeographicMapCellPosition:int) : ML int =
+and j_UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this:int) (p_currentPathGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_currentPathGeographicMapCellPosition = alloc p_currentPathGeographicMapCellPosition in
     let l_currentPathGeographicMapCellPosition = alloc !p_currentPathGeographicMapCellPosition in
@@ -558,7 +558,7 @@ and j_UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO (thi
 and j_UnitWaypointBehavior__m_getCurrentPathGeographicMapCellPosition_0 (this:int) : ML int =
   let this = alloc this in
     (j_UnitWaypointBehavior__uget_currentPathGeographicMapCellPosition !this)
-and j_UnitWaypointBehavior__m_setSensorAction_1__pO (this:int) (p_sensorAction:int) : ML int =
+and j_UnitWaypointBehavior__m_setSensorAction_1__pO__xSensorAction (this:int) (p_sensorAction:int) : ML int =
   let this = alloc this in
   let p_sensorAction = alloc p_sensorAction in
     let l_sensorAction = alloc !p_sensorAction in
@@ -567,7 +567,7 @@ and j_UnitWaypointBehavior__m_setSensorAction_1__pO (this:int) (p_sensorAction:i
 and j_UnitWaypointBehavior__m_getSensorAction_0 (this:int) : ML int =
   let this = alloc this in
     (j_UnitWaypointBehavior__uget_sensorAction !this)
-and j_UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO (this:int) (p_currentTargetLayerInterface:int) : ML int =
+and j_UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO__xCollidableDestroyableDamageableLayer (this:int) (p_currentTargetLayerInterface:int) : ML int =
   let this = alloc this in
   let p_currentTargetLayerInterface = alloc p_currentTargetLayerInterface in
     let l_currentTargetLayerInterface = alloc !p_currentTargetLayerInterface in

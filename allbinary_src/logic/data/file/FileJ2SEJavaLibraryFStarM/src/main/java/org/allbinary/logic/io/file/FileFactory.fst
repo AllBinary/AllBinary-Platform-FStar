@@ -62,13 +62,13 @@ and j_FileFactory__m_getInstance_1__pS (this:int) (p_filePath:int) : ML int =
   let p_filePath = alloc p_filePath in
     let l_filePath = alloc !p_filePath in
     (j_AbFile__s_createAbFileFromRawPath_1__hS !l_filePath)
-and j_FileFactory__m_getInstance_2__pOS (this:int) (p_file:int) (p_childFilePath:int) : ML int =
+and j_FileFactory__m_getInstance_2__pOS__xAbFile_String (this:int) (p_file:int) (p_childFilePath:int) : ML int =
   let this = alloc this in
   let p_file = alloc p_file in
   let p_childFilePath = alloc p_childFilePath in
     let l_file = alloc !p_file in
     let l_childFilePath = alloc !p_childFilePath in
-    (j_AbFile__s_createAbFileWithChild_2__hOS !l_file !l_childFilePath)
+    (j_AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String !l_file !l_childFilePath)
 and j_FileFactory__m_isFile_1__pS (this:int) (p_path:int) : ML int =
   let this = alloc this in
   let p_path = alloc p_path in

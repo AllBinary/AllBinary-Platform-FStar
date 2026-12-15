@@ -126,7 +126,7 @@ and j_TextNotificationUtil__m_fire_1__pS (this:int) (p_message:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_fireEvent_1__hO (j_TextNotificationUtil__uget_gameNotificationEventHandler !this) !l_gameNotificationEvent);
+      jdrop (jm_fireEvent_1__hO__xGameNotificationEvent (j_TextNotificationUtil__uget_gameNotificationEventHandler !this) !l_gameNotificationEvent);
       if (!jexc <> 0) then (
         0
       ) else (

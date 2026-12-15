@@ -87,7 +87,7 @@ and j_CollidableWeaponBehavior__new_1 (p_collidable:int) : ML int =
     ) else (
       !this
     )
-and j_CollidableWeaponBehavior__m_init_1__pO (this:int) (p_sourceLayerInterface:int) : ML int =
+and j_CollidableWeaponBehavior__m_init_1__pO__xAllBinaryLayer (this:int) (p_sourceLayerInterface:int) : ML int =
   let this = alloc this in
   let p_sourceLayerInterface = alloc p_sourceLayerInterface in
     let l_sourceLayerInterface = alloc !p_sourceLayerInterface in
@@ -95,14 +95,14 @@ and j_CollidableWeaponBehavior__m_init_1__pO (this:int) (p_sourceLayerInterface:
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setOwnerLayerInterface_1__hO (j_CollidableWeaponBehavior__uget_collisionHelper !this) !l_sourceLayerInterface);
+      jdrop (jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer (j_CollidableWeaponBehavior__uget_collisionHelper !this) !l_sourceLayerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_CollidableWeaponBehavior__m_isCollision_2__pOO (this:int) (p_ownerLayer:int) (p_collisionLayer:int) : ML int =
+and j_CollidableWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this:int) (p_ownerLayer:int) (p_collisionLayer:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collisionLayer = alloc p_collisionLayer in
@@ -110,28 +110,28 @@ and j_CollidableWeaponBehavior__m_isCollision_2__pOO (this:int) (p_ownerLayer:in
   (try jres := (
     let l_ownerLayer = alloc !p_ownerLayer in
     let l_collisionLayer = alloc !p_collisionLayer in
-    (if (jm_isCollidable_1__hO (j_CollidableWeaponBehavior__uget_collisionHelper !this) !l_collisionLayer <> 0) then (
+    (if (jm_isCollidable_1__hO__xCollidableCompositeLayer (j_CollidableWeaponBehavior__uget_collisionHelper !this) !l_collisionLayer <> 0) then (
       (if ((jr_aget (jm_getGroupInterface_0 !l_ownerLayer) 0) <> (jr_aget (jm_getGroupInterface_0 !l_collisionLayer) 0)) then (
-        (jres := (j_CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO !this !l_ownerLayer !l_collisionLayer); raise JRet)
+        (jres := (j_CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer !this !l_ownerLayer !l_collisionLayer); raise JRet)
       ))
     ));
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CollidableWeaponBehavior__m_collide_2__pOO (this:int) (p_ownerLayer:int) (p_collisionLayer:int) : ML int =
+and j_CollidableWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this:int) (p_ownerLayer:int) (p_collisionLayer:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collisionLayer = alloc p_collisionLayer in
     let l_ownerLayer = alloc !p_ownerLayer in
     let l_collisionLayer = alloc !p_collisionLayer in
-    jdrop (j_CollidableDestroyableDamageableBehavior__m_collide_2__hOO !this !l_ownerLayer !l_collisionLayer);
+    jdrop (j_CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer !this !l_ownerLayer !l_collisionLayer);
     if (!jexc <> 0) then (
       0
     ) else (
       jdrop (j_CollidableWeaponBehavior__uset_collided !this 1);
       0
     )
-and j_CollidableWeaponBehavior__m_isCollisionInterface_2__pOO (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
+and j_CollidableWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collidableInterfaceCompositeInterface = alloc p_collidableInterfaceCompositeInterface in
@@ -139,10 +139,10 @@ and j_CollidableWeaponBehavior__m_isCollisionInterface_2__pOO (this:int) (p_owne
   (try jres := (
     let l_ownerLayer = alloc !p_ownerLayer in
     let l_collidableInterfaceCompositeInterface = alloc !p_collidableInterfaceCompositeInterface in
-    (if (jm_isCollidable_1__hO (j_CollidableWeaponBehavior__uget_collisionHelper !this) !l_collidableInterfaceCompositeInterface <> 0) then (
+    (if (jm_isCollidable_1__hO__xCollidableCompositeLayer (j_CollidableWeaponBehavior__uget_collisionHelper !this) !l_collidableInterfaceCompositeInterface <> 0) then (
       let l_layerInterface = alloc !l_collidableInterfaceCompositeInterface in
       (if ((jr_aget (jm_getGroupInterface_0 !l_ownerLayer) 0) <> (jr_aget (jm_getGroupInterface_0 !l_layerInterface) 0)) then (
-        (if (jm_isCollision_2__hOO (j_CollidableWeaponBehavior__uget_layerCollisionUtil !this) !l_ownerLayer !l_layerInterface <> 0) then (
+        (if (jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer (j_CollidableWeaponBehavior__uget_layerCollisionUtil !this) !l_ownerLayer !l_layerInterface <> 0) then (
           (jres := 1; raise JRet)
         ))
       ))
@@ -150,7 +150,7 @@ and j_CollidableWeaponBehavior__m_isCollisionInterface_2__pOO (this:int) (p_owne
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CollidableWeaponBehavior__m_collideInterface_2__pOO (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
+and j_CollidableWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collidableInterfaceCompositeInterface = alloc p_collidableInterfaceCompositeInterface in
@@ -158,14 +158,14 @@ and j_CollidableWeaponBehavior__m_collideInterface_2__pOO (this:int) (p_ownerLay
     let l_collidableInterfaceCompositeInterface = alloc !p_collidableInterfaceCompositeInterface in
     let l_ownerDamageableInterface = alloc !l_ownerLayer in
     let l_damageableInterface = alloc !l_collidableInterfaceCompositeInterface in
-    jdrop (jm_process_2__hOO (j_CollidableWeaponBehavior__uget_damageUtil !this) !l_ownerDamageableInterface !l_damageableInterface);
+    jdrop (jm_process_2__hOO__xDamageableInterface_DamageableInterface (j_CollidableWeaponBehavior__uget_damageUtil !this) !l_ownerDamageableInterface !l_damageableInterface);
     if (!jexc <> 0) then (
       0
     ) else (
       jdrop (j_CollidableWeaponBehavior__uset_collided !this 1);
       0
     )
-and j_CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in

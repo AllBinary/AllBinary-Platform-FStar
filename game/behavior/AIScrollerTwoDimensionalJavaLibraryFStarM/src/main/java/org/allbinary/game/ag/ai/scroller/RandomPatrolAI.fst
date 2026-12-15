@@ -73,7 +73,7 @@ and j_RandomPatrolAI__m_updateRandomDistance_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_RandomPatrolAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in

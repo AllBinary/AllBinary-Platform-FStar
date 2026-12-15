@@ -44,7 +44,7 @@ and j_OpenGLImageUtilBase__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OpenGLImageUtilBase__m_paint_3__pOOI (this:int) (p_alphaBitmap:int) (p_originalBitmap:int) (p_index:int) : ML int =
+and j_OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int (this:int) (p_alphaBitmap:int) (p_originalBitmap:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_alphaBitmap = alloc p_alphaBitmap in
   let p_originalBitmap = alloc p_originalBitmap in
@@ -58,7 +58,7 @@ and j_OpenGLImageUtilBase__m_paint_3__pOOI (this:int) (p_alphaBitmap:int) (p_ori
     ) else (
       0
     )
-and j_OpenGLImageUtilBase__m_paint_4__pOOIO (this:int) (p_colorBitmap:int) (p_originalBitmap:int) (p_alpha:int) (p_basicColor:int) : ML int =
+and j_OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor (this:int) (p_colorBitmap:int) (p_originalBitmap:int) (p_alpha:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_colorBitmap = alloc p_colorBitmap in
   let p_originalBitmap = alloc p_originalBitmap in
@@ -84,7 +84,7 @@ and j_OpenGLImageUtilBase__m_createImage_1__pS (this:int) (p_name:int) : ML int 
     ) else (
       0
     )
-and j_OpenGLImageUtilBase__m_createImageFromInputStream_1__pO (this:int) (p_inputStream:int) : ML int =
+and j_OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream (this:int) (p_inputStream:int) : ML int =
   let this = alloc this in
   let p_inputStream = alloc p_inputStream in
     let l_inputStream = alloc !p_inputStream in

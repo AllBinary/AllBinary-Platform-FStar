@@ -62,54 +62,54 @@ and j_SpecialGameInput__m_strafeLeft_0 (this:int) : ML int =
 and j_SpecialGameInput__m_strafeRight_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_SpecialGameInput__m_fire_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_SpecialGameInput__m_special1_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_SpecialGameInput__m_special2_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_SpecialGameInput__m_special3_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_SpecialGameInput__m_special4_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_SpecialGameInput__m_special5_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_SpecialGameInput__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_SpecialGameInput__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
     0
-and j_SpecialGameInput__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_SpecialGameInput__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

@@ -81,7 +81,7 @@ and j_Feature__s_add_2__pSO (p_name:int) (p_gameFeature:int) : ML int =
     jdrop (j_Feature__clinit ());
     let l_name = alloc !p_name in
     let l_gameFeature = alloc !p_gameFeature in
-    jdrop (jm_put_2__hSO (j_Feature__sget_hashtable ()) !l_name !l_gameFeature);
+    jdrop (jm_put_2__hSO__xString_Feature (j_Feature__sget_hashtable ()) !l_name !l_gameFeature);
     if (!jexc <> 0) then (
       0
     ) else (

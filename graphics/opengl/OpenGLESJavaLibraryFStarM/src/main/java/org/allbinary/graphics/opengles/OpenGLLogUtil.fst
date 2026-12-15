@@ -59,7 +59,7 @@ and j_OpenGLLogUtil__new_0 () : ML int =
 and j_OpenGLLogUtil__s_getInstance_0 () : ML int =
     jdrop (j_OpenGLLogUtil__clinit ());
     (j_OpenGLLogUtil__sget_instance ())
-and j_OpenGLLogUtil__m_logError_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLLogUtil__m_logError_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let jres = alloc 0 in
@@ -91,7 +91,7 @@ and j_OpenGLLogUtil__m_logError_1__pO (this:int) (p_gl:int) : ML int =
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          jdrop (jm_glGetIntegerv_3__hIAI !l_gl (j_GL10__sget_GL_MAX_TEXTURE_SIZE ()) !l_maxTextureSize 0);
+          jdrop (jm_glGetIntegerv_3__hIAI__xint_intA_int !l_gl (j_GL10__sget_GL_MAX_TEXTURE_SIZE ()) !l_maxTextureSize 0);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
@@ -116,7 +116,7 @@ and j_OpenGLLogUtil__m_logError_1__pO (this:int) (p_gl:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLLogUtil__m_logError_2__pOO (this:int) (p_gl:int) (p_image:int) : ML int =
+and j_OpenGLLogUtil__m_logError_2__pOO__xGL10_Image (this:int) (p_gl:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_image = alloc p_image in
@@ -150,7 +150,7 @@ and j_OpenGLLogUtil__m_logError_2__pOO (this:int) (p_gl:int) (p_image:int) : ML 
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          jdrop (jm_glGetIntegerv_3__hIAI !l_gl (j_GL10__sget_GL_MAX_TEXTURE_SIZE ()) !l_maxTextureSize 0);
+          jdrop (jm_glGetIntegerv_3__hIAI__xint_intA_int !l_gl (j_GL10__sget_GL_MAX_TEXTURE_SIZE ()) !l_maxTextureSize 0);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));

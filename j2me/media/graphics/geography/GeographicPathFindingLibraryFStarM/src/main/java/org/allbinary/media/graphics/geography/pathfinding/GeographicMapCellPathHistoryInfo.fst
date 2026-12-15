@@ -73,7 +73,7 @@ and j_GeographicMapCellPathHistoryInfo__new_0 () : ML int =
 and j_GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0 (this:int) : ML int =
   let this = alloc this in
     (j_GeographicMapCellPathHistoryInfo__uget_previousGeographicMapCellPosition !this)
-and j_GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO (this:int) (p_previousGeographicMapCellPosition:int) : ML int =
+and j_GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this:int) (p_previousGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_previousGeographicMapCellPosition = alloc p_previousGeographicMapCellPosition in
     let l_previousGeographicMapCellPosition = alloc !p_previousGeographicMapCellPosition in
@@ -82,7 +82,7 @@ and j_GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1
 and j_GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosition_0 (this:int) : ML int =
   let this = alloc this in
     (j_GeographicMapCellPathHistoryInfo__uget_previousOnPathGeographicMapCellPosition !this)
-and j_GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO (this:int) (p_previousOnPathGeographicMapCellPosition:int) : ML int =
+and j_GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this:int) (p_previousOnPathGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_previousOnPathGeographicMapCellPosition = alloc p_previousOnPathGeographicMapCellPosition in
     let l_previousOnPathGeographicMapCellPosition = alloc !p_previousOnPathGeographicMapCellPosition in
@@ -91,7 +91,7 @@ and j_GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosi
 and j_GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPosition_0 (this:int) : ML int =
   let this = alloc this in
     (j_GeographicMapCellPathHistoryInfo__uget_nextUnvisitedOnPathGeographicMapCellPosition !this)
-and j_GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO (this:int) (p_nextUnvisitedOnPathGeographicMapCellPosition:int) : ML int =
+and j_GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this:int) (p_nextUnvisitedOnPathGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_nextUnvisitedOnPathGeographicMapCellPosition = alloc p_nextUnvisitedOnPathGeographicMapCellPosition in
     let l_nextUnvisitedOnPathGeographicMapCellPosition = alloc !p_nextUnvisitedOnPathGeographicMapCellPosition in
@@ -100,7 +100,7 @@ and j_GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCel
 and j_GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0 (this:int) : ML int =
   let this = alloc this in
     (j_GeographicMapCellPathHistoryInfo__uget_nextOnPathGeographicMapCellPosition !this)
-and j_GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO (this:int) (p_nextOnPathGeographicMapCellPosition:int) : ML int =
+and j_GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this:int) (p_nextOnPathGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_nextOnPathGeographicMapCellPosition = alloc p_nextOnPathGeographicMapCellPosition in
     let l_nextOnPathGeographicMapCellPosition = alloc !p_nextOnPathGeographicMapCellPosition in
@@ -109,7 +109,7 @@ and j_GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition
 and j_GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosition_0 (this:int) : ML int =
   let this = alloc this in
     (j_GeographicMapCellPathHistoryInfo__uget_nextChosenOnPathGeographicMapCellPosition !this)
-and j_GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO (this:int) (p_nextChosenOnPathGeographicMapCellPosition:int) : ML int =
+and j_GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this:int) (p_nextChosenOnPathGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_nextChosenOnPathGeographicMapCellPosition = alloc p_nextChosenOnPathGeographicMapCellPosition in
     let l_nextChosenOnPathGeographicMapCellPosition = alloc !p_nextChosenOnPathGeographicMapCellPosition in

@@ -63,7 +63,7 @@ and j_LevelLayersFinder__new_0 () : ML int =
 and j_LevelLayersFinder__s_getInstance_0 () : ML int =
     jdrop (j_LevelLayersFinder__clinit ());
     (j_LevelLayersFinder__sget_instance ())
-and j_LevelLayersFinder__m_get_1__pO (this:int) (p_hashtable:int) : ML int =
+and j_LevelLayersFinder__m_get_1__pO__xABHashtable (this:int) (p_hashtable:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
     let l_hashtable = alloc !p_hashtable in
@@ -84,13 +84,13 @@ and j_LevelLayersFinder__m_get_1__pO (this:int) (p_hashtable:int) : ML int =
           let l_cachedIntegerCanBeNull = alloc 0 in
           (try (
             let rec jloop1 () : ML unit =
-              if (jm_hasMoreElements_1__hO (j_LevelLayersFinder__uget_enumerationUtil !this) !l_enumeration <> 0) then (
+              if (jm_hasMoreElements_1__hO__xEnumeration (j_LevelLayersFinder__uget_enumerationUtil !this) !l_enumeration <> 0) then (
                 (
-                  l_layerHashtableCanBeNull := (jm_get_1__hO !l_hashtable (jm_nextElement_1__hO (j_LevelLayersFinder__uget_enumerationUtil !this) !l_enumeration));
+                  l_layerHashtableCanBeNull := (jm_get_1__hO__xAny !l_hashtable (jm_nextElement_1__hO__xEnumeration (j_LevelLayersFinder__uget_enumerationUtil !this) !l_enumeration));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  l_integerCanBeNull := (jm_get_1__hO !l_layerHashtableCanBeNull (j_Layer__sget_ID ()));
+                  l_integerCanBeNull := (jm_get_1__hO__xAny !l_layerHashtableCanBeNull (j_Layer__sget_ID ()));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
@@ -98,8 +98,8 @@ and j_LevelLayersFinder__m_get_1__pO (this:int) (p_hashtable:int) : ML int =
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  (if ((jm_contains_1__hO !l_list !l_cachedIntegerCanBeNull) = 0) then (
-                    jdrop (jm_add_1__hO !l_list !l_cachedIntegerCanBeNull);
+                  (if ((jm_contains_1__hO__xInteger !l_list !l_cachedIntegerCanBeNull) = 0) then (
+                    jdrop (jm_add_1__hO__xInteger !l_list !l_cachedIntegerCanBeNull);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))

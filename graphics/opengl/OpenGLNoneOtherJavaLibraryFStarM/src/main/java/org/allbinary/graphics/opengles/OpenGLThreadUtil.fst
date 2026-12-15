@@ -43,7 +43,7 @@ and j_OpenGLThreadUtil__new_0 () : ML int =
 and j_OpenGLThreadUtil__s_getInstance_0 () : ML int =
     jdrop (j_OpenGLThreadUtil__clinit ());
     (j_OpenGLThreadUtil__sget_instance ())
-and j_OpenGLThreadUtil__m_set_1__pO (this:int) (p_glSurfaceView:int) : ML int =
+and j_OpenGLThreadUtil__m_set_1__pO__xAny (this:int) (p_glSurfaceView:int) : ML int =
   let this = alloc this in
   let p_glSurfaceView = alloc p_glSurfaceView in
     let l_glSurfaceView = alloc !p_glSurfaceView in

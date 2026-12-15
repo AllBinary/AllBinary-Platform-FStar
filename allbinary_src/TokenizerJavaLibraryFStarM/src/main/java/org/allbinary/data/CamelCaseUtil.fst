@@ -63,7 +63,7 @@ and j_CamelCaseUtil__new_0 () : ML int =
 and j_CamelCaseUtil__s_getInstance_0 () : ML int =
     jdrop (j_CamelCaseUtil__clinit ());
     (j_CamelCaseUtil__sget_instance ())
-and j_CamelCaseUtil__m_getAsCamelCase_2__pSO (this:int) (p_string:int) (p_stringBuilder:int) : ML int =
+and j_CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker (this:int) (p_string:int) (p_stringBuilder:int) : ML int =
   let this = alloc this in
   let p_string = alloc p_string in
   let p_stringBuilder = alloc p_stringBuilder in
@@ -85,7 +85,7 @@ and j_CamelCaseUtil__m_getAsCamelCase_2__pSO (this:int) (p_string:int) (p_string
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_getTokensFromString_2__hSO !l_tokenizer !l_string !l_list);
+            jdrop (jm_getTokensFromString_2__hSO__xString_BasicArrayList !l_tokenizer !l_string !l_list);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -96,15 +96,15 @@ and j_CamelCaseUtil__m_getAsCamelCase_2__pSO (this:int) (p_string:int) (p_string
                 let l_word = alloc 0 in
                 (
                   let l_i = alloc 0 in
-                  let jfirst_N68086 = alloc true in
+                  let jfirst_N69269 = alloc true in
                   (try (
                     let rec jloop1 () : ML unit =
                       if true then (
                         (
-                          (if not !jfirst_N68086 then (
+                          (if not !jfirst_N69269 then (
                             l_i := (ji (jw (!l_i + 1)))
                           ));
-                          jfirst_N68086 := false;
+                          jfirst_N69269 := false;
                           (if not (!l_i < !l_size) then (
                             raise JBreak
                           ));

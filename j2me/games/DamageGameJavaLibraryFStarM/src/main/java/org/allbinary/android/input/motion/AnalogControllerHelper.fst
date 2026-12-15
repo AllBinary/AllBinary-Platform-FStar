@@ -75,7 +75,7 @@ and j_AnalogControllerHelper__new_1 (p_reduceTimeFactor:int) : ML int =
     ) else (
       !this
     )
-and j_AnalogControllerHelper__m_right_2__pOI (this:int) (p_collidableDestroyableDamageableLayer:int) (p_xAnalogValue:int) : ML int =
+and j_AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int (this:int) (p_collidableDestroyableDamageableLayer:int) (p_xAnalogValue:int) : ML int =
   let this = alloc this in
   let p_collidableDestroyableDamageableLayer = alloc p_collidableDestroyableDamageableLayer in
   let p_xAnalogValue = alloc p_xAnalogValue in
@@ -93,7 +93,7 @@ and j_AnalogControllerHelper__m_right_2__pOI (this:int) (p_collidableDestroyable
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AnalogControllerHelper__m_left_2__pOI (this:int) (p_collidableDestroyableDamageableLayer:int) (p_xAnalogValue:int) : ML int =
+and j_AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int (this:int) (p_collidableDestroyableDamageableLayer:int) (p_xAnalogValue:int) : ML int =
   let this = alloc this in
   let p_collidableDestroyableDamageableLayer = alloc p_collidableDestroyableDamageableLayer in
   let p_xAnalogValue = alloc p_xAnalogValue in
@@ -111,7 +111,7 @@ and j_AnalogControllerHelper__m_left_2__pOI (this:int) (p_collidableDestroyableD
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AnalogControllerHelper__m_up_2__pOI (this:int) (p_collidableDestroyableDamageableLayer:int) (p_xAnalogValue:int) : ML int =
+and j_AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int (this:int) (p_collidableDestroyableDamageableLayer:int) (p_xAnalogValue:int) : ML int =
   let this = alloc this in
   let p_collidableDestroyableDamageableLayer = alloc p_collidableDestroyableDamageableLayer in
   let p_xAnalogValue = alloc p_xAnalogValue in
@@ -129,7 +129,7 @@ and j_AnalogControllerHelper__m_up_2__pOI (this:int) (p_collidableDestroyableDam
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AnalogControllerHelper__m_down_2__pOI (this:int) (p_collidableDestroyableDamageableLayer:int) (p_xAnalogValue:int) : ML int =
+and j_AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int (this:int) (p_collidableDestroyableDamageableLayer:int) (p_xAnalogValue:int) : ML int =
   let this = alloc this in
   let p_collidableDestroyableDamageableLayer = alloc p_collidableDestroyableDamageableLayer in
   let p_xAnalogValue = alloc p_xAnalogValue in

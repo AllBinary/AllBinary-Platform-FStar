@@ -44,7 +44,7 @@ and j_RandomPatrolAIFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_RandomPatrolAIFactory__m_getInstance_3__pOOO (this:int) (p_hashtable:int) (p_ownerLayerInterface:int) (p_gameInput:int) : ML int =
+and j_RandomPatrolAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (this:int) (p_hashtable:int) (p_ownerLayerInterface:int) (p_gameInput:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
   let p_ownerLayerInterface = alloc p_ownerLayerInterface in

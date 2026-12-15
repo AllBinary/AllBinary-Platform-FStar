@@ -120,7 +120,7 @@ and j_AllBinaryGameLayerManager__m_init_0 (this:int) : ML int =
 and j_AllBinaryGameLayerManager__m_getBackgroundBasicColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameLayerManager__uget_backgroundBasicColor !this)
-and j_AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO (this:int) (p_backgroundBasicColor:int) : ML int =
+and j_AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor (this:int) (p_backgroundBasicColor:int) : ML int =
   let this = alloc this in
   let p_backgroundBasicColor = alloc p_backgroundBasicColor in
     let l_backgroundBasicColor = alloc !p_backgroundBasicColor in
@@ -134,7 +134,7 @@ and j_AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO (this:int) (p_b
 and j_AllBinaryGameLayerManager__m_getForegroundBasicColor_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameLayerManager__uget_foregroundBasicColor !this)
-and j_AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO (this:int) (p_foregroundBasicColor:int) : ML int =
+and j_AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor (this:int) (p_foregroundBasicColor:int) : ML int =
   let this = alloc this in
   let p_foregroundBasicColor = alloc p_foregroundBasicColor in
     let l_foregroundBasicColor = alloc !p_foregroundBasicColor in
@@ -148,13 +148,13 @@ and j_AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO (this:int) (p_f
 and j_AllBinaryGameLayerManager__m_getGameInfo_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameLayerManager__uget_gameInfo !this)
-and j_AllBinaryGameLayerManager__m_setGameInfo_1__pO (this:int) (p_gameInfo:int) : ML int =
+and j_AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo (this:int) (p_gameInfo:int) : ML int =
   let this = alloc this in
   let p_gameInfo = alloc p_gameInfo in
     let l_gameInfo = alloc !p_gameInfo in
     jdrop (j_AllBinaryGameLayerManager__uset_gameInfo !this !l_gameInfo);
     0
-and j_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO (this:int) (p_list:int) : ML int =
+and j_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -190,7 +190,7 @@ and j_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO (this:int) (p_lis
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setLayerProcessorArray_1__hA !this !l_layerProcessorInterfaceArray);
+        jdrop (jm_setLayerProcessorArray_1__hA__xLayerProcessorA !this !l_layerProcessorInterfaceArray);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -198,7 +198,7 @@ and j_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO (this:int) (p_lis
         )
       )
     )
-and j_AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO (this:int) (p_playerGameInputCompositeInterface:int) : ML int =
+and j_AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface (this:int) (p_playerGameInputCompositeInterface:int) : ML int =
   let this = alloc this in
   let p_playerGameInputCompositeInterface = alloc p_playerGameInputCompositeInterface in
     let l_playerGameInputCompositeInterface = alloc !p_playerGameInputCompositeInterface in

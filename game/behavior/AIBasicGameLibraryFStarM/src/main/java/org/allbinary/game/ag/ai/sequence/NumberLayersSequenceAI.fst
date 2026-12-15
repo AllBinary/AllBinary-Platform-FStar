@@ -59,7 +59,7 @@ and j_NumberLayersSequenceAI__new_4 (p_numberOfEnemiesLeft:int) (p_artificialInt
     ) else (
       !this
     )
-and j_NumberLayersSequenceAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -73,7 +73,7 @@ and j_NumberLayersSequenceAI__m_processAI_1__pO (this:int) (p_allBinaryLayerMana
         ))
       ))
     ));
-    jdrop (j_SequenceAI__m_processAI_1__hO !this !l_allBinaryLayerManager);
+    jdrop (j_SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager !this !l_allBinaryLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (

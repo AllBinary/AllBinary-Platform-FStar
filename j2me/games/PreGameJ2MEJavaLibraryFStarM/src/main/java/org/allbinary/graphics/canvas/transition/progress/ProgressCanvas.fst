@@ -146,7 +146,7 @@ and j_ProgressCanvas__new_3 (p_title:int) (p_backgroundBasicColor:int) (p_foregr
     ) else (
       !this
     )
-and j_ProgressCanvas__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ProgressCanvas__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -166,18 +166,18 @@ and j_ProgressCanvas__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML
         )
       )
     )
-and j_ProgressCanvas__m_init_1__pO (this:int) (p_gameMidlet:int) : ML int =
+and j_ProgressCanvas__m_init_1__pO__xAllBinaryMidlet (this:int) (p_gameMidlet:int) : ML int =
   let this = alloc this in
   let p_gameMidlet = alloc p_gameMidlet in
     let l_gameMidlet = alloc !p_gameMidlet in
     jdrop (j_ProgressCanvas__uset_allbinaryMidlet !this !l_gameMidlet);
     0
-and j_ProgressCanvas__m_update_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ProgressCanvas__m_update_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
     0
-and j_ProgressCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_ProgressCanvas__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -413,21 +413,21 @@ and j_ProgressCanvas__m_setValue_1__pI (this:int) (p_value:int) : ML int =
     ) else (
       0
     )
-and j_ProgressCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ProgressCanvas__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_ProgressCanvas__uget_paintable !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_ProgressCanvas__uget_paintable !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ProgressCanvas__m_paint2_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ProgressCanvas__m_paint2_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_ProgressCanvas__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_ProgressCanvas__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -439,7 +439,7 @@ and j_ProgressCanvas__m_paint2_1__pO (this:int) (p_graphics:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_paintXY_3__hOII (j_ProgressCanvas__uget_gauge !this) !l_graphics 0 0);
+          jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_ProgressCanvas__uget_gauge !this) !l_graphics 0 0);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -449,7 +449,7 @@ and j_ProgressCanvas__m_paint2_1__pO (this:int) (p_graphics:int) : ML int =
         )
       )
     )
-and j_ProgressCanvas__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ProgressCanvas__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

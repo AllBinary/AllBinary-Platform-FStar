@@ -54,7 +54,7 @@ and j_NullClip__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NullClip__m_open_4__pOAII (this:int) (p_format:int) (p_data:int) (p_offset:int) (p_bufferSize:int) : ML int =
+and j_NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int (this:int) (p_format:int) (p_data:int) (p_offset:int) (p_bufferSize:int) : ML int =
   let this = alloc this in
   let p_format = alloc p_format in
   let p_data = alloc p_data in
@@ -65,7 +65,7 @@ and j_NullClip__m_open_4__pOAII (this:int) (p_format:int) (p_data:int) (p_offset
     let l_offset = alloc !p_offset in
     let l_bufferSize = alloc !p_bufferSize in
     0
-and j_NullClip__m_open_1__pO (this:int) (p_stream:int) : ML int =
+and j_NullClip__m_open_1__pO__xAudioInputStream (this:int) (p_stream:int) : ML int =
   let this = alloc this in
   let p_stream = alloc p_stream in
     let l_stream = alloc !p_stream in
@@ -152,22 +152,22 @@ and j_NullClip__m_isOpen_0 (this:int) : ML int =
 and j_NullClip__m_getControls_0 (this:int) : ML int =
   let this = alloc this in
     (jr_newArray 0)
-and j_NullClip__m_isControlSupported_1__pO (this:int) (p_control:int) : ML int =
+and j_NullClip__m_isControlSupported_1__pO__xType (this:int) (p_control:int) : ML int =
   let this = alloc this in
   let p_control = alloc p_control in
     let l_control = alloc !p_control in
     0
-and j_NullClip__m_getControl_1__pO (this:int) (p_control:int) : ML int =
+and j_NullClip__m_getControl_1__pO__xType (this:int) (p_control:int) : ML int =
   let this = alloc this in
   let p_control = alloc p_control in
     let l_control = alloc !p_control in
     (j_NullClip__sget_NULL_CONTROL ())
-and j_NullClip__m_addLineListener_1__pO (this:int) (p_listener:int) : ML int =
+and j_NullClip__m_addLineListener_1__pO__xLineListener (this:int) (p_listener:int) : ML int =
   let this = alloc this in
   let p_listener = alloc p_listener in
     let l_listener = alloc !p_listener in
     0
-and j_NullClip__m_removeLineListener_1__pO (this:int) (p_listener:int) : ML int =
+and j_NullClip__m_removeLineListener_1__pO__xLineListener (this:int) (p_listener:int) : ML int =
   let this = alloc this in
   let p_listener = alloc p_listener in
     let l_listener = alloc !p_listener in

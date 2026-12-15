@@ -124,7 +124,7 @@ and j_RaceTrackData__new_7 (p_id:int) (p_cellWidth:int) (p_cellHeight:int) (p_mi
     ) else (
       !this
     )
-and j_RaceTrackData__m_setMapArray_1__pA (this:int) (p_mapArray:int) : ML int =
+and j_RaceTrackData__m_setMapArray_1__pA__xintAA (this:int) (p_mapArray:int) : ML int =
   let this = alloc this in
   let p_mapArray = alloc p_mapArray in
     let l_mapArray = alloc !p_mapArray in
@@ -133,7 +133,7 @@ and j_RaceTrackData__m_setMapArray_1__pA (this:int) (p_mapArray:int) : ML int =
 and j_RaceTrackData__m_getMapArray_0 (this:int) : ML int =
   let this = alloc this in
     (j_RaceTrackData__uget_mapArray !this)
-and j_RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA (this:int) (p_cellTypeIdToGeographicMapCellTypeArray:int) : ML int =
+and j_RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA (this:int) (p_cellTypeIdToGeographicMapCellTypeArray:int) : ML int =
   let this = alloc this in
   let p_cellTypeIdToGeographicMapCellTypeArray = alloc p_cellTypeIdToGeographicMapCellTypeArray in
     let l_cellTypeIdToGeographicMapCellTypeArray = alloc !p_cellTypeIdToGeographicMapCellTypeArray in
@@ -163,7 +163,7 @@ and j_RaceTrackData__m_getCellHeight_0 (this:int) : ML int =
 and j_RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0 (this:int) : ML int =
   let this = alloc this in
     (j_RaceTrackData__uget_overPassGeographicMapCellPositionArray !this)
-and j_RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA (this:int) (p_overPassGeographicMapCellPositionArray:int) : ML int =
+and j_RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA (this:int) (p_overPassGeographicMapCellPositionArray:int) : ML int =
   let this = alloc this in
   let p_overPassGeographicMapCellPositionArray = alloc p_overPassGeographicMapCellPositionArray in
     let l_overPassGeographicMapCellPositionArray = alloc !p_overPassGeographicMapCellPositionArray in
@@ -172,7 +172,7 @@ and j_RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA (this:int
 and j_RaceTrackData__m_getTileSetImage_0 (this:int) : ML int =
   let this = alloc this in
     (j_RaceTrackData__uget_tileSetImage !this)
-and j_RaceTrackData__m_setTileSetImage_1__pO (this:int) (p_tileSetImage:int) : ML int =
+and j_RaceTrackData__m_setTileSetImage_1__pO__xImage (this:int) (p_tileSetImage:int) : ML int =
   let this = alloc this in
   let p_tileSetImage = alloc p_tileSetImage in
     let l_tileSetImage = alloc !p_tileSetImage in
@@ -181,7 +181,7 @@ and j_RaceTrackData__m_setTileSetImage_1__pO (this:int) (p_tileSetImage:int) : M
 and j_RaceTrackData__m_getMiniTileSetImage_0 (this:int) : ML int =
   let this = alloc this in
     (j_RaceTrackData__uget_miniTileSetImage !this)
-and j_RaceTrackData__m_setMiniTileSetImage_1__pO (this:int) (p_miniTileSetImage:int) : ML int =
+and j_RaceTrackData__m_setMiniTileSetImage_1__pO__xImage (this:int) (p_miniTileSetImage:int) : ML int =
   let this = alloc this in
   let p_miniTileSetImage = alloc p_miniTileSetImage in
     let l_miniTileSetImage = alloc !p_miniTileSetImage in
@@ -205,7 +205,7 @@ and j_RaceTrackData__m_setMiniCellHeight_1__pI (this:int) (p_miniCellHeight:int)
     let l_miniCellHeight = alloc !p_miniCellHeight in
     jdrop (j_RaceTrackData__uset_miniCellHeight !this !l_miniCellHeight);
     0
-and j_RaceTrackData__m_setId_1__pO (this:int) (p_id:int) : ML int =
+and j_RaceTrackData__m_setId_1__pO__xInteger (this:int) (p_id:int) : ML int =
   let this = alloc this in
   let p_id = alloc p_id in
     let l_id = alloc !p_id in

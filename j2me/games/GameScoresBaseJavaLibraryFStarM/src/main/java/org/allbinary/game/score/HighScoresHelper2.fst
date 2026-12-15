@@ -55,7 +55,7 @@ and j_HighScoresHelper2__new_0 () : ML int =
     ) else (
       !this
     )
-and j_HighScoresHelper2__m_setSelectedHighScores_1__pO (this:int) (p_selectedHighScores:int) : ML int =
+and j_HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores (this:int) (p_selectedHighScores:int) : ML int =
   let this = alloc this in
   let p_selectedHighScores = alloc p_selectedHighScores in
     let l_selectedHighScores = alloc !p_selectedHighScores in
@@ -64,11 +64,11 @@ and j_HighScoresHelper2__m_setSelectedHighScores_1__pO (this:int) (p_selectedHig
 and j_HighScoresHelper2__m_getSelectedHighScores_0 (this:int) : ML int =
   let this = alloc this in
     (j_HighScoresHelper2__uget_selectedHighScores !this)
-and j_HighScoresHelper2__m_setHighScoresArray_1__pA (this:int) (p_highScoresArrayP:int) : ML int =
+and j_HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA (this:int) (p_highScoresArrayP:int) : ML int =
   let this = alloc this in
   let p_highScoresArrayP = alloc p_highScoresArrayP in
     let l_highScoresArrayP = alloc !p_highScoresArrayP in
-    jdrop (j_HighScoresHelperBase__m_setHighScoresArray_1__hA !this !l_highScoresArrayP);
+    jdrop (j_HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA !this !l_highScoresArrayP);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -120,7 +120,7 @@ and j_HighScoresHelper2__m_selectHighScores_0 (this:int) : ML int =
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_setSelectedHighScores_1__hO !this !l_highScores);
+            jdrop (jm_setSelectedHighScores_1__hO__xHighScores !this !l_highScores);
             if (!jexc <> 0) then (
               0
             ) else (

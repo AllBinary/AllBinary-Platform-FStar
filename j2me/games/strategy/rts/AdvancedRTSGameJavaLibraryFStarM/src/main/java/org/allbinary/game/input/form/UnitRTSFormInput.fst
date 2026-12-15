@@ -83,11 +83,11 @@ and j_UnitRTSFormInput__new_1 (p_groupInterface:int) : ML int =
     ) else (
       !this
     )
-and j_UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
-    jdrop (j_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO !this !l_allBinaryGameLayerManager);
+    jdrop (j_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager !this !l_allBinaryGameLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -109,7 +109,7 @@ and j_UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBi
         )
       )
     )
-and j_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_item:int) (p_itemIndex:int) : ML int =
+and j_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_item:int) (p_itemIndex:int) : ML int =
   let this = alloc this in
   let p_associatedRtsLayer = alloc p_associatedRtsLayer in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
@@ -123,7 +123,7 @@ and j_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this:int) (p_associated
     let l_layerManager = alloc !p_layerManager in
     let l_item = alloc !p_item in
     let l_itemIndex = alloc !p_itemIndex in
-    jdrop (j_RTSFormInput__m_process_1__hO !this !l_layerManager);
+    jdrop (j_RTSFormInput__m_process_1__hO__xAllBinaryLayerManager !this !l_layerManager);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -142,7 +142,7 @@ and j_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this:int) (p_associated
             0
           ) else (
             (if ((jr_aget (j_UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray !this) !l_itemIndex) = (j_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ())) then (
-              jdrop (jr_aset (j_UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray !this) !l_itemIndex (jm_getInstance_3__hOOO !this !l_layerManager !l_item !l_geographicMapCellPosition));
+              jdrop (jr_aset (j_UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray !this) !l_itemIndex (jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition !this !l_layerManager !l_item !l_geographicMapCellPosition));
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ))
@@ -164,7 +164,7 @@ and j_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this:int) (p_associated
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));
-              jdrop (jm_update_1__hO (jgetf_geographicMapCellPositionAreaBase !l_positionedLayer) !l_geographicMapInterface);
+              jdrop (jm_update_1__hO__xBasicGeographicMap (jgetf_geographicMapCellPositionAreaBase !l_positionedLayer) !l_geographicMapInterface);
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ))
@@ -181,7 +181,7 @@ and j_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this:int) (p_associated
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  jdrop (jm_attemptBuild_5__hOOOOI !this !l_associatedRtsLayer2 !l_rtsPlayerLayerInterface !l_layerManager !l_rtsLayer !l_itemIndex);
+                  jdrop (jm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int !this !l_associatedRtsLayer2 !l_rtsPlayerLayerInterface !l_layerManager !l_rtsLayer !l_itemIndex);
                   if (!jexc <> 0) then (
                     0
                   ) else (
@@ -196,7 +196,7 @@ and j_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI (this:int) (p_associated
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitRTSFormInput__m_attemptBuild_5__pOOOOI (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_layerInterface:int) (p_itemIndex:int) : ML int =
+and j_UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_layerInterface:int) (p_itemIndex:int) : ML int =
   let this = alloc this in
   let p_associatedRtsLayer = alloc p_associatedRtsLayer in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
@@ -251,7 +251,7 @@ and j_UnitRTSFormInput__m_attemptBuild_5__pOOOOI (this:int) (p_associatedRtsLaye
                         0
                       ) else (
                         (if (!l_cost <= (jm_getTotalMoney_0 !l_capital)) then (
-                          jdrop (jm_construct_1__hO !l_layerInterface !l_rtsPlayerLayerInterface);
+                          jdrop (jm_construct_1__hO__xRTSPlayerLayerInterface !l_layerInterface !l_rtsPlayerLayerInterface);
                           (if (!jexc <> 0) then (
                             (jres := 0; raise JRet)
                           ));
@@ -267,11 +267,11 @@ and j_UnitRTSFormInput__m_attemptBuild_5__pOOOOI (this:int) (p_associatedRtsLaye
                           (if (!jexc <> 0) then (
                             (jres := 0; raise JRet)
                           ));
-                          jdrop (jm_set_2__hOO (j_AssignWaypointsUtil__s_getInstance_0 ()) !l_layerInterface !l_associatedRtsLayer);
+                          jdrop (jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer (j_AssignWaypointsUtil__s_getInstance_0 ()) !l_layerInterface !l_associatedRtsLayer);
                           (if (!jexc <> 0) then (
                             (jres := 0; raise JRet)
                           ));
-                          jdrop (jm_appendAt_2__hOI !l_layerManager !l_layerInterface (j_PlayersSingletonFactory__sget_total ()));
+                          jdrop (jm_appendAt_2__hOI__xRTSLayer_int !l_layerManager !l_layerInterface (j_PlayersSingletonFactory__sget_total ()));
                           (if (!jexc <> 0) then (
                             (jres := 0; raise JRet)
                           ));
@@ -280,7 +280,7 @@ and j_UnitRTSFormInput__m_attemptBuild_5__pOOOOI (this:int) (p_associatedRtsLaye
                           (if (!jexc <> 0) then (
                             (jres := 0; raise JRet)
                           ));
-                          jdrop (jm_addUnit_1__hO !l_advancedPlayerOwnedRTSLayers !l_layerInterface);
+                          jdrop (jm_addUnit_1__hO__xRTSLayer !l_advancedPlayerOwnedRTSLayers !l_layerInterface);
                           (if (!jexc <> 0) then (
                             (jres := 0; raise JRet)
                           ));

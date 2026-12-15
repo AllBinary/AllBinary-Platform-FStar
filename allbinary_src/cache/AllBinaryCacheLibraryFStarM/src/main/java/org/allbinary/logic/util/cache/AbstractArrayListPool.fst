@@ -68,7 +68,7 @@ and j_AbstractArrayListPool__m_clear_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_AbstractArrayListPool__m_remove_1__pO (this:int) (p_key:int) : ML int =
+and j_AbstractArrayListPool__m_remove_1__pO__xAny (this:int) (p_key:int) : ML int =
   let this = alloc this in
   let p_key = alloc p_key in
     let l_key = alloc !p_key in
@@ -78,17 +78,17 @@ and j_AbstractArrayListPool__m_remove_1__pO (this:int) (p_key:int) : ML int =
     ) else (
       0
     )
-and j_AbstractArrayListPool__m_add_1__pO (this:int) (p_cacheableInterface:int) : ML int =
+and j_AbstractArrayListPool__m_add_1__pO__xCacheableInterface (this:int) (p_cacheableInterface:int) : ML int =
   let this = alloc this in
   let p_cacheableInterface = alloc p_cacheableInterface in
     let l_cacheableInterface = alloc !p_cacheableInterface in
-    jdrop (jm_add_1__hO (j_AbstractArrayListPool__uget_buffers !this) !l_cacheableInterface);
+    jdrop (jm_add_1__hO__xCacheableInterface (j_AbstractArrayListPool__uget_buffers !this) !l_cacheableInterface);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_AbstractArrayListPool__m_addArray_1__pA (this:int) (p_cacheableInterfaces:int) : ML int =
+and j_AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA (this:int) (p_cacheableInterfaces:int) : ML int =
   let this = alloc this in
   let p_cacheableInterfaces = alloc p_cacheableInterfaces in
     let l_cacheableInterfaces = alloc !p_cacheableInterfaces in

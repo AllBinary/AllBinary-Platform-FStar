@@ -57,7 +57,7 @@ and j_OpenGLESImageDraw__new_0 () : ML int =
 and j_OpenGLESImageDraw__s_getInstance_0 () : ML int =
     jdrop (j_OpenGLESImageDraw__clinit ());
     (j_OpenGLESImageDraw__sget_instance ())
-and j_OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII (this:int) (p_gl:int) (p_viewHeight:int) (p_x_src:int) (p_y_src:int) (p_width:int) (p_height:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (this:int) (p_gl:int) (p_viewHeight:int) (p_x_src:int) (p_y_src:int) (p_width:int) (p_height:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_viewHeight = alloc p_viewHeight in
@@ -78,7 +78,7 @@ and j_OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII (this:int) (p_gl:int) (p_vie
     let l_y = alloc !p_y in
     let l_z = alloc !p_z in
     0
-and j_OpenGLESImageDraw__m_draw_4__pOIII (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_x = alloc p_x in

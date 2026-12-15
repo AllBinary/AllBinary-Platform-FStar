@@ -80,13 +80,13 @@ and j_InGameFeatureChoiceGroups__s_getMultipleInstance_0 () : ML int =
 and j_InGameFeatureChoiceGroups__m_get_0 (this:int) : ML int =
   let this = alloc this in
     (j_InGameFeatureChoiceGroups__uget_hashtable !this)
-and j_InGameFeatureChoiceGroups__m_add_2__pSO (this:int) (p_name:int) (p_list:int) : ML int =
+and j_InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList (this:int) (p_name:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_name = alloc p_name in
   let p_list = alloc p_list in
     let l_name = alloc !p_name in
     let l_list = alloc !p_list in
-    jdrop (jm_put_2__hSO (j_InGameFeatureChoiceGroups__uget_hashtable !this) !l_name !l_list);
+    jdrop (jm_put_2__hSO__xString_BasicArrayList (j_InGameFeatureChoiceGroups__uget_hashtable !this) !l_name !l_list);
     if (!jexc <> 0) then (
       0
     ) else (

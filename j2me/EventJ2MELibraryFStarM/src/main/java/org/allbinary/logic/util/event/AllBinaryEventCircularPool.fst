@@ -58,7 +58,7 @@ and j_AllBinaryEventCircularPool__new_1 (p_max:int) : ML int =
     ) else (
       !this
     )
-and j_AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO (this:int) (p_allBinaryEventObjectFactoryInterface:int) : ML int =
+and j_AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface (this:int) (p_allBinaryEventObjectFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_allBinaryEventObjectFactoryInterface = alloc p_allBinaryEventObjectFactoryInterface in
     let l_allBinaryEventObjectFactoryInterface = alloc !p_allBinaryEventObjectFactoryInterface in

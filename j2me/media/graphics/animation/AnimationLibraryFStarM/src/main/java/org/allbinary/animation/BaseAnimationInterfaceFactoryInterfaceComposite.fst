@@ -58,13 +58,13 @@ and j_BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI (this
 and j_BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 (this:int) : ML int =
   let this = alloc this in
     (j_BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray !this)
-and j_BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA (this:int) (p_basicAnimationInterfaceFactoryInterfaceArray:int) : ML int =
+and j_BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA (this:int) (p_basicAnimationInterfaceFactoryInterfaceArray:int) : ML int =
   let this = alloc this in
   let p_basicAnimationInterfaceFactoryInterfaceArray = alloc p_basicAnimationInterfaceFactoryInterfaceArray in
     let l_basicAnimationInterfaceFactoryInterfaceArray = alloc !p_basicAnimationInterfaceFactoryInterfaceArray in
     jdrop (j_BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray !this !l_basicAnimationInterfaceFactoryInterfaceArray);
     0
-and j_BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO (this:int) (p_scaleProperties:int) : ML int =
+and j_BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties (this:int) (p_scaleProperties:int) : ML int =
   let this = alloc this in
   let p_scaleProperties = alloc p_scaleProperties in
     let l_scaleProperties = alloc !p_scaleProperties in

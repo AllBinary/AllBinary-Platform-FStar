@@ -164,7 +164,7 @@ and j_OperatingSystemFactory__m_getOperatingSystemInstance_0 (this:int) : ML int
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_putL_1__hO (j_OperatingSystemFactory__uget_logUtil !this) !l_log);
+              jdrop (jm_putL_1__hO__xLog (j_OperatingSystemFactory__uget_logUtil !this) !l_log);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))

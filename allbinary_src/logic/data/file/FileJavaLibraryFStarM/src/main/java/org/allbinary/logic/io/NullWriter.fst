@@ -59,7 +59,7 @@ and j_NullWriter__m_write_1__pI (this:int) (p_c:int) : ML int =
   let p_c = alloc p_c in
     let l_c = alloc !p_c in
     0
-and j_NullWriter__m_write_3__pAII (this:int) (p_cbuf:int) (p_off:int) (p_len:int) : ML int =
+and j_NullWriter__m_write_3__pAII__xcharA_int_int (this:int) (p_cbuf:int) (p_off:int) (p_len:int) : ML int =
   let this = alloc this in
   let p_cbuf = alloc p_cbuf in
   let p_off = alloc p_off in

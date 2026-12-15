@@ -73,7 +73,7 @@ and j_MyFormUtil__new_0 () : ML int =
 and j_MyFormUtil__s_getInstance_0 () : ML int =
     jdrop (j_MyFormUtil__clinit ());
     (j_MyFormUtil__sget_instance ())
-and j_MyFormUtil__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MyFormUtil__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -99,7 +99,7 @@ and j_MyFormUtil__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int
             if (!jexc <> 0) then (
               0
             ) else (
-              let l_width = alloc (j_MyFontProcessor__s_defaultStringWidth_2__hOI !l_font !l_TOTAL_CHAR_WIDTH) in
+              let l_width = alloc (j_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int !l_font !l_TOTAL_CHAR_WIDTH) in
               if (!jexc <> 0) then (
                 0
               ) else (

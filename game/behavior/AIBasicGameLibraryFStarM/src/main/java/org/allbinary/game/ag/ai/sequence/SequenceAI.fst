@@ -65,11 +65,11 @@ and j_SequenceAI__new_3 (p_artificialIntelligenceInterfaceArray:int) (p_ownerLay
     ) else (
       !this
     )
-and j_SequenceAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
-    jdrop (jm_processAI_1__hO (jr_aget (jm_getArtificialIntelligenceInterface_0 !this) (j_SequenceAI__uget_index !this)) !l_allBinaryLayerManager);
+    jdrop (jm_processAI_1__hO__xAllBinaryLayerManager (jr_aget (jm_getArtificialIntelligenceInterface_0 !this) (j_SequenceAI__uget_index !this)) !l_allBinaryLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (

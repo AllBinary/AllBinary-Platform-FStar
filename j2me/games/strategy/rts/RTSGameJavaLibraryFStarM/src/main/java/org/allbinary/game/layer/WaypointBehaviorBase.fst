@@ -72,7 +72,7 @@ and j_WaypointBehaviorBase__m_getName_0 (this:int) : ML int =
 and j_WaypointBehaviorBase__m_isRunning_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_WaypointBehaviorBase__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
@@ -83,7 +83,7 @@ and j_WaypointBehaviorBase__m_getOwnedWaypointList_0 (this:int) : ML int =
 and j_WaypointBehaviorBase__m_getWaypoint_0 (this:int) : ML int =
   let this = alloc this in
     (j_WaypointBehaviorBase__uget_waypoint !this)
-and j_WaypointBehaviorBase__m_setWaypoint_1__pO (this:int) (p_waypoint:int) : ML int =
+and j_WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase (this:int) (p_waypoint:int) : ML int =
   let this = alloc this in
   let p_waypoint = alloc p_waypoint in
     let l_waypoint = alloc !p_waypoint in
@@ -108,7 +108,7 @@ and j_WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0 (this:int) : ML
     ) else (
       0
     )
-and j_WaypointBehaviorBase__m_isInSensorRange_2__pOI (this:int) (p_layerInterface:int) (p_targetDistance:int) : ML int =
+and j_WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int (this:int) (p_layerInterface:int) (p_targetDistance:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let p_targetDistance = alloc p_targetDistance in
@@ -179,7 +179,7 @@ and j_WaypointBehaviorBase__m_needToMove_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_WaypointBehaviorBase__m_setWaypointPathsList_1__pO (this:int) (p_waypointPathsList:int) : ML int =
+and j_WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList (this:int) (p_waypointPathsList:int) : ML int =
   let this = alloc this in
   let p_waypointPathsList = alloc p_waypointPathsList in
     let l_waypointPathsList = alloc !p_waypointPathsList in
@@ -197,7 +197,7 @@ and j_WaypointBehaviorBase__m_getWaypointPathsList_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_WaypointBehaviorBase__m_setTarget_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
@@ -207,7 +207,7 @@ and j_WaypointBehaviorBase__m_setTarget_1__pO (this:int) (p_layerInterface:int) 
     ) else (
       0
     )
-and j_WaypointBehaviorBase__m_setTargetWithDistance_2__pOI (this:int) (p_layerInterface:int) (p_anotherTargetDistance:int) : ML int =
+and j_WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int (this:int) (p_layerInterface:int) (p_anotherTargetDistance:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let p_anotherTargetDistance = alloc p_anotherTargetDistance in

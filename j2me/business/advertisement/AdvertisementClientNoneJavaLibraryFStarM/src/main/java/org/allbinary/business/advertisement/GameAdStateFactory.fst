@@ -57,7 +57,7 @@ and j_GameAdStateFactory__s_getInstance_0 () : ML int =
 and j_GameAdStateFactory__m_getCurrentInstance_0 (this:int) : ML int =
   let this = alloc this in
     (j_GameAdStateFactory__uget_gameAdState !this)
-and j_GameAdStateFactory__m_getInstanceForApp_1__pO (this:int) (p_softwareInformation:int) : ML int =
+and j_GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation (this:int) (p_softwareInformation:int) : ML int =
   let this = alloc this in
   let p_softwareInformation = alloc p_softwareInformation in
     let l_softwareInformation = alloc !p_softwareInformation in

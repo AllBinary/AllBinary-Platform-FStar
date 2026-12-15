@@ -90,10 +90,10 @@ and j_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI (t
       if (!jexc <> 0) then (
         0
       ) else (
-        (jm_getOrCreate_1__hA !this !l_animationInterfaceArray)
+        (jm_getOrCreate_1__hA__xIndexedAnimationA !this !l_animationInterfaceArray)
       )
     )
-and j_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA (this:int) (p_animationInterfaceArray:int) : ML int =
+and j_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA (this:int) (p_animationInterfaceArray:int) : ML int =
   let this = alloc this in
   let p_animationInterfaceArray = alloc p_animationInterfaceArray in
     let l_animationInterfaceArray = alloc !p_animationInterfaceArray in
@@ -101,7 +101,7 @@ and j_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA (t
 and j_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 (this:int) : ML int =
   let this = alloc this in
     (j_SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray !this)
-and j_SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO (this:int) (p_scaleProperties:int) : ML int =
+and j_SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this:int) (p_scaleProperties:int) : ML int =
   let this = alloc this in
   let p_scaleProperties = alloc p_scaleProperties in
     let l_scaleProperties = alloc !p_scaleProperties in

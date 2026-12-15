@@ -55,7 +55,7 @@ and j_GameFeatureItemCommandListener__new_1 (p_gameOptionsForm:int) : ML int =
     ) else (
       !this
     )
-and j_GameFeatureItemCommandListener__m_commandAction_2__pOO (this:int) (p_command:int) (p_item:int) : ML int =
+and j_GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem (this:int) (p_command:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
   let p_item = alloc p_item in

@@ -68,7 +68,7 @@ and j_GravityUtil__new_0 () : ML int =
 and j_GravityUtil__s_getInstance_0 () : ML int =
     jdrop (j_GravityUtil__clinit ());
     (j_GravityUtil__sget_instance ())
-and j_GravityUtil__m_process_2__pOI (this:int) (p_velocityProperties:int) (p_customGravity:int) : ML int =
+and j_GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int (this:int) (p_velocityProperties:int) (p_customGravity:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
   let p_customGravity = alloc p_customGravity in

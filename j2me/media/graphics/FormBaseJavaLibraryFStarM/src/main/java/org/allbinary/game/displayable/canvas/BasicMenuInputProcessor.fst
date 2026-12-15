@@ -66,22 +66,22 @@ and j_BasicMenuInputProcessor__new_3 (p_gameKeyEventList:int) (p_playerInputId:i
     ) else (
       !this
     )
-and j_BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO (this:int) (p_motionGestureEvent:int) : ML int =
+and j_BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_motionGestureEvent:int) : ML int =
   let this = alloc this in
   let p_motionGestureEvent = alloc p_motionGestureEvent in
     let l_motionGestureEvent = alloc !p_motionGestureEvent in
-    jdrop (jm_add_1__hO (j_BasicMenuInputProcessor__uget_motionGestureEventList !this) !l_motionGestureEvent);
+    jdrop (jm_add_1__hO__xMotionGestureEvent (j_BasicMenuInputProcessor__uget_motionGestureEventList !this) !l_motionGestureEvent);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO (this:int) (p_motionGestureEvent:int) : ML int =
+and j_BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_motionGestureEvent:int) : ML int =
   let this = alloc this in
   let p_motionGestureEvent = alloc p_motionGestureEvent in
     let l_motionGestureEvent = alloc !p_motionGestureEvent in
     0
-and j_BasicMenuInputProcessor__m_setCanvas_1__pO (this:int) (p_canvas:int) : ML int =
+and j_BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas (this:int) (p_canvas:int) : ML int =
   let this = alloc this in
   let p_canvas = alloc p_canvas in
     let l_canvas = alloc !p_canvas in

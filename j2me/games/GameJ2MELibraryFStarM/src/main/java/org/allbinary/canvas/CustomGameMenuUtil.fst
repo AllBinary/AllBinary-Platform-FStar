@@ -54,7 +54,7 @@ and j_CustomGameMenuUtil__s_add_1__pO (p_canvas:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      (if (j_AppletUtil__s_isAppletLoader_1__hO !l_canvas <> 0) then (
+      (if (j_AppletUtil__s_isAppletLoader_1__hO__xMyCanvas !l_canvas <> 0) then (
         ()
       ) else (
         (if (j_J2MEUtil__s_isHTML_0 () <> 0) then (

@@ -58,7 +58,7 @@ and j_HudGraphicsPosition__init_2 (this:int) (p_point:int) (p_anchor:int) : ML i
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setPoint_1__hO !this !l_point);
+        jdrop (jm_setPoint_1__hO__xGPoint !this !l_point);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -89,7 +89,7 @@ and j_HudGraphicsPosition__m_setAnchor_1__pI (this:int) (p_anchor:int) : ML int 
 and j_HudGraphicsPosition__m_getPoint_0 (this:int) : ML int =
   let this = alloc this in
     (j_HudGraphicsPosition__uget_point !this)
-and j_HudGraphicsPosition__m_setPoint_1__pO (this:int) (p_point:int) : ML int =
+and j_HudGraphicsPosition__m_setPoint_1__pO__xGPoint (this:int) (p_point:int) : ML int =
   let this = alloc this in
   let p_point = alloc p_point in
     let l_point = alloc !p_point in

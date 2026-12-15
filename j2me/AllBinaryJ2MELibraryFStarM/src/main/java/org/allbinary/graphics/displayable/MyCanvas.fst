@@ -140,23 +140,23 @@ and j_MyCanvas__m_sizeChanged_2__pII (this:int) (p_w:int) (p_h:int) : ML int =
 and j_MyCanvas__m_getCommandStack_0 (this:int) : ML int =
   let this = alloc this in
     (j_MyCanvas__uget_commandStack !this)
-and j_MyCanvas__m_isCommand_1__pO (this:int) (p_command:int) : ML int =
+and j_MyCanvas__m_isCommand_1__pO__xCommand (this:int) (p_command:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
     let l_command = alloc !p_command in
-    (jm_contains_1__hO (j_MyCanvas__uget_commandStack !this) !l_command)
-and j_MyCanvas__m_addCommand_1__pO (this:int) (p_command:int) : ML int =
+    (jm_contains_1__hO__xCommand (j_MyCanvas__uget_commandStack !this) !l_command)
+and j_MyCanvas__m_addCommand_1__pO__xCommand (this:int) (p_command:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
   let jres = alloc 0 in
   (try jres := (
     let l_command = alloc !p_command in
-    (if ((jm_contains_1__hO (j_MyCanvas__uget_commandStack !this) !l_command) = 0) then (
-      jdrop (jm_push_1__hO (j_MyCanvas__uget_commandStack !this) !l_command);
+    (if ((jm_contains_1__hO__xCommand (j_MyCanvas__uget_commandStack !this) !l_command) = 0) then (
+      jdrop (jm_push_1__hO__xCommand (j_MyCanvas__uget_commandStack !this) !l_command);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (j_Canvas__m_addCommand_1__hO !this !l_command);
+      jdrop (j_Canvas__m_addCommand_1__hO__xCommand !this !l_command);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -164,15 +164,15 @@ and j_MyCanvas__m_addCommand_1__pO (this:int) (p_command:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_MyCanvas__m_removeCommand_1__pO (this:int) (p_command:int) : ML int =
+and j_MyCanvas__m_removeCommand_1__pO__xCommand (this:int) (p_command:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
     let l_command = alloc !p_command in
-    jdrop (jm_removeElement_1__hO (j_MyCanvas__uget_commandStack !this) !l_command);
+    jdrop (jm_removeElement_1__hO__xCommand (j_MyCanvas__uget_commandStack !this) !l_command);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_Canvas__m_removeCommand_1__hO !this !l_command);
+      jdrop (j_Canvas__m_removeCommand_1__hO__xCommand !this !l_command);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -187,19 +187,19 @@ and j_MyCanvas__m_removeAllCommands_0 (this:int) : ML int =
     ) else (
       (
         let l_index = alloc 0 in
-        let jfirst_N80596 = alloc true in
+        let jfirst_N80708 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N80596 then (
+                (if not !jfirst_N80708 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N80596 := false;
+                jfirst_N80708 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
-                jdrop (j_Canvas__m_removeCommand_1__hO !this (jm_pop_0 (j_MyCanvas__uget_commandStack !this)));
+                jdrop (j_Canvas__m_removeCommand_1__hO__xCommand !this (jm_pop_0 (j_MyCanvas__uget_commandStack !this)));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -215,11 +215,11 @@ and j_MyCanvas__m_removeAllCommands_0 (this:int) : ML int =
         0
       )
     )
-and j_MyCanvas__m_setCommandListener_1__pO (this:int) (p_l:int) : ML int =
+and j_MyCanvas__m_setCommandListener_1__pO__xCommandListener (this:int) (p_l:int) : ML int =
   let this = alloc this in
   let p_l = alloc p_l in
     let l_l = alloc !p_l in
-    jdrop (j_Canvas__m_setCommandListener_1__hO !this !l_l);
+    jdrop (j_Canvas__m_setCommandListener_1__hO__xCommandListener !this !l_l);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -294,17 +294,17 @@ and j_MyCanvas__m_process_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_MyCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MyCanvas__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
     0
-and j_MyCanvas__m_draw_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MyCanvas__m_draw_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
     0
-and j_MyCanvas__m_hasChild_1__pO (this:int) (p_displayable:int) : ML int =
+and j_MyCanvas__m_hasChild_1__pO__xMyCanvas (this:int) (p_displayable:int) : ML int =
   let this = alloc this in
   let p_displayable = alloc p_displayable in
     let l_displayable = alloc !p_displayable in
@@ -380,7 +380,7 @@ and j_MyCanvas__m_pointerReleased_2__pII (this:int) (p_x:int) (p_y:int) : ML int
     ) else (
       0
     )
-and j_MyCanvas__m_nextSong_3__pOII (this:int) (p_nextSongSound:int) (p_leftVolume:int) (p_rightVolume:int) : ML int =
+and j_MyCanvas__m_nextSong_3__pOII__xSound_int_int (this:int) (p_nextSongSound:int) (p_leftVolume:int) (p_rightVolume:int) : ML int =
   let this = alloc this in
   let p_nextSongSound = alloc p_nextSongSound in
   let p_leftVolume = alloc p_leftVolume in

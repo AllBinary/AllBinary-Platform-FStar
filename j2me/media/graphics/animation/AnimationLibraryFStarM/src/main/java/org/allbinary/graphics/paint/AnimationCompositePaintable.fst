@@ -50,21 +50,21 @@ and j_AnimationCompositePaintable__new_1 (p_animationInterface:int) : ML int =
     ) else (
       !this
     )
-and j_AnimationCompositePaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AnimationCompositePaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paintXY_3__hOII (j_AnimationCompositePaintable__uget_animationInterface !this) !l_graphics 0 0);
+    jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_AnimationCompositePaintable__uget_animationInterface !this) !l_graphics 0 0);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_AnimationCompositePaintable__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paintThreedXYZ_4__hOIII (j_AnimationCompositePaintable__uget_animationInterface !this) !l_graphics 0 0 0);
+    jdrop (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (j_AnimationCompositePaintable__uget_animationInterface !this) !l_graphics 0 0 0);
     if (!jexc <> 0) then (
       0
     ) else (

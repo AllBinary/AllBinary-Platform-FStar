@@ -58,7 +58,7 @@ and j_AllBinaryCollisionManager__new_0 () : ML int =
 and j_AllBinaryCollisionManager__s_getInstance_0 () : ML int =
     jdrop (j_AllBinaryCollisionManager__clinit ());
     (j_AllBinaryCollisionManager__sget_allBinaryCollisionManager ())
-and j_AllBinaryCollisionManager__m_process_3__pOOI (this:int) (p_layerManager:int) (p_collidableInterfaceCompositeInterface:int) (p_startIndex:int) : ML int =
+and j_AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int (this:int) (p_layerManager:int) (p_collidableInterfaceCompositeInterface:int) (p_startIndex:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_collidableInterfaceCompositeInterface = alloc p_collidableInterfaceCompositeInterface in
@@ -72,15 +72,15 @@ and j_AllBinaryCollisionManager__m_process_3__pOOI (this:int) (p_layerManager:in
     ) else (
       (
         let l_index = alloc (ji (jw (!l_startIndex + 1))) in
-        let jfirst_N69963 = alloc true in
+        let jfirst_N69978 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N69963 then (
+                (if not !jfirst_N69978 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N69963 := false;
+                jfirst_N69978 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -88,7 +88,7 @@ and j_AllBinaryCollisionManager__m_process_3__pOOI (this:int) (p_layerManager:in
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_collide_3__hOOO !this !l_layerManager !l_collidableInterfaceCompositeInterface !l_collidableInterfaceCompositeInterface2);
+                jdrop (jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface !this !l_layerManager !l_collidableInterfaceCompositeInterface !l_collidableInterfaceCompositeInterface2);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -104,7 +104,7 @@ and j_AllBinaryCollisionManager__m_process_3__pOOI (this:int) (p_layerManager:in
         0
       )
     )
-and j_AllBinaryCollisionManager__m_collide_3__pOOO (this:int) (p_layerManager:int) (p_collidableInterfaceCompositeInterface:int) (p_collidableInterfaceCompositeInterface2:int) : ML int =
+and j_AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface (this:int) (p_layerManager:int) (p_collidableInterfaceCompositeInterface:int) (p_collidableInterfaceCompositeInterface2:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_collidableInterfaceCompositeInterface = alloc p_collidableInterfaceCompositeInterface in
@@ -122,13 +122,13 @@ and j_AllBinaryCollisionManager__m_collide_3__pOOO (this:int) (p_layerManager:in
       if (!jexc <> 0) then (
         0
       ) else (
-        (if (jm_isCollidable_1__hO !l_collidableBase2 !l_collidableInterfaceCompositeInterface <> 0) then (
-          (if (jm_isCollisionInterface_2__hOO !l_collidableBase !l_collidableInterfaceCompositeInterface !l_collidableInterfaceCompositeInterface2 <> 0) then (
-            jdrop (jm_collideInterface_2__hOO !l_collidableBase !l_collidableInterfaceCompositeInterface !l_collidableInterfaceCompositeInterface2);
+        (if (jm_isCollidable_1__hO__xCollidableCompositeLayer !l_collidableBase2 !l_collidableInterfaceCompositeInterface <> 0) then (
+          (if (jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface !l_collidableBase !l_collidableInterfaceCompositeInterface !l_collidableInterfaceCompositeInterface2 <> 0) then (
+            jdrop (jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface !l_collidableBase !l_collidableInterfaceCompositeInterface !l_collidableInterfaceCompositeInterface2);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            jdrop (jm_collideInterface_2__hOO !l_collidableBase2 !l_collidableInterfaceCompositeInterface !l_collidableInterfaceCompositeInterface);
+            jdrop (jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface !l_collidableBase2 !l_collidableInterfaceCompositeInterface !l_collidableInterfaceCompositeInterface);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))

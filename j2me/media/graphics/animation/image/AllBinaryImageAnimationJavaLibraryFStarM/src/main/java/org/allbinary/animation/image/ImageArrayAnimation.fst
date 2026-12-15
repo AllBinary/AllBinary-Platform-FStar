@@ -54,7 +54,7 @@ and j_ImageArrayAnimation__init_2 (this:int) (p_imageArray:int) (p_animationBeha
       0
     ) else (
       jdrop (j_ImageArrayAnimation__initFields !this);
-      jdrop (jm_setImageArray_1__hA !this !l_imageArray);
+      jdrop (jm_setImageArray_1__hA__xImageA !this !l_imageArray);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -107,7 +107,7 @@ and j_ImageArrayAnimation__m_getFrame_0 (this:int) : ML int =
 and j_ImageArrayAnimation__m_getSize_0 (this:int) : ML int =
   let this = alloc this in
     (j_ImageArrayAnimation__uget_totalFrames !this)
-and j_ImageArrayAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_ImageArrayAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in
@@ -123,7 +123,7 @@ and j_ImageArrayAnimation__m_getImage_1__pI (this:int) (p_index:int) : ML int =
 and j_ImageArrayAnimation__m_getImageArray_0 (this:int) : ML int =
   let this = alloc this in
     (j_ImageArrayAnimation__uget_imageArray !this)
-and j_ImageArrayAnimation__m_setImageArray_1__pA (this:int) (p_imageArray:int) : ML int =
+and j_ImageArrayAnimation__m_setImageArray_1__pA__xImageA (this:int) (p_imageArray:int) : ML int =
   let this = alloc this in
   let p_imageArray = alloc p_imageArray in
     let l_imageArray = alloc !p_imageArray in
@@ -135,7 +135,7 @@ and j_ImageArrayAnimation__m_setImageArray_1__pA (this:int) (p_imageArray:int) :
     ) else (
       0
     )
-and j_ImageArrayAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in

@@ -78,7 +78,7 @@ and j_GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPositi
     ) else (
       0
     )
-and j_GeographicMapCellPositionAreaBase__m_update_1__pO (this:int) (p_geographicMapInterface:int) : ML int =
+and j_GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap (this:int) (p_geographicMapInterface:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
     let l_geographicMapInterface = alloc !p_geographicMapInterface in

@@ -69,17 +69,17 @@ and j_GameInput__new_2 (p_gameKeyEventList:int) (p_removalGameKeyEventList:int) 
     ) else (
       !this
     )
-and j_GameInput__m_add_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_GameInput__m_add_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
   let jres = alloc 0 in
   (try jres := (
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    if (if (j_GameInput__uget_isRemoveDuplicateKeyPresses !this <> 0) then (jm_contains_1__hO (j_GameInput__uget_gameKeyEventList !this) !l_gameKeyEvent <> 0) else false) then (
+    if (if (j_GameInput__uget_isRemoveDuplicateKeyPresses !this <> 0) then (jm_contains_1__hO__xGameKeyEvent (j_GameInput__uget_gameKeyEventList !this) !l_gameKeyEvent <> 0) else false) then (
       0
     ) else (
       (if (!l_gameKeyEvent <> 0) then (
-        jdrop (jm_add_1__hO (j_GameInput__uget_gameKeyEventList !this) !l_gameKeyEvent);
+        jdrop (jm_add_1__hO__xGameKeyEvent (j_GameInput__uget_gameKeyEventList !this) !l_gameKeyEvent);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -93,21 +93,21 @@ and j_GameInput__m_add_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameInput__m_addForRemoval_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_GameInput__m_addForRemoval_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    jdrop (jm_add_1__hO (j_GameInput__uget_removalGameKeyEventList !this) !l_gameKeyEvent);
+    jdrop (jm_add_1__hO__xGameKeyEvent (j_GameInput__uget_removalGameKeyEventList !this) !l_gameKeyEvent);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_GameInput__m_isForRemoval_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_GameInput__m_isForRemoval_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    (jm_contains_1__hO (j_GameInput__uget_removalGameKeyEventList !this) !l_gameKeyEvent)
+    (jm_contains_1__hO__xGameKeyEvent (j_GameInput__uget_removalGameKeyEventList !this) !l_gameKeyEvent)
 and j_GameInput__m_clear_0 (this:int) : ML int =
   let this = alloc this in
     jdrop (jm_clear_0 (j_GameInput__uget_gameKeyEventList !this));

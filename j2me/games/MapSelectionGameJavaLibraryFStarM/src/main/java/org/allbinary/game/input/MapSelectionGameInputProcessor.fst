@@ -90,7 +90,7 @@ and j_MapSelectionGameInputProcessor__m_process_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_MapSelectionGameInputProcessor__m_onInput_1__pO (this:int) (p_list:int) : ML int =
+and j_MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -116,7 +116,7 @@ and j_MapSelectionGameInputProcessor__m_onInput_1__pO (this:int) (p_list:int) : 
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                let l_key = alloc (j_GameKeyEventUtil__s_getKey_1__hO !l_anyType) in
+                let l_key = alloc (j_GameKeyEventUtil__s_getKey_1__hO__xAny !l_anyType) in
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -144,7 +144,7 @@ and j_MapSelectionGameInputProcessor__m_onInput_1__pO (this:int) (p_list:int) : 
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));
-                        jdrop (jm_processThread_1__hO (j_ThreadObjectUtil__s_getInstance_0 ()) (j_MapSelectionGameInputProcessor__uget_abRunnable !this));
+                        jdrop (jm_processThread_1__hO__xABRunnable (j_ThreadObjectUtil__s_getInstance_0 ()) (j_MapSelectionGameInputProcessor__uget_abRunnable !this));
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ))
@@ -174,7 +174,7 @@ and j_MapSelectionGameInputProcessor__m_onInput_1__pO (this:int) (p_list:int) : 
         0
       )
     )
-and j_MapSelectionGameInputProcessor__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
     let l_layerManager = alloc !p_layerManager in
@@ -188,7 +188,7 @@ and j_MapSelectionGameInputProcessor__m_getName_0 (this:int) : ML int =
 and j_MapSelectionGameInputProcessor__m_getPlayerGameInput_0 (this:int) : ML int =
   let this = alloc this in
     (j_MapSelectionGameInputProcessor__uget_playerGameInput !this)
-// jclass MapSelectionRunnable extends Processor
+// jclass MapSelectionRunnable extends ABRunnable
 // jfield MapSelectionRunnable jouter inputProcessor
 // jouter MapSelectionRunnable MapSelectionGameInputProcessor
 let j_MapSelectionRunnable__sinit : ref int = alloc 0
@@ -197,35 +197,38 @@ and j_MapSelectionRunnable__clinit () : ML int =
       0
     ) else (
       j_MapSelectionRunnable__sinit := 1;
-      jdrop (j_Processor__clinit ());
+      jdrop (j_ABRunnable__clinit ());
       0
     )
 and j_MapSelectionRunnable__initFields (this:int) : ML int =
   let this = alloc this in
     0
-and j_MapSelectionGameInputProcessor__init_1 (this:int) (p_inputProcessor:int) : ML int =
+and j_MapSelectionRunnable__init_2 (this:int) (p_jouter:int) (p_inputProcessor:int) : ML int =
   let this = alloc this in
+  let p_jouter = alloc p_jouter in
   let p_inputProcessor = alloc p_inputProcessor in
+    jdrop (j_MapSelectionRunnable__uset_jouter !this !p_jouter);
     let l_inputProcessor = alloc !p_inputProcessor in
-    jdrop (j_Processor__init_0 !this);
+    jdrop (j_ABRunnable__init_0 !this);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_MapSelectionGameInputProcessor__initFields !this);
-      jdrop (j_MapSelectionGameInputProcessor__uset_inputProcessor !this !l_inputProcessor);
+      jdrop (j_MapSelectionRunnable__initFields !this);
+      jdrop (j_MapSelectionRunnable__uset_inputProcessor !this !l_inputProcessor);
       0
     )
-and j_MapSelectionGameInputProcessor__new_1 (p_inputProcessor:int) : ML int =
+and j_MapSelectionRunnable__new_2 (p_jouter:int) (p_inputProcessor:int) : ML int =
+  let p_jouter = alloc p_jouter in
   let p_inputProcessor = alloc p_inputProcessor in
-    jdrop (j_MapSelectionGameInputProcessor__clinit ());
-    let this = alloc (jnew jcid_MapSelectionGameInputProcessor jsize_MapSelectionGameInputProcessor) in
-    jdrop (j_MapSelectionGameInputProcessor__init_1 !this !p_inputProcessor);
+    jdrop (j_MapSelectionRunnable__clinit ());
+    let this = alloc (jnew jcid_MapSelectionRunnable jsize_MapSelectionRunnable) in
+    jdrop (j_MapSelectionRunnable__init_2 !this !p_jouter !p_inputProcessor);
     if (!jexc <> 0) then (
       0
     ) else (
       !this
     )
-and j_MapSelectionGameInputProcessor__m_run_0 (this:int) : ML int =
+and j_MapSelectionRunnable__m_run_0 (this:int) : ML int =
   let this = alloc this in
   let jres = alloc 0 in
   (try jres := (
@@ -241,23 +244,23 @@ and j_MapSelectionGameInputProcessor__m_run_0 (this:int) : ML int =
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            let l_track = alloc (ji (jw ((jm_getSelectedIndex_0 (jm_getPreGameSelectionForm_0 (jgetf_preGameSelectorPaintable (j_MapSelectionGameInputProcessor__uget_inputProcessor !this)))) + 1))) in
+            let l_track = alloc (ji (jw ((jm_getSelectedIndex_0 (jm_getPreGameSelectionForm_0 (jgetf_preGameSelectorPaintable (j_MapSelectionRunnable__uget_inputProcessor !this)))) + 1))) in
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            let l_wave = alloc (jm_getFirstWaveWithTrack_1__hI (jgetf_raceTrackGeographicMapInterfaceFactoryInterface (j_MapSelectionGameInputProcessor__uget_inputProcessor !this)) !l_track) in
+            let l_wave = alloc (jm_getFirstWaveWithTrack_1__hI (jgetf_raceTrackGeographicMapInterfaceFactoryInterface (j_MapSelectionRunnable__uget_inputProcessor !this)) !l_track) in
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_setCurrentLevel_1__hI (jm_getGameInfo_0 (jm_getLayerManager_0 (jgetf_gameCanvas (j_MapSelectionGameInputProcessor__uget_inputProcessor !this)))) !l_wave);
+            jdrop (jm_setCurrentLevel_1__hI (jm_getGameInfo_0 (jm_getLayerManager_0 (jgetf_gameCanvas (j_MapSelectionRunnable__uget_inputProcessor !this)))) !l_wave);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_buildGameInit_1__hZ (jgetf_gameCanvas (j_MapSelectionGameInputProcessor__uget_inputProcessor !this)) 0);
+            jdrop (jm_buildGameInit_1__hZ (jgetf_gameCanvas (j_MapSelectionRunnable__uget_inputProcessor !this)) 0);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_removeListener_1__hU (j_GameKeyEventHandler__s_getInstance_0 ()) (jm_getPlayerGameInput_0 (j_MapSelectionGameInputProcessor__uget_inputProcessor !this)));
+            jdrop (jm_removeListener_1__hU (j_GameKeyEventHandler__s_getInstance_0 ()) (jm_getPlayerGameInput_0 (j_MapSelectionRunnable__uget_inputProcessor !this)));
             (if (!jexc <> 0) then (
               raise JBreak
             ));

@@ -53,7 +53,7 @@ and j_ABStringComponent__new_2 (p_backgroundBasicColor:int) (p_foregroundBasicCo
 and j_ABStringComponent__m_getForegroundBasicColor_0 (this:int) : ML int =
   let this = alloc this in
     (jgetf_WHITE (j_BasicColorFactory__s_getInstance_0 ()))
-and j_ABStringComponent__m_setForegroundBasicColor_1__pO (this:int) (p_foregroundBasicColor:int) : ML int =
+and j_ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor (this:int) (p_foregroundBasicColor:int) : ML int =
   let this = alloc this in
   let p_foregroundBasicColor = alloc p_foregroundBasicColor in
     let l_foregroundBasicColor = alloc !p_foregroundBasicColor in

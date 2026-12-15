@@ -130,7 +130,7 @@ and j_Tokenizer__m_getInsideSep_1__pS (this:int) (p_string:int) : ML int =
         )
       )
     )
-and j_Tokenizer__m_getTokensFromString_2__pSO (this:int) (p_string:int) (p_tokenVector:int) : ML int =
+and j_Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList (this:int) (p_string:int) (p_tokenVector:int) : ML int =
   let this = alloc this in
   let p_string = alloc p_string in
   let p_tokenVector = alloc p_tokenVector in
@@ -172,7 +172,7 @@ and j_Tokenizer__m_getTokensFromString_2__pSO (this:int) (p_string:int) (p_token
     ) else (
       !l_tokenVector
     )
-and j_Tokenizer__m_getTokens_1__pO (this:int) (p_stringVector:int) : ML int =
+and j_Tokenizer__m_getTokens_1__pO__xBasicArrayList (this:int) (p_stringVector:int) : ML int =
   let this = alloc this in
   let p_stringVector = alloc p_stringVector in
     let l_stringVector = alloc !p_stringVector in
@@ -191,15 +191,15 @@ and j_Tokenizer__m_getTokens_1__pO (this:int) (p_stringVector:int) : ML int =
         ) else (
           (
             let l_index = alloc 0 in
-            let jfirst_N69647 = alloc true in
+            let jfirst_N70873 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N69647 then (
+                    (if not !jfirst_N70873 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N69647 := false;
+                    jfirst_N70873 := false;
                     (if not (!l_index < !l_size) then (
                       raise JBreak
                     ));

@@ -100,7 +100,7 @@ and j_GLUtil__m_makeFloatBuffer3_3__pDDD (this:int) (p_p_a:int) (p_p_b:int) (p_p
               if (!jexc <> 0) then (
                 0
               ) else (
-                jdrop (jm_position_2__hOI !this !l_buffer 0);
+                jdrop (jm_position_2__hOI__xFloatBuffer_int !this !l_buffer 0);
                 if (!jexc <> 0) then (
                   0
                 ) else (
@@ -150,7 +150,7 @@ and j_GLUtil__m_makeFloatBuffer4_4__pDDDD (this:int) (p_p_a:int) (p_p_b:int) (p_
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  jdrop (jm_position_2__hOI !this !l_buffer 0);
+                  jdrop (jm_position_2__hOI__xFloatBuffer_int !this !l_buffer 0);
                   if (!jexc <> 0) then (
                     0
                   ) else (
@@ -163,7 +163,7 @@ and j_GLUtil__m_makeFloatBuffer4_4__pDDDD (this:int) (p_p_a:int) (p_p_b:int) (p_
         )
       )
     )
-and j_GLUtil__m_makeFloatBuffer_1__pO (this:int) (p_byteBuffer:int) : ML int =
+and j_GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer (this:int) (p_byteBuffer:int) : ML int =
   let this = alloc this in
   let p_byteBuffer = alloc p_byteBuffer in
     let l_byteBuffer = alloc !p_byteBuffer in
@@ -202,7 +202,7 @@ and j_GLUtil__m_makeFloatBuffer_1__pO (this:int) (p_byteBuffer:int) : ML int =
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_position_2__hOI !this !l_buffer 0);
+            jdrop (jm_position_2__hOI__xFloatBuffer_int !this !l_buffer 0);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -212,14 +212,14 @@ and j_GLUtil__m_makeFloatBuffer_1__pO (this:int) (p_byteBuffer:int) : ML int =
         )
       )
     )
-and j_GLUtil__m_position_2__pOI (this:int) (p_buffer:int) (p_newPosition:int) : ML int =
+and j_GLUtil__m_position_2__pOI__xBuffer_int (this:int) (p_buffer:int) (p_newPosition:int) : ML int =
   let this = alloc this in
   let p_buffer = alloc p_buffer in
   let p_newPosition = alloc p_newPosition in
     let l_buffer = alloc !p_buffer in
     let l_newPosition = alloc !p_newPosition in
     (jm_position_1__hI !l_buffer !l_newPosition)
-and j_GLUtil__m_rotateUVs_4__pADDD (this:int) (p_uvs:int) (p_angleDegrees:int) (p_pivotU:int) (p_pivotV:int) : ML int =
+and j_GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float (this:int) (p_uvs:int) (p_angleDegrees:int) (p_pivotU:int) (p_pivotV:int) : ML int =
   let this = alloc this in
   let p_uvs = alloc p_uvs in
   let p_angleDegrees = alloc p_angleDegrees in

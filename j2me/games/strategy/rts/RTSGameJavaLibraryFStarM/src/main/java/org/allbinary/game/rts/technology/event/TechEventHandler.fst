@@ -57,14 +57,14 @@ and j_TechEventHandler__new_0 () : ML int =
 and j_TechEventHandler__s_getInstance_0 () : ML int =
     jdrop (j_TechEventHandler__clinit ());
     (j_TechEventHandler__sget_eventHandler ())
-and j_TechEventHandler__m_process_2__pOO (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
+and j_TechEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventObject = alloc !p_eventObject in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
     let l_techEventListenerInterface = alloc !l_eventListenerInterface in
-    jdrop (jm_onTechEvent_1__hO !l_techEventListenerInterface !l_eventObject);
+    jdrop (jm_onTechEvent_1__hO__xAllBinaryEventObject !l_techEventListenerInterface !l_eventObject);
     if (!jexc <> 0) then (
       0
     ) else (

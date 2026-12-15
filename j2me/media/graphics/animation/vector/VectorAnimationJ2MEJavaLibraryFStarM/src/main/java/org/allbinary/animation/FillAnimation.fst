@@ -47,7 +47,7 @@ and j_FillAnimation__new_4 (p_pixelBuffer:int) (p_width:int) (p_height:int) (p_a
     ) else (
       !this
     )
-and j_FillAnimation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_FillAnimation__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
   let jres = alloc 0 in
@@ -57,7 +57,7 @@ and j_FillAnimation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML i
     (if (if ((jm_getBasicColorP_0 !this) = 0) then true else ((jm_intValue_0 (jm_getBasicColorP_0 !this)) <> (jm_intValue_0 !l_basicColor))) then (
       l_changed := 1
     ));
-    jdrop (j_IndexedAnimation__m_setBasicColorP_1__hO !this !l_basicColor);
+    jdrop (j_IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -71,7 +71,7 @@ and j_FillAnimation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_FillAnimation__m_changeBasicColor_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_FillAnimation__m_changeBasicColor_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
   let jres = alloc 0 in
@@ -81,7 +81,7 @@ and j_FillAnimation__m_changeBasicColor_1__pO (this:int) (p_basicColor:int) : ML
     (if (if ((jm_getChangeBasicColor_0 !this) = 0) then true else ((jm_intValue_0 (jm_getChangeBasicColor_0 !this)) <> (jm_intValue_0 !l_basicColor))) then (
       l_changed := 1
     ));
-    jdrop (j_IndexedAnimation__m_changeBasicColor_1__hO !this !l_basicColor);
+    jdrop (j_IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor !this !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -136,11 +136,11 @@ and j_FillAnimation__m_setMaxScale_2__pDD (this:int) (p_maxScaleX:int) (p_maxSca
 and j_FillAnimation__m_updateModifiers_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_FillAnimation__m_paint_1__pO (this:int) (p_g:int) : ML int =
+and j_FillAnimation__m_paint_1__pO__xGraphics (this:int) (p_g:int) : ML int =
   let this = alloc this in
   let p_g = alloc p_g in
     let l_g = alloc !p_g in
-    jdrop (jm_drawRGB_8__hAIIIIIIZ !l_g (j_FillAnimation__uget_pixelBuffer !this) 0 (j_FillAnimation__uget_width !this) 0 0 (j_FillAnimation__uget_width !this) (j_FillAnimation__uget_height !this) 1);
+    jdrop (jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean !l_g (j_FillAnimation__uget_pixelBuffer !this) 0 (j_FillAnimation__uget_width !this) 0 0 (j_FillAnimation__uget_width !this) (j_FillAnimation__uget_height !this) 1);
     if (!jexc <> 0) then (
       0
     ) else (

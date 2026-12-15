@@ -44,7 +44,7 @@ and j_LicenseCheckRunnableFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_LicenseCheckRunnableFactory__m_getInstance_1__pO (this:int) (p_specialDemoGameMidlet:int) : ML int =
+and j_LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet (this:int) (p_specialDemoGameMidlet:int) : ML int =
   let this = alloc this in
   let p_specialDemoGameMidlet = alloc p_specialDemoGameMidlet in
     let l_specialDemoGameMidlet = alloc !p_specialDemoGameMidlet in

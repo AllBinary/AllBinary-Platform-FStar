@@ -149,10 +149,10 @@ and j_GameGraphicsResourceUtil__m_getString_0 (this:int) : ML int =
             ))
           ))
         ));
-        (jm_getStringForFeature_1__hO !this !l_graphicsFeature)
+        (jm_getStringForFeature_1__hO__xGraphicsFeature !this !l_graphicsFeature)
       )
     )
-and j_GameGraphicsResourceUtil__m_getStringForFeature_1__pO (this:int) (p_graphicsFeature:int) : ML int =
+and j_GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature (this:int) (p_graphicsFeature:int) : ML int =
   let this = alloc this in
   let p_graphicsFeature = alloc p_graphicsFeature in
   let jres = alloc 0 in

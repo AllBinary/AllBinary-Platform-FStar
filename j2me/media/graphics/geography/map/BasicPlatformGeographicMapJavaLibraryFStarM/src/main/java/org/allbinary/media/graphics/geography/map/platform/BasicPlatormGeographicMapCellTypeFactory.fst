@@ -75,9 +75,9 @@ and j_BasicPlatormGeographicMapCellTypeFactory__init_2 (this:int) (p_tileTypeToT
                 let l_basicPlatormGeographicMapCellType = alloc 0 in
                 (try (
                   let rec jloop1 () : ML unit =
-                    if (jm_hasMoreElements_1__hO (j_BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil !this) !l_enumeration <> 0) then (
+                    if (jm_hasMoreElements_1__hO__xEnumeration (j_BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil !this) !l_enumeration <> 0) then (
                       (
-                        l_key := (jm_nextElement_1__hO (j_BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil !this) !l_enumeration);
+                        l_key := (jm_nextElement_1__hO__xEnumeration (j_BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil !this) !l_enumeration);
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));
@@ -151,7 +151,7 @@ and j_BasicPlatormGeographicMapCellTypeFactory__m_getEndType_0 (this:int) : ML i
 and j_BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO (this:int) (p_cellType:int) : ML int =
+and j_BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this:int) (p_cellType:int) : ML int =
   let this = alloc this in
   let p_cellType = alloc p_cellType in
     let l_cellType = alloc !p_cellType in

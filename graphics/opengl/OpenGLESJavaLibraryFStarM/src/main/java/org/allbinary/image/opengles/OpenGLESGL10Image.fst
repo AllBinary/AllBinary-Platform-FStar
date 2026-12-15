@@ -123,14 +123,14 @@ and j_OpenGLESGL10Image__m_initVertices_0 (this:int) : ML int =
         )
       )
     )
-and j_OpenGLESGL10Image__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLESGL10Image__m_set_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let jres = alloc 0 in
   (try jres := (
     let l_gl = alloc !p_gl in
     let l_gl10 = alloc !l_gl in
-    (if (j_OpenGLESImage__m_initTexture_1__hO !this !l_gl10 <> 0) then (
+    (if (j_OpenGLESImage__m_initTexture_1__hO__xGL10 !this !l_gl10 <> 0) then (
       jdrop (jm_load_6__hOIIOIZ (j_OpenGLESGL10Image__uget_textureFactory !this) !l_gl10 (j_GL10__sget_GL_TEXTURE_2D ()) 0 !this 0 1);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
@@ -148,7 +148,7 @@ and j_OpenGLESGL10Image__m_set_1__pO (this:int) (p_gl:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII (this:int) (p_gl:int) (p_viewHeight:int) (p_x_src:int) (p_y_src:int) (p_width:int) (p_height:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (this:int) (p_gl:int) (p_viewHeight:int) (p_x_src:int) (p_y_src:int) (p_width:int) (p_height:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_viewHeight = alloc p_viewHeight in
@@ -168,13 +168,13 @@ and j_OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII (this:int) (p_gl:int) (p_vie
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
     let l_z = alloc !p_z in
-    jdrop (jm_drawRegion_9__hOIDDDDIII (j_OpenGLESGL10Image__uget_openGLESImageDraw !this) !l_gl !l_viewHeight !l_x_src !l_y_src !l_width !l_height !l_x !l_y !l_z);
+    jdrop (jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (j_OpenGLESGL10Image__uget_openGLESImageDraw !this) !l_gl !l_viewHeight !l_x_src !l_y_src !l_width !l_height !l_x !l_y !l_z);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_OpenGLESGL10Image__m_draw_4__pOIII (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_x = alloc p_x in
@@ -184,7 +184,7 @@ and j_OpenGLESGL10Image__m_draw_4__pOIII (this:int) (p_gl:int) (p_x:int) (p_y:in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
     let l_z = alloc !p_z in
-    jdrop (jm_draw_4__hOIII (j_OpenGLESGL10Image__uget_openGLESImageDraw !this) !l_gl !l_x !l_y !l_z);
+    jdrop (jm_draw_4__hOIII__xGL10_int_int_int (j_OpenGLESGL10Image__uget_openGLESImageDraw !this) !l_gl !l_x !l_y !l_z);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -253,7 +253,7 @@ and j_OpenGLESGL10Image_1__new_1 (p_jouter:int) : ML int =
         !this
       )
     )
-and j_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII (this:int) (p_gl:int) (p_viewHeight:int) (p_x_src:int) (p_y_src:int) (p_width:int) (p_height:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (this:int) (p_gl:int) (p_viewHeight:int) (p_x_src:int) (p_y_src:int) (p_width:int) (p_height:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_viewHeight = alloc p_viewHeight in
@@ -377,11 +377,11 @@ and j_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII (this:int) (p_gl:int) (p_v
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_scale_3__hUDD !l_imageProcessor !l_gl (jgetf_scaleX (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_scaleY (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)));
+      jdrop (jm_scale_3__hUDD__xGL10_float_float !l_imageProcessor !l_gl (jgetf_scaleX (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_scaleY (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_colorMask_5__hUDDDD !l_imageProcessor !l_gl (jgetf_redf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_greenf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_bluef (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_alphaf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)));
+      jdrop (jm_colorMask_5__hUDDDD__xGL10_float_float_float_float !l_imageProcessor !l_gl (jgetf_redf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_greenf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_bluef (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_alphaf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -456,7 +456,7 @@ and j_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII (this:int) (p_gl:int) (p_v
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLESGL10Image_1__m_draw_4__pOIII (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_x = alloc p_x in
@@ -549,11 +549,11 @@ and j_OpenGLESGL10Image_1__m_draw_4__pOIII (this:int) (p_gl:int) (p_x:int) (p_y:
         (jres := 0; raise JRet)
       ));
       l_imageProcessor := (j_OpenGLESGL10Image_1__uget_imageProcessor !this);
-      jdrop (jm_scale_3__hUDD !l_imageProcessor !l_gl (jgetf_scaleX (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_scaleY (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)));
+      jdrop (jm_scale_3__hUDD__xGL10_float_float !l_imageProcessor !l_gl (jgetf_scaleX (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_scaleY (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_colorMask_5__hUDDDD !l_imageProcessor !l_gl (jgetf_redf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_greenf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_bluef (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_alphaf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)));
+      jdrop (jm_colorMask_5__hUDDDD__xGL10_float_float_float_float !l_imageProcessor !l_gl (jgetf_redf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_greenf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_bluef (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)) (jgetf_alphaf (j_OpenGLESGL10Image_1__uget_openGLESImageProperties !this)));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));

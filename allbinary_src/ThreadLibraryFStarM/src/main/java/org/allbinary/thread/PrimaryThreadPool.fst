@@ -67,36 +67,36 @@ and j_PrimaryThreadPool__new_3 (p_poolName:int) (p_numThreads:int) (p_priority:i
     ) else (
       !this
     )
-and j_PrimaryThreadPool__m_runTask_1__pO (this:int) (p_task:int) : ML int =
+and j_PrimaryThreadPool__m_runTask_1__pO__xRunnable (this:int) (p_task:int) : ML int =
   let this = alloc this in
   let p_task = alloc p_task in
     let l_task = alloc !p_task in
-    jdrop (jm_putF_3__hSOS (j_PrimaryThreadPool__uget_logUtil !this) (jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (j_StringMaker__new_0 ()) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_task)) (j_System__s_currentTimeMillis_0 ()))) !this (jgetf_ADD_TASK (j_PrimaryThreadPool__uget_threadPoolStrings !this)));
+    jdrop (jm_putF_3__hSOS (j_PrimaryThreadPool__uget_logUtil !this) (jm_toString_0 (jm_appendlong_1__hL (jm_append_1__hS (j_StringMaker__new_0 ()) (jm_toString_1__hO__xRunnable (j_StringUtil__s_getInstance_0 ()) !l_task)) (j_System__s_currentTimeMillis_0 ()))) !this (jgetf_ADD_TASK (j_PrimaryThreadPool__uget_threadPoolStrings !this)));
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_ThreadPool__m_runTask_1__hO !this !l_task);
+      jdrop (j_ThreadPool__m_runTask_1__hO__xRunnable !this !l_task);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_PrimaryThreadPool__m_startTask_1__pO (this:int) (p_task:int) : ML int =
+and j_PrimaryThreadPool__m_startTask_1__pO__xRunnable (this:int) (p_task:int) : ML int =
   let this = alloc this in
   let p_task = alloc p_task in
     let l_task = alloc !p_task in
-    jdrop (jm_putF_3__hSOS (j_PrimaryThreadPool__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START_TASK (j_PrimaryThreadPool__uget_threadPoolStrings !this))) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_task))) !this (jgetf_RUN (j_PrimaryThreadPool__uget_commonStrings !this)));
+    jdrop (jm_putF_3__hSOS (j_PrimaryThreadPool__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START_TASK (j_PrimaryThreadPool__uget_threadPoolStrings !this))) (jm_toString_1__hO__xRunnable (j_StringUtil__s_getInstance_0 ()) !l_task))) !this (jgetf_RUN (j_PrimaryThreadPool__uget_commonStrings !this)));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_PrimaryThreadPool__m_completedTask_1__pO (this:int) (p_task:int) : ML int =
+and j_PrimaryThreadPool__m_completedTask_1__pO__xRunnable (this:int) (p_task:int) : ML int =
   let this = alloc this in
   let p_task = alloc p_task in
     let l_task = alloc !p_task in
-    jdrop (jm_putF_3__hSOS (j_PrimaryThreadPool__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_COMPLETE_TASK (j_PrimaryThreadPool__uget_threadPoolStrings !this))) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_task))) !this (jgetf_RUN (j_PrimaryThreadPool__uget_commonStrings !this)));
+    jdrop (jm_putF_3__hSOS (j_PrimaryThreadPool__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_COMPLETE_TASK (j_PrimaryThreadPool__uget_threadPoolStrings !this))) (jm_toString_1__hO__xRunnable (j_StringUtil__s_getInstance_0 ()) !l_task))) !this (jgetf_RUN (j_PrimaryThreadPool__uget_commonStrings !this)));
     if (!jexc <> 0) then (
       0
     ) else (

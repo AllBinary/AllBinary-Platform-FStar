@@ -54,7 +54,7 @@ and j_ComboSequenceAI__new_3 (p_artificialIntelligenceInterface:int) (p_ownerLay
     ) else (
       !this
     )
-and j_ComboSequenceAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
@@ -65,15 +65,15 @@ and j_ComboSequenceAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int
       let l_size = alloc (jr_alen !l_artificialIntelligenceInterfaceArray) in
       (
         let l_index = alloc 0 in
-        let jfirst_N70244 = alloc true in
+        let jfirst_N70259 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N70244 then (
+                (if not !jfirst_N70259 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N70244 := false;
+                jfirst_N70259 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -81,7 +81,7 @@ and j_ComboSequenceAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (j_SequenceAI__m_processAI_1__hO !this !l_allBinaryLayerManager);
+                jdrop (j_SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager !this !l_allBinaryLayerManager);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

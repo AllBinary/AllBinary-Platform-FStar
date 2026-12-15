@@ -58,9 +58,9 @@ and j_RTSGameLayerPositionFinder__new_0 () : ML int =
     ) else (
       !this
     )
-and j_RTSGameLayerPositionFinder__m_getLayerInterface_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
-    (jm_getLayerInterface_1__hO (j_DropCellPositionHistory__s_getInstance_0 ()) !l_geographicMapCellPosition)
+    (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (j_DropCellPositionHistory__s_getInstance_0 ()) !l_geographicMapCellPosition)
 

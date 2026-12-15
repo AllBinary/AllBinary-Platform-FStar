@@ -108,7 +108,7 @@ and j_BasicUserRole__m_getSessionTimeout_0 (this:int) : ML int =
 and j_BasicUserRole__m_getSessionInactivityTimeout_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicUserRole__uget_sessionInactivityTimeout !this)
-and j_BasicUserRole__m_equals_1__pO (this:int) (p_basicUserRole:int) : ML int =
+and j_BasicUserRole__m_equals_1__pO__xBasicUserRole (this:int) (p_basicUserRole:int) : ML int =
   let this = alloc this in
   let p_basicUserRole = alloc p_basicUserRole in
     let l_basicUserRole = alloc !p_basicUserRole in

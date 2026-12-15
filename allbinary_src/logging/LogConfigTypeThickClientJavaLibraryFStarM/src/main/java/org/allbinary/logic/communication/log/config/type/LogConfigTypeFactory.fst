@@ -93,7 +93,7 @@ and j_LogConfigTypeFactory__init_0 (this:int) : ML int =
       0
     ) else (
       jdrop (j_LogConfigTypeFactory__initFields !this);
-      jdrop (jm_add_1__hO (j_LogConfigTypes__sget_LOGGING ()) (j_LogConfigTypeFactory__uget_OS !this));
+      jdrop (jm_add_1__hO__xLogConfigType (j_LogConfigTypes__sget_LOGGING ()) (j_LogConfigTypeFactory__uget_OS !this));
       if (!jexc <> 0) then (
         0
       ) else (

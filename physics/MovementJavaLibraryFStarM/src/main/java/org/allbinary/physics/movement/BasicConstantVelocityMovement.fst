@@ -49,7 +49,7 @@ and j_BasicConstantVelocityMovement__init_2 (this:int) (p_basicDecimal:int) (p_v
       0
     ) else (
       jdrop (j_BasicConstantVelocityMovement__initFields !this);
-      jdrop (jm_setSpeedBasicDecimal_1__hO !this !l_basicDecimal);
+      jdrop (jm_setSpeedBasicDecimal_1__hO__xBasicDecimal !this !l_basicDecimal);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -68,7 +68,7 @@ and j_BasicConstantVelocityMovement__new_2 (p_basicDecimal:int) (p_velocityPrope
     ) else (
       !this
     )
-and j_BasicConstantVelocityMovement__m_init_3__pOII (this:int) (p_speedBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
+and j_BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int (this:int) (p_speedBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
   let this = alloc this in
   let p_speedBasicDecimal = alloc p_speedBasicDecimal in
   let p_angle = alloc p_angle in
@@ -88,7 +88,7 @@ and j_BasicConstantVelocityMovement__m_init_3__pOII (this:int) (p_speedBasicDeci
         0
       )
     )
-and j_BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII (this:int) (p_layer:int) (p_radius:int) (p_angle:int) (p_otherAngle:int) : ML int =
+and j_BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int (this:int) (p_layer:int) (p_radius:int) (p_angle:int) (p_otherAngle:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
   let p_radius = alloc p_radius in
@@ -124,7 +124,7 @@ and j_BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII (this:int) (p_
         )
       )
     )
-and j_BasicConstantVelocityMovement__m_process_1__pO (this:int) (p_layer:int) : ML int =
+and j_BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
     let l_layer = alloc !p_layer in
@@ -148,13 +148,13 @@ and j_BasicConstantVelocityMovement__m_stop_0 (this:int) : ML int =
 and j_BasicConstantVelocityMovement__m_getVelocityProperties_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicConstantVelocityMovement__uget_velocityProperties !this)
-and j_BasicConstantVelocityMovement__m_setVelocityProperties_1__pO (this:int) (p_velocityProperties:int) : ML int =
+and j_BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties (this:int) (p_velocityProperties:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
     let l_velocityProperties = alloc !p_velocityProperties in
     jdrop (j_BasicConstantVelocityMovement__uset_velocityProperties !this !l_velocityProperties);
     0
-and j_BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO (this:int) (p_speedBasicDecimal:int) : ML int =
+and j_BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal (this:int) (p_speedBasicDecimal:int) : ML int =
   let this = alloc this in
   let p_speedBasicDecimal = alloc p_speedBasicDecimal in
     let l_speedBasicDecimal = alloc !p_speedBasicDecimal in

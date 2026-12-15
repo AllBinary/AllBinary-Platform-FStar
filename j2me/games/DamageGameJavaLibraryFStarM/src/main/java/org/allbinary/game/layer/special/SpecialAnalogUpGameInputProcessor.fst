@@ -48,7 +48,7 @@ and j_SpecialAnalogUpGameInputProcessor__new_1 (p_collidableDestroyableDamageabl
     ) else (
       !this
     )
-and j_SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) (p_yAnalogValue:int) : ML int =
+and j_SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) (p_yAnalogValue:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in

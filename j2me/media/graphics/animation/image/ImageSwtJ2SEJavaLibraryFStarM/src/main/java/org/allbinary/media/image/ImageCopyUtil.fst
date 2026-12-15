@@ -114,7 +114,7 @@ and j_ImageCopyUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ImageCopyUtil__m_createImageForRotation_1__pO (this:int) (p_originalImage:int) : ML int =
+and j_ImageCopyUtil__m_createImageForRotation_1__pO__xImage (this:int) (p_originalImage:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
     let l_originalImage = alloc !p_originalImage in
@@ -127,9 +127,9 @@ and j_ImageCopyUtil__m_createImageForRotation_1__pO (this:int) (p_originalImage:
         !l_image
       )
     ) else (
-      (jm_createImage_1__hO !this !l_originalImage)
+      (jm_createImage_1__hO__xImage !this !l_originalImage)
     )
-and j_ImageCopyUtil__m_createImage_1__pO (this:int) (p_originalImage:int) : ML int =
+and j_ImageCopyUtil__m_createImage_1__pO__xImage (this:int) (p_originalImage:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
   let jres = alloc 0 in
@@ -146,11 +146,11 @@ and j_ImageCopyUtil__m_createImage_1__pO (this:int) (p_originalImage:int) : ML i
       let l_originalImage2 = alloc !l_originalImage in
       (if (jm_isFeature_1__hU (j_ImageCopyUtil__uget_features !this) (jgetf_OPENGL (j_ImageCopyUtil__uget_openGLFeatureFactory !this)) <> 0) then (
         (if ((jm_getType_0 !l_originalImage) >= (j_OpenGLESImage__sget_TYPE ())) then (
-          let l_openGLESImage = alloc (j_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO !l_originalImage) in
+          let l_openGLESImage = alloc (j_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage !l_originalImage) in
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          l_originalImage2 := (j_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO !l_openGLESImage);
+          l_originalImage2 := (j_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage !l_openGLESImage);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -179,7 +179,7 @@ and j_ImageCopyUtil__m_createImage_1__pO (this:int) (p_originalImage:int) : ML i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImageCopyUtil__m_createImageWH_4__pOIIZ (this:int) (p_originalImage:int) (p_width:int) (p_height:int) (p_mutable:int) : ML int =
+and j_ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean (this:int) (p_originalImage:int) (p_width:int) (p_height:int) (p_mutable:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
   let p_width = alloc p_width in
@@ -202,14 +202,14 @@ and j_ImageCopyUtil__m_createImageWH_4__pOIIZ (this:int) (p_originalImage:int) (
     ) else (
       (if (jm_isFeature_1__hU (j_ImageCopyUtil__uget_features !this) (jgetf_OPENGL (j_ImageCopyUtil__uget_openGLFeatureFactory !this)) <> 0) then (
         (if (j_SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO (j_ImageCopyUtil__uget_openGLESImageExclusionUtil !this) !l_originalImage <> 0) then (
-          (jres := (jm_createImage2_4__hOIIZ !this !l_originalImage !l_width !l_height !l_mutable); raise JRet)
+          (jres := (jm_createImage2_4__hOIIZ__xImage_int_int_boolean !this !l_originalImage !l_width !l_height !l_mutable); raise JRet)
         ));
         (if ((jm_getType_0 !l_originalImage) >= (j_OpenGLESImage__sget_TYPE ())) then (
-          let l_openGLESImage = alloc (j_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO !l_originalImage) in
+          let l_openGLESImage = alloc (j_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage !l_originalImage) in
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          l_originalImage2 := (j_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO !l_openGLESImage);
+          l_originalImage2 := (j_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage !l_openGLESImage);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -227,7 +227,7 @@ and j_ImageCopyUtil__m_createImageWH_4__pOIIZ (this:int) (p_originalImage:int) (
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          l_image := (j_SwtMutableImage__new_1 (j_SwtDeviceComponent__s_createImage_1__hO !l_imageData));
+          l_image := (j_SwtMutableImage__new_1 (j_SwtDeviceComponent__s_createImage_1__hO__xImageData !l_imageData));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -249,7 +249,7 @@ and j_ImageCopyUtil__m_createImageWH_4__pOIIZ (this:int) (p_originalImage:int) (
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            l_image := (j_SwtImmutableImage__new_2 (jm_getName_0 !l_originalImage) (j_SwtDeviceComponent__s_createImage_1__hO !l_imageData));
+            l_image := (j_SwtImmutableImage__new_2 (jm_getName_0 !l_originalImage) (j_SwtDeviceComponent__s_createImage_1__hO__xImageData !l_imageData));
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -279,7 +279,7 @@ and j_ImageCopyUtil__m_createImageWH_4__pOIIZ (this:int) (p_originalImage:int) (
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImageCopyUtil__m_createImage2_4__pOIIZ (this:int) (p_originalImage:int) (p_width:int) (p_height:int) (p_mutable:int) : ML int =
+and j_ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean (this:int) (p_originalImage:int) (p_width:int) (p_height:int) (p_mutable:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
   let p_width = alloc p_width in
@@ -307,7 +307,7 @@ and j_ImageCopyUtil__m_createImage2_4__pOIIZ (this:int) (p_originalImage:int) (p
           (jres := 0; raise JRet)
         ));
         (if ((jm_getType_0 !l_originalImage) >= (j_OpenGLESImage__sget_TYPE ())) then (
-          let l_openGLESImage = alloc (j_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO !l_originalImage) in
+          let l_openGLESImage = alloc (j_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage !l_originalImage) in
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
@@ -330,7 +330,7 @@ and j_ImageCopyUtil__m_createImage2_4__pOIIZ (this:int) (p_originalImage:int) (p
             jdrop (jsetf_scaleX2 !l_openGLESImageProperties (jd2f (jr_dadd (jgetf_scaleX2 !l_openGLESImageProperties) (jd2f (jr_ddiv 4607182418800017408 (jd2f (jl2d !l_openGLWidth)))))));
             jdrop (jsetf_scaleY2 !l_openGLESImageProperties (jd2f (jr_dadd (jgetf_scaleY2 !l_openGLESImageProperties) (jd2f (jr_ddiv 4607182418800017408 (jd2f (jl2d !l_openGLHeight)))))))
           ));
-          l_image := (j_SwtOpenGLESImageBridge__s_asImage_1__hO !l_openGLESImage);
+          l_image := (j_SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage !l_openGLESImage);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -388,7 +388,7 @@ and j_ImageCopyUtil__m_createImage2_4__pOIIZ (this:int) (p_originalImage:int) (p
               jdrop (jsetf_scaleY !l_openGLESImageProperties 4607182418800017408)
             ))
           ));
-          l_image := (j_SwtOpenGLESImageBridge__s_asImage_1__hO !l_openGLESImage);
+          l_image := (j_SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage !l_openGLESImage);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -405,7 +405,7 @@ and j_ImageCopyUtil__m_createImage2_4__pOIIZ (this:int) (p_originalImage:int) (p
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            l_image := (j_SwtMutableImage__new_1 (j_SwtDeviceComponent__s_createImage_1__hO !l_imageData));
+            l_image := (j_SwtMutableImage__new_1 (j_SwtDeviceComponent__s_createImage_1__hO__xImageData !l_imageData));
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -426,7 +426,7 @@ and j_ImageCopyUtil__m_createImage2_4__pOIIZ (this:int) (p_originalImage:int) (p
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            l_image := (j_SwtImmutableImage__new_2 (jm_getName_0 !l_originalImage) (j_SwtDeviceComponent__s_createImage_1__hO !l_imageData));
+            l_image := (j_SwtImmutableImage__new_2 (jm_getName_0 !l_originalImage) (j_SwtDeviceComponent__s_createImage_1__hO__xImageData !l_imageData));
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -446,7 +446,7 @@ and j_ImageCopyUtil__m_createImage2_4__pOIIZ (this:int) (p_originalImage:int) (p
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImageCopyUtil__m_createImageScale_3__pODZ (this:int) (p_originalImage:int) (p_canvasScale:int) (p_resize:int) : ML int =
+and j_ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean (this:int) (p_originalImage:int) (p_canvasScale:int) (p_resize:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
   let p_canvasScale = alloc p_canvasScale in
@@ -478,7 +478,7 @@ and j_ImageCopyUtil__m_createImageScale_3__pODZ (this:int) (p_originalImage:int)
               l_newHeight := !l_newWidth
             ))
           ));
-          let l_image = alloc (jm_createImageWH_4__hOIIZ !this !l_originalImage !l_newWidth !l_newHeight 1) in
+          let l_image = alloc (jm_createImageWH_4__hOIIZ__xImage_int_int_boolean !this !l_originalImage !l_newWidth !l_newHeight 1) in
           if (!jexc <> 0) then (
             0
           ) else (
@@ -514,19 +514,19 @@ and j_ImageCopyUtil__m_createImageScale_3__pODZ (this:int) (p_originalImage:int)
                           ) else (
                             (
                               let l_i = alloc 0 in
-                              let jfirst_N91548 = alloc true in
+                              let jfirst_N91888 = alloc true in
                               (try (
                                 let rec jloop1 () : ML unit =
                                   if true then (
                                     (
-                                      (if not !jfirst_N91548 then (
+                                      (if not !jfirst_N91888 then (
                                         l_i := (ji (jw (!l_i + 1)))
                                       ));
-                                      jfirst_N91548 := false;
+                                      jfirst_N91888 := false;
                                       (if not (!l_i < !l_height) then (
                                         raise JBreak
                                       ));
-                                      jdrop (jm_getPixels_5__hIIIAI !l_originalImageData 0 !l_i !l_width !l_originalPixelArray (ji (jw (!l_i * !l_width))));
+                                      jdrop (jm_getPixels_5__hIIIAI__xint_int_int_intA_int !l_originalImageData 0 !l_i !l_width !l_originalPixelArray (ji (jw (!l_i * !l_width))));
                                       (if (!jexc <> 0) then (
                                         raise JBreak
                                       ))
@@ -541,29 +541,29 @@ and j_ImageCopyUtil__m_createImageScale_3__pODZ (this:int) (p_originalImage:int)
                             ) else (
                               (
                                 let l_index = alloc !l_halfWidthDelta in
-                                let jfirst_N91698 = alloc true in
+                                let jfirst_N92038 = alloc true in
                                 (try (
                                   let rec jloop2 () : ML unit =
                                     if true then (
                                       (
-                                        (if not !jfirst_N91698 then (
+                                        (if not !jfirst_N92038 then (
                                           l_index := (ji (jw (!l_index + 1)))
                                         ));
-                                        jfirst_N91698 := false;
+                                        jfirst_N92038 := false;
                                         (if not (!l_index < !l_width) then (
                                           raise JBreak
                                         ));
                                         (
                                           let l_index2 = alloc !l_halfHeightDelta in
-                                          let jfirst_N91706 = alloc true in
+                                          let jfirst_N92046 = alloc true in
                                           (try (
                                             let rec jloop3 () : ML unit =
                                               if true then (
                                                 (
-                                                  (if not !jfirst_N91706 then (
+                                                  (if not !jfirst_N92046 then (
                                                     l_index2 := (ji (jw (!l_index2 + 1)))
                                                   ));
-                                                  jfirst_N91706 := false;
+                                                  jfirst_N92046 := false;
                                                   (if not (!l_index2 < !l_height) then (
                                                     raise JBreak
                                                   ));
@@ -589,7 +589,7 @@ and j_ImageCopyUtil__m_createImageScale_3__pODZ (this:int) (p_originalImage:int)
                               if (!jexc <> 0) then (
                                 0
                               ) else (
-                                jdrop (jm_setPixels_5__hIIIAI (jm_getImageData_0 (jm_getImage_0 !l_mutableImage2)) 0 0 (jm_getWidth_0 !l_image) !l_newPixelArray 0);
+                                jdrop (jm_setPixels_5__hIIIAI__xint_int_int_intA_int (jm_getImageData_0 (jm_getImage_0 !l_mutableImage2)) 0 0 (jm_getWidth_0 !l_image) !l_newPixelArray 0);
                                 if (!jexc <> 0) then (
                                   0
                                 ) else (
@@ -636,19 +636,19 @@ and j_ImageCopyUtil__m_createImageScale_3__pODZ (this:int) (p_originalImage:int)
                           ) else (
                             (
                               let l_i = alloc 0 in
-                              let jfirst_N90394 = alloc true in
+                              let jfirst_N90734 = alloc true in
                               (try (
                                 let rec jloop4 () : ML unit =
                                   if true then (
                                     (
-                                      (if not !jfirst_N90394 then (
+                                      (if not !jfirst_N90734 then (
                                         l_i := (ji (jw (!l_i + 1)))
                                       ));
-                                      jfirst_N90394 := false;
+                                      jfirst_N90734 := false;
                                       (if not (!l_i < !l_height) then (
                                         raise JBreak
                                       ));
-                                      jdrop (jm_getPixels_5__hIIIAI !l_originalImageData 0 !l_i !l_width !l_originalPixelArray (ji (jw (!l_i * !l_width))));
+                                      jdrop (jm_getPixels_5__hIIIAI__xint_int_int_intA_int !l_originalImageData 0 !l_i !l_width !l_originalPixelArray (ji (jw (!l_i * !l_width))));
                                       (if (!jexc <> 0) then (
                                         raise JBreak
                                       ))
@@ -663,29 +663,29 @@ and j_ImageCopyUtil__m_createImageScale_3__pODZ (this:int) (p_originalImage:int)
                             ) else (
                               (
                                 let l_index = alloc !l_halfWidthDelta in
-                                let jfirst_N90544 = alloc true in
+                                let jfirst_N90884 = alloc true in
                                 (try (
                                   let rec jloop5 () : ML unit =
                                     if true then (
                                       (
-                                        (if not !jfirst_N90544 then (
+                                        (if not !jfirst_N90884 then (
                                           l_index := (ji (jw (!l_index + 1)))
                                         ));
-                                        jfirst_N90544 := false;
+                                        jfirst_N90884 := false;
                                         (if not (!l_index < !l_width) then (
                                           raise JBreak
                                         ));
                                         (
                                           let l_index2 = alloc !l_halfHeightDelta in
-                                          let jfirst_N90552 = alloc true in
+                                          let jfirst_N90892 = alloc true in
                                           (try (
                                             let rec jloop6 () : ML unit =
                                               if true then (
                                                 (
-                                                  (if not !jfirst_N90552 then (
+                                                  (if not !jfirst_N90892 then (
                                                     l_index2 := (ji (jw (!l_index2 + 1)))
                                                   ));
-                                                  jfirst_N90552 := false;
+                                                  jfirst_N90892 := false;
                                                   (if not (!l_index2 < !l_height) then (
                                                     raise JBreak
                                                   ));
@@ -711,7 +711,7 @@ and j_ImageCopyUtil__m_createImageScale_3__pODZ (this:int) (p_originalImage:int)
                               if (!jexc <> 0) then (
                                 0
                               ) else (
-                                jdrop (jm_setPixels_5__hIIIAI (jm_getImageData_0 (jm_getImage_0 !l_originalImmutableImage)) 0 0 (jm_getWidth_0 !l_image) !l_newPixelArray 0);
+                                jdrop (jm_setPixels_5__hIIIAI__xint_int_int_intA_int (jm_getImageData_0 (jm_getImage_0 !l_originalImmutableImage)) 0 0 (jm_getWidth_0 !l_image) !l_newPixelArray 0);
                                 if (!jexc <> 0) then (
                                   0
                                 ) else (

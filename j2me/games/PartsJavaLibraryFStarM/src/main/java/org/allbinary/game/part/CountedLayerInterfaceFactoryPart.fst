@@ -78,7 +78,7 @@ and j_CountedLayerInterfaceFactoryPart__init_2 (this:int) (p_total:int) (p_count
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_init_2__hIO !this !l_total !l_countedPickedUpLayerInterfaceFactory);
+        jdrop (jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory !this !l_total !l_countedPickedUpLayerInterfaceFactory);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -97,7 +97,7 @@ and j_CountedLayerInterfaceFactoryPart__new_2 (p_total:int) (p_countedPickedUpLa
     ) else (
       !this
     )
-and j_CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -117,20 +117,20 @@ and j_CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO (this:int) (p_
         )
       )
     )
-and j_CountedLayerInterfaceFactoryPart__m_init_2__pIO (this:int) (p_total:int) (p_countedPickedUpLayerInterfaceFactory:int) : ML int =
+and j_CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory (this:int) (p_total:int) (p_countedPickedUpLayerInterfaceFactory:int) : ML int =
   let this = alloc this in
   let p_total = alloc p_total in
   let p_countedPickedUpLayerInterfaceFactory = alloc p_countedPickedUpLayerInterfaceFactory in
     let l_total = alloc !p_total in
     let l_countedPickedUpLayerInterfaceFactory = alloc !p_countedPickedUpLayerInterfaceFactory in
-    jdrop (jm_setCountedPickedUpLayerInterfaceFactory_1__hO !this !l_countedPickedUpLayerInterfaceFactory);
+    jdrop (jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory !this !l_countedPickedUpLayerInterfaceFactory);
     if (!jexc <> 0) then (
       0
     ) else (
       jdrop (j_CountedLayerInterfaceFactoryPart__uset_total !this !l_total);
       0
     )
-and j_CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII (this:int) (p_hashtable:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int (this:int) (p_hashtable:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
   let p_x = alloc p_x in
@@ -145,7 +145,7 @@ and j_CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII (this:int) (p_has
       if (!jexc <> 0) then (
         0
       ) else (
-        (jm_getNextInstance_4__hOIII (jm_getCountedPickedUpLayerInterfaceFactory_0 !this) !l_hashtable !l_x !l_y !l_z)
+        (jm_getNextInstance_4__hOIII__xABHashtable_int_int_int (jm_getCountedPickedUpLayerInterfaceFactory_0 !this) !l_hashtable !l_x !l_y !l_z)
       )
     ) else (
       jdrop (jthrow (j_Exception__new_1 (jr_str "No more left. Could use a listener to automatically remove")));
@@ -170,17 +170,17 @@ and j_CountedLayerInterfaceFactoryPart__m_setTotal_1__pI (this:int) (p_total:int
       jdrop (j_CountedLayerInterfaceFactoryPart__uset_myFontProcessor !this (j_CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor !this));
       0
     )
-and j_CountedLayerInterfaceFactoryPart__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_CountedLayerInterfaceFactoryPart__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_CountedLayerInterfaceFactoryPart__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -188,7 +188,7 @@ and j_CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO (this:int) (p_graphi
 and j_CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_CountedLayerInterfaceFactoryPart__uget_animationInterface !this)
-and j_CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO (this:int) (p_animationInterface:int) : ML int =
+and j_CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation (this:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_animationInterface = alloc p_animationInterface in
     let l_animationInterface = alloc !p_animationInterface in
@@ -209,7 +209,7 @@ and j_CountedLayerInterfaceFactoryPart__m_getTotalString_0 (this:int) : ML int =
 and j_CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0 (this:int) : ML int =
   let this = alloc this in
     (j_CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory !this)
-and j_CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO (this:int) (p_countedPickedUpLayerInterfaceFactory:int) : ML int =
+and j_CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory (this:int) (p_countedPickedUpLayerInterfaceFactory:int) : ML int =
   let this = alloc this in
   let p_countedPickedUpLayerInterfaceFactory = alloc p_countedPickedUpLayerInterfaceFactory in
     let l_countedPickedUpLayerInterfaceFactory = alloc !p_countedPickedUpLayerInterfaceFactory in

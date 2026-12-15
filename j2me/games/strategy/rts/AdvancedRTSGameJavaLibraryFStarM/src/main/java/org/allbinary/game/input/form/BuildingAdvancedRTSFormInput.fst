@@ -66,11 +66,11 @@ and j_BuildingAdvancedRTSFormInput__new_2 (p_groupInterface:int) (p_isUnitProduc
     ) else (
       !this
     )
-and j_BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
-    jdrop (j_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO !this !l_allBinaryGameLayerManager);
+    jdrop (j_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager !this !l_allBinaryGameLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -94,7 +94,7 @@ and j_BuildingAdvancedRTSFormInput__m_isPositionBlocked_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO (this:int) (p_rtsPlayerLayerInterface:int) (p_layerInterface:int) : ML int =
+and j_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer (this:int) (p_rtsPlayerLayerInterface:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
   let p_layerInterface = alloc p_layerInterface in
@@ -125,13 +125,13 @@ and j_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO (this:int) (p_r
             0
           )
         ) else (
-          (j_BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO !this !l_rtsPlayerLayerInterface !l_layerInterface)
+          (j_BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer !this !l_rtsPlayerLayerInterface !l_layerInterface)
         )
       )
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BuildingAdvancedRTSFormInput__m_add_3__pOOO (this:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_layerInterface:int) : ML int =
+and j_BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer (this:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
   let p_layerManager = alloc p_layerManager in
@@ -141,7 +141,7 @@ and j_BuildingAdvancedRTSFormInput__m_add_3__pOOO (this:int) (p_rtsPlayerLayerIn
     let l_rtsPlayerLayerInterface = alloc !p_rtsPlayerLayerInterface in
     let l_layerManager = alloc !p_layerManager in
     let l_layerInterface = alloc !p_layerInterface in
-    jdrop (jm_setRtsLayer_1__hO (j_BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT !this) !l_layerInterface);
+    jdrop (jm_setRtsLayer_1__hO__xRTSLayer (j_BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT !this) !l_layerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -155,7 +155,7 @@ and j_BuildingAdvancedRTSFormInput__m_add_3__pOOO (this:int) (p_rtsPlayerLayerIn
             (jres := 0; raise JRet)
           ))
         ));
-        jdrop (j_BuildingRTSFormInput__m_add_3__hOOO !this !l_rtsPlayerLayerInterface !l_layerManager !l_layerInterface);
+        jdrop (j_BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer !this !l_rtsPlayerLayerInterface !l_layerManager !l_layerInterface);
         if (!jexc <> 0) then (
           0
         ) else (

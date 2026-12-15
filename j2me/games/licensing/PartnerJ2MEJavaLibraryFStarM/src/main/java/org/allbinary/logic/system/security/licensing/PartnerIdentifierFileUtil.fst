@@ -92,7 +92,7 @@ and j_PartnerIdentifierFileUtil__m_get_0 (this:int) : ML int =
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            let l_size = alloc (jm_read_1__hA !l_inputStreamReader !l_chars) in
+            let l_size = alloc (jm_read_1__hA__xcharA !l_inputStreamReader !l_chars) in
             (if (!jexc <> 0) then (
               raise JBreak
             ));

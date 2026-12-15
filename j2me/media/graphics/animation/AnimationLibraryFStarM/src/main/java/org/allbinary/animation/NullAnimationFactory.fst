@@ -84,12 +84,12 @@ and j_NullAnimationFactory__m_getInstance_1__pI (this:int) (p_instanceId:int) : 
   let p_instanceId = alloc p_instanceId in
     let l_instanceId = alloc !p_instanceId in
     (j_NullAnimationFactory__uget_NULL_ANIMATION !this)
-and j_NullAnimationFactory__m_getInstanceAnimation_1__pO (this:int) (p_animationInterface:int) : ML int =
+and j_NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_animationInterface = alloc p_animationInterface in
     let l_animationInterface = alloc !p_animationInterface in
     (j_NullAnimationFactory__uget_NULL_ANIMATION !this)
-and j_NullAnimationFactory__m_setInitialScale_1__pO (this:int) (p_scaleProperties:int) : ML int =
+and j_NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this:int) (p_scaleProperties:int) : ML int =
   let this = alloc this in
   let p_scaleProperties = alloc p_scaleProperties in
     let l_scaleProperties = alloc !p_scaleProperties in
@@ -117,7 +117,7 @@ and j_NullAnimationFactory_1__new_1 (p_jouter:int) : ML int =
         !this
       )
     )
-and j_NullAnimationFactory_1__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in

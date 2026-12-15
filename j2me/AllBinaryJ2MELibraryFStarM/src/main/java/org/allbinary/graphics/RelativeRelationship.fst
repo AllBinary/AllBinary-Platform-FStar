@@ -90,7 +90,7 @@ and j_RelativeRelationship__m_getZ_0 (this:int) : ML int =
 and j_RelativeRelationship__m_getTypesAllowedList_0 (this:int) : ML int =
   let this = alloc this in
     (j_RelativeRelationship__uget_typesAllowedList !this)
-and j_RelativeRelationship__m_setTypesAllowedList_1__pO (this:int) (p_typesAllowedList:int) : ML int =
+and j_RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList (this:int) (p_typesAllowedList:int) : ML int =
   let this = alloc this in
   let p_typesAllowedList = alloc p_typesAllowedList in
     let l_typesAllowedList = alloc !p_typesAllowedList in

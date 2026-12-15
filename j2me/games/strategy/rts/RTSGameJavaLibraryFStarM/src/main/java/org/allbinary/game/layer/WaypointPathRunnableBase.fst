@@ -74,12 +74,12 @@ and j_WaypointPathRunnableBase__m_setRunning_1__pZ (this:int) (p_isRunning:int) 
     let l_isRunning = alloc !p_isRunning in
     jdrop (j_WaypointPathRunnableBase__uset_runningP !this !l_isRunning);
     0
-and j_WaypointPathRunnableBase__m_setThread_1__pO (this:int) (p_thread:int) : ML int =
+and j_WaypointPathRunnableBase__m_setThread_1__pO__xThread (this:int) (p_thread:int) : ML int =
   let this = alloc this in
   let p_thread = alloc p_thread in
     let l_thread = alloc !p_thread in
     0
-and j_WaypointPathRunnableBase__m_setTargetLayer_1__pO (this:int) (p_waypointLayer:int) : ML int =
+and j_WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface (this:int) (p_waypointLayer:int) : ML int =
   let this = alloc this in
   let p_waypointLayer = alloc p_waypointLayer in
     let l_waypointLayer = alloc !p_waypointLayer in
@@ -97,7 +97,7 @@ and j_WaypointPathRunnableBase__m_setPriority_0 (this:int) : ML int =
     let l_pathFindingLayer = alloc (j_WaypointPathRunnableBase__uget_pathFindingLayer !this) in
     let l_targetLayer = alloc (j_WaypointPathRunnableBase__uget_targetPathFindingLayer !this) in
     (if (!l_targetLayer <> 0) then (
-      let l_distance = alloc (jm_getDistance_2__hOO (j_WaypointPathRunnableBase__uget_layerDistanceUtil !this) !l_targetLayer !l_pathFindingLayer) in
+      let l_distance = alloc (jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer (j_WaypointPathRunnableBase__uget_layerDistanceUtil !this) !l_targetLayer !l_pathFindingLayer) in
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -110,7 +110,7 @@ and j_WaypointPathRunnableBase__m_setPriority_0 (this:int) : ML int =
 and j_WaypointPathRunnableBase__m_getTargetLayer_0 (this:int) : ML int =
   let this = alloc this in
     (j_WaypointPathRunnableBase__uget_targetPathFindingLayer !this)
-and j_WaypointPathRunnableBase__m_setUnitLayer_1__pO (this:int) (p_unitLayer:int) : ML int =
+and j_WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface (this:int) (p_unitLayer:int) : ML int =
   let this = alloc this in
   let p_unitLayer = alloc p_unitLayer in
     let l_unitLayer = alloc !p_unitLayer in

@@ -160,7 +160,7 @@ and j_GameInputMappingCanvas__m_close_0 (this:int) : ML int =
         )
       )
     )
-and j_GameInputMappingCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -180,7 +180,7 @@ and j_GameInputMappingCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_setCommandListener_1__hO !this !l_cmdListener);
+            jdrop (jm_setCommandListener_1__hO__xCommandListener !this !l_cmdListener);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -261,7 +261,7 @@ and j_GameInputMappingCanvas__m_addGameKey_2__pIZ (this:int) (p_keyCode:int) (p_
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_processInputMapping_2__hOO !this !l_gameKey !l_input);
+            jdrop (jm_processInputMapping_2__hOO__xGameKey_Input !this !l_gameKey !l_input);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -286,7 +286,7 @@ and j_GameInputMappingCanvas__m_addGameKey_2__pIZ (this:int) (p_keyCode:int) (p_
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameInputMappingCanvas__m_processInputMapping_2__pOO (this:int) (p_gameKey:int) (p_input:int) : ML int =
+and j_GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input (this:int) (p_gameKey:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_gameKey = alloc p_gameKey in
   let p_input = alloc p_input in
@@ -302,7 +302,7 @@ and j_GameInputMappingCanvas__m_processInputMapping_2__pOO (this:int) (p_gameKey
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO (j_GameInputMappingCanvas__uget_stringUtil !this) !l_gameKey));
+        jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xGameKey (j_GameInputMappingCanvas__uget_stringUtil !this) !l_gameKey));
         if (!jexc <> 0) then (
           0
         ) else (
@@ -310,7 +310,7 @@ and j_GameInputMappingCanvas__m_processInputMapping_2__pOO (this:int) (p_gameKey
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO (j_GameInputMappingCanvas__uget_stringUtil !this) !l_input));
+            jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xInput (j_GameInputMappingCanvas__uget_stringUtil !this) !l_input));
             if (!jexc <> 0) then (
               0
             ) else (
@@ -319,12 +319,12 @@ and j_GameInputMappingCanvas__m_processInputMapping_2__pOO (this:int) (p_gameKey
                 0
               ) else (
                 (if ((j_GameInputMappingCanvas__uget_selectedGameKey !this) <> (j_GameInputMappingCanvas__uget_NONE !this)) then (
-                  jdrop (jm_gameActionCrud_2__hOO !this !l_gameKey !l_input);
+                  jdrop (jm_gameActionCrud_2__hOO__xGameKey_Input !this !l_gameKey !l_input);
                   (if (!jexc <> 0) then (
                     (jres := 0; raise JRet)
                   ))
                 ) else (
-                  jdrop (jm_setSelectedAction_1__hO !this !l_gameKey);
+                  jdrop (jm_setSelectedAction_1__hO__xGameKey !this !l_gameKey);
                   (if (!jexc <> 0) then (
                     (jres := 0; raise JRet)
                   ))
@@ -338,11 +338,11 @@ and j_GameInputMappingCanvas__m_processInputMapping_2__pOO (this:int) (p_gameKey
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameInputMappingCanvas__m_setSelectedAction_1__pO (this:int) (p_gameKey:int) : ML int =
+and j_GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey (this:int) (p_gameKey:int) : ML int =
   let this = alloc this in
   let p_gameKey = alloc p_gameKey in
     let l_gameKey = alloc !p_gameKey in
-    jdrop (jm_putF_3__hSOS (j_GameInputMappingCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Selected GameKey: ")) (jm_toString_1__hO (j_GameInputMappingCanvas__uget_stringUtil !this) !l_gameKey))) !this (jr_str "setSelectedAction"));
+    jdrop (jm_putF_3__hSOS (j_GameInputMappingCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Selected GameKey: ")) (jm_toString_1__hO__xGameKey (j_GameInputMappingCanvas__uget_stringUtil !this) !l_gameKey))) !this (jr_str "setSelectedAction"));
     if (!jexc <> 0) then (
       0
     ) else (
@@ -360,7 +360,7 @@ and j_GameInputMappingCanvas__m_setSelectedAction_1__pO (this:int) (p_gameKey:in
         )
       )
     )
-and j_GameInputMappingCanvas__m_gameActionCrud_2__pOO (this:int) (p_gameKey:int) (p_input:int) : ML int =
+and j_GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input (this:int) (p_gameKey:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_gameKey = alloc p_gameKey in
   let p_input = alloc p_input in
@@ -397,12 +397,12 @@ and j_GameInputMappingCanvas__m_gameActionCrud_2__pOO (this:int) (p_gameKey:int)
                   (if (!jexc <> 0) then (
                     (jres := 0; raise JRet)
                   ));
-                  let l_isInputAlreadyMappedToSelectedAction = alloc (jm_contains_1__hO !l_list !l_input) in
+                  let l_isInputAlreadyMappedToSelectedAction = alloc (jm_contains_1__hO__xInput !l_list !l_input) in
                   (if (!jexc <> 0) then (
                     (jres := 0; raise JRet)
                   ));
                   (if (!l_isInputAlreadyMappedToSelectedAction <> 0) then (
-                    jdrop (jm_putF_3__hSOS (j_GameInputMappingCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Already Mapped Input: ")) (jm_toString_1__hO (j_GameInputMappingCanvas__uget_stringUtil !this) !l_input))) !this (jr_str "gameActionCrud"));
+                    jdrop (jm_putF_3__hSOS (j_GameInputMappingCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Already Mapped Input: ")) (jm_toString_1__hO__xInput (j_GameInputMappingCanvas__uget_stringUtil !this) !l_input))) !this (jr_str "gameActionCrud"));
                     (if (!jexc <> 0) then (
                       (jres := 0; raise JRet)
                     ));
@@ -416,19 +416,19 @@ and j_GameInputMappingCanvas__m_gameActionCrud_2__pOO (this:int) (p_gameKey:int)
                       (jres := 0; raise JRet)
                     ))
                   ) else (
-                    jdrop (jm_addNewMapping_2__hOO !this !l_gameKey !l_input);
+                    jdrop (jm_addNewMapping_2__hOO__xGameKey_Input !this !l_gameKey !l_input);
                     (if (!jexc <> 0) then (
                       (jres := 0; raise JRet)
                     ))
                   ))
                 ) else (
-                  (if (jm_isDelete_1__hO (j_GameInputMappingCanvas__uget_inputMapping !this) !l_input <> 0) then (
+                  (if (jm_isDelete_1__hO__xInput (j_GameInputMappingCanvas__uget_inputMapping !this) !l_input <> 0) then (
                     jdrop (jm_deleteCurrentMapping_0 !this);
                     (if (!jexc <> 0) then (
                       (jres := 0; raise JRet)
                     ))
                   ) else (
-                    jdrop (jm_setSelectedAction_1__hO !this !l_gameKey);
+                    jdrop (jm_setSelectedAction_1__hO__xGameKey !this !l_gameKey);
                     (if (!jexc <> 0) then (
                       (jres := 0; raise JRet)
                     ))
@@ -443,7 +443,7 @@ and j_GameInputMappingCanvas__m_gameActionCrud_2__pOO (this:int) (p_gameKey:int)
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameInputMappingCanvas__m_addNewMapping_2__pOO (this:int) (p_gameKey:int) (p_input:int) : ML int =
+and j_GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input (this:int) (p_gameKey:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_gameKey = alloc p_gameKey in
   let p_input = alloc p_input in
@@ -456,11 +456,11 @@ and j_GameInputMappingCanvas__m_addNewMapping_2__pOO (this:int) (p_gameKey:int) 
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_isInputAlreadyMapped = alloc (jm_isMapped_1__hO (jm_getInputMapping_0 (j_GameInputMappingCanvas__uget_inputMapping !this)) !l_input) in
+      let l_isInputAlreadyMapped = alloc (jm_isMapped_1__hO__xInput (jm_getInputMapping_0 (j_GameInputMappingCanvas__uget_inputMapping !this)) !l_input) in
       if (!jexc <> 0) then (
         0
       ) else (
-        (if (if (!l_isInputAlreadyMapped = 0) then ((jm_isSystemInput_1__hO (j_GameInputMappingCanvas__uget_inputMapping !this) !l_input) = 0) else false) then (
+        (if (if (!l_isInputAlreadyMapped = 0) then ((jm_isSystemInput_1__hO__xInput (j_GameInputMappingCanvas__uget_inputMapping !this) !l_input) = 0) else false) then (
           let l_stringBuffer = alloc (j_StringMaker__new_0 ()) in
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
@@ -499,7 +499,7 @@ and j_GameInputMappingCanvas__m_addNewMapping_2__pOO (this:int) (p_gameKey:int) 
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          jdrop (jm_setSelectedAction_1__hO !this !l_gameKey);
+          jdrop (jm_setSelectedAction_1__hO__xGameKey !this !l_gameKey);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -602,23 +602,23 @@ and j_GameInputMappingCanvas__m_update_0 (this:int) : ML int =
         )
       )
     )
-and j_GameInputMappingCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_GameInputMappingCanvas__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_GameInputMappingCanvas__uget_colorFillPaintable !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_GameInputMappingCanvas__uget_colorFillPaintable !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_1__hO (j_GameInputMappingCanvas__uget_helpPaintable !this) !l_graphics);
+      jdrop (jm_paint_1__hO__xGraphics (j_GameInputMappingCanvas__uget_helpPaintable !this) !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_paint_1__hO (j_GameInputMappingCanvas__uget_paintable !this) !l_graphics);
+        jdrop (jm_paint_1__hO__xGraphics (j_GameInputMappingCanvas__uget_paintable !this) !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (j_GameCommandCanvas__m_paint_1__hO !this !l_graphics);
+          jdrop (j_GameCommandCanvas__m_paint_1__hO__xGraphics !this !l_graphics);
           if (!jexc <> 0) then (
             0
           ) else (

@@ -71,21 +71,21 @@ and j_ImageFactory__m_createImage_3__pSII (this:int) (p_caller:int) (p_width:int
     let l_width = alloc !p_width in
     let l_height = alloc !p_height in
     (jm_createImageWH_2__hII (j_MIDPUtil__s_getInstance_0 ()) !l_width !l_height)
-and j_ImageFactory__m_createImageFromInputStream_2__pOO (this:int) (p_key:int) (p_inputStream:int) : ML int =
+and j_ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream (this:int) (p_key:int) (p_inputStream:int) : ML int =
   let this = alloc this in
   let p_key = alloc p_key in
   let p_inputStream = alloc p_inputStream in
     let l_key = alloc !p_key in
     let l_inputStream = alloc !p_inputStream in
-    let l_image = alloc (jm_createImageFromInputStream_1__hO (j_MIDPUtil__s_getInstance_0 ()) !l_inputStream) in
+    let l_image = alloc (jm_createImageFromInputStream_1__hO__xInputStream (j_MIDPUtil__s_getInstance_0 ()) !l_inputStream) in
     if (!jexc <> 0) then (
       0
     ) else (
       !l_image
     )
-and j_ImageFactory__m_createImageFromInputStream_1__pO (this:int) (p_inputStream:int) : ML int =
+and j_ImageFactory__m_createImageFromInputStream_1__pO__xInputStream (this:int) (p_inputStream:int) : ML int =
   let this = alloc this in
   let p_inputStream = alloc p_inputStream in
     let l_inputStream = alloc !p_inputStream in
-    (jm_createImageFromInputStream_1__hO (j_MIDPUtil__s_getInstance_0 ()) !l_inputStream)
+    (jm_createImageFromInputStream_1__hO__xInputStream (j_MIDPUtil__s_getInstance_0 ()) !l_inputStream)
 

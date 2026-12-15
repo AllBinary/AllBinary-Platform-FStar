@@ -70,7 +70,7 @@ and j_UnitItemArrayFactory__new_1 (p_resources:int) : ML int =
     ) else (
       !this
     )
-and j_UnitItemArrayFactory__m_createFlagItem_2__pOO (this:int) (p_flagResources:int) (p_layerInterfaceFactoryInterface:int) : ML int =
+and j_UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface (this:int) (p_flagResources:int) (p_layerInterfaceFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_flagResources = alloc p_flagResources in
   let p_layerInterfaceFactoryInterface = alloc p_layerInterfaceFactoryInterface in
@@ -89,11 +89,11 @@ and j_UnitItemArrayFactory__m_createFlagItem_2__pOO (this:int) (p_flagResources:
           (jres := 0; raise JRet)
         ))
       ));
-      (jm_createNamedFlagItem_3__hOSO !this !l_flagResources !l_name !l_layerInterfaceFactoryInterface)
+      (jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface !this !l_flagResources !l_name !l_layerInterfaceFactoryInterface)
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO (this:int) (p_flagResources:int) (p_name:int) (p_layerInterfaceFactoryInterface:int) : ML int =
+and j_UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface (this:int) (p_flagResources:int) (p_name:int) (p_layerInterfaceFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_flagResources = alloc p_flagResources in
   let p_name = alloc p_name in
@@ -123,22 +123,22 @@ and j_UnitItemArrayFactory__m_getItems_0 (this:int) : ML int =
 and j_UnitItemArrayFactory__m_getResources_0 (this:int) : ML int =
   let this = alloc this in
     (j_UnitItemArrayFactory__uget_resources !this)
-and j_UnitItemArrayFactory__m_indexOf_1__pO (this:int) (p_basicGameResources:int) : ML int =
+and j_UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources (this:int) (p_basicGameResources:int) : ML int =
   let this = alloc this in
   let p_basicGameResources = alloc p_basicGameResources in
   let jres = alloc 0 in
   (try jres := (
     let l_basicGameResources = alloc !p_basicGameResources in
     let l_index = alloc (ji (jw ((jr_alen (j_UnitItemArrayFactory__uget_resources !this)) - 1))) in
-    let jfirst_N78789 = alloc true in
+    let jfirst_N79033 = alloc true in
     (try (
       let rec jloop1 () : ML unit =
         if true then (
           (
-            (if not !jfirst_N78789 then (
+            (if not !jfirst_N79033 then (
               l_index := (ji (jw (!l_index - 1)))
             ));
-            jfirst_N78789 := false;
+            jfirst_N79033 := false;
             (if not (!l_index >= 0) then (
               raise JBreak
             ));

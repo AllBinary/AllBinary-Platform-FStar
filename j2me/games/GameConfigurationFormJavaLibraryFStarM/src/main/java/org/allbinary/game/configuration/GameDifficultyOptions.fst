@@ -59,7 +59,7 @@ and j_GameDifficultyOptions__init_5 (this:int) (p_commandListener:int) (p_title:
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_initCommands_1__hO !this !l_commandListener);
+          jdrop (jm_initCommands_1__hO__xCommandListener !this !l_commandListener);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -126,7 +126,7 @@ and j_GameDifficultyOptions__m_save_0 (this:int) : ML int =
         0
       )
     )
-and j_GameDifficultyOptions__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_GameDifficultyOptions__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -142,7 +142,7 @@ and j_GameDifficultyOptions__m_initCommands_1__pO (this:int) (p_cmdListener:int)
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_setCommandListener_1__hO !this !l_cmdListener);
+          jdrop (jm_setCommandListener_1__hO__xCommandListener !this !l_cmdListener);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -169,7 +169,7 @@ and j_GameDifficultyOptions__m_update_0 (this:int) : ML int =
         )
       )
     )
-and j_GameDifficultyOptions__m_add_3__pOSI (this:int) (p_list:int) (p_name:int) (p_option:int) : ML int =
+and j_GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int (this:int) (p_list:int) (p_name:int) (p_option:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let p_name = alloc p_name in
@@ -179,7 +179,7 @@ and j_GameDifficultyOptions__m_add_3__pOSI (this:int) (p_list:int) (p_name:int) 
     let l_list = alloc !p_list in
     let l_name = alloc !p_name in
     let l_option = alloc !p_option in
-    let l_choiceGroup = alloc (jm_getChoiceGroup_3__hOSI !this !l_list !l_name !l_option) in
+    let l_choiceGroup = alloc (jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int !this !l_list !l_name !l_option) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -198,7 +198,7 @@ and j_GameDifficultyOptions__m_add_3__pOSI (this:int) (p_list:int) (p_name:int) 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameDifficultyOptions__m_getChoiceGroup_3__pOSI (this:int) (p_list:int) (p_name:int) (p_option:int) : ML int =
+and j_GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int (this:int) (p_list:int) (p_name:int) (p_option:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let p_name = alloc p_name in
@@ -219,15 +219,15 @@ and j_GameDifficultyOptions__m_getChoiceGroup_3__pOSI (this:int) (p_list:int) (p
         let l_anyType = alloc 0 in
         (
           let l_index = alloc 0 in
-          let jfirst_N80069 = alloc true in
+          let jfirst_N80178 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N80069 then (
+                  (if not !jfirst_N80178 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N80069 := false;
+                  jfirst_N80178 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));

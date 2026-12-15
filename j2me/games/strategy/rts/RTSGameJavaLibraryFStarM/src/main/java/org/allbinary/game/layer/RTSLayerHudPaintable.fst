@@ -69,11 +69,11 @@ and j_RTSLayerHudPaintable__new_0 () : ML int =
     ) else (
       !this
     )
-and j_RTSLayerHudPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_SelectionHudPaintable__m_updateMeasurement_1__hO !this !l_graphics);
+    jdrop (j_SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -114,26 +114,26 @@ and j_RTSLayerHudPaintable__m_updateSelectionInfo_0 (this:int) : ML int =
         )
       )
     )
-and j_RTSLayerHudPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_RTSLayerHudPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_SelectionHudPaintable__m_paint_1__hO !this !l_graphics);
+    jdrop (j_SelectionHudPaintable__m_paint_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
       let l_size = alloc (jr_alen (j_RTSLayerHudPaintable__uget_weaponProperties !this)) in
       (
         let l_index = alloc 0 in
-        let jfirst_N77858 = alloc true in
+        let jfirst_N77873 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N77858 then (
+                (if not !jfirst_N77873 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N77858 := false;
+                jfirst_N77873 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -153,7 +153,7 @@ and j_RTSLayerHudPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         0
       )
     )
-and j_RTSLayerHudPaintable__m_setRtsLayer_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in

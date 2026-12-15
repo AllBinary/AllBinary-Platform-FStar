@@ -54,11 +54,11 @@ and j_BufferedIOUtil__s_copy_2__pOO (p_backupFile:int) (p_backupFileBak:int) : M
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_tmpOut = alloc (j_BufferedWriter__new_1 (j_FileWriter__new_1 (j_AbFileNativeUtil__s_get_1__hO !l_backupFileBak))) in
+      let l_tmpOut = alloc (j_BufferedWriter__new_1 (j_FileWriter__new_1 (j_AbFileNativeUtil__s_get_1__hO__xAbFile !l_backupFileBak))) in
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_tmpIn = alloc (j_BufferedReader__new_1 (j_FileReader__new_1 (j_AbFileNativeUtil__s_get_1__hO !l_backupFile))) in
+        let l_tmpIn = alloc (j_BufferedReader__new_1 (j_FileReader__new_1 (j_AbFileNativeUtil__s_get_1__hO__xAbFile !l_backupFile))) in
         if (!jexc <> 0) then (
           0
         ) else (

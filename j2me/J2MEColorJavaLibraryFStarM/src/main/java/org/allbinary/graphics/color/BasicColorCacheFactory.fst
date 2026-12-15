@@ -64,23 +64,23 @@ and j_BasicColorCacheFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_BasicColorCacheFactory__m_add_1__pO (this:int) (p_basicDefaultColor:int) : ML int =
+and j_BasicColorCacheFactory__m_add_1__pO__xBasicColor (this:int) (p_basicDefaultColor:int) : ML int =
   let this = alloc this in
   let p_basicDefaultColor = alloc p_basicDefaultColor in
     let l_basicDefaultColor = alloc !p_basicDefaultColor in
-    jdrop (jm_put_2__hOO (j_BasicColorCacheFactory__uget_hashtable !this) (j_Integer__new_1 (jm_intValue_0 !l_basicDefaultColor)) !l_basicDefaultColor);
+    jdrop (jm_put_2__hOO__xInteger_BasicColor (j_BasicColorCacheFactory__uget_hashtable !this) (j_Integer__new_1 (jm_intValue_0 !l_basicDefaultColor)) !l_basicDefaultColor);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_BasicColorCacheFactory__m_getAndOrCreate_1__pO (this:int) (p_integer:int) : ML int =
+and j_BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger (this:int) (p_integer:int) : ML int =
   let this = alloc this in
   let p_integer = alloc p_integer in
   let jres = alloc 0 in
   (try jres := (
     let l_integer = alloc !p_integer in
-    let l_basicColor = alloc (jm_get_1__hO (j_BasicColorCacheFactory__uget_hashtable !this) !l_integer) in
+    let l_basicColor = alloc (jm_get_1__hO__xInteger (j_BasicColorCacheFactory__uget_hashtable !this) !l_integer) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -89,7 +89,7 @@ and j_BasicColorCacheFactory__m_getAndOrCreate_1__pO (this:int) (p_integer:int) 
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_put_2__hOO (j_BasicColorCacheFactory__uget_hashtable !this) !l_integer !l_basicColor);
+        jdrop (jm_put_2__hOO__xInteger_BasicColor (j_BasicColorCacheFactory__uget_hashtable !this) !l_integer !l_basicColor);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))

@@ -58,7 +58,7 @@ and j_BasicColorSetUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_BasicColorSetUtil__m_setBasicColorP_2__pOO (this:int) (p_graphics:int) (p_basicColor:int) : ML int =
+and j_BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor (this:int) (p_graphics:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_basicColor = alloc p_basicColor in
@@ -70,7 +70,7 @@ and j_BasicColorSetUtil__m_setBasicColorP_2__pOO (this:int) (p_graphics:int) (p_
     ) else (
       0
     )
-and j_BasicColorSetUtil__m_setBasicColorP3_3__pOOI (this:int) (p_graphics:int) (p_basicColor:int) (p_value:int) : ML int =
+and j_BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int (this:int) (p_graphics:int) (p_basicColor:int) (p_value:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_basicColor = alloc p_basicColor in

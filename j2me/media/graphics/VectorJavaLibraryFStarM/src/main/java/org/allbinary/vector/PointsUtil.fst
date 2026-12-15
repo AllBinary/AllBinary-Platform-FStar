@@ -57,7 +57,7 @@ and j_PointsUtil__new_0 () : ML int =
 and j_PointsUtil__s_getInstance_0 () : ML int =
     jdrop (j_PointsUtil__clinit ());
     (j_PointsUtil__sget_instance ())
-and j_PointsUtil__m_adjustXY_3__pAII (this:int) (p_points:int) (p_x:int) (p_y:int) : ML int =
+and j_PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int (this:int) (p_points:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_points = alloc p_points in
   let p_x = alloc p_x in
@@ -146,14 +146,14 @@ and j_PointsUtil__m_adjustXY_3__pAII (this:int) (p_points:int) (p_x:int) (p_y:in
         !l_newPoints
       )
     )
-and j_PointsUtil__m_adjust_2__pAI (this:int) (p_points:int) (p_both:int) : ML int =
+and j_PointsUtil__m_adjust_2__pAI__xintAA_int (this:int) (p_points:int) (p_both:int) : ML int =
   let this = alloc this in
   let p_points = alloc p_points in
   let p_both = alloc p_both in
     let l_points = alloc !p_points in
     let l_both = alloc !p_both in
-    (jm_adjust_3__hAII !this !l_points !l_both !l_both)
-and j_PointsUtil__m_adjust_3__pAII (this:int) (p_points:int) (p_x:int) (p_y:int) : ML int =
+    (jm_adjust_3__hAII__xintAA_int_int !this !l_points !l_both !l_both)
+and j_PointsUtil__m_adjust_3__pAII__xintAA_int_int (this:int) (p_points:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_points = alloc p_points in
   let p_x = alloc p_x in

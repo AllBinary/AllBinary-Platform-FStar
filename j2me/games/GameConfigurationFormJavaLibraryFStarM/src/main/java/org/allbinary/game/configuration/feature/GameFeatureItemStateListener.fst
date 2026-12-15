@@ -116,8 +116,8 @@ and j_GameFeatureItemStateListener__s_add_1__pO (p_gameFeature:int) : ML int =
   (try jres := (
     jdrop (j_GameFeatureItemStateListener__clinit ());
     let l_gameFeature = alloc !p_gameFeature in
-    (if ((jm_contains_1__hO (j_GameFeatureItemStateListener__sget_toggleList ()) !l_gameFeature) = 0) then (
-      jdrop (jm_add_1__hO (j_GameFeatureItemStateListener__sget_toggleList ()) !l_gameFeature);
+    (if ((jm_contains_1__hO__xGameFeature (j_GameFeatureItemStateListener__sget_toggleList ()) !l_gameFeature) = 0) then (
+      jdrop (jm_add_1__hO__xGameFeature (j_GameFeatureItemStateListener__sget_toggleList ()) !l_gameFeature);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -125,7 +125,7 @@ and j_GameFeatureItemStateListener__s_add_1__pO (p_gameFeature:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameFeatureItemStateListener__m_itemStateChanged_1__pO (this:int) (p_item:int) : ML int =
+and j_GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem (this:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_item = alloc p_item in
   let jres = alloc 0 in
@@ -155,12 +155,12 @@ and j_GameFeatureItemStateListener__m_itemStateChanged_1__pO (this:int) (p_item:
                   raise JBreak
                 ));
                 (if (jm_isExclusive_1__hS !l_gameFeatureUtil !l_itemLabel <> 0) then (
-                  jdrop (jm_updateExclusiveForChoiceGroup_1__hO !l_gameFeatureUtil !l_item);
+                  jdrop (jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup !l_gameFeatureUtil !l_item);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
                 ) else (
-                  jdrop (jm_updateMultiple_1__hO !l_gameFeatureUtil !l_item);
+                  jdrop (jm_updateMultiple_1__hO__xChoiceGroup !l_gameFeatureUtil !l_item);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))

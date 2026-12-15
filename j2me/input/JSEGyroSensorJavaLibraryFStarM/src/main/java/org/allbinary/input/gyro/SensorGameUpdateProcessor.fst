@@ -45,7 +45,7 @@ and j_SensorGameUpdateProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_SensorGameUpdateProcessor__m_setInputSensor_1__pO (this:int) (p_inputSensor:int) : ML int =
+and j_SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor (this:int) (p_inputSensor:int) : ML int =
   let this = alloc this in
   let p_inputSensor = alloc p_inputSensor in
     let l_inputSensor = alloc !p_inputSensor in
@@ -54,12 +54,12 @@ and j_SensorGameUpdateProcessor__m_setInputSensor_1__pO (this:int) (p_inputSenso
 and j_SensorGameUpdateProcessor__m_getInputSensor_0 (this:int) : ML int =
   let this = alloc this in
     (j_SensorGameUpdateProcessor__uget_inputSensor !this)
-and j_SensorGameUpdateProcessor__m_process_1__pO (this:int) (p_anyType:int) : ML int =
+and j_SensorGameUpdateProcessor__m_process_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
     0
-and j_SensorGameUpdateProcessor__m_sendNotifications_1__pO (this:int) (p_anyType:int) : ML int =
+and j_SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in

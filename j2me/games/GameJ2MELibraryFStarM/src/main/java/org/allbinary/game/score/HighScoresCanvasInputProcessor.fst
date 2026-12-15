@@ -56,11 +56,11 @@ and j_HighScoresCanvasInputProcessor__m_open_0 (this:int) : ML int =
 and j_HighScoresCanvasInputProcessor__m_close_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    jdrop (j_PlayerGameInput__m_onPressGameKeyEvent_1__hO !this !l_gameKeyEvent);
+    jdrop (j_PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -71,11 +71,11 @@ and j_HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO (this:int) (p_
         0
       )
     )
-and j_HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    jdrop (j_PlayerGameInput__m_onDownGameKeyEvent_1__hO !this !l_gameKeyEvent);
+    jdrop (j_PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -86,11 +86,11 @@ and j_HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO (this:int) (p_g
         0
       )
     )
-and j_HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    jdrop (j_PlayerGameInput__m_onUpGameKeyEvent_1__hO !this !l_gameKeyEvent);
+    jdrop (j_PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -101,7 +101,7 @@ and j_HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO (this:int) (p_gam
         0
       )
     )
-and j_HighScoresCanvasInputProcessor__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

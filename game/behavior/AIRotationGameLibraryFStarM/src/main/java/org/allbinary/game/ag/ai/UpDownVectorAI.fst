@@ -72,7 +72,7 @@ and j_UpDownVectorAI__new_2 (p_ownerLayerInterface:int) (p_gameInput:int) : ML i
     ) else (
       !this
     )
-and j_UpDownVectorAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -113,7 +113,7 @@ and j_UpDownVectorAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int)
           jdrop (j_UpDownVectorAI__uset_index !this (ji (jw ((j_UpDownVectorAI__uget_index !this) + 1))))
         ) else (
           jdrop (j_UpDownVectorAI__uset_index !this 0);
-          jdrop (jm_processAI_1__hO !this !l_allBinaryLayerManager);
+          jdrop (jm_processAI_1__hO__xAllBinaryLayerManager !this !l_allBinaryLayerManager);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))

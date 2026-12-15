@@ -52,7 +52,7 @@ and j_AbFileInputStream__s_createFromAbFile_1__pO (p_file:int) : ML int =
   let p_file = alloc p_file in
     jdrop (j_AbFileInputStream__clinit ());
     let l_file = alloc !p_file in
-    (j_AbFileInputStream__new_1 (jm_getPath_0 (j_AbFileNativeUtil__s_get_1__hO !l_file)))
+    (j_AbFileInputStream__new_1 (jm_getPath_0 (j_AbFileNativeUtil__s_get_1__hO__xAbFile !l_file)))
 and j_AbFileInputStream__s_createFromFile_1__pO (p_file:int) : ML int =
   let p_file = alloc p_file in
     jdrop (j_AbFileInputStream__clinit ());

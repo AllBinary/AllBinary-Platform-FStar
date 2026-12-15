@@ -66,7 +66,7 @@ and j_IconLayer__new_3 (p_animationInterface:int) (p_width:int) (p_height:int) :
     ) else (
       !this
     )
-and j_IconLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_IconLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -76,7 +76,7 @@ and j_IconLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
     ) else (
       0
     )
-and j_IconLayer__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_IconLayer__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

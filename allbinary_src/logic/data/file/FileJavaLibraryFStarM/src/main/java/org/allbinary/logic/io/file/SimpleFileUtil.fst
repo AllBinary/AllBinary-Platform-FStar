@@ -97,7 +97,7 @@ and j_SimpleFileUtil__s_nullWriter_0 () : ML int =
 and j_SimpleFileUtil__s_nullReader_0 () : ML int =
     jdrop (j_SimpleFileUtil__clinit ());
     (j_NullReader__sget_NULL_READER ())
-and j_SimpleFileUtil__m_loadFileAsList_3__pOIA (this:int) (p_inputStream:int) (p_max:int) (p_byteArray1:int) : ML int =
+and j_SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA (this:int) (p_inputStream:int) (p_max:int) (p_byteArray1:int) : ML int =
   let this = alloc this in
   let p_inputStream = alloc p_inputStream in
   let p_max = alloc p_max in
@@ -105,8 +105,8 @@ and j_SimpleFileUtil__m_loadFileAsList_3__pOIA (this:int) (p_inputStream:int) (p
     let l_inputStream = alloc !p_inputStream in
     let l_max = alloc !p_max in
     let l_byteArray1 = alloc !p_byteArray1 in
-    (jm_loadFileAsListReturnLine_4__hOIAI !this !l_inputStream !l_max !l_byteArray1 0)
-and j_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (this:int) (p_inputStream:int) (p_max:int) (p_byteArray1:int) (p_includeReturnLine:int) : ML int =
+    (jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int !this !l_inputStream !l_max !l_byteArray1 0)
+and j_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int (this:int) (p_inputStream:int) (p_max:int) (p_byteArray1:int) (p_includeReturnLine:int) : ML int =
   let this = alloc this in
   let p_inputStream = alloc p_inputStream in
   let p_max = alloc p_max in
@@ -134,11 +134,11 @@ and j_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (this:int) (p_inputStr
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                l_byteArray := (jm_getByteArray_3__hOOA (j_SimpleFileUtil__uget_streamUtil !this) !l_inputStream !l_outputStream2 !l_byteArray1);
+                l_byteArray := (jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA (j_SimpleFileUtil__uget_streamUtil !this) !l_inputStream !l_outputStream2 !l_byteArray1);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_close_1__hO (j_SimpleFileUtil__uget_streamUtil !this) !l_inputStream);
+                jdrop (jm_close_1__hO__xInputStream (j_SimpleFileUtil__uget_streamUtil !this) !l_inputStream);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -151,7 +151,7 @@ and j_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (this:int) (p_inputStr
         (if (if (!jexc <> 0) then (jr_catch jcid_Exception) else false) then (
           let l_e = alloc !jexc in
           jexc := 0;
-          jdrop (jm_close_1__hO (j_SimpleFileUtil__uget_streamUtil !this) !l_inputStream);
+          jdrop (jm_close_1__hO__xInputStream (j_SimpleFileUtil__uget_streamUtil !this) !l_inputStream);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
@@ -220,7 +220,7 @@ and j_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI (this:int) (p_inputStr
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA (this:int) (p_stringArray:int) : ML int =
+and j_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA (this:int) (p_stringArray:int) : ML int =
   let this = alloc this in
   let p_stringArray = alloc p_stringArray in
     let l_stringArray = alloc !p_stringArray in
@@ -231,15 +231,15 @@ and j_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA (this:int) (p_strin
       let l_size = alloc (jr_alen !l_stringArray) in
       (
         let l_index = alloc 0 in
-        let jfirst_N71858 = alloc true in
+        let jfirst_N73413 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N71858 then (
+                (if not !jfirst_N73413 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N71858 := false;
+                jfirst_N73413 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));

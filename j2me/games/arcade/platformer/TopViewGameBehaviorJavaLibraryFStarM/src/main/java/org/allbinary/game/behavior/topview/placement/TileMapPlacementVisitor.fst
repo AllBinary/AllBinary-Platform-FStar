@@ -44,7 +44,7 @@ and j_TileMapPlacementVisitor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_TileMapPlacementVisitor__m_visit_2__pOA (this:int) (p_lastMap:int) (p_mapData:int) : ML int =
+and j_TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA (this:int) (p_lastMap:int) (p_mapData:int) : ML int =
   let this = alloc this in
   let p_lastMap = alloc p_lastMap in
   let p_mapData = alloc p_mapData in

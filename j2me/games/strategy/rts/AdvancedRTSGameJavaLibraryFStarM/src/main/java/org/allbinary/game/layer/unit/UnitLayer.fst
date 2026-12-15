@@ -228,7 +228,7 @@ and j_UnitLayer__init_25 (this:int) (p_remoteInfo:int) (p_parentLayer:int) (p_ad
         (jres := 0; raise JRet)
       ));
       jdrop (j_UnitLayer__initFields !this);
-      jdrop (jm_setCollidableInferface_1__hO !this (j_CollidableUnitBehavior__new_1 1));
+      jdrop (jm_setCollidableInferface_1__hO__xCollidableUnitBehavior !this (j_CollidableUnitBehavior__new_1 1));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -273,16 +273,16 @@ and j_UnitLayer__init_25 (this:int) (p_remoteInfo:int) (p_parentLayer:int) (p_ad
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_setFrameByDirection_1__hO (j_UnitLayer__uget_initResourceAnimation !this) !l_direction);
+      jdrop (jm_setFrameByDirection_1__hO__xDirection (j_UnitLayer__uget_initResourceAnimation !this) !l_direction);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_setFrameByDirection_1__hO (j_UnitLayer__uget_decalAnimation !this) !l_direction);
+      jdrop (jm_setFrameByDirection_1__hO__xDirection (j_UnitLayer__uget_decalAnimation !this) !l_direction);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
       jdrop (j_UnitLayer__uset_rotationAnimationInterfaceP !this (j_UnitLayer__uget_indexedButShouldBeRotationAnimationInterface !this));
-      jdrop (jm_setFrameByDirection_1__hO (j_UnitLayer__uget_rotationAnimationInterfaceP !this) !l_direction);
+      jdrop (jm_setFrameByDirection_1__hO__xDirection (j_UnitLayer__uget_rotationAnimationInterfaceP !this) !l_direction);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -342,22 +342,22 @@ and j_UnitLayer__new_25 (p_remoteInfo:int) (p_parentLayer:int) (p_advancedRTSPro
     ) else (
       !this
     )
-and j_UnitLayer__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
-    jdrop (j_AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO !this !l_allBinaryGameLayerManager);
+    jdrop (j_AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager !this !l_allBinaryGameLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setAllBinaryGameLayerManager_1__hO (j_UnitLayer__uget_initPathAnimation !this) !l_allBinaryGameLayerManager);
+      jdrop (jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (j_UnitLayer__uget_initPathAnimation !this) !l_allBinaryGameLayerManager);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_UnitLayer__m_updateWaypointBehavior_1__pO (this:int) (p_geographicMapInterface:int) : ML int =
+and j_UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap (this:int) (p_geographicMapInterface:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
     let l_geographicMapInterface = alloc !p_geographicMapInterface in
@@ -377,7 +377,7 @@ and j_UnitLayer__m_updateWaypointBehavior_1__pO (this:int) (p_geographicMapInter
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_setWaypointBehavior_1__hO !this (j_UnitWaypointBehavior2__new_2 !this (jm_getNextInstance_4__hOUUU (j_UnitLayer__uget_waypointLayerInterfaceFactoryInterface !this) !l_hashtable (j_UnitLayer__uget_x !this) (j_UnitLayer__uget_y !this) (j_UnitLayer__uget_z !this))));
+            jdrop (jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2 !this (j_UnitWaypointBehavior2__new_2 !this (jm_getNextInstance_4__hOUUU (j_UnitLayer__uget_waypointLayerInterfaceFactoryInterface !this) !l_hashtable (j_UnitLayer__uget_x !this) (j_UnitLayer__uget_y !this) (j_UnitLayer__uget_z !this))));
             if (!jexc <> 0) then (
               0
             ) else (
@@ -389,11 +389,11 @@ and j_UnitLayer__m_updateWaypointBehavior_1__pO (this:int) (p_geographicMapInter
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  jdrop (jm_setWaypoint_1__hO (jm_getWaypointBehavior_0 !this) !l_waypoint);
+                  jdrop (jm_setWaypoint_1__hO__xWaypointBase (jm_getWaypointBehavior_0 !this) !l_waypoint);
                   if (!jexc <> 0) then (
                     0
                   ) else (
-                    jdrop (j_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO !this !l_geographicMapInterface);
+                    jdrop (j_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap !this !l_geographicMapInterface);
                     if (!jexc <> 0) then (
                       0
                     ) else (
@@ -412,11 +412,11 @@ and j_UnitLayer__m_updateWaypointBehavior_1__pO (this:int) (p_geographicMapInter
         )
       )
     )
-and j_UnitLayer__m_construct_1__pO (this:int) (p_rtsPlayerLayerInterface:int) : ML int =
+and j_UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this:int) (p_rtsPlayerLayerInterface:int) : ML int =
   let this = alloc this in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
     let l_rtsPlayerLayerInterface = alloc !p_rtsPlayerLayerInterface in
-    jdrop (j_AdvancedRTSGameLayer__m_construct_1__hO !this !l_rtsPlayerLayerInterface);
+    jdrop (j_AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface !this !l_rtsPlayerLayerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -465,7 +465,7 @@ and j_UnitLayer__m_updateSensorGeographicMapCellPositionList_0 (this:int) : ML i
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_1__hO (j_UnitLayer__uget_sensorGeographicMapCellPositionList !this) !l_currentGeographicMapCellPosition);
+      jdrop (jm_add_1__hO__xGeographicMapCellPosition (j_UnitLayer__uget_sensorGeographicMapCellPositionList !this) !l_currentGeographicMapCellPosition);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -519,29 +519,29 @@ and j_UnitLayer__m_updateSensorGeographicMapCellPositionList_0 (this:int) : ML i
       ));
       (
         let l_index = alloc (ji (jw (!l_lastColumn - 1))) in
-        let jfirst_N105285 = alloc true in
+        let jfirst_N106235 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N105285 then (
+                (if not !jfirst_N106235 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N105285 := false;
+                jfirst_N106235 := false;
                 (if not (!l_index >= !l_firstColumn) then (
                   raise JBreak
                 ));
                 (
                   let l_index2 = alloc (ji (jw (!l_lastRow - 1))) in
-                  let jfirst_N105293 = alloc true in
+                  let jfirst_N106243 = alloc true in
                   (try (
                     let rec jloop2 () : ML unit =
                       if true then (
                         (
-                          (if not !jfirst_N105293 then (
+                          (if not !jfirst_N106243 then (
                             l_index2 := (ji (jw (!l_index2 - 1)))
                           ));
-                          jfirst_N105293 := false;
+                          jfirst_N106243 := false;
                           (if not (!l_index2 >= !l_firstRow) then (
                             raise JBreak
                           ));
@@ -549,8 +549,8 @@ and j_UnitLayer__m_updateSensorGeographicMapCellPositionList_0 (this:int) : ML i
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ));
-                          (if ((jm_contains_1__hO (j_UnitLayer__uget_sensorGeographicMapCellPositionList !this) !l_geographicMapCellPosition) = 0) then (
-                            jdrop (jm_add_1__hO (j_UnitLayer__uget_sensorGeographicMapCellPositionList !this) !l_geographicMapCellPosition);
+                          (if ((jm_contains_1__hO__xGeographicMapCellPosition (j_UnitLayer__uget_sensorGeographicMapCellPositionList !this) !l_geographicMapCellPosition) = 0) then (
+                            jdrop (jm_add_1__hO__xGeographicMapCellPosition (j_UnitLayer__uget_sensorGeographicMapCellPositionList !this) !l_geographicMapCellPosition);
                             (if (!jexc <> 0) then (
                               raise JBreak
                             ))
@@ -639,7 +639,7 @@ and j_UnitLayer__m_setSelected_1__pZ (this:int) (p_selected:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitLayer__m_setClosestGeographicMapCellHistory_1__pO (this:int) (p_pathsList:int) : ML int =
+and j_UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList (this:int) (p_pathsList:int) : ML int =
   let this = alloc this in
   let p_pathsList = alloc p_pathsList in
   let jres = alloc 0 in
@@ -654,15 +654,15 @@ and j_UnitLayer__m_setClosestGeographicMapCellHistory_1__pO (this:int) (p_pathsL
       let l_currentDistance = alloc (j_Integer__sget_MAX_VALUE ()) in
       (
         let l_index = alloc (ji (jw ((jm_size_0 !l_pathsList) - 1))) in
-        let jfirst_N106319 = alloc true in
+        let jfirst_N107269 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N106319 then (
+                (if not !jfirst_N107269 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N106319 := false;
+                jfirst_N107269 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -700,7 +700,7 @@ and j_UnitLayer__m_setClosestGeographicMapCellHistory_1__pO (this:int) (p_pathsL
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          jdrop (jm_teleportTo_1__hO !this !l_geographicMapCellPosition);
+          jdrop (jm_teleportTo_1__hO__xGeographicMapCellPosition !this !l_geographicMapCellPosition);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -710,19 +710,19 @@ and j_UnitLayer__m_setClosestGeographicMapCellHistory_1__pO (this:int) (p_pathsL
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitLayer__m_init_2__pOO (this:int) (p_geographicMapCellHistory:int) (p_geographicMapCellPositionBasicArrayList:int) : ML int =
+and j_UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList (this:int) (p_geographicMapCellHistory:int) (p_geographicMapCellPositionBasicArrayList:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellHistory = alloc p_geographicMapCellHistory in
   let p_geographicMapCellPositionBasicArrayList = alloc p_geographicMapCellPositionBasicArrayList in
     let l_geographicMapCellHistory = alloc !p_geographicMapCellHistory in
     let l_geographicMapCellPositionBasicArrayList = alloc !p_geographicMapCellPositionBasicArrayList in
-    jdrop (jm_trackAll_1__hO !l_geographicMapCellHistory !l_geographicMapCellPositionBasicArrayList);
+    jdrop (jm_trackAll_1__hO__xBasicArrayList !l_geographicMapCellHistory !l_geographicMapCellPositionBasicArrayList);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_UnitLayer__m_onMovement_1__pO (this:int) (p_trackingEvent:int) : ML int =
+and j_UnitLayer__m_onMovement_1__pO__xTrackingEvent (this:int) (p_trackingEvent:int) : ML int =
   let this = alloc this in
   let p_trackingEvent = alloc p_trackingEvent in
   let jres = alloc 0 in
@@ -737,7 +737,7 @@ and j_UnitLayer__m_onMovement_1__pO (this:int) (p_trackingEvent:int) : ML int =
               raise JBreak
             ));
             (if ((jr_aget (jm_getGroupInterface_0 !l_layerInterface) 0) <> (jr_aget (jm_getGroupInterface_0 !this) 0)) then (
-              jdrop (jm_add_1__hO (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 !this)) !l_layerInterface);
+              jdrop (jm_add_1__hO__xAdvancedRTSGameLayer (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 !this)) !l_layerInterface);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
@@ -767,7 +767,7 @@ and j_UnitLayer__m_onMovement_1__pO (this:int) (p_trackingEvent:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitLayer__m_onMovementFound_1__pO (this:int) (p_trackingEvent:int) : ML int =
+and j_UnitLayer__m_onMovementFound_1__pO__xTrackingEvent (this:int) (p_trackingEvent:int) : ML int =
   let this = alloc this in
   let p_trackingEvent = alloc p_trackingEvent in
   let jres = alloc 0 in
@@ -778,7 +778,7 @@ and j_UnitLayer__m_onMovementFound_1__pO (this:int) (p_trackingEvent:int) : ML i
       0
     ) else (
       (if ((jr_aget (jm_getGroupInterface_0 !l_layerInterface) 0) <> (jr_aget (jm_getGroupInterface_0 !this) 0)) then (
-        jdrop (jm_add_1__hO (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 !this)) !l_layerInterface);
+        jdrop (jm_add_1__hO__xAdvancedRTSGameLayer (jm_getPossibleTargetList_0 (jm_getUnitWaypointBehavior_0 !this)) !l_layerInterface);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -826,7 +826,7 @@ and j_UnitLayer__m_initRangeHack_0 (this:int) : ML int =
         )
       )
     )
-and j_UnitLayer__m_processBuiltTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -878,7 +878,7 @@ and j_UnitLayer__m_processBuiltTick_1__pO (this:int) (p_allBinaryLayerManager:in
         ))
       ))
     ) else (
-      jdrop (j_AdvancedRTSGameLayer__m_processBuiltTick_1__hO !this !l_allBinaryLayerManager);
+      jdrop (j_AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager !this !l_allBinaryLayerManager);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -887,7 +887,7 @@ and j_UnitLayer__m_processBuiltTick_1__pO (this:int) (p_allBinaryLayerManager:in
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_processTick_1__hO (jm_getUnitWaypointBehavior_0 !this) !l_allBinaryLayerManager);
+      jdrop (jm_processTick_1__hO__xAllBinaryLayerManager (jm_getUnitWaypointBehavior_0 !this) !l_allBinaryLayerManager);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -896,7 +896,7 @@ and j_UnitLayer__m_processBuiltTick_1__pO (this:int) (p_allBinaryLayerManager:in
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitLayer__m_teleportTo_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
@@ -925,7 +925,7 @@ and j_UnitLayer__m_getCurrentGeographicMapCellPosition_0 (this:int) : ML int =
         0
       ) else (
         let l_raceTrackGeographicMap = alloc !l_geographicMapInterface in
-        (if ((jm_isValid_1__hO !l_raceTrackGeographicMap !l_geographicMapCellPosition) = 0) then (
+        (if ((jm_isValid_1__hO__xGeographicMapCellPosition !l_raceTrackGeographicMap !l_geographicMapCellPosition) = 0) then (
           jdrop (jthrow (j_Exception__new_1 (jr_concat (jr_str "Position is not really on the map: ") (jr_strOf !l_geographicMapCellPosition))));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
@@ -936,7 +936,7 @@ and j_UnitLayer__m_getCurrentGeographicMapCellPosition_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitLayer__m_fire_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_layerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
@@ -945,7 +945,7 @@ and j_UnitLayer__m_fire_2__pOO (this:int) (p_layerManager:int) (p_gameKeyEvent:i
     let l_layerManager = alloc !p_layerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     (if (jm_isTimeTNT_0 (j_UnitLayer__uget_fireTimeHelper !this) <> 0) then (
-      jdrop (jm_fireAll_1__hO !this !l_layerManager);
+      jdrop (jm_fireAll_1__hO__xAllBinaryLayerManager !this !l_layerManager);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -1068,7 +1068,7 @@ and j_UnitLayer__m_initInputProcessors_0 (this:int) : ML int =
         )
       )
     )
-and j_UnitLayer__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
     let l_layerManager = alloc !p_layerManager in
@@ -1082,15 +1082,15 @@ and j_UnitLayer__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
       ) else (
         (
           let l_index = alloc 0 in
-          let jfirst_N110784 = alloc true in
+          let jfirst_N111734 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N110784 then (
+                  (if not !jfirst_N111734 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N110784 := false;
+                  jfirst_N111734 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -1098,7 +1098,7 @@ and j_UnitLayer__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  let l_key = alloc (j_GameKeyEventUtil__s_getKey_1__hO !l_anyType) in
+                  let l_key = alloc (j_GameKeyEventUtil__s_getKey_1__hO__xAny !l_anyType) in
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
@@ -1134,7 +1134,7 @@ and j_UnitLayer__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
         )
       )
     )
-and j_UnitLayer__m_accelerate_1__pO (this:int) (p_accelerate:int) : ML int =
+and j_UnitLayer__m_accelerate_1__pO__xBasicDecimal (this:int) (p_accelerate:int) : ML int =
   let this = alloc this in
   let p_accelerate = alloc p_accelerate in
     let l_accelerate = alloc !p_accelerate in
@@ -1144,7 +1144,7 @@ and j_UnitLayer__m_accelerate_1__pO (this:int) (p_accelerate:int) : ML int =
     ) else (
       0
     )
-and j_UnitLayer__m_fireAll_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
     let l_layerManager = alloc !p_layerManager in
@@ -1164,7 +1164,7 @@ and j_UnitLayer__m_fireAll_1__pO (this:int) (p_layerManager:int) : ML int =
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_process_3__hOII !l_salvoInterface !l_layerManager (jr_i16 !l_angle) (jr_i16 90));
+            jdrop (jm_process_3__hOII__xAllBinaryLayerManager_short_short !l_salvoInterface !l_layerManager (jr_i16 !l_angle) (jr_i16 90));
             if (!jexc <> 0) then (
               0
             ) else (
@@ -1497,15 +1497,15 @@ and j_UnitLayer__m_trackToDXYTargetAngle_3__pIII (this:int) (p_dx:int) (p_dy:int
       (if ((jm_size_0 !l_list) > 0) then (
         (
           let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-          let jfirst_N115749 = alloc true in
+          let jfirst_N116699 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N115749 then (
+                  (if not !jfirst_N116699 then (
                     l_index := (ji (jw (!l_index - 1)))
                   ));
-                  jfirst_N115749 := false;
+                  jfirst_N116699 := false;
                   (if not (!l_index >= 0) then (
                     raise JBreak
                   ));
@@ -1650,11 +1650,11 @@ and j_UnitLayer__m_move_0 (this:int) : ML int =
                 ));
                 let l_x = alloc (ji (jw ((j_UnitLayer__uget_x !this) + (ji !l_velocityXScaled)))) in
                 let l_y = alloc (ji (jw ((j_UnitLayer__uget_y !this) + (ji !l_velocityYScaled)))) in
-                l_x := (jm_keepOnMapX_3__hOII !l_tiledLayerUtil !l_tiledLayer !l_x (jm_getWidth_0 !this));
+                l_x := (jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int !l_tiledLayerUtil !l_tiledLayer !l_x (jm_getWidth_0 !this));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                l_y := (jm_keepOnMapY_3__hOII !l_tiledLayerUtil !l_tiledLayer !l_y (jm_getHeight_0 !this));
+                l_y := (jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int !l_tiledLayerUtil !l_tiledLayer !l_y (jm_getHeight_0 !this));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -1663,7 +1663,7 @@ and j_UnitLayer__m_move_0 (this:int) : ML int =
                   raise JBreak
                 ))
               ) else (
-                let l_allbinaryLayer = alloc (jm_getLayerInterface_1__hO (j_DropCellPositionHistory__s_getInstance_0 ()) !l_cellPosition) in
+                let l_allbinaryLayer = alloc (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (j_DropCellPositionHistory__s_getInstance_0 ()) !l_cellPosition) in
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -1671,7 +1671,7 @@ and j_UnitLayer__m_move_0 (this:int) : ML int =
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_addBuildingChase_2__hOO (jm_getUnitWaypointBehavior_0 !this) !l_allbinaryLayer !l_cellPosition);
+                jdrop (jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition (jm_getUnitWaypointBehavior_0 !this) !l_allbinaryLayer !l_cellPosition);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -1733,14 +1733,14 @@ and j_UnitLayer__m_allStop_0 (this:int) : ML int =
         )
       )
     )
-and j_UnitLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_UnitLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
   (try jres := (
     let l_graphics = alloc !p_graphics in
     (if (jm_isVisible_0 !this <> 0) then (
-      jdrop (j_AdvancedRTSGameLayer__m_paint_1__hO !this !l_graphics);
+      jdrop (j_AdvancedRTSGameLayer__m_paint_1__hO__xGraphics !this !l_graphics);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -1756,35 +1756,35 @@ and j_UnitLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_paintXY_3__hOII (j_UnitLayer__uget_decalAnimation !this) !l_graphics !l_viewX !l_viewY);
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_UnitLayer__uget_decalAnimation !this) !l_graphics !l_viewX !l_viewY);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_paintXY_3__hOII (j_UnitLayer__uget_rangeAnimation !this) !l_graphics !l_viewX !l_viewY);
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_UnitLayer__uget_rangeAnimation !this) !l_graphics !l_viewX !l_viewY);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_paintXY_3__hOII (j_UnitLayer__uget_sensorRangeAnimation !this) !l_graphics !l_viewX !l_viewY);
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_UnitLayer__uget_sensorRangeAnimation !this) !l_graphics !l_viewX !l_viewY);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_paint_1__hO (j_UnitLayer__uget_damageFloatersPaintableInterface !this) !l_graphics);
+      jdrop (jm_paint_1__hO__xGraphics (j_UnitLayer__uget_damageFloatersPaintableInterface !this) !l_graphics);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_paint_1__hO (j_UnitLayer__uget_healthBar !this) !l_graphics);
+      jdrop (jm_paint_1__hO__xGraphics (j_UnitLayer__uget_healthBar !this) !l_graphics);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_paintXY_3__hOII (j_UnitLayer__uget_captionAnimationHelper !this) !l_graphics !l_viewX !l_viewY);
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_UnitLayer__uget_captionAnimationHelper !this) !l_graphics !l_viewX !l_viewY);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_paintXY_3__hOII (j_UnitLayer__uget_pathAnimation !this) !l_graphics !l_viewX !l_viewY);
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_UnitLayer__uget_pathAnimation !this) !l_graphics !l_viewX !l_viewY);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_paintXY_3__hOII (j_UnitLayer__uget_resourceAnimation !this) !l_graphics !l_viewX !l_viewY);
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_UnitLayer__uget_resourceAnimation !this) !l_graphics !l_viewX !l_viewY);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -1792,7 +1792,7 @@ and j_UnitLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_UnitLayer__m_onBuildingEvent_1__pO (this:int) (p_event:int) : ML int =
+and j_UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent (this:int) (p_event:int) : ML int =
   let this = alloc this in
   let p_event = alloc p_event in
     let l_event = alloc !p_event in
@@ -1800,7 +1800,7 @@ and j_UnitLayer__m_onBuildingEvent_1__pO (this:int) (p_event:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_moveAwayFromBuilding_1__hO (jm_getUnitWaypointBehavior_0 !this) !l_buildingLayer);
+      jdrop (jm_moveAwayFromBuilding_1__hO__xBuildingLayer (jm_getUnitWaypointBehavior_0 !this) !l_buildingLayer);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -1954,7 +1954,7 @@ and j_UnitLayer__m_addLoad_1__pI (this:int) (p_resource:int) : ML int =
     let l_resource = alloc !p_resource in
     jdrop (j_UnitLayer__uset_resourceLoad !this (ji (jw ((j_UnitLayer__uget_resourceLoad !this) + !l_resource))));
     0
-and j_UnitLayer__m_handleCost_1__pO (this:int) (p_ownerLayer:int) : ML int =
+and j_UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface (this:int) (p_ownerLayer:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let jres = alloc 0 in

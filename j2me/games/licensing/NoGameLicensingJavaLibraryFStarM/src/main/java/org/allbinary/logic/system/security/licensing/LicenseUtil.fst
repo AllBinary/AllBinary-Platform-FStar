@@ -68,7 +68,7 @@ and j_LicenseUtil__m_setRunning_1__pZ (this:int) (p_running:int) : ML int =
   let p_running = alloc p_running in
     let l_running = alloc !p_running in
     0
-and j_LicenseUtil__m_shouldWait_1__pO (this:int) (p_commandListener:int) : ML int =
+and j_LicenseUtil__m_shouldWait_1__pO__xCommandListener (this:int) (p_commandListener:int) : ML int =
   let this = alloc this in
   let p_commandListener = alloc p_commandListener in
     let l_commandListener = alloc !p_commandListener in

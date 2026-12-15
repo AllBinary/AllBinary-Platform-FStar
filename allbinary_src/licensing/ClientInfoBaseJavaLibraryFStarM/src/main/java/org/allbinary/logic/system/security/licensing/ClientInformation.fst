@@ -171,7 +171,7 @@ and j_ClientInformation__m_toHashtable_0 (this:int) : ML int =
                         if (!jexc <> 0) then (
                           0
                         ) else (
-                          let l_hardwareInterface = alloc (jm_getInstance_1__hO (j_SystemHardwareFactory__s_getInstance_0 ()) !l_genericOperatingSystem) in
+                          let l_hardwareInterface = alloc (jm_getInstance_1__hO__xGenericOperatingSystem (j_SystemHardwareFactory__s_getInstance_0 ()) !l_genericOperatingSystem) in
                           if (!jexc <> 0) then (
                             0
                           ) else (
@@ -207,7 +207,7 @@ and j_ClientInformation__m_isSameId_1__pS (this:int) (p_alicenseId:int) : ML int
     ) else (
       0
     )
-and j_ClientInformation__m_isLargerOrDifferentServerList_1__pO (this:int) (p_list:int) : ML int =
+and j_ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let jres = alloc 0 in
@@ -225,15 +225,15 @@ and j_ClientInformation__m_isLargerOrDifferentServerList_1__pO (this:int) (p_lis
           1
         ) else (
           let l_index = alloc !l_size in
-          let jfirst_N89900 = alloc true in
+          let jfirst_N89949 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N89900 then (
+                  (if not !jfirst_N89949 then (
                     l_index := (ji (jw (!l_index - 1)))
                   ));
-                  jfirst_N89900 := false;
+                  jfirst_N89949 := false;
                   (if not (!l_index >= 0) then (
                     raise JBreak
                   ));
@@ -243,15 +243,15 @@ and j_ClientInformation__m_isLargerOrDifferentServerList_1__pO (this:int) (p_lis
                   ));
                   (
                     let l_index2 = alloc !l_currentSize in
-                    let jfirst_N89982 = alloc true in
+                    let jfirst_N90031 = alloc true in
                     (try (
                       let rec jloop2 () : ML unit =
                         if true then (
                           (
-                            (if not !jfirst_N89982 then (
+                            (if not !jfirst_N90031 then (
                               l_index2 := (ji (jw (!l_index2 - 1)))
                             ));
-                            jfirst_N89982 := false;
+                            jfirst_N90031 := false;
                             (if not (!l_index2 >= 0) then (
                               raise JBreak
                             ));
@@ -295,7 +295,7 @@ and j_ClientInformation__m_setHardSale_1__pZ (this:int) (p_hardSale:int) : ML in
 and j_ClientInformation__m_isHardSale_0 (this:int) : ML int =
   let this = alloc this in
     (j_ClientInformation__uget_hardSale !this)
-and j_ClientInformation__m_setOperatingSystemInterface_1__pO (this:int) (p_operatingSystemInterface:int) : ML int =
+and j_ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem (this:int) (p_operatingSystemInterface:int) : ML int =
   let this = alloc this in
   let p_operatingSystemInterface = alloc p_operatingSystemInterface in
     let l_operatingSystemInterface = alloc !p_operatingSystemInterface in
@@ -307,7 +307,7 @@ and j_ClientInformation__m_setLicenseId_1__pS (this:int) (p_licenseId:int) : ML 
     let l_licenseId = alloc !p_licenseId in
     jdrop (j_ClientInformation__uset_licenseId !this !l_licenseId);
     0
-and j_ClientInformation__m_setLicenseServers_1__pO (this:int) (p_licenseServers:int) : ML int =
+and j_ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList (this:int) (p_licenseServers:int) : ML int =
   let this = alloc this in
   let p_licenseServers = alloc p_licenseServers in
     let l_licenseServers = alloc !p_licenseServers in

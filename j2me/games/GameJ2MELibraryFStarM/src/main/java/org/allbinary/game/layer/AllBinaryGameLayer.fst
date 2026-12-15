@@ -87,7 +87,7 @@ and j_AllBinaryGameLayer__new_3 (p_name:int) (p_layerInfo:int) (p_viewPosition:i
     ) else (
       !this
     )
-and j_AllBinaryGameLayer__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_AllBinaryGameLayer__m_set_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
@@ -103,7 +103,7 @@ and j_AllBinaryGameLayer__m_move_0 (this:int) : ML int =
 and j_AllBinaryGameLayer__m_getGameKeyEventList_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameLayer__uget_gameKeyEventList !this)
-and j_AllBinaryGameLayer__m_processInput_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
@@ -113,7 +113,7 @@ and j_AllBinaryGameLayer__m_processInput_1__pO (this:int) (p_allBinaryLayerManag
     ) else (
       0
     )
-and j_AllBinaryGameLayer__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
@@ -123,7 +123,7 @@ and j_AllBinaryGameLayer__m_processTick_1__pO (this:int) (p_allBinaryLayerManage
     ) else (
       0
     )
-and j_AllBinaryGameLayer__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -141,7 +141,7 @@ and j_AllBinaryGameLayer__m_onViewPositionChangeEvent_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_AllBinaryGameLayer__m_onChangeEvent_1__pO (this:int) (p_layerManagerEvent:int) : ML int =
+and j_AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent (this:int) (p_layerManagerEvent:int) : ML int =
   let this = alloc this in
   let p_layerManagerEvent = alloc p_layerManagerEvent in
   let jres = alloc 0 in
@@ -161,17 +161,17 @@ and j_AllBinaryGameLayer__m_onChangeEvent_1__pO (this:int) (p_layerManagerEvent:
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AllBinaryGameLayer__m_paintFirst_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_AllBinaryGameLayer__uget_paintable !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_AllBinaryGameLayer__uget_paintable !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_AllBinaryGameLayer__m_paintDebug_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

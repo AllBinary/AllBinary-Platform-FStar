@@ -66,7 +66,7 @@ and j_GeographicMapCellPositionTracking__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO (this:int) (p_geographicMap:int) : ML int =
+and j_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap (this:int) (p_geographicMap:int) : ML int =
   let this = alloc this in
   let p_geographicMap = alloc p_geographicMap in
   let jres = alloc 0 in
@@ -74,7 +74,7 @@ and j_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO (this:in
     let l_geographicMap = alloc !p_geographicMap in
     let l_geographicMapCellPosition = alloc (j_GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition !this) in
     (if (!l_geographicMapCellPosition <> (j_GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition !this)) then (
-      jdrop (j_GeographicMapCellPositionTracking__uset_currentCellType !this (jm_getCellTypeAt_1__hO !l_geographicMap !l_geographicMapCellPosition));
+      jdrop (j_GeographicMapCellPositionTracking__uset_currentCellType !this (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition !l_geographicMap !l_geographicMapCellPosition));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -82,7 +82,7 @@ and j_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO (this:in
     (j_GeographicMapCellPositionTracking__uget_currentCellType !this)
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GeographicMapCellPositionTracking__m_updateStart_2__pOO (this:int) (p_gameCanvasInterface:int) (p_layer:int) : ML int =
+and j_GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer (this:int) (p_gameCanvasInterface:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_gameCanvasInterface = alloc p_gameCanvasInterface in
   let p_layer = alloc p_layer in

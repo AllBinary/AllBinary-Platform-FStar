@@ -56,7 +56,7 @@ and j_SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI 
   let p_size = alloc p_size in
     let l_size = alloc !p_size in
     (jr_newArray !l_size)
-and j_SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA (this:int) (p_animationArray:int) : ML int =
+and j_SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA (this:int) (p_animationArray:int) : ML int =
   let this = alloc this in
   let p_animationArray = alloc p_animationArray in
     let l_animationArray = alloc !p_animationArray in

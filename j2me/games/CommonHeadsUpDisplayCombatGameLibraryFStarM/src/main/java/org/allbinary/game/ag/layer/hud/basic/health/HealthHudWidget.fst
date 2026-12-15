@@ -188,11 +188,11 @@ and j_HealthHudWidget__m_onHealthChange_0 (this:int) : ML int =
       ));
       0
     )
-and j_HealthHudWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_HealthHudWidget__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_HealthHudWidget__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_HealthHudWidget__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -211,7 +211,7 @@ and j_HealthHudWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
                   raise JBreak
                 ));
                 (if (jm_isTime_1__hL (j_HealthHudWidget__uget_timeDelayHelper !this) (jgetf_startTime (j_HealthHudWidget__uget_gameTickTimeDelayHelper !this)) <> 0) then (
-                  jdrop (jm_paintXY_3__hOII (j_HealthHudWidget__uget_animationInterface !this) !l_graphics (jr_aget (j_HealthHudWidget__uget_xArray !this) !l_index) (jm_getY_0 !this));
+                  jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_HealthHudWidget__uget_animationInterface !this) !l_graphics (jr_aget (j_HealthHudWidget__uget_xArray !this) !l_index) (jm_getY_0 !this));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -228,7 +228,7 @@ and j_HealthHudWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         0
       )
     )
-and j_HealthHudWidget__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_HealthHudWidget__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

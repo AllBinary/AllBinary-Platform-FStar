@@ -118,7 +118,7 @@ and j_NullShaderComposite_1__new_9 (p_jouter:int) (a1:int) (a2:int) (a3:int) (a4
         !this
       )
     )
-and j_NullShaderComposite_1__m_init_1__pO (this:int) (p_gl:int) : ML int =
+and j_NullShaderComposite_1__m_init_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in

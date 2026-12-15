@@ -172,7 +172,7 @@ and j_CustomTextBox__m_keyPressedByDevice_2__pII (this:int) (p_keyCode:int) (p_d
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            (if (jm_isSubmission_1__hO !l_platformKeyFactory !l_input <> 0) then (
+            (if (jm_isSubmission_1__hO__xInput !l_platformKeyFactory !l_input <> 0) then (
               jdrop (jm_submit_0 !this);
               (if (!jexc <> 0) then (
                 raise JBreak
@@ -211,7 +211,7 @@ and j_CustomTextBox__m_keyReleasedByDevice_2__pII (this:int) (p_keyCode:int) (p_
     let l_keyCode = alloc !p_keyCode in
     let l_deviceId = alloc !p_deviceId in
     0
-and j_CustomTextBox__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CustomTextBox__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -235,11 +235,11 @@ and j_CustomTextBox__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
               (jres := 0; raise JRet)
             ))
           ));
-          jdrop (jm_paintXY_3__hOII !this !l_graphics 8 (ji (jw ((jm_getHeight_0 (jm_getFont_0 !l_graphics)) + 2))));
+          jdrop (jm_paintXY_3__hOII__xGraphics_int_int !this !l_graphics 8 (ji (jw ((jm_getHeight_0 (jm_getFont_0 !l_graphics)) + 2))));
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (j_GameCommandCanvas__m_paint_1__hO !this !l_graphics);
+            jdrop (j_GameCommandCanvas__m_paint_1__hO__xGraphics !this !l_graphics);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -251,7 +251,7 @@ and j_CustomTextBox__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CustomTextBox__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -259,7 +259,7 @@ and j_CustomTextBox__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_
     let l_graphics = alloc !p_graphics in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_paintXY_3__hOII (j_CustomTextBox__uget_textFieldItem !this) !l_graphics !l_x !l_y);
+    jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_CustomTextBox__uget_textFieldItem !this) !l_graphics !l_x !l_y);
     if (!jexc <> 0) then (
       0
     ) else (

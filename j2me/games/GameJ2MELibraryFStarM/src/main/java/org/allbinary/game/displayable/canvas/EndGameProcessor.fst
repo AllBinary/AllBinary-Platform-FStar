@@ -77,7 +77,7 @@ and j_EndGameProcessor__m_process_0 (this:int) : ML int =
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            jdrop (jm_setHighScores_1__hO (jm_getRealHighScoresPaintable_0 (j_EndGameProcessor__uget_gameCanvas !this)) !l_highScores);
+            jdrop (jm_setHighScores_1__hO__xHighScores (jm_getRealHighScoresPaintable_0 (j_EndGameProcessor__uget_gameCanvas !this)) !l_highScores);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));

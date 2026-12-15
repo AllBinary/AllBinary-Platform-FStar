@@ -73,13 +73,13 @@ and j_Waypoint__new_2 (p_ownerLayer:int) (p_sound:int) : ML int =
     ) else (
       !this
     )
-and j_Waypoint__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
   let jres = alloc 0 in
   (try jres := (
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
-    jdrop (j_WaypointBase__m_setAllBinaryGameLayerManager_1__hO !this !l_allBinaryGameLayerManager);
+    jdrop (j_WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager !this !l_allBinaryGameLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -123,23 +123,23 @@ and j_Waypoint__m_releaseCachedPaths_0 (this:int) : ML int =
   let this = alloc this in
     (
       let l_columnIndex = alloc (jr_alen (j_Waypoint__uget_paths !this)) in
-      let jfirst_N80662 = alloc true in
+      let jfirst_N80677 = alloc true in
       (try (
         let rec jloop3 () : ML unit =
           if true then (
             (
-              jfirst_N80662 := false;
+              jfirst_N80677 := false;
               (if not ((let jt1 = ji (!l_columnIndex - 1) in l_columnIndex := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
               (
                 let l_rowIndex = alloc (jr_alen (j_Waypoint__uget_paths !this)) in
-                let jfirst_N80670 = alloc true in
+                let jfirst_N80685 = alloc true in
                 (try (
                   let rec jloop4 () : ML unit =
                     if true then (
                       (
-                        jfirst_N80670 := false;
+                        jfirst_N80685 := false;
                         (if not ((let jt2 = ji (!l_rowIndex - 1) in l_rowIndex := jt2; jt2) >= 0) then (
                           raise JBreak
                         ));
@@ -148,7 +148,7 @@ and j_Waypoint__m_releaseCachedPaths_0 (this:int) : ML int =
                           raise JBreak
                         ));
                         (if (!l_pathsList <> (jm_getImmutableInstance_0 (j_Waypoint__uget_basicArrayListUtil !this))) then (
-                          jdrop (jm_release_1__hO (j_BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0 ()) !l_pathsList);
+                          jdrop (jm_release_1__hO__xBasicArrayList (j_BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0 ()) !l_pathsList);
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ))
@@ -173,12 +173,12 @@ and j_Waypoint__m_releaseCachedPaths_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_Waypoint__m_getPathsListFromCacheOnly_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_Waypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
     (jr_aget (jr_aget (j_Waypoint__uget_paths !this) (jm_getColumn_0 !l_geographicMapCellPosition)) (jm_getRow_0 !l_geographicMapCellPosition))
-and j_Waypoint__m_getPathsListRunnable_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
   let jres = alloc 0 in
@@ -189,7 +189,7 @@ and j_Waypoint__m_getPathsListRunnable_1__pO (this:int) (p_geographicMapCellPosi
       0
     ) else (
       (if (!l_pathsList = (jm_getImmutableInstance_0 (j_Waypoint__uget_basicArrayListUtil !this))) then (
-        l_pathsList := (jm_createPaths_1__hO !this !l_geographicMapCellPosition);
+        l_pathsList := (jm_createPaths_1__hO__xGeographicMapCellPosition !this !l_geographicMapCellPosition);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -202,7 +202,7 @@ and j_Waypoint__m_getPathsListRunnable_1__pO (this:int) (p_geographicMapCellPosi
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_Waypoint__m_getEndGeographicMapCellPosition_1__pO (this:int) (p_startGeographicMapCellPosition:int) : ML int =
+and j_Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition (this:int) (p_startGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_startGeographicMapCellPosition = alloc p_startGeographicMapCellPosition in
   let jres = alloc 0 in
@@ -215,15 +215,15 @@ and j_Waypoint__m_getEndGeographicMapCellPosition_1__pO (this:int) (p_startGeogr
       (if (!l_startGeographicMapCellPosition = !l_endGeographicMapCellPosition) then (
         (
           let l_index = alloc (ji (jw ((jm_size_0 (j_Waypoint__uget_endList !this)) - 1))) in
-          let jfirst_N81540 = alloc true in
+          let jfirst_N81555 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N81540 then (
+                  (if not !jfirst_N81555 then (
                     l_index := (ji (jw (!l_index - 1)))
                   ));
-                  jfirst_N81540 := false;
+                  jfirst_N81555 := false;
                   (if not (!l_index >= 0) then (
                     raise JBreak
                   ));
@@ -248,7 +248,7 @@ and j_Waypoint__m_getEndGeographicMapCellPosition_1__pO (this:int) (p_startGeogr
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_Waypoint__m_createPaths_1__pO (this:int) (p_startGeographicMapCellPosition:int) : ML int =
+and j_Waypoint__m_createPaths_1__pO__xGeographicMapCellPosition (this:int) (p_startGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_startGeographicMapCellPosition = alloc p_startGeographicMapCellPosition in
   let jres = alloc 0 in
@@ -257,7 +257,7 @@ and j_Waypoint__m_createPaths_1__pO (this:int) (p_startGeographicMapCellPosition
     if ((jm_size_0 (j_Waypoint__uget_endList !this)) = 0) then (
       (jm_getImmutableInstance_0 (j_Waypoint__uget_basicArrayListUtil !this))
     ) else (
-      let l_endGeographicMapCellPosition = alloc (jm_getEndGeographicMapCellPosition_1__hO !this !l_startGeographicMapCellPosition) in
+      let l_endGeographicMapCellPosition = alloc (jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition !this !l_startGeographicMapCellPosition) in
       if (!jexc <> 0) then (
         0
       ) else (
@@ -304,11 +304,11 @@ and j_Waypoint__m_createPaths_1__pO (this:int) (p_startGeographicMapCellPosition
                       if (!jexc <> 0) then (
                         0
                       ) else (
-                        let l_pathFindingInfo = alloc (jm_getInstancePathFindingInfo_2__hOA (j_PathFindingInfoFactory__s_getInstance_0 ()) !l_raceTrackGeographicMap !l_customMapArray) in
+                        let l_pathFindingInfo = alloc (jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA (j_PathFindingInfoFactory__s_getInstance_0 ()) !l_raceTrackGeographicMap !l_customMapArray) in
                         if (!jexc <> 0) then (
                           0
                         ) else (
-                          let l_list = alloc (jm_getInstanceNoCache_3__hOOI (j_PathGenerator__s_getInstance_0 ()) !l_geographicMapInterface !l_pathFindingInfo 2) in
+                          let l_list = alloc (jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int (j_PathGenerator__s_getInstance_0 ()) !l_geographicMapInterface !l_pathFindingInfo 2) in
                           if (!jexc <> 0) then (
                             0
                           ) else (
@@ -333,7 +333,7 @@ and j_Waypoint__m_createPaths_1__pO (this:int) (p_startGeographicMapCellPosition
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_Waypoint__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_Waypoint__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -343,7 +343,7 @@ and j_Waypoint__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
     ) else (
       0
     )
-and j_Waypoint__m_onBuildingEvent_1__pO (this:int) (p_event:int) : ML int =
+and j_Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent (this:int) (p_event:int) : ML int =
   let this = alloc this in
   let p_event = alloc p_event in
     let l_event = alloc !p_event in
@@ -357,23 +357,23 @@ and j_Waypoint__m_clearPaths_0 (this:int) : ML int =
   let this = alloc this in
     (
       let l_columnIndex = alloc (jr_alen (j_Waypoint__uget_paths !this)) in
-      let jfirst_N83161 = alloc true in
+      let jfirst_N83176 = alloc true in
       (try (
         let rec jloop3 () : ML unit =
           if true then (
             (
-              jfirst_N83161 := false;
+              jfirst_N83176 := false;
               (if not ((let jt1 = ji (!l_columnIndex - 1) in l_columnIndex := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
               (
                 let l_rowIndex = alloc (jr_alen (j_Waypoint__uget_paths !this)) in
-                let jfirst_N83169 = alloc true in
+                let jfirst_N83184 = alloc true in
                 (try (
                   let rec jloop4 () : ML unit =
                     if true then (
                       (
-                        jfirst_N83169 := false;
+                        jfirst_N83184 := false;
                         (if not ((let jt2 = ji (!l_rowIndex - 1) in l_rowIndex := jt2; jt2) >= 0) then (
                           raise JBreak
                         ));
@@ -414,7 +414,7 @@ and j_Waypoint__m_reset_0 (this:int) : ML int =
         0
       )
     )
-and j_Waypoint__m_visit_1__pO (this:int) (p_unitLayer:int) : ML int =
+and j_Waypoint__m_visit_1__pO__xPathFindingLayerInterface (this:int) (p_unitLayer:int) : ML int =
   let this = alloc this in
   let p_unitLayer = alloc p_unitLayer in
   let jres = alloc 0 in
@@ -441,7 +441,7 @@ and j_Waypoint__m_visit_1__pO (this:int) (p_unitLayer:int) : ML int =
                     raise JBreak
                   ));
                   (if (jm_isDestroyed_0 !l_rtsLayer <> 0) then (
-                    jdrop (jm_remove_1__hO (jm_getConnectedWaypointList_0 !this) !l_rtsLayer);
+                    jdrop (jm_remove_1__hO__xCollidableDestroyableDamageableLayer (jm_getConnectedWaypointList_0 !this) !l_rtsLayer);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))
@@ -450,7 +450,7 @@ and j_Waypoint__m_visit_1__pO (this:int) (p_unitLayer:int) : ML int =
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_insertWaypoint_2__hIO !l_unitWaypointBehavior 0 !l_rtsLayer);
+                    jdrop (jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer !l_unitWaypointBehavior 0 !l_rtsLayer);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));

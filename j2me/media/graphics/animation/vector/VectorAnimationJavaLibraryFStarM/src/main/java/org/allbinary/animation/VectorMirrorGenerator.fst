@@ -69,7 +69,7 @@ and j_VectorMirrorGenerator__new_0 () : ML int =
     ) else (
       !this
     )
-and j_VectorMirrorGenerator__m_getInstance_2__pAI (this:int) (p_points:int) (p_width:int) : ML int =
+and j_VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int (this:int) (p_points:int) (p_width:int) : ML int =
   let this = alloc this in
   let p_points = alloc p_points in
   let p_width = alloc p_width in
@@ -143,7 +143,7 @@ and j_VectorMirrorGenerator__m_getInstance_2__pAI (this:int) (p_points:int) (p_w
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_add_1__hO !l_pointsBasicArrayList !l_pointBasicArrayList);
+                      jdrop (jm_add_1__hO__xBasicArrayList !l_pointsBasicArrayList !l_pointBasicArrayList);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))
@@ -170,7 +170,7 @@ and j_VectorMirrorGenerator__m_getInstance_2__pAI (this:int) (p_points:int) (p_w
                       (if not (!l_index < (jr_alen !l_points)) then (
                         raise JBreak
                       ));
-                      jdrop (jm_add_1__hU !l_pointsBasicArrayList (jm_getInstance_2__hOI !this (jr_aget (jgetf_objectArray !l_pointsBasicArrayList) !l_index) !l_width));
+                      jdrop (jm_add_1__hU !l_pointsBasicArrayList (jm_getInstance_2__hOI__xBasicArrayList_int !this (jr_aget (jgetf_objectArray !l_pointsBasicArrayList) !l_index) !l_width));
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))
@@ -183,7 +183,7 @@ and j_VectorMirrorGenerator__m_getInstance_2__pAI (this:int) (p_points:int) (p_w
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            let l_newPoints = alloc (jm_toAnimationArrayFromListOfPointList_1__hO (j_VectorMirrorGenerator__uget_vectorAnimationUtil !this) !l_pointsBasicArrayList) in
+            let l_newPoints = alloc (jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList (j_VectorMirrorGenerator__uget_vectorAnimationUtil !this) !l_pointsBasicArrayList) in
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -216,7 +216,7 @@ and j_VectorMirrorGenerator__m_getInstance_2__pAI (this:int) (p_points:int) (p_w
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_VectorMirrorGenerator__m_getInstance_2__pOI (this:int) (p_pointBasicArrayList:int) (p_width:int) : ML int =
+and j_VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int (this:int) (p_pointBasicArrayList:int) (p_width:int) : ML int =
   let this = alloc this in
   let p_pointBasicArrayList = alloc p_pointBasicArrayList in
   let p_width = alloc p_width in

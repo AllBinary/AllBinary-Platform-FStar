@@ -68,7 +68,7 @@ and j_CellPositionsUtil__new_0 () : ML int =
 and j_CellPositionsUtil__s_getInstance_0 () : ML int =
     jdrop (j_CellPositionsUtil__clinit ());
     (j_CellPositionsUtil__sget_instance ())
-and j_CellPositionsUtil__m_getAll_5__pOOIIO (this:int) (p_geographicMapInterface:int) (p_topRightGeographicMapCellPosition:int) (p_columns:int) (p_rows:int) (p_reusableList:int) : ML int =
+and j_CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList (this:int) (p_geographicMapInterface:int) (p_topRightGeographicMapCellPosition:int) (p_columns:int) (p_rows:int) (p_reusableList:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_topRightGeographicMapCellPosition = alloc p_topRightGeographicMapCellPosition in
@@ -131,7 +131,7 @@ and j_CellPositionsUtil__m_getAll_5__pOOIIO (this:int) (p_geographicMapInterface
                                   (if (!jexc <> 0) then (
                                     raise JBreak
                                   ));
-                                  jdrop (jm_add_1__hO !l_reusableList !l_geographicMapCellPosition);
+                                  jdrop (jm_add_1__hO__xGeographicMapCellPosition !l_reusableList !l_geographicMapCellPosition);
                                   (if (!jexc <> 0) then (
                                     raise JBreak
                                   ))
@@ -160,7 +160,7 @@ and j_CellPositionsUtil__m_getAll_5__pOOIIO (this:int) (p_geographicMapInterface
         )
       )
     )
-and j_CellPositionsUtil__m_getAllSurrounding_3__pOOO (this:int) (p_geographicMapInterface:int) (p_occupyList:int) (p_reusableList:int) : ML int =
+and j_CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList (this:int) (p_geographicMapInterface:int) (p_occupyList:int) (p_reusableList:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_occupyList = alloc p_occupyList in
@@ -212,8 +212,8 @@ and j_CellPositionsUtil__m_getAllSurrounding_3__pOOO (this:int) (p_geographicMap
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ));
-                          (if (if ((jm_contains_1__hO !l_reusableList !l_geographicMapCellPosition) = 0) then ((jm_contains_1__hO !l_occupyList !l_geographicMapCellPosition) = 0) else false) then (
-                            jdrop (jm_add_1__hO !l_reusableList !l_geographicMapCellPosition);
+                          (if (if ((jm_contains_1__hO__xGeographicMapCellPosition !l_reusableList !l_geographicMapCellPosition) = 0) then ((jm_contains_1__hO__xGeographicMapCellPosition !l_occupyList !l_geographicMapCellPosition) = 0) else false) then (
+                            jdrop (jm_add_1__hO__xGeographicMapCellPosition !l_reusableList !l_geographicMapCellPosition);
                             (if (!jexc <> 0) then (
                               raise JBreak
                             ))
@@ -239,7 +239,7 @@ and j_CellPositionsUtil__m_getAllSurrounding_3__pOOO (this:int) (p_geographicMap
         !l_reusableList
       )
     )
-and j_CellPositionsUtil__m_getAllSurroundingAt_3__pOOO (this:int) (p_geographicMapInterface:int) (p_layerGeographicMapCellPosition:int) (p_reusableSurroundingList:int) : ML int =
+and j_CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList (this:int) (p_geographicMapInterface:int) (p_layerGeographicMapCellPosition:int) (p_reusableSurroundingList:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_layerGeographicMapCellPosition = alloc p_layerGeographicMapCellPosition in
@@ -288,7 +288,7 @@ and j_CellPositionsUtil__m_getAllSurroundingAt_3__pOOO (this:int) (p_geographicM
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_add_1__hO !l_reusableSurroundingList !l_geographicMapCellPosition);
+                      jdrop (jm_add_1__hO__xGeographicMapCellPosition !l_reusableSurroundingList !l_geographicMapCellPosition);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))

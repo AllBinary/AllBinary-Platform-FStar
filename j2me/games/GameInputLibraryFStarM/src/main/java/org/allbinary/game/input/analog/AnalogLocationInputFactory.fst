@@ -68,7 +68,7 @@ and j_AnalogLocationInputFactory__m_addPlayer_1__pI (this:int) (p_playerInputId:
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_1__hO (j_AnalogLocationInputFactory__uget_list !this) !l_analogLocationInput);
+      jdrop (jm_add_1__hO__xAnalogLocationInput (j_AnalogLocationInputFactory__uget_list !this) !l_analogLocationInput);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))

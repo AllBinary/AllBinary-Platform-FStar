@@ -358,7 +358,7 @@ and j_AllBinaryGameCanvas__init_5 (this:int) (p_commandListener:int) (p_gameLaye
         0
       ) else (
         jdrop (j_AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface !this !l_gameInitializationInterfaceFactoryInterface);
-        jdrop (jm_init_2__hOZ !this !l_gameLayerManager !l_buffered);
+        jdrop (jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean !this !l_gameLayerManager !l_buffered);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -422,7 +422,7 @@ and j_AllBinaryGameCanvas__new_5 (p_commandListener:int) (p_gameLayerManager:int
     ) else (
       !this
     )
-and j_AllBinaryGameCanvas__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -436,7 +436,7 @@ and j_AllBinaryGameCanvas__m_updateMeasurement_1__pO (this:int) (p_graphics:int)
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_putF_3__hSOS (j_AllBinaryGameCanvas__uget_logUtil !this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START (j_AllBinaryGameCanvas__uget_commonStrings !this))) (jgetf_FD_WIDTH (j_AllBinaryGameCanvas__uget_canvasStrings !this))) (j_MyFontProcessor__s_defaultCharWidth_1__hO !l_font)) (jgetf_FD_HEIGHT (j_AllBinaryGameCanvas__uget_canvasStrings !this))) (jm_getHeight_0 !l_font))) !this (jgetf_UPDATE_MEASUREMENT (j_AllBinaryGameCanvas__uget_canvasStrings !this)));
+            jdrop (jm_putF_3__hSOS (j_AllBinaryGameCanvas__uget_logUtil !this) (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START (j_AllBinaryGameCanvas__uget_commonStrings !this))) (jgetf_FD_WIDTH (j_AllBinaryGameCanvas__uget_canvasStrings !this))) (j_MyFontProcessor__s_defaultCharWidth_1__hO__xFont !l_font)) (jgetf_FD_HEIGHT (j_AllBinaryGameCanvas__uget_canvasStrings !this))) (jm_getHeight_0 !l_font))) !this (jgetf_UPDATE_MEASUREMENT (j_AllBinaryGameCanvas__uget_canvasStrings !this)));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -444,7 +444,7 @@ and j_AllBinaryGameCanvas__m_updateMeasurement_1__pO (this:int) (p_graphics:int)
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_updateMeasurement_1__hO (j_AllBinaryGameCanvas__uget_myFormUtil !this) !l_graphics);
+            jdrop (jm_updateMeasurement_1__hO__xGraphics (j_AllBinaryGameCanvas__uget_myFormUtil !this) !l_graphics);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -456,7 +456,7 @@ and j_AllBinaryGameCanvas__m_updateMeasurement_1__pO (this:int) (p_graphics:int)
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_init_1__hO !l_basicPopupMenuPaintable !l_popupMenuRectangle);
+            jdrop (jm_init_1__hO__xRectangle !l_basicPopupMenuPaintable !l_popupMenuRectangle);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -465,7 +465,7 @@ and j_AllBinaryGameCanvas__m_updateMeasurement_1__pO (this:int) (p_graphics:int)
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_init_1__hO !l_popupMenuInputProcessor !l_popupMenuRectangle);
+              jdrop (jm_init_1__hO__xRectangle !l_popupMenuInputProcessor !l_popupMenuRectangle);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -516,7 +516,7 @@ and j_AllBinaryGameCanvas__m_setCurrentThread_0 (this:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AllBinaryGameCanvas__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -526,7 +526,7 @@ and j_AllBinaryGameCanvas__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML i
     ) else (
       0
     )
-and j_AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO (this:int) (p_displayChangeEvent:int) : ML int =
+and j_AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this:int) (p_displayChangeEvent:int) : ML int =
   let this = alloc this in
   let p_displayChangeEvent = alloc p_displayChangeEvent in
   let jres = alloc 0 in
@@ -566,7 +566,7 @@ and j_AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO (this:int) (p_displayCha
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO (this:int) (p_displayChangeEvent:int) : ML int =
+and j_AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent (this:int) (p_displayChangeEvent:int) : ML int =
   let this = alloc this in
   let p_displayChangeEvent = alloc p_displayChangeEvent in
   let jres = alloc 0 in
@@ -580,7 +580,7 @@ and j_AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO (this:int) (p_displayChan
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_init_2__hOO (j_AllBinaryGameCanvas__uget_menuForm !this) !l_rectangle !l_formType);
+        jdrop (jm_init_2__hOO__xRectangle_FormType (j_AllBinaryGameCanvas__uget_menuForm !this) !l_rectangle !l_formType);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -637,11 +637,11 @@ and j_AllBinaryGameCanvas__m_initPopupMenu_0 (this:int) : ML int =
         (jres := 0; raise JRet)
       ));
       (if (jm_isFeature_1__hU !l_features (jgetf_TOUCH_ENABLED (j_AllBinaryGameCanvas__uget_touchFeatureFactory !this)) <> 0) then (
-        jdrop (jm_setOpenMenuPaintable_1__hO !this (j_BasicPopupMenuPaintable__new_3 !l_popupMenuRectangle (jm_getBackgroundBasicColor_0 (j_AllBinaryGameCanvas__uget_gameLayerManager !this)) (jm_getForegroundBasicColor_0 (j_AllBinaryGameCanvas__uget_gameLayerManager !this))));
+        jdrop (jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable !this (j_BasicPopupMenuPaintable__new_3 !l_popupMenuRectangle (jm_getBackgroundBasicColor_0 (j_AllBinaryGameCanvas__uget_gameLayerManager !this)) (jm_getForegroundBasicColor_0 (j_AllBinaryGameCanvas__uget_gameLayerManager !this))));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_setPopupMenuInputProcessor_1__hO !this (j_PopupMenuInputProcessor__new_4 (j_BasicArrayListD__new_0 ()) (-1) !this !l_popupMenuRectangle));
+        jdrop (jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor !this (j_PopupMenuInputProcessor__new_4 (j_BasicArrayListD__new_0 ()) (-1) !this !l_popupMenuRectangle));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -738,7 +738,7 @@ and j_AllBinaryGameCanvas__m_initMenu2_0 (this:int) : ML int =
                         0
                       ) else (
                         (if (!l_scrollSelectionForm <> (j_ScrollSelectionFormNoneFactory__s_getInstance_0 ())) then (
-                          jdrop (jm_setFormPaintable_1__hO !this (j_FormPaintable__new_1 !l_scrollSelectionForm));
+                          jdrop (jm_setFormPaintable_1__hO__xFormPaintable !this (j_FormPaintable__new_1 !l_scrollSelectionForm));
                           (if (!jexc <> 0) then (
                             (jres := 0; raise JRet)
                           ))
@@ -821,15 +821,15 @@ and j_AllBinaryGameCanvas__m_updateMenu2_0 (this:int) : ML int =
               let l_size = alloc (jr_alen !l_items) in
               (
                 let l_index = alloc 0 in
-                let jfirst_N112075 = alloc true in
+                let jfirst_N112531 = alloc true in
                 (try (
                   let rec jloop1 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N112075 then (
+                        (if not !jfirst_N112531 then (
                           l_index := (ji (jw (!l_index + 1)))
                         ));
-                        jfirst_N112075 := false;
+                        jfirst_N112531 := false;
                         (if not (!l_index < !l_size) then (
                           raise JBreak
                         ));
@@ -854,7 +854,7 @@ and j_AllBinaryGameCanvas__m_updateMenu2_0 (this:int) : ML int =
                   if (!jexc <> 0) then (
                     0
                   ) else (
-                    jdrop (jm_init_2__hOO !l_scrollSelectionForm !l_rectangle !l_formType);
+                    jdrop (jm_init_2__hOO__xRectangle_FormType !l_scrollSelectionForm !l_rectangle !l_formType);
                     if (!jexc <> 0) then (
                       0
                     ) else (
@@ -1091,7 +1091,7 @@ and j_AllBinaryGameCanvas__m_processorInit_0 (this:int) : ML int =
     )
 and j_AllBinaryGameCanvas__m_setProcessGameProcessorInit_0 (this:int) : ML int =
   let this = alloc this in
-    jdrop (jm_setProcessGameProcessor_1__hO !this (j_GameProcessor__new_1 !this));
+    jdrop (jm_setProcessGameProcessor_1__hO__xGameProcessor !this (j_GameProcessor__new_1 !this));
     if (!jexc <> 0) then (
       0
     ) else (
@@ -1105,7 +1105,7 @@ and j_AllBinaryGameCanvas__m_initSpecialPaint_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_AllBinaryGameCanvas__m_init_2__pOZ (this:int) (p_gameLayerManager:int) (p_buffered:int) : ML int =
+and j_AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean (this:int) (p_gameLayerManager:int) (p_buffered:int) : ML int =
   let this = alloc this in
   let p_gameLayerManager = alloc p_gameLayerManager in
   let p_buffered = alloc p_buffered in
@@ -1121,7 +1121,7 @@ and j_AllBinaryGameCanvas__m_init_2__pOZ (this:int) (p_gameLayerManager:int) (p_
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setLayerManager_1__hO !this !l_gameLayerManager);
+        jdrop (jm_setLayerManager_1__hO__xAllBinaryGameLayerManager !this !l_gameLayerManager);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -1178,7 +1178,7 @@ and j_AllBinaryGameCanvas__m_init_2__pOZ (this:int) (p_gameLayerManager:int) (p_
                     if (!jexc <> 0) then (
                       0
                     ) else (
-                      jdrop (jm_setEndGameStatePaintable_1__hO !this (j_EndGamePaintable__new_1 !this));
+                      jdrop (jm_setEndGameStatePaintable_1__hO__xEndGamePaintable !this (j_EndGamePaintable__new_1 !this));
                       if (!jexc <> 0) then (
                         0
                       ) else (
@@ -1246,7 +1246,7 @@ and j_AllBinaryGameCanvas__m_mediaInit_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_AllBinaryGameCanvas__m_initConfigurable_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let jres = alloc 0 in
@@ -1327,11 +1327,11 @@ and j_AllBinaryGameCanvas__m_initConfigurable_1__pO (this:int) (p_abeClientInfor
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AllBinaryGameCanvas__m_initApp_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
-    jdrop (jm_initConfigurable_1__hO !this !l_abeClientInformation);
+    jdrop (jm_initConfigurable_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -1371,7 +1371,7 @@ and j_AllBinaryGameCanvas__m_initTouch_0 (this:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_fireEvent_1__hO (j_GameInitializedEventHandler__s_getInstance_0 ()) !l_gameInitializedEvent);
+          jdrop (jm_fireEvent_1__hO__xGameInitializedEvent (j_GameInitializedEventHandler__s_getInstance_0 ()) !l_gameInitializedEvent);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -1395,7 +1395,7 @@ and j_AllBinaryGameCanvas__m_initTouch_0 (this:int) : ML int =
         )
       )
     )
-and j_AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO (this:int) (p_nextTouchInput:int) : ML int =
+and j_AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput (this:int) (p_nextTouchInput:int) : ML int =
   let this = alloc this in
   let p_nextTouchInput = alloc p_nextTouchInput in
   let jres = alloc 0 in
@@ -1456,7 +1456,7 @@ and j_AllBinaryGameCanvas__m_postInitTouch_0 (this:int) : ML int =
         0
       )
     )
-and j_AllBinaryGameCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -1468,7 +1468,7 @@ and j_AllBinaryGameCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) :
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setCommandListener_1__hO !this !l_cmdListener);
+        jdrop (jm_setCommandListener_1__hO__xCommandListener !this !l_cmdListener);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -1543,7 +1543,7 @@ and j_AllBinaryGameCanvas__m_addCommands_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AllBinaryGameCanvas__m_itemStateChanged_1__pO (this:int) (p_item:int) : ML int =
+and j_AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem (this:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_item = alloc p_item in
   let jres = alloc 0 in
@@ -1567,12 +1567,12 @@ and j_AllBinaryGameCanvas__m_itemStateChanged_1__pO (this:int) (p_item:int) : ML
                 raise JBreak
               ));
               (if (jm_isExclusive_1__hS !l_gameFeatureUtil !l_itemLabel <> 0) then (
-                jdrop (jm_updateExclusiveForChoiceGroup_1__hO !l_gameFeatureUtil !l_item);
+                jdrop (jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup !l_gameFeatureUtil !l_item);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
               ) else (
-                jdrop (jm_updateMultiple_1__hO !l_gameFeatureUtil !l_item);
+                jdrop (jm_updateMultiple_1__hO__xChoiceGroup !l_gameFeatureUtil !l_item);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -1667,7 +1667,7 @@ and j_AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0 (this:int) : ML int 
 and j_AllBinaryGameCanvas__m_getLayerManager_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_gameLayerManager !this)
-and j_AllBinaryGameCanvas__m_setLayerManager_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
     let l_layerManager = alloc !p_layerManager in
@@ -1737,11 +1737,11 @@ and j_AllBinaryGameCanvas__m_setHighScoreSubmitted_1__pZ (this:int) (p_highScore
 and j_AllBinaryGameCanvas__m_getGameState_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_gameState !this)
-and j_AllBinaryGameCanvas__m_setGameState_1__pO (this:int) (p_gameState:int) : ML int =
+and j_AllBinaryGameCanvas__m_setGameState_1__pO__xGameState (this:int) (p_gameState:int) : ML int =
   let this = alloc this in
   let p_gameState = alloc p_gameState in
     let l_gameState = alloc !p_gameState in
-    jdrop (jm_putF_3__hSOS (j_AllBinaryGameCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_GAME_STATE (j_AllBinaryGameCanvas__uget_gameStrings !this))) (jm_toString_1__hO (j_AllBinaryGameCanvas__uget_stringUtil !this) !l_gameState))) !this (jgetf_SET_GAME_STATE (j_AllBinaryGameCanvas__uget_gameStrings !this)));
+    jdrop (jm_putF_3__hSOS (j_AllBinaryGameCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_GAME_STATE (j_AllBinaryGameCanvas__uget_gameStrings !this))) (jm_toString_1__hO__xGameState (j_AllBinaryGameCanvas__uget_stringUtil !this) !l_gameState))) !this (jgetf_SET_GAME_STATE (j_AllBinaryGameCanvas__uget_gameStrings !this)));
     if (!jexc <> 0) then (
       0
     ) else (
@@ -1823,15 +1823,15 @@ and j_AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 (this:int) : ML i
     ) else (
       (
         let l_index = alloc (ji (jw ((jm_size_0 (j_AllBinaryGameCanvas__uget_localPlayerGameInputList !this)) - 1))) in
-        let jfirst_N120916 = alloc true in
+        let jfirst_N121372 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N120916 then (
+                (if not !jfirst_N121372 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N120916 := false;
+                jfirst_N121372 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -1839,7 +1839,7 @@ and j_AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 (this:int) : ML i
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_removeKeyInputListener_1__hO !this !l_playerGameInput);
+                jdrop (jm_removeKeyInputListener_1__hO__xPlayerGameInput !this !l_playerGameInput);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -1859,11 +1859,11 @@ and j_AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0 (this:int) : ML i
         0
       )
     )
-and j_AllBinaryGameCanvas__m_removeKeyInputListener_1__pO (this:int) (p_playerGameInput:int) : ML int =
+and j_AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput (this:int) (p_playerGameInput:int) : ML int =
   let this = alloc this in
   let p_playerGameInput = alloc p_playerGameInput in
     let l_playerGameInput = alloc !p_playerGameInput in
-    jdrop (jm_removeListener_1__hO (j_AllBinaryGameCanvas__uget_gameKeyEventHandler !this) !l_playerGameInput);
+    jdrop (jm_removeListener_1__hO__xPlayerGameInput (j_AllBinaryGameCanvas__uget_gameKeyEventHandler !this) !l_playerGameInput);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -1933,7 +1933,7 @@ and j_AllBinaryGameCanvas__m_cleanupGame_0 (this:int) : ML int =
         )
       )
     )
-and j_AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO (this:int) (p_resourceLoadingLevel:int) : ML int =
+and j_AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel (this:int) (p_resourceLoadingLevel:int) : ML int =
   let this = alloc this in
   let p_resourceLoadingLevel = alloc p_resourceLoadingLevel in
     let l_resourceLoadingLevel = alloc !p_resourceLoadingLevel in
@@ -1941,11 +1941,11 @@ and j_AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO (this:int) (p_resour
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setResourceLoadingLevel_1__hO !l_gameInitializedEvent !l_resourceLoadingLevel);
+      jdrop (jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel !l_gameInitializedEvent !l_resourceLoadingLevel);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_fireEvent_1__hO (j_GameInitializedEventHandler__s_getInstance_0 ()) !l_gameInitializedEvent);
+        jdrop (jm_fireEvent_1__hO__xGameInitializedEvent (j_GameInitializedEventHandler__s_getInstance_0 ()) !l_gameInitializedEvent);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -1965,7 +1965,7 @@ and j_AllBinaryGameCanvas__m_loadResources_1__pI (this:int) (p_level:int) : ML i
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_fireEvent_1__hO (j_GameInitializedEventHandler__s_getInstance_0 ()) !l_gameInitializedEvent);
+        jdrop (jm_fireEvent_1__hO__xGameInitializedEvent (j_GameInitializedEventHandler__s_getInstance_0 ()) !l_gameInitializedEvent);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -2132,15 +2132,15 @@ and j_AllBinaryGameCanvas__m_buildGame2_0 (this:int) : ML int =
       let l_playerGameInput = alloc 0 in
       (
         let l_index = alloc (ji (jw ((jm_size_0 (j_AllBinaryGameCanvas__uget_localPlayerGameInputList !this)) - 1))) in
-        let jfirst_N123512 = alloc true in
+        let jfirst_N123968 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N123512 then (
+                (if not !jfirst_N123968 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N123512 := false;
+                jfirst_N123968 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -2156,7 +2156,7 @@ and j_AllBinaryGameCanvas__m_buildGame2_0 (this:int) : ML int =
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_addKeyInputListener_1__hO !this !l_playerGameInput);
+                jdrop (jm_addKeyInputListener_1__hO__xPlayerGameInput !this !l_playerGameInput);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -2172,17 +2172,17 @@ and j_AllBinaryGameCanvas__m_buildGame2_0 (this:int) : ML int =
         0
       )
     )
-and j_AllBinaryGameCanvas__m_addKeyInputListener_1__pO (this:int) (p_playerGameInput:int) : ML int =
+and j_AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput (this:int) (p_playerGameInput:int) : ML int =
   let this = alloc this in
   let p_playerGameInput = alloc p_playerGameInput in
     let l_playerGameInput = alloc !p_playerGameInput in
-    jdrop (jm_addListenerForPlayer_2__hOI (j_GameKeyEventHandler__s_getInstance_0 ()) !l_playerGameInput (jm_getPlayerInputId_0 !l_playerGameInput));
+    jdrop (jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int (j_GameKeyEventHandler__s_getInstance_0 ()) !l_playerGameInput (jm_getPlayerInputId_0 !l_playerGameInput));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO (this:int) (p_gameCanvasStartListener:int) : ML int =
+and j_AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface (this:int) (p_gameCanvasStartListener:int) : ML int =
   let this = alloc this in
   let p_gameCanvasStartListener = alloc p_gameCanvasStartListener in
     let l_gameCanvasStartListener = alloc !p_gameCanvasStartListener in
@@ -2201,7 +2201,7 @@ and j_AllBinaryGameCanvas__m_loadState_0 (this:int) : ML int =
         0
       ) else (
         (if (if (!l_hashtable <> 0) then ((jm_size_0 !l_hashtable) > 0) else false) then (
-          let l_levelAsString = alloc (jm_get_1__hO !l_hashtable (j_GameInfo__sget_LEVEL_NAME ())) in
+          let l_levelAsString = alloc (jm_get_1__hO__xAny !l_hashtable (j_GameInfo__sget_LEVEL_NAME ())) in
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
@@ -2231,11 +2231,11 @@ and j_AllBinaryGameCanvas__m_getLoadStateHashtable_0 (this:int) : ML int =
     ) else (
       (j_AllBinaryGameCanvas__uget_hashtable !this)
     )
-and j_AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO (this:int) (p_hashtable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable (this:int) (p_hashtable:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
     let l_hashtable = alloc !p_hashtable in
-    jdrop (jm_putF_3__hSOS (j_AllBinaryGameCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START_LABEL (j_AllBinaryGameCanvas__uget_commonLabels !this))) (jm_toString_1__hO (j_AllBinaryGameCanvas__uget_stringUtil !this) !l_hashtable))) !this (jr_str "setLoadStateHashtable"));
+    jdrop (jm_putF_3__hSOS (j_AllBinaryGameCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START_LABEL (j_AllBinaryGameCanvas__uget_commonLabels !this))) (jm_toString_1__hO__xABHashtable (j_AllBinaryGameCanvas__uget_stringUtil !this) !l_hashtable))) !this (jr_str "setLoadStateHashtable"));
     if (!jexc <> 0) then (
       0
     ) else (
@@ -2256,7 +2256,7 @@ and j_AllBinaryGameCanvas__m_getCurrentStateHashtable_0 (this:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_putF_3__hSOS (j_AllBinaryGameCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "End: ")) (jm_toString_1__hO (j_AllBinaryGameCanvas__uget_stringUtil !this) !l_hashtable))) !this (jr_str "getCurrentStateHashtable"));
+          jdrop (jm_putF_3__hSOS (j_AllBinaryGameCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "End: ")) (jm_toString_1__hO__xABHashtable (j_AllBinaryGameCanvas__uget_stringUtil !this) !l_hashtable))) !this (jr_str "getCurrentStateHashtable"));
           if (!jexc <> 0) then (
             0
           ) else (
@@ -2265,7 +2265,7 @@ and j_AllBinaryGameCanvas__m_getCurrentStateHashtable_0 (this:int) : ML int =
         )
       )
     )
-and j_AllBinaryGameCanvas__m_paintGameOver_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -2275,11 +2275,11 @@ and j_AllBinaryGameCanvas__m_paintGameOver_1__pO (this:int) (p_graphics:int) : M
     ) else (
       0
     )
-and j_AllBinaryGameCanvas__m_draw_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryGameCanvas__m_draw_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_AllBinaryGameCanvas__uget_colorFillPaintable !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_AllBinaryGameCanvas__uget_colorFillPaintable !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -2287,7 +2287,7 @@ and j_AllBinaryGameCanvas__m_draw_1__pO (this:int) (p_graphics:int) : ML int =
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_paint_1__hO (j_AllBinaryGameCanvas__uget_gameSpecificPaintable !this) !l_graphics);
+        jdrop (jm_paint_1__hO__xGraphics (j_AllBinaryGameCanvas__uget_gameSpecificPaintable !this) !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -2295,21 +2295,21 @@ and j_AllBinaryGameCanvas__m_draw_1__pO (this:int) (p_graphics:int) : ML int =
         )
       )
     )
-and j_AllBinaryGameCanvas__m_clear_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryGameCanvas__m_clear_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_AllBinaryGameCanvas__uget_colorFillPaintable !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_AllBinaryGameCanvas__uget_colorFillPaintable !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_AllBinaryGameCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryGameCanvas__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_AllBinaryGameCanvas__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_AllBinaryGameCanvas__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -2317,15 +2317,15 @@ and j_AllBinaryGameCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_draw_1__hO !this !l_graphics);
+        jdrop (jm_draw_1__hO__xGraphics !this !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_paint_1__hO (j_AllBinaryGameCanvas__uget_menuPaintable !this) !l_graphics);
+          jdrop (jm_paint_1__hO__xGraphics (j_AllBinaryGameCanvas__uget_menuPaintable !this) !l_graphics);
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_paint_1__hO (j_AllBinaryGameCanvas__uget_progressPaintable !this) !l_graphics);
+            jdrop (jm_paint_1__hO__xGraphics (j_AllBinaryGameCanvas__uget_progressPaintable !this) !l_graphics);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -2335,7 +2335,7 @@ and j_AllBinaryGameCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         )
       )
     )
-and j_AllBinaryGameCanvas__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -2343,23 +2343,23 @@ and j_AllBinaryGameCanvas__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML 
 and j_AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_AllBinaryGameCanvas__m_nonBotPaint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_AllBinaryGameCanvas__uget_endGamePaintable !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_AllBinaryGameCanvas__uget_endGamePaintable !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_1__hO (j_AllBinaryGameCanvas__uget_intermissionPaintable !this) !l_graphics);
+      jdrop (jm_paint_1__hO__xGraphics (j_AllBinaryGameCanvas__uget_intermissionPaintable !this) !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_paintIntermission_1__hO !this !l_graphics);
+        jdrop (jm_paintIntermission_1__hO__xGraphics !this !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_paint_1__hO (j_AllBinaryGameCanvas__uget_touchPaintable !this) !l_graphics);
+          jdrop (jm_paint_1__hO__xGraphics (j_AllBinaryGameCanvas__uget_touchPaintable !this) !l_graphics);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -2368,7 +2368,7 @@ and j_AllBinaryGameCanvas__m_nonBotPaint_1__pO (this:int) (p_graphics:int) : ML 
         )
       )
     )
-and j_AllBinaryGameCanvas__m_paintIntermission_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -2948,7 +2948,7 @@ and j_AllBinaryGameCanvas__m_createHighScore_1__pL (this:int) (p_score:int) : ML
     ) else (
       (j_HighScore__new_4 0 (jr_str "NONE") (j_GameInfo__new_5 (jm_getGameType_0 !l_gameInfo) (jm_getGameMode_0 !l_gameInfo) (jgetf_PLAYER_TYPE_ONE (j_PlayerTypesFactory__s_getInstance_0 ())) 0 0) !l_score)
     )
-and j_AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ (this:int) (p_abeClientInformation:int) (p_name:int) (p_score:int) (p_autoSubmit:int) (p_isLast:int) : ML int =
+and j_AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean (this:int) (p_abeClientInformation:int) (p_name:int) (p_score:int) (p_autoSubmit:int) (p_isLast:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_name = alloc p_name in
@@ -2966,7 +2966,7 @@ and j_AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ (this:int) (p_abeClientInfor
     ) else (
       0
     )
-and j_AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ (this:int) (p_abeClientInformation:int) (p_name:int) (p_score:int) (p_autoSubmit:int) (p_isLast:int) : ML int =
+and j_AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean (this:int) (p_abeClientInformation:int) (p_name:int) (p_score:int) (p_autoSubmit:int) (p_isLast:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_name = alloc p_name in
@@ -2995,7 +2995,7 @@ and j_AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ (this:int) (p_abeClientInfo
           ))
         ));
         (if (!l_autoSubmit <> 0) then (
-          jdrop (jm_runTask_1__hO (j_SecondaryThreadPool__s_getInstance_0 ()) (j_SaveHighScoreRunnable__new_2 !l_isLast !l_textBox));
+          jdrop (jm_runTask_1__hO__xSaveHighScoreRunnable (j_SecondaryThreadPool__s_getInstance_0 ()) (j_SaveHighScoreRunnable__new_2 !l_isLast !l_textBox));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -3020,7 +3020,7 @@ and j_AllBinaryGameCanvas__m_isInitialized_0 (this:int) : ML int =
 and j_AllBinaryGameCanvas__m_getSourceId_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__sget_id ())
-and j_AllBinaryGameCanvas__m_setProgressPaintable_1__pO (this:int) (p_paintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface (this:int) (p_paintable:int) : ML int =
   let this = alloc this in
   let p_paintable = alloc p_paintable in
     let l_paintable = alloc !p_paintable in
@@ -3032,7 +3032,7 @@ and j_AllBinaryGameCanvas__m_getStartIntermissionInterface_0 (this:int) : ML int
 and j_AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_endLevelIntermissionInterface !this)
-and j_AllBinaryGameCanvas__m_setTouchPaintableP_1__pO (this:int) (p_paintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable (this:int) (p_paintable:int) : ML int =
   let this = alloc this in
   let p_paintable = alloc p_paintable in
     let l_paintable = alloc !p_paintable in
@@ -3041,7 +3041,7 @@ and j_AllBinaryGameCanvas__m_setTouchPaintableP_1__pO (this:int) (p_paintable:in
 and j_AllBinaryGameCanvas__m_getTouchPaintableP_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_touchPaintable !this)
-and j_AllBinaryGameCanvas__m_setEndGamePaintable_1__pO (this:int) (p_endGamePaintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable (this:int) (p_endGamePaintable:int) : ML int =
   let this = alloc this in
   let p_endGamePaintable = alloc p_endGamePaintable in
     let l_endGamePaintable = alloc !p_endGamePaintable in
@@ -3050,7 +3050,7 @@ and j_AllBinaryGameCanvas__m_setEndGamePaintable_1__pO (this:int) (p_endGamePain
 and j_AllBinaryGameCanvas__m_getEndGamePaintable_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_endGamePaintable !this)
-and j_AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO (this:int) (p_intermissionPaintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable (this:int) (p_intermissionPaintable:int) : ML int =
   let this = alloc this in
   let p_intermissionPaintable = alloc p_intermissionPaintable in
     let l_intermissionPaintable = alloc !p_intermissionPaintable in
@@ -3062,7 +3062,7 @@ and j_AllBinaryGameCanvas__m_getIntermissionPaintable_0 (this:int) : ML int =
 and j_AllBinaryGameCanvas__m_getEndGameInfoP_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_endGameInfo !this)
-and j_AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO (this:int) (p_highScoresPaintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable (this:int) (p_highScoresPaintable:int) : ML int =
   let this = alloc this in
   let p_highScoresPaintable = alloc p_highScoresPaintable in
     let l_highScoresPaintable = alloc !p_highScoresPaintable in
@@ -3079,15 +3079,15 @@ and j_AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (this:int) : ML int =
     let l_playerGameInput = alloc 0 in
     (
       let l_index = alloc (ji (jw ((jm_size_0 (j_AllBinaryGameCanvas__uget_localPlayerGameInputList !this)) - 1))) in
-      let jfirst_N132911 = alloc true in
+      let jfirst_N133367 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N132911 then (
+              (if not !jfirst_N133367 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N132911 := false;
+              jfirst_N133367 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
@@ -3095,7 +3095,7 @@ and j_AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (this:int) : ML int =
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_removeListener_1__hO (j_AllBinaryGameCanvas__uget_gameKeyEventHandler !this) !l_playerGameInput);
+              jdrop (jm_removeListener_1__hO__xPlayerGameInput (j_AllBinaryGameCanvas__uget_gameKeyEventHandler !this) !l_playerGameInput);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -3115,17 +3115,17 @@ and j_AllBinaryGameCanvas__m_clearPlayerGameInputList_0 (this:int) : ML int =
         0
       )
     )
-and j_AllBinaryGameCanvas__m_addPlayerGameInput_1__pO (this:int) (p_playerGameInput:int) : ML int =
+and j_AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput (this:int) (p_playerGameInput:int) : ML int =
   let this = alloc this in
   let p_playerGameInput = alloc p_playerGameInput in
     let l_playerGameInput = alloc !p_playerGameInput in
-    jdrop (jm_add_1__hO (j_AllBinaryGameCanvas__uget_localPlayerGameInputList !this) !l_playerGameInput);
+    jdrop (jm_add_1__hO__xPlayerGameInput (j_AllBinaryGameCanvas__uget_localPlayerGameInputList !this) !l_playerGameInput);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO (this:int) (p_menuInputProcessor:int) : ML int =
+and j_AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (this:int) (p_menuInputProcessor:int) : ML int =
   let this = alloc this in
   let p_menuInputProcessor = alloc p_menuInputProcessor in
     let l_menuInputProcessor = alloc !p_menuInputProcessor in
@@ -3137,7 +3137,7 @@ and j_AllBinaryGameCanvas__m_getMenuInputProcessor_0 (this:int) : ML int =
 and j_AllBinaryGameCanvas__m_getMenuForm_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_menuForm !this)
-and j_AllBinaryGameCanvas__m_setMenuForm_1__pO (this:int) (p_menuForm:int) : ML int =
+and j_AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm (this:int) (p_menuForm:int) : ML int =
   let this = alloc this in
   let p_menuForm = alloc p_menuForm in
     let l_menuForm = alloc !p_menuForm in
@@ -3152,7 +3152,7 @@ and j_AllBinaryGameCanvas__m_setStartLevel_1__pI (this:int) (p_startLevel:int) :
     let l_startLevel = alloc !p_startLevel in
     jdrop (j_AllBinaryGameCanvas__uset_startLevel !this !l_startLevel);
     0
-and j_AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO (this:int) (p_touchButtonsPaintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable (this:int) (p_touchButtonsPaintable:int) : ML int =
   let this = alloc this in
   let p_touchButtonsPaintable = alloc p_touchButtonsPaintable in
     let l_touchButtonsPaintable = alloc !p_touchButtonsPaintable in
@@ -3161,7 +3161,7 @@ and j_AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO (this:int) (p_touchB
 and j_AllBinaryGameCanvas__m_getTouchButtonsPaintable_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_touchButtonsPaintable !this)
-and j_AllBinaryGameCanvas__m_setGameInputProcessor_1__pO (this:int) (p_gameInputProcessor:int) : ML int =
+and j_AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor (this:int) (p_gameInputProcessor:int) : ML int =
   let this = alloc this in
   let p_gameInputProcessor = alloc p_gameInputProcessor in
     let l_gameInputProcessor = alloc !p_gameInputProcessor in
@@ -3170,7 +3170,7 @@ and j_AllBinaryGameCanvas__m_setGameInputProcessor_1__pO (this:int) (p_gameInput
 and j_AllBinaryGameCanvas__m_getGameInputProcessor_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_gameInputProcessor !this)
-and j_AllBinaryGameCanvas__m_setEndGameProcessor_1__pO (this:int) (p_endGameProcessor:int) : ML int =
+and j_AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor (this:int) (p_endGameProcessor:int) : ML int =
   let this = alloc this in
   let p_endGameProcessor = alloc p_endGameProcessor in
     let l_endGameProcessor = alloc !p_endGameProcessor in
@@ -3179,7 +3179,7 @@ and j_AllBinaryGameCanvas__m_setEndGameProcessor_1__pO (this:int) (p_endGameProc
 and j_AllBinaryGameCanvas__m_getEndGameProcessor_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_endGameProcessor !this)
-and j_AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO (this:int) (p_endGameStatePaintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable (this:int) (p_endGameStatePaintable:int) : ML int =
   let this = alloc this in
   let p_endGameStatePaintable = alloc p_endGameStatePaintable in
     let l_endGameStatePaintable = alloc !p_endGameStatePaintable in
@@ -3188,7 +3188,7 @@ and j_AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO (this:int) (p_endGam
 and j_AllBinaryGameCanvas__m_getEndGameStatePaintable_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_endGameStatePaintable !this)
-and j_AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO (this:int) (p_nonBotPaintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable (this:int) (p_nonBotPaintable:int) : ML int =
   let this = alloc this in
   let p_nonBotPaintable = alloc p_nonBotPaintable in
     let l_nonBotPaintable = alloc !p_nonBotPaintable in
@@ -3197,7 +3197,7 @@ and j_AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO (this:int) (p_nonBotPaint
 and j_AllBinaryGameCanvas__m_getNonBotPaintableP_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_nonBotPaintable !this)
-and j_AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO (this:int) (p_startIntermissionPaintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable (this:int) (p_startIntermissionPaintable:int) : ML int =
   let this = alloc this in
   let p_startIntermissionPaintable = alloc p_startIntermissionPaintable in
     let l_startIntermissionPaintable = alloc !p_startIntermissionPaintable in
@@ -3206,7 +3206,7 @@ and j_AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO (this:int) (p_s
 and j_AllBinaryGameCanvas__m_getStartIntermissionPaintable_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_startIntermissionPaintable !this)
-and j_AllBinaryGameCanvas__m_setMainStateProcessor_1__pO (this:int) (p_mainStateProcessor:int) : ML int =
+and j_AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor (this:int) (p_mainStateProcessor:int) : ML int =
   let this = alloc this in
   let p_mainStateProcessor = alloc p_mainStateProcessor in
     let l_mainStateProcessor = alloc !p_mainStateProcessor in
@@ -3215,7 +3215,7 @@ and j_AllBinaryGameCanvas__m_setMainStateProcessor_1__pO (this:int) (p_mainState
 and j_AllBinaryGameCanvas__m_getMainStateProcessor_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_mainStateProcessor !this)
-and j_AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO (this:int) (p_processGameProcessor:int) : ML int =
+and j_AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor (this:int) (p_processGameProcessor:int) : ML int =
   let this = alloc this in
   let p_processGameProcessor = alloc p_processGameProcessor in
     let l_processGameProcessor = alloc !p_processGameProcessor in
@@ -3224,7 +3224,7 @@ and j_AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO (this:int) (p_process
 and j_AllBinaryGameCanvas__m_getProcessGameProcessor_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_processGameProcessor !this)
-and j_AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO (this:int) (p_openMenuPaintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable (this:int) (p_openMenuPaintable:int) : ML int =
   let this = alloc this in
   let p_openMenuPaintable = alloc p_openMenuPaintable in
     let l_openMenuPaintable = alloc !p_openMenuPaintable in
@@ -3233,7 +3233,7 @@ and j_AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO (this:int) (p_openMenuPa
 and j_AllBinaryGameCanvas__m_getOpenMenuPaintable_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_openMenuPaintable !this)
-and j_AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO (this:int) (p_popupMenuInputProcessor:int) : ML int =
+and j_AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor (this:int) (p_popupMenuInputProcessor:int) : ML int =
   let this = alloc this in
   let p_popupMenuInputProcessor = alloc p_popupMenuInputProcessor in
     let l_popupMenuInputProcessor = alloc !p_popupMenuInputProcessor in
@@ -3251,7 +3251,7 @@ and j_AllBinaryGameCanvas__m_getRawGameInputProcessor_0 (this:int) : ML int =
 and j_AllBinaryGameCanvas__m_getRawInputProcessor_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_rawInputProcessor !this)
-and j_AllBinaryGameCanvas__m_setInputProcessor_1__pO (this:int) (p_inputProcessor:int) : ML int =
+and j_AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor (this:int) (p_inputProcessor:int) : ML int =
   let this = alloc this in
   let p_inputProcessor = alloc p_inputProcessor in
     let l_inputProcessor = alloc !p_inputProcessor in
@@ -3260,7 +3260,7 @@ and j_AllBinaryGameCanvas__m_setInputProcessor_1__pO (this:int) (p_inputProcesso
 and j_AllBinaryGameCanvas__m_getInputProcessor_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_inputProcessor !this)
-and j_AllBinaryGameCanvas__m_setMenuPaintable_1__pO (this:int) (p_menuPaintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable (this:int) (p_menuPaintable:int) : ML int =
   let this = alloc this in
   let p_menuPaintable = alloc p_menuPaintable in
     let l_menuPaintable = alloc !p_menuPaintable in
@@ -3269,7 +3269,7 @@ and j_AllBinaryGameCanvas__m_setMenuPaintable_1__pO (this:int) (p_menuPaintable:
 and j_AllBinaryGameCanvas__m_getMenuPaintable_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_menuPaintable !this)
-and j_AllBinaryGameCanvas__m_setFormPaintable_1__pO (this:int) (p_formPaintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable (this:int) (p_formPaintable:int) : ML int =
   let this = alloc this in
   let p_formPaintable = alloc p_formPaintable in
     let l_formPaintable = alloc !p_formPaintable in
@@ -3278,7 +3278,7 @@ and j_AllBinaryGameCanvas__m_setFormPaintable_1__pO (this:int) (p_formPaintable:
 and j_AllBinaryGameCanvas__m_getFormPaintable_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryGameCanvas__uget_formPaintable !this)
-and j_AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO (this:int) (p_gameSpecificPaintable:int) : ML int =
+and j_AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable (this:int) (p_gameSpecificPaintable:int) : ML int =
   let this = alloc this in
   let p_gameSpecificPaintable = alloc p_gameSpecificPaintable in
     let l_gameSpecificPaintable = alloc !p_gameSpecificPaintable in

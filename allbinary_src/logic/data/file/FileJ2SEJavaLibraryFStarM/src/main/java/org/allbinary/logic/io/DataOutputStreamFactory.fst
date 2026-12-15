@@ -57,11 +57,11 @@ and j_DataOutputStreamFactory__new_0 () : ML int =
 and j_DataOutputStreamFactory__s_getInstance_0 () : ML int =
     jdrop (j_DataOutputStreamFactory__clinit ());
     (j_DataOutputStreamFactory__sget_instance ())
-and j_DataOutputStreamFactory__m_getInstanceForAbFile_1__pO (this:int) (p_file:int) : ML int =
+and j_DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile (this:int) (p_file:int) : ML int =
   let this = alloc this in
   let p_file = alloc p_file in
     let l_file = alloc !p_file in
-    let l_idFileOutputStream = alloc (j_AbFileOutputStream__s_createFromAbFile_1__hO !l_file) in
+    let l_idFileOutputStream = alloc (j_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile !l_file) in
     if (!jexc <> 0) then (
       0
     ) else (

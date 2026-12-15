@@ -50,7 +50,7 @@ and j_OpenGLTextureFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OpenGLTextureFactory__m_load_6__pOIIOIZ (this:int) (p_gl:int) (p_target:int) (p_level:int) (p_image:int) (p_border:int) (p_flip:int) : ML int =
+and j_OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean (this:int) (p_gl:int) (p_target:int) (p_level:int) (p_image:int) (p_border:int) (p_flip:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_target = alloc p_target in

@@ -294,14 +294,14 @@ and j_ApplicationConfiguration__m_write_0 (this:int) : ML int =
         (jres := 0; raise JRet)
       ))
     ));
-    let jsave_N73076 = alloc !jexc in
+    let jsave_N73196 = alloc !jexc in
     jexc := 0;
-    jdrop (jm_close_1__hO (j_StreamUtil__s_getInstance_0 ()) !l_closeable);
+    jdrop (jm_close_1__hO__xCloseable (j_StreamUtil__s_getInstance_0 ()) !l_closeable);
     if (!jexc <> 0) then (
       0
     ) else (
       (if (!jexc = 0) then (
-        jexc := !jsave_N73076
+        jexc := !jsave_N73196
       ));
       if (!jexc <> 0) then (
         0
@@ -311,7 +311,7 @@ and j_ApplicationConfiguration__m_write_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ApplicationConfiguration__m_update_1__pO (this:int) (p_gameFeature:int) : ML int =
+and j_ApplicationConfiguration__m_update_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
   let jres = alloc 0 in
@@ -322,7 +322,7 @@ and j_ApplicationConfiguration__m_update_1__pO (this:int) (p_gameFeature:int) : 
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      (if (jm_isFeature_1__hO !l_features !l_gameFeature <> 0) then (
+      (if (jm_isFeature_1__hO__xFeature !l_features !l_gameFeature <> 0) then (
         (if ((jm_isFullscreen_0 !this) = 0) then (
           jdrop (jm_setFullscreen_1__hZ !this 1);
           (if (!jexc <> 0) then (

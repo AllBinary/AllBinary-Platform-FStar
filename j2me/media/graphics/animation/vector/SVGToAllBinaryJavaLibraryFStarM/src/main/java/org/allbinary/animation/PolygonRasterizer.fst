@@ -43,7 +43,7 @@ and j_PolygonRasterizer__new_0 () : ML int =
 and j_PolygonRasterizer__s_getInstance_0 () : ML int =
     jdrop (j_PolygonRasterizer__clinit ());
     (j_PolygonRasterizer__sget_instance ())
-and j_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (this:int) (p_svgPath:int) (p_pathX:int) (p_pathY:int) (p_pixelBuffer:int) (p_width:int) (p_height:int) : ML int =
+and j_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int (this:int) (p_svgPath:int) (p_pathX:int) (p_pathY:int) (p_pixelBuffer:int) (p_width:int) (p_height:int) : ML int =
   let this = alloc this in
   let p_svgPath = alloc p_svgPath in
   let p_pathX = alloc p_pathX in
@@ -57,7 +57,7 @@ and j_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (this:int) (p_svgPath:int) 
     let l_pixelBuffer = alloc !p_pixelBuffer in
     let l_width = alloc !p_width in
     let l_height = alloc !p_height in
-    let l_pointCount = alloc (j_PathParser__s_parsePath_4__hSAAI !l_svgPath !l_pathX !l_pathY (jr_alen !l_pathX)) in
+    let l_pointCount = alloc (j_PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int !l_svgPath !l_pathX !l_pathY (jr_alen !l_pathX)) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -88,7 +88,7 @@ and j_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (this:int) (p_svgPath:int) 
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_fillPolygon_7__hAAIAIII (j_PolygonRasterizer__s_getInstance_0 ()) !l_pathX !l_pathY !l_pointCount !l_pixelBuffer !l_width !l_height (ji 4294902015));
+        jdrop (jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int (j_PolygonRasterizer__s_getInstance_0 ()) !l_pathX !l_pathY !l_pointCount !l_pixelBuffer !l_width !l_height (ji 4294902015));
         if (!jexc <> 0) then (
           0
         ) else (
@@ -96,7 +96,7 @@ and j_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII (this:int) (p_svgPath:int) 
         )
       )
     )
-and j_PolygonRasterizer__m_fillPolygon_7__pAAIAIII (this:int) (p_polyX:int) (p_polyY:int) (p_numPoints:int) (p_buffer:int) (p_width:int) (p_height:int) (p_colorRGB:int) : ML int =
+and j_PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int (this:int) (p_polyX:int) (p_polyY:int) (p_numPoints:int) (p_buffer:int) (p_width:int) (p_height:int) (p_colorRGB:int) : ML int =
   let this = alloc this in
   let p_polyX = alloc p_polyX in
   let p_polyY = alloc p_polyY in
@@ -385,7 +385,7 @@ and j_PolygonRasterizer__m_fillPolygon_7__pAAIAIII (this:int) (p_polyX:int) (p_p
         )
       )
     )
-and j_PolygonRasterizer__m_main_1__pA (this:int) (p_args:int) : ML int =
+and j_PolygonRasterizer__m_main_1__pA__xStringA (this:int) (p_args:int) : ML int =
   let this = alloc this in
   let p_args = alloc p_args in
     let l_args = alloc !p_args in
@@ -404,7 +404,7 @@ and j_PolygonRasterizer__m_main_1__pA (this:int) (p_args:int) : ML int =
           0
         ) else (
           let l_svgPath = alloc (jr_str "M 32.139812,81.554575 14.450128,74.294372 V 50.000034 25.705697 l 17.73231,-7.268329 C 41.935209,14.439788 49.953112,11.168898 50,11.168723 c 0.04689,-1.74e-4 8.064791,3.270238 17.817562,7.267583 l 17.73231,7.267899 V 50 74.295795 l -17.73231,7.2679 c -9.752771,3.997344 -17.789855,7.264116 -17.860188,7.259492 -0.07033,-0.0046 -8.088235,-3.275499 -17.817562,-7.268612 z") in
-          jdrop (jm_getPixelBuffer_6__hSAAAII (j_PolygonRasterizer__s_getInstance_0 ()) !l_svgPath !l_pathX !l_pathY !l_pixelBuffer !l_width !l_height);
+          jdrop (jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int (j_PolygonRasterizer__s_getInstance_0 ()) !l_svgPath !l_pathX !l_pathY !l_pixelBuffer !l_width !l_height);
           if (!jexc <> 0) then (
             0
           ) else (

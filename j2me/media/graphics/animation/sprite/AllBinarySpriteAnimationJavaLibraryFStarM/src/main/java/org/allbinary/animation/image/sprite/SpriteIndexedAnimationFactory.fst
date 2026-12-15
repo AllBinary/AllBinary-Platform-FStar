@@ -154,7 +154,7 @@ and j_SpriteIndexedAnimationFactory__m_getInstance_1__pI (this:int) (p_instanceI
         (j_SpriteIndexedAnimation__new_4 !l_sprite (jm_getImage_0 !this) (j_SpriteIndexedAnimationFactory__uget_basicColorArray !this) (jm_getOrCreateInstance_0 (j_SpriteIndexedAnimationFactory__uget_animationBehaviorFactory !this)))
       )
     )
-and j_SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO (this:int) (p_animationInterface:int) : ML int =
+and j_SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_animationInterface = alloc p_animationInterface in
     let l_animationInterface = alloc !p_animationInterface in

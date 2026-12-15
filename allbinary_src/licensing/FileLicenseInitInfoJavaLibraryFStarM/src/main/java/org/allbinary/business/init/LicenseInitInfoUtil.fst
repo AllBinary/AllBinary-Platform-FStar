@@ -94,7 +94,7 @@ and j_LicenseInitInfoUtil__m_setFilePath_1__pS (this:int) (p_filePath:int) : ML 
     let l_filePath = alloc !p_filePath in
     jdrop (j_LicenseInitInfoUtil__uset_filePath !this !l_filePath);
     0
-and j_LicenseInitInfoUtil__m_write_1__pO (this:int) (p_initData:int) : ML int =
+and j_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo (this:int) (p_initData:int) : ML int =
   let this = alloc this in
   let p_initData = alloc p_initData in
   let jres = alloc 0 in
@@ -122,7 +122,7 @@ and j_LicenseInitInfoUtil__m_write_1__pO (this:int) (p_initData:int) : ML int =
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_writeUTF_1__hS !l_dataOutputStream (j_DatabaseEncoder__s_encode_1__hA !l_licenseIdCrypted));
+            jdrop (jm_writeUTF_1__hS !l_dataOutputStream (j_DatabaseEncoder__s_encode_1__hA__xbyteA !l_licenseIdCrypted));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -137,15 +137,15 @@ and j_LicenseInitInfoUtil__m_write_1__pO (this:int) (p_initData:int) : ML int =
             let l_licenseServerCrypted = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N71528 = alloc true in
+              let jfirst_N71648 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N71528 then (
+                      (if not !jfirst_N71648 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N71528 := false;
+                      jfirst_N71648 := false;
                       (if not (!l_index < !l_numberOfLicenseServers) then (
                         raise JBreak
                       ));
@@ -153,7 +153,7 @@ and j_LicenseInitInfoUtil__m_write_1__pO (this:int) (p_initData:int) : ML int =
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_writeUTF_1__hS !l_dataOutputStream (j_DatabaseEncoder__s_encode_1__hA !l_licenseServerCrypted));
+                      jdrop (jm_writeUTF_1__hS !l_dataOutputStream (j_DatabaseEncoder__s_encode_1__hA__xbyteA !l_licenseServerCrypted));
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))
@@ -259,15 +259,15 @@ and j_LicenseInitInfoUtil__m_readAgain_1__pI (this:int) (p_initializeCounter:int
               let l_licenseServerDecoded = alloc 0 in
               (
                 let l_index = alloc 0 in
-                let jfirst_N72911 = alloc true in
+                let jfirst_N73031 = alloc true in
                 (try (
                   let rec jloop2 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N72911 then (
+                        (if not !jfirst_N73031 then (
                           l_index := (ji (jw (!l_index + 1)))
                         ));
-                        jfirst_N72911 := false;
+                        jfirst_N73031 := false;
                         (if not (!l_index < !l_numberOfLicenseServers) then (
                           raise JBreak
                         ));

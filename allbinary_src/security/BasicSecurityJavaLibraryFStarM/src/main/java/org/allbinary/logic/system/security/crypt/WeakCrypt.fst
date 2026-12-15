@@ -127,7 +127,7 @@ and j_WeakCrypt__m_encrypt_1__pS (this:int) (p_value:int) : ML int =
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            (jres := (j_DatabaseEncoder__s_encode_1__hA !l_crypted); raise JRet)
+            (jres := (j_DatabaseEncoder__s_encode_1__hA__xbyteA !l_crypted); raise JRet)
           );
           jloop1 ()
         ) in

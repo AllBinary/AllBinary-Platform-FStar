@@ -54,7 +54,7 @@ and j_InputMappingEvent__new_1 (p_anyType:int) : ML int =
     ) else (
       !this
     )
-and j_InputMappingEvent__m_setInputToGameKeyMapping_1__pO (this:int) (p_inputToGameKeyMapping:int) : ML int =
+and j_InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping (this:int) (p_inputToGameKeyMapping:int) : ML int =
   let this = alloc this in
   let p_inputToGameKeyMapping = alloc p_inputToGameKeyMapping in
     let l_inputToGameKeyMapping = alloc !p_inputToGameKeyMapping in

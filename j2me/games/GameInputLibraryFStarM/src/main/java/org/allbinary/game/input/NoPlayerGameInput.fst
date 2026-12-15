@@ -58,12 +58,12 @@ and j_NoPlayerGameInput__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NoPlayerGameInput__m_onDownGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_NoPlayerGameInput__m_onUpGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in

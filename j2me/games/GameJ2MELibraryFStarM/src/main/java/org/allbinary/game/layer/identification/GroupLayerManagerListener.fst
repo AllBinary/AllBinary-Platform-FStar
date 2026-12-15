@@ -83,15 +83,15 @@ and j_GroupLayerManagerListener__m_clear_0 (this:int) : ML int =
     ) else (
       (
         let l_index = alloc (ji (jw (!l_size - 1))) in
-        let jfirst_N71357 = alloc true in
+        let jfirst_N72567 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N71357 then (
+                (if not !jfirst_N72567 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N71357 := false;
+                jfirst_N72567 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -115,7 +115,7 @@ and j_GroupLayerManagerListener__m_clear_0 (this:int) : ML int =
         0
       )
     )
-and j_GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO (this:int) (p_groupInterfaceCompositeInterface:int) : ML int =
+and j_GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface (this:int) (p_groupInterfaceCompositeInterface:int) : ML int =
   let this = alloc this in
   let p_groupInterfaceCompositeInterface = alloc p_groupInterfaceCompositeInterface in
     let l_groupInterfaceCompositeInterface = alloc !p_groupInterfaceCompositeInterface in
@@ -125,7 +125,7 @@ and j_GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO (this:int) (p
     ) else (
       (jm_getGroupSize_1__hO !this (jr_aget !l_groupInterfaceArray 0))
     )
-and j_GroupLayerManagerListener__m_getGroupSize_1__pO (this:int) (p_groupInterface:int) : ML int =
+and j_GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup (this:int) (p_groupInterface:int) : ML int =
   let this = alloc this in
   let p_groupInterface = alloc p_groupInterface in
     let l_groupInterface = alloc !p_groupInterface in
@@ -135,7 +135,7 @@ and j_GroupLayerManagerListener__m_getGroupSize_1__pO (this:int) (p_groupInterfa
     ) else (
       (jm_getGroupSizeById_1__hI !this !l_id)
     )
-and j_GroupLayerManagerListener__m_getList_1__pO (this:int) (p_groupInterface:int) : ML int =
+and j_GroupLayerManagerListener__m_getList_1__pO__xGroup (this:int) (p_groupInterface:int) : ML int =
   let this = alloc this in
   let p_groupInterface = alloc p_groupInterface in
     let l_groupInterface = alloc !p_groupInterface in
@@ -170,7 +170,7 @@ and j_GroupLayerManagerListener__m_getGroupSizeById_1__pI (this:int) (p_groupId:
         !l_size
       )
     )
-and j_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO (this:int) (p_groupInterface:int) : ML int =
+and j_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup (this:int) (p_groupInterface:int) : ML int =
   let this = alloc this in
   let p_groupInterface = alloc p_groupInterface in
   let jres = alloc 0 in
@@ -185,15 +185,15 @@ and j_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO (this:int) (p_gr
         0
       ) else (
         let l_index = alloc (ji (jw (!l_size - 1))) in
-        let jfirst_N72390 = alloc true in
+        let jfirst_N73600 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N72390 then (
+                (if not !jfirst_N73600 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N72390 := false;
+                jfirst_N73600 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -224,7 +224,7 @@ and j_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO (this:int) (p_gr
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GroupLayerManagerListener__m_isIdInList_2__pIO (this:int) (p_id:int) (p_excludeGroupList:int) : ML int =
+and j_GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList (this:int) (p_id:int) (p_excludeGroupList:int) : ML int =
   let this = alloc this in
   let p_id = alloc p_id in
   let p_excludeGroupList = alloc p_excludeGroupList in
@@ -240,15 +240,15 @@ and j_GroupLayerManagerListener__m_isIdInList_2__pIO (this:int) (p_id:int) (p_ex
       let l_groupInterface = alloc 0 in
       let l_groupId = alloc 0 in
       let l_index = alloc (ji (jw (!l_size - 1))) in
-      let jfirst_N72862 = alloc true in
+      let jfirst_N74072 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N72862 then (
+              (if not !jfirst_N74072 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N72862 := false;
+              jfirst_N74072 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
@@ -259,15 +259,15 @@ and j_GroupLayerManagerListener__m_isIdInList_2__pIO (this:int) (p_id:int) (p_ex
               let l_size2 = alloc (jr_alen !l_groupInterfaceArray) in
               (
                 let l_index2 = alloc 0 in
-                let jfirst_N72978 = alloc true in
+                let jfirst_N74188 = alloc true in
                 (try (
                   let rec jloop2 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N72978 then (
+                        (if not !jfirst_N74188 then (
                           l_index2 := (ji (jw (!l_index2 + 1)))
                         ));
-                        jfirst_N72978 := false;
+                        jfirst_N74188 := false;
                         (if not (!l_index2 < !l_size2) then (
                           raise JBreak
                         ));
@@ -304,7 +304,7 @@ and j_GroupLayerManagerListener__m_isIdInList_2__pIO (this:int) (p_id:int) (p_ex
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI (this:int) (p_excludeGroupList:int) (p_maxSize:int) : ML int =
+and j_GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int (this:int) (p_excludeGroupList:int) (p_maxSize:int) : ML int =
   let this = alloc this in
   let p_excludeGroupList = alloc p_excludeGroupList in
   let p_maxSize = alloc p_maxSize in
@@ -317,19 +317,19 @@ and j_GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI (this:int) (
       0
     ) else (
       let l_index = alloc (ji (jw (!l_size - 1))) in
-      let jfirst_N73379 = alloc true in
+      let jfirst_N74589 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N73379 then (
+              (if not !jfirst_N74589 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N73379 := false;
+              jfirst_N74589 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
-              (if ((jm_isIdInList_2__hIO !this !l_index !l_excludeGroupList) = 0) then (
+              (if ((jm_isIdInList_2__hIO__xint_BasicArrayList !this !l_index !l_excludeGroupList) = 0) then (
                 let l_groupSize = alloc (jm_getGroupSizeById_1__hI !this !l_index) in
                 (if (!jexc <> 0) then (
                   raise JBreak
@@ -359,7 +359,7 @@ and j_GroupLayerManagerListener__m_init_1__pI (this:int) (p_total:int) : ML int 
       let rec jloop1 () : ML unit =
         if ((jm_size_0 (j_GroupLayerManagerListener__uget_list !this)) <= (ji (jw (!l_total + 1)))) then (
           (
-            jdrop (jm_add_1__hO (j_GroupLayerManagerListener__uget_list !this) (j_BasicArrayListD__new_0 ()));
+            jdrop (jm_add_1__hO__xBasicArrayListD (j_GroupLayerManagerListener__uget_list !this) (j_BasicArrayListD__new_0 ()));
             (if (!jexc <> 0) then (
               raise JBreak
             ))
@@ -373,7 +373,7 @@ and j_GroupLayerManagerListener__m_init_1__pI (this:int) (p_total:int) : ML int 
     ) else (
       0
     )
-and j_GroupLayerManagerListener__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -383,7 +383,7 @@ and j_GroupLayerManagerListener__m_onEvent_1__pO (this:int) (p_eventObject:int) 
     ) else (
       0
     )
-and j_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this:int) (p_layerManagerEvent:int) : ML int =
+and j_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent (this:int) (p_layerManagerEvent:int) : ML int =
   let this = alloc this in
   let p_layerManagerEvent = alloc p_layerManagerEvent in
     let l_layerManagerEvent = alloc !p_layerManagerEvent in
@@ -400,15 +400,15 @@ and j_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this:int) (p
         let l_groupList = alloc 0 in
         (
           let l_index = alloc 0 in
-          let jfirst_N74131 = alloc true in
+          let jfirst_N75341 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N74131 then (
+                  (if not !jfirst_N75341 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N74131 := false;
+                  jfirst_N75341 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -426,8 +426,8 @@ and j_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this:int) (p
                       raise JBreak
                     ))
                   ));
-                  (if ((jm_contains_1__hO !l_groupList !l_layerInterface) = 0) then (
-                    jdrop (jm_add_1__hO !l_groupList !l_layerInterface);
+                  (if ((jm_contains_1__hO__xAllBinaryLayer !l_groupList !l_layerInterface) = 0) then (
+                    jdrop (jm_add_1__hO__xAllBinaryLayer !l_groupList !l_layerInterface);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))
@@ -447,7 +447,7 @@ and j_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO (this:int) (p
         )
       )
     )
-and j_GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO (this:int) (p_layerManagerEvent:int) : ML int =
+and j_GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent (this:int) (p_layerManagerEvent:int) : ML int =
   let this = alloc this in
   let p_layerManagerEvent = alloc p_layerManagerEvent in
     let l_layerManagerEvent = alloc !p_layerManagerEvent in
@@ -464,15 +464,15 @@ and j_GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO (this:int) (p
         let l_groupList = alloc 0 in
         (
           let l_index = alloc 0 in
-          let jfirst_N74796 = alloc true in
+          let jfirst_N76006 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N74796 then (
+                  (if not !jfirst_N76006 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N74796 := false;
+                  jfirst_N76006 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -484,7 +484,7 @@ and j_GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO (this:int) (p
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_remove_1__hO !l_groupList !l_layerInterface);
+                  jdrop (jm_remove_1__hO__xAllBinaryLayer !l_groupList !l_layerInterface);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -522,15 +522,15 @@ and j_GroupLayerManagerListener__m_log_0 (this:int) : ML int =
           ) else (
             (
               let l_index = alloc (ji (jw (!l_size - 1))) in
-              let jfirst_N75334 = alloc true in
+              let jfirst_N76544 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N75334 then (
+                      (if not !jfirst_N76544 then (
                         l_index := (ji (jw (!l_index - 1)))
                       ));
-                      jfirst_N75334 := false;
+                      jfirst_N76544 := false;
                       (if not (!l_index >= 0) then (
                         raise JBreak
                       ));

@@ -44,11 +44,11 @@ and j_Line__init_2 (this:int) (p_p1:int) (p_p2:int) : ML int =
         0
       ) else (
         jdrop (j_Line__uset_p2 !this (j_Line__uget_p1 !this));
-        jdrop (jm_setP1_1__hO !this !l_p1);
+        jdrop (jm_setP1_1__hO__xGPoint !this !l_p1);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_setP2_1__hO !this !l_p2);
+          jdrop (jm_setP2_1__hO__xGPoint !this !l_p2);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -96,7 +96,7 @@ and j_Line__m_getP1_0 (this:int) : ML int =
 and j_Line__m_getP2_0 (this:int) : ML int =
   let this = alloc this in
     (j_Line__uget_p2 !this)
-and j_Line__m_setP1_1__pO (this:int) (p_p1:int) : ML int =
+and j_Line__m_setP1_1__pO__xGPoint (this:int) (p_p1:int) : ML int =
   let this = alloc this in
   let p_p1 = alloc p_p1 in
     let l_p1 = alloc !p_p1 in
@@ -107,7 +107,7 @@ and j_Line__m_setP1_1__pO (this:int) (p_p1:int) : ML int =
     ) else (
       0
     )
-and j_Line__m_setP2_1__pO (this:int) (p_p2:int) : ML int =
+and j_Line__m_setP2_1__pO__xGPoint (this:int) (p_p2:int) : ML int =
   let this = alloc this in
   let p_p2 = alloc p_p2 in
     let l_p2 = alloc !p_p2 in

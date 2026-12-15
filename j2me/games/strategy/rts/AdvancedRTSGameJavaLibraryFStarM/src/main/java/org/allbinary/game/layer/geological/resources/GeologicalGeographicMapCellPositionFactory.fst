@@ -50,7 +50,7 @@ and j_GeologicalGeographicMapCellPositionFactory__new_1 (p_resourcePerMapCellTyp
     ) else (
       !this
     )
-and j_GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII (this:int) (p_geographicMapInterface:int) (p_i_column:int) (p_i_row:int) (p_columns:int) (p_rows:int) (p_width:int) (p_height:int) : ML int =
+and j_GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int (this:int) (p_geographicMapInterface:int) (p_i_column:int) (p_i_row:int) (p_columns:int) (p_rows:int) (p_width:int) (p_height:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_i_column = alloc p_i_column in

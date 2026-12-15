@@ -79,7 +79,7 @@ and j_ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList
         !l_listCanBeNull
       )
     )
-and j_ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO (this:int) (p_resource:int) (p_hardPoint:int) : ML int =
+and j_ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship (this:int) (p_resource:int) (p_hardPoint:int) : ML int =
   let this = alloc this in
   let p_resource = alloc p_resource in
   let p_hardPoint = alloc p_hardPoint in
@@ -97,11 +97,11 @@ and j_ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__
           (jres := 0; raise JRet)
         ))
       ));
-      jdrop (jm_add_1__hO !l_list !l_hardPoint);
+      jdrop (jm_add_1__hO__xRelativeRelationship !l_list !l_hardPoint);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_put_2__hSO (j_ResourceRelativeRelationshipFactory__uget_hashtable !this) !l_resource !l_list);
+        jdrop (jm_put_2__hSO__xString_BasicArrayList (j_ResourceRelativeRelationshipFactory__uget_hashtable !this) !l_resource !l_list);
         if (!jexc <> 0) then (
           0
         ) else (

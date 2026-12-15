@@ -57,7 +57,7 @@ and j_ColorFillPaintableFactory__new_0 () : ML int =
 and j_ColorFillPaintableFactory__s_getInstance_0 () : ML int =
     jdrop (j_ColorFillPaintableFactory__clinit ());
     (j_ColorFillPaintableFactory__sget_instance ())
-and j_ColorFillPaintableFactory__m_getInstance_2__pOZ (this:int) (p_basicColor:int) (p_forThreedCanvas:int) : ML int =
+and j_ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean (this:int) (p_basicColor:int) (p_forThreedCanvas:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
   let p_forThreedCanvas = alloc p_forThreedCanvas in

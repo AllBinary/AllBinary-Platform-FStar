@@ -47,7 +47,7 @@ and j_VectorAnimationInterfaceFactory__init_3 (this:int) (p_currentPoints:int) (
     ) else (
       jdrop (j_VectorAnimationInterfaceFactory__initFields !this);
       jdrop (j_VectorAnimationInterfaceFactory__uset_currentPoints !this !l_currentPoints);
-      jdrop (jm_setBasicColorP_1__hO !this !l_basicColor);
+      jdrop (jm_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -72,7 +72,7 @@ and j_VectorAnimationInterfaceFactory__m_getInstance_1__pI (this:int) (p_instanc
   let p_instanceId = alloc p_instanceId in
     let l_instanceId = alloc !p_instanceId in
     (j_VectorAnimation__new_3 (j_VectorAnimationInterfaceFactory__uget_currentPoints !this) (jm_getBasicColorP_0 !this) (jm_getOrCreateInstance_0 (j_VectorAnimationInterfaceFactory__uget_animationBehaviorFactory !this)))
-and j_VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
@@ -81,7 +81,7 @@ and j_VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO (this:int) (p_basi
 and j_VectorAnimationInterfaceFactory__m_getBasicColorP_0 (this:int) : ML int =
   let this = alloc this in
     (j_VectorAnimationInterfaceFactory__uget_basicColor !this)
-and j_VectorAnimationInterfaceFactory__m_setInitialScale_1__pO (this:int) (p_scaleProperties:int) : ML int =
+and j_VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties (this:int) (p_scaleProperties:int) : ML int =
   let this = alloc this in
   let p_scaleProperties = alloc p_scaleProperties in
     let l_scaleProperties = alloc !p_scaleProperties in

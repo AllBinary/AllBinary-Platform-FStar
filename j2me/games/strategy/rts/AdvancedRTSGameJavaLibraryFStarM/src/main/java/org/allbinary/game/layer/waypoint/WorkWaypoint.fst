@@ -58,7 +58,7 @@ and j_WorkWaypoint__new_1 (p_ownerLayer:int) : ML int =
     ) else (
       !this
     )
-and j_WorkWaypoint__m_visit_1__pO (this:int) (p_unitLayer:int) : ML int =
+and j_WorkWaypoint__m_visit_1__pO__xUnitLayer (this:int) (p_unitLayer:int) : ML int =
   let this = alloc this in
   let p_unitLayer = alloc p_unitLayer in
   let jres = alloc 0 in
@@ -81,12 +81,12 @@ and j_WorkWaypoint__m_visit_1__pO (this:int) (p_unitLayer:int) : ML int =
           let l_geologicalResource = alloc 0 in
           (
             let l_index = alloc (jm_size_0 !l_occupyList) in
-            let jfirst_N79331 = alloc true in
+            let jfirst_N79346 = alloc true in
             (try (
               let rec jloop2 () : ML unit =
                 if true then (
                   (
-                    jfirst_N79331 := false;
+                    jfirst_N79346 := false;
                     (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                       raise JBreak
                     ));
@@ -147,12 +147,12 @@ and j_WorkWaypoint__m_visit_1__pO (this:int) (p_unitLayer:int) : ML int =
                       raise JBreak
                     ));
                     (if (jm_isDestroyed_0 !l_rtsLayer <> 0) then (
-                      jdrop (jm_remove_1__hO (jm_getConnectedWaypointList_0 !this) !l_rtsLayer);
+                      jdrop (jm_remove_1__hO__xRTSLayer (jm_getConnectedWaypointList_0 !this) !l_rtsLayer);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))
                     ) else (
-                      jdrop (jm_insertWaypoint_2__hIO !l_unitWaypointBehavior 0 !l_rtsLayer);
+                      jdrop (jm_insertWaypoint_2__hIO__xint_RTSLayer !l_unitWaypointBehavior 0 !l_rtsLayer);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));

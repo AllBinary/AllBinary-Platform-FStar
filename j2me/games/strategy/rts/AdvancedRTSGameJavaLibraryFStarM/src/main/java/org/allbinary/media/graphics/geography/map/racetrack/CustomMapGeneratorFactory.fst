@@ -44,7 +44,7 @@ and j_CustomMapGeneratorFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_CustomMapGeneratorFactory__m_create_1__pO (this:int) (p_raceTrackGeographicMap:int) : ML int =
+and j_CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap (this:int) (p_raceTrackGeographicMap:int) : ML int =
   let this = alloc this in
   let p_raceTrackGeographicMap = alloc p_raceTrackGeographicMap in
     let l_raceTrackGeographicMap = alloc !p_raceTrackGeographicMap in

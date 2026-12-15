@@ -74,12 +74,12 @@ and j_VectorRotationGenerator__new_0 () : ML int =
     ) else (
       !this
     )
-and j_VectorRotationGenerator__m_getInstance_1__pO (this:int) (p_vectorRotationInfo:int) : ML int =
+and j_VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo (this:int) (p_vectorRotationInfo:int) : ML int =
   let this = alloc this in
   let p_vectorRotationInfo = alloc p_vectorRotationInfo in
     let l_vectorRotationInfo = alloc !p_vectorRotationInfo in
     (jm_getInstanceFrames_4__hIIUI !this (jm_getWidth_0 !l_vectorRotationInfo) (jm_getHeight_0 !l_vectorRotationInfo) (jm_getPoints_0 !l_vectorRotationInfo) (jm_getTotalFrames_0 !l_vectorRotationInfo))
-and j_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI (this:int) (p_width:int) (p_height:int) (p_points:int) (p_frames:int) : ML int =
+and j_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int (this:int) (p_width:int) (p_height:int) (p_points:int) (p_frames:int) : ML int =
   let this = alloc this in
   let p_width = alloc p_width in
   let p_height = alloc p_height in
@@ -155,7 +155,7 @@ and j_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI (this:int) (p_width:
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            let l_newPoints = alloc (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI (j_VectorRotationGenerator__uget_vectorAnimationUtil !this) !l_pointsBasicArrayList (jm_size_0 !l_pointBasicArrayList)) in
+            let l_newPoints = alloc (jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int (j_VectorRotationGenerator__uget_vectorAnimationUtil !this) !l_pointsBasicArrayList (jm_size_0 !l_pointBasicArrayList)) in
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -188,7 +188,7 @@ and j_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI (this:int) (p_width:
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_VectorRotationGenerator__m_getListAtAngle_4__pIIOO (this:int) (p_width:int) (p_height:int) (p_pointBasicArrayList:int) (p_angle:int) : ML int =
+and j_VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle (this:int) (p_width:int) (p_height:int) (p_pointBasicArrayList:int) (p_angle:int) : ML int =
   let this = alloc this in
   let p_width = alloc p_width in
   let p_height = alloc p_height in
@@ -210,7 +210,7 @@ and j_VectorRotationGenerator__m_getListAtAngle_4__pIIOO (this:int) (p_width:int
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_rotateToAngle_1__hO !l_graphicsPipe !l_angle);
+          jdrop (jm_rotateToAngle_1__hO__xAngle !l_graphicsPipe !l_angle);
           if (!jexc <> 0) then (
             0
           ) else (

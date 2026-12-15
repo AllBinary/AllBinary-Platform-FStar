@@ -64,11 +64,11 @@ and j_TechRTSFormInput__new_1 (p_groupInterface:int) : ML int =
     ) else (
       !this
     )
-and j_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
-    jdrop (j_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO !this !l_allBinaryGameLayerManager);
+    jdrop (j_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager !this !l_allBinaryGameLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -85,7 +85,7 @@ and j_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBi
         )
       )
     )
-and j_TechRTSFormInput__m_processGameSpecific_5__pOOOOI (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_item:int) (p_itemIndex:int) : ML int =
+and j_TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int (this:int) (p_associatedRtsLayer:int) (p_rtsPlayerLayerInterface:int) (p_layerManager:int) (p_item:int) (p_itemIndex:int) : ML int =
   let this = alloc this in
   let p_associatedRtsLayer = alloc p_associatedRtsLayer in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
@@ -99,7 +99,7 @@ and j_TechRTSFormInput__m_processGameSpecific_5__pOOOOI (this:int) (p_associated
     let l_layerManager = alloc !p_layerManager in
     let l_item = alloc !p_item in
     let l_itemIndex = alloc !p_itemIndex in
-    jdrop (j_RTSFormInput__m_process_1__hO !this !l_layerManager);
+    jdrop (j_RTSFormInput__m_process_1__hO__xAllBinaryLayerManager !this !l_layerManager);
     if (!jexc <> 0) then (
       0
     ) else (

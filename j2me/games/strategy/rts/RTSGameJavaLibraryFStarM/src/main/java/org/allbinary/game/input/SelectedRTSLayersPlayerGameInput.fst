@@ -123,7 +123,7 @@ and j_SelectedRTSLayersPlayerGameInput__new_5 (p_towerInfoPaintable:int) (p_rtsP
     ) else (
       !this
     )
-and j_SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
@@ -149,11 +149,11 @@ and j_SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (th
         )
       )
     )
-and j_SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
-    if (jm_contains_1__hO (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this) !l_rtsLayer <> 0) then (
+    if (jm_contains_1__hO__xRTSLayer (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this) !l_rtsLayer <> 0) then (
       1
     ) else (
       0
@@ -165,15 +165,15 @@ and j_SelectedRTSLayersPlayerGameInput__m_upgrade_0 (this:int) : ML int =
     let l_anyChanged = alloc 0 in
     (
       let l_index = alloc (ji (jw ((jm_size_0 (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this)) - 1))) in
-      let jfirst_N90781 = alloc true in
+      let jfirst_N90874 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N90781 then (
+              (if not !jfirst_N90874 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N90781 := false;
+              jfirst_N90874 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
@@ -253,12 +253,12 @@ and j_SelectedRTSLayersPlayerGameInput__m_downgrade_0 (this:int) : ML int =
     let l_anyChanged = alloc 0 in
     (
       let l_index = alloc (jm_size_0 (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this)) in
-      let jfirst_N91596 = alloc true in
+      let jfirst_N91689 = alloc true in
       (try (
         let rec jloop2 () : ML unit =
           if true then (
             (
-              jfirst_N91596 := false;
+              jfirst_N91689 := false;
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
@@ -351,7 +351,7 @@ and j_SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI (this:int) (p_ke
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let jres = alloc 0 in
@@ -368,15 +368,15 @@ and j_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO (this:int) (p_layer
             let l_key = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N92598 = alloc true in
+              let jfirst_N92691 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N92598 then (
+                      (if not !jfirst_N92691 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N92598 := false;
+                      jfirst_N92691 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -436,7 +436,7 @@ and j_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO (this:int) (p_layer
 and j_SelectedRTSLayersPlayerGameInput__m_getSelectedBasicArrayList_0 (this:int) : ML int =
   let this = alloc this in
     (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this)
-and j_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO (this:int) (p_selectedLayer:int) : ML int =
+and j_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer (this:int) (p_selectedLayer:int) : ML int =
   let this = alloc this in
   let p_selectedLayer = alloc p_selectedLayer in
   let jres = alloc 0 in
@@ -456,8 +456,8 @@ and j_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO (this:int) (
           (jres := 0; raise JRet)
         ))
       ) else (
-        (if ((jm_contains_1__hO (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this) !l_selectedLayer) = 0) then (
-          jdrop (jm_add_1__hO (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this) !l_selectedLayer);
+        (if ((jm_contains_1__hO__xRTSLayer (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this) !l_selectedLayer) = 0) then (
+          jdrop (jm_add_1__hO__xRTSLayer (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this) !l_selectedLayer);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -468,7 +468,7 @@ and j_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO (this:int) (
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO (this:int) (p_selectedLayer:int) : ML int =
+and j_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer (this:int) (p_selectedLayer:int) : ML int =
   let this = alloc this in
   let p_selectedLayer = alloc p_selectedLayer in
   let jres = alloc 0 in
@@ -496,7 +496,7 @@ and j_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO (this:int) (
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_visit_1__hO (j_SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface !this) !l_selectedLayer);
+            jdrop (jm_visit_1__hO__xCollidableDestroyableDamageableLayer (j_SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface !this) !l_selectedLayer);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -521,7 +521,7 @@ and j_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO (this:int) (
                   ))
                 ));
                 (if (!l_selectedLayer <> (j_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ())) then (
-                  jdrop (jm_add_1__hO (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this) !l_selectedLayer);
+                  jdrop (jm_add_1__hO__xCollidableDestroyableDamageableLayer (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this) !l_selectedLayer);
                   (if (!jexc <> 0) then (
                     (jres := 0; raise JRet)
                   ))
@@ -563,15 +563,15 @@ and j_SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0 (this:int) : ML
           ) else (
             (
               let l_index = alloc (ji (jw ((jm_size_0 (j_SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList !this)) - 1))) in
-              let jfirst_N94374 = alloc true in
+              let jfirst_N94467 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N94374 then (
+                      (if not !jfirst_N94467 then (
                         l_index := (ji (jw (!l_index - 1)))
                       ));
-                      jfirst_N94374 := false;
+                      jfirst_N94467 := false;
                       (if not (!l_index >= 0) then (
                         raise JBreak
                       ));
@@ -618,15 +618,15 @@ and j_SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0 (this:int) : 
           ) else (
             (
               let l_index = alloc (ji (jw ((jm_size_0 (j_SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList !this)) - 1))) in
-              let jfirst_N94746 = alloc true in
+              let jfirst_N94839 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N94746 then (
+                      (if not !jfirst_N94839 then (
                         l_index := (ji (jw (!l_index - 1)))
                       ));
-                      jfirst_N94746 := false;
+                      jfirst_N94839 := false;
                       (if not (!l_index >= 0) then (
                         raise JBreak
                       ));
@@ -662,15 +662,15 @@ and j_SelectedRTSLayersPlayerGameInput__m_deselectAll_0 (this:int) : ML int =
   let this = alloc this in
     (
       let l_index = alloc (ji (jw ((jm_size_0 (j_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList !this)) - 1))) in
-      let jfirst_N94977 = alloc true in
+      let jfirst_N95070 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N94977 then (
+              (if not !jfirst_N95070 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N94977 := false;
+              jfirst_N95070 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));

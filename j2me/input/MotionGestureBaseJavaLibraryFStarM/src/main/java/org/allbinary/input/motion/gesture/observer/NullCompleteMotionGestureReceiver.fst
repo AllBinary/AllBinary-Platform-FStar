@@ -61,7 +61,7 @@ and j_NullCompleteMotionGestureReceiver__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO (this:int) (p_list:int) : ML int =
+and j_NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in

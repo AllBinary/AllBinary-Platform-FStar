@@ -57,7 +57,7 @@ and j_ItemIndexDx__new_0 () : ML int =
 and j_ItemIndexDx__s_getInstance_0 () : ML int =
     jdrop (j_ItemIndexDx__clinit ());
     (j_ItemIndexDx__sget_instance ())
-and j_ItemIndexDx__m_getDx_4__pIOII (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+and j_ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_item = alloc p_item in

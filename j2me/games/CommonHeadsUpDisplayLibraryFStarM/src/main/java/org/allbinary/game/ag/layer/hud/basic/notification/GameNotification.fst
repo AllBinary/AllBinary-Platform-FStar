@@ -70,7 +70,7 @@ and j_GameNotification__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GameNotification__m_add_3__pSOO (this:int) (p_string:int) (p_seconds:int) (p_basicColor:int) : ML int =
+and j_GameNotification__m_add_3__pSOO__xString_Integer_BasicColor (this:int) (p_string:int) (p_seconds:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_string = alloc p_string in
   let p_seconds = alloc p_seconds in
@@ -85,11 +85,11 @@ and j_GameNotification__m_add_3__pSOO (this:int) (p_string:int) (p_seconds:int) 
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_1__hO (j_GameNotification__uget_timeList !this) !l_seconds);
+      jdrop (jm_add_1__hO__xInteger (j_GameNotification__uget_timeList !this) !l_seconds);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_add_1__hO (j_GameNotification__uget_colorList !this) !l_basicColor);
+      jdrop (jm_add_1__hO__xBasicColor (j_GameNotification__uget_colorList !this) !l_basicColor);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))

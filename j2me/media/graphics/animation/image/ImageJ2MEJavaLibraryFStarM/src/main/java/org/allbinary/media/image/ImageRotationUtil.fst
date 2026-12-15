@@ -64,7 +64,7 @@ and j_ImageRotationUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ImageRotationUtil__m_createRotatedImage_2__pOI (this:int) (p_originalImage:int) (p_rotationInDegrees:int) : ML int =
+and j_ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int (this:int) (p_originalImage:int) (p_rotationInDegrees:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
   let p_rotationInDegrees = alloc p_rotationInDegrees in

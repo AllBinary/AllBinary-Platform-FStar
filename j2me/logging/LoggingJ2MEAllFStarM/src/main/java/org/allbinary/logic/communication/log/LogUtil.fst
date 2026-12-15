@@ -69,7 +69,7 @@ and j_LogUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_LogUtil__m_putL_1__pO (this:int) (p_log:int) : ML int =
+and j_LogUtil__m_putL_1__pO__xLog (this:int) (p_log:int) : ML int =
   let this = alloc this in
   let p_log = alloc p_log in
     let l_log = alloc !p_log in
@@ -89,7 +89,7 @@ and j_LogUtil__m_putL_1__pO (this:int) (p_log:int) : ML int =
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_put_4__hSOSO !this !l_specialMessage !l_anyType !l_functionName !l_exception);
+            jdrop (jm_put_4__hSOSO__xString_Any_String_Any !this !l_specialMessage !l_anyType !l_functionName !l_exception);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -99,7 +99,7 @@ and j_LogUtil__m_putL_1__pO (this:int) (p_log:int) : ML int =
         )
       )
     )
-and j_LogUtil__m_putF_3__pSOS (this:int) (p_specialMessage:int) (p_anyType:int) (p_functionName:int) : ML int =
+and j_LogUtil__m_putF_3__pSOS__xString_Any_String (this:int) (p_specialMessage:int) (p_anyType:int) (p_functionName:int) : ML int =
   let this = alloc this in
   let p_specialMessage = alloc p_specialMessage in
   let p_anyType = alloc p_anyType in
@@ -114,7 +114,7 @@ and j_LogUtil__m_putF_3__pSOS (this:int) (p_specialMessage:int) (p_anyType:int) 
       0
     ) else (
       (if ((jr_classNameOf !l_anyType) <> 0) then (
-        l_className := (jr_newString1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_classNameOf !l_anyType)) (jgetf_COLON (j_CommonSeps__s_getInstance_0 ()))) (j_Integer__s_toHexString_1__hI (jm_hashCode_1__hO (j_TsUtil__s_getInstance_0 ()) !l_anyType)))));
+        l_className := (jr_newString1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_classNameOf !l_anyType)) (jgetf_COLON (j_CommonSeps__s_getInstance_0 ()))) (j_Integer__s_toHexString_1__hI (jm_hashCode_1__hO__xAny (j_TsUtil__s_getInstance_0 ()) !l_anyType)))));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -162,7 +162,7 @@ and j_LogUtil__m_putFS_3__pSSS (this:int) (p_specialMessage:int) (p_className:in
         )
       )
     )
-and j_LogUtil__m_put_4__pSOSO (this:int) (p_specialMessage:int) (p_anyType:int) (p_functionName:int) (p_exception:int) : ML int =
+and j_LogUtil__m_put_4__pSOSO__xString_Any_String_Any (this:int) (p_specialMessage:int) (p_anyType:int) (p_functionName:int) (p_exception:int) : ML int =
   let this = alloc this in
   let p_specialMessage = alloc p_specialMessage in
   let p_anyType = alloc p_anyType in
@@ -179,7 +179,7 @@ and j_LogUtil__m_put_4__pSOSO (this:int) (p_specialMessage:int) (p_anyType:int) 
       0
     ) else (
       (if ((jr_classNameOf !l_anyType) <> 0) then (
-        let l_hashCodeValue = alloc (jm_hashCode_1__hO (j_TsUtil__s_getInstance_0 ()) !l_anyType) in
+        let l_hashCodeValue = alloc (jm_hashCode_1__hO__xAny (j_TsUtil__s_getInstance_0 ()) !l_anyType) in
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -192,7 +192,7 @@ and j_LogUtil__m_put_4__pSOSO (this:int) (p_specialMessage:int) (p_anyType:int) 
           (jres := 0; raise JRet)
         ))
       ));
-      let l_message = alloc (jm_get_4__hSSSO (j_LogUtil__uget_logFormatUtil !this) !l_className !l_functionName !l_specialMessage !l_exception) in
+      let l_message = alloc (jm_get_4__hSSSO__xString_String_String_Any (j_LogUtil__uget_logFormatUtil !this) !l_className !l_functionName !l_specialMessage !l_exception) in
       if (!jexc <> 0) then (
         0
       ) else (

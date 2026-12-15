@@ -131,7 +131,7 @@ and j_HighScoresCanvas__init_6 (this:int) (p_commandListener:int) (p_allBinaryGa
                     (jres := 0; raise JRet)
                   ))
                 ));
-                jdrop (jm_runTask_1__hO (j_SecondaryThreadPool__s_getInstance_0 ()) (j_HighScoreRunnable__new_1 !this));
+                jdrop (jm_runTask_1__hO__xHighScoreRunnable (j_SecondaryThreadPool__s_getInstance_0 ()) (j_HighScoreRunnable__new_1 !this));
                 if (!jexc <> 0) then (
                   0
                 ) else (
@@ -160,7 +160,7 @@ and j_HighScoresCanvas__new_6 (p_commandListener:int) (p_allBinaryGameLayerManag
     ) else (
       !this
     )
-and j_HighScoresCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_HighScoresCanvas__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -172,7 +172,7 @@ and j_HighScoresCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setCommandListener_1__hO !this !l_cmdListener);
+        jdrop (jm_setCommandListener_1__hO__xCommandListener !this !l_cmdListener);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -206,27 +206,27 @@ and j_HighScoresCanvas__m_close_0 (this:int) : ML int =
         0
       )
     )
-and j_HighScoresCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_HighScoresCanvas__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
   (try jres := (
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_HighScoresCanvas__uget_colorFillPaintable !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_HighScoresCanvas__uget_colorFillPaintable !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_1__hO (j_HighScoresCanvas__uget_paintable !this) !l_graphics);
+      jdrop (jm_paint_1__hO__xGraphics (j_HighScoresCanvas__uget_paintable !this) !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (
         (if ((j_HighScoresCanvas__uget_waitPaintable !this) <> (j_HighScoresCanvas__uget_paintable !this)) then (
-          jdrop (jm_paint_1__hO (j_HighScoresCanvas__uget_highScoresCanvasInputProcessor !this) !l_graphics);
+          jdrop (jm_paint_1__hO__xGraphics (j_HighScoresCanvas__uget_highScoresCanvasInputProcessor !this) !l_graphics);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
         ));
-        jdrop (j_GameCommandCanvas__m_paint_1__hO !this !l_graphics);
+        jdrop (j_GameCommandCanvas__m_paint_1__hO__xGraphics !this !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -273,7 +273,7 @@ and j_HighScoresCanvas__m_executeUpdate_0 (this:int) : ML int =
 and j_HighScoresCanvas__m_getHighScoresPaintable_0 (this:int) : ML int =
   let this = alloc this in
     (j_HighScoresCanvas__uget_highScoresPaintable !this)
-and j_HighScoresCanvas__m_setHighScoresArray_1__pA (this:int) (p_highScoresArray:int) : ML int =
+and j_HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA (this:int) (p_highScoresArray:int) : ML int =
   let this = alloc this in
   let p_highScoresArray = alloc p_highScoresArray in
   let jres = alloc 0 in
@@ -294,7 +294,7 @@ and j_HighScoresCanvas__m_setHighScoresArray_1__pA (this:int) (p_highScoresArray
                 raise JBreak
               ))
             ));
-            jdrop (jm_setHighScoresArray_1__hA (j_HighScoresCanvas__uget_highScoresHelper !this) !l_highScoresArray);
+            jdrop (jm_setHighScoresArray_1__hA__xHighScoresA (j_HighScoresCanvas__uget_highScoresHelper !this) !l_highScoresArray);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -327,13 +327,13 @@ and j_HighScoresCanvas__m_setHighScoresArray_1__pA (this:int) (p_highScoresArray
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_HighScoresCanvas__m_updateCommand_1__pO (this:int) (p_command:int) : ML int =
+and j_HighScoresCanvas__m_updateCommand_1__pO__xCommand (this:int) (p_command:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
   let jres = alloc 0 in
   (try jres := (
     let l_command = alloc !p_command in
-    jdrop (jm_putF_3__hSOS (j_HighScoresCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START (j_HighScoresCanvas__uget_commonStrings !this))) (jm_toString_1__hO (j_HighScoresCanvas__uget_stringUtil !this) !l_command))) !this (jgetf_UPDATE (j_HighScoresCanvas__uget_commonStrings !this)));
+    jdrop (jm_putF_3__hSOS (j_HighScoresCanvas__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START (j_HighScoresCanvas__uget_commonStrings !this))) (jm_toString_1__hO__xCommand (j_HighScoresCanvas__uget_stringUtil !this) !l_command))) !this (jgetf_UPDATE (j_HighScoresCanvas__uget_commonStrings !this)));
     if (!jexc <> 0) then (
       0
     ) else (
@@ -341,8 +341,8 @@ and j_HighScoresCanvas__m_updateCommand_1__pO (this:int) (p_command:int) : ML in
       if (!jexc <> 0) then (
         0
       ) else (
-        (if (jm_isHighScoreCommand_1__hO (j_HighScoresCanvas__uget_highScoreCommandsFactory !this) !l_command <> 0) then (
-          let l_index = alloc (jm_getIndex_1__hO (j_HighScoresCanvas__uget_highScoreCommandsFactory !this) !l_command) in
+        (if (jm_isHighScoreCommand_1__hO__xCommand (j_HighScoresCanvas__uget_highScoreCommandsFactory !this) !l_command <> 0) then (
+          let l_index = alloc (jm_getIndex_1__hO__xCommand (j_HighScoresCanvas__uget_highScoreCommandsFactory !this) !l_command) in
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
@@ -409,7 +409,7 @@ and j_HighScoresCanvas__m_updateCommand_1__pO (this:int) (p_command:int) : ML in
 and j_HighScoresCanvas__m_getGameInfo_0 (this:int) : ML int =
   let this = alloc this in
     (j_HighScoresCanvas__uget_gameInfo !this)
-and j_HighScoresCanvas__m_setPaintable_1__pO (this:int) (p_paintable:int) : ML int =
+and j_HighScoresCanvas__m_setPaintable_1__pO__xPaintable (this:int) (p_paintable:int) : ML int =
   let this = alloc this in
   let p_paintable = alloc p_paintable in
     let l_paintable = alloc !p_paintable in

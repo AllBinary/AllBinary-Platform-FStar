@@ -129,7 +129,7 @@ and j_ScrollSelectionForm__s_createForm_6__pSAOIOO (p_title:int) (p_items:int) (
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_putF_3__hSOS !l_logUtil (jgetf_EXCEPTION !l_commonStrings) !l_logUtil (jgetf_EXCEPTION !l_commonStrings));
+              jdrop (jm_putF_3__hSOS__xString_LogUtil_String !l_logUtil (jgetf_EXCEPTION !l_commonStrings) !l_logUtil (jgetf_EXCEPTION !l_commonStrings));
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
@@ -243,7 +243,7 @@ and j_ScrollSelectionForm__new_7 (p_title:int) (p_items:int) (p_formPaintableFac
     ) else (
       !this
     )
-and j_ScrollSelectionForm__m_init_2__pOO (this:int) (p_rectangle:int) (p_formType:int) : ML int =
+and j_ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType (this:int) (p_rectangle:int) (p_formType:int) : ML int =
   let this = alloc this in
   let p_rectangle = alloc p_rectangle in
   let p_formType = alloc p_formType in
@@ -251,7 +251,7 @@ and j_ScrollSelectionForm__m_init_2__pOO (this:int) (p_rectangle:int) (p_formTyp
   (try jres := (
     let l_rectangle = alloc !p_rectangle in
     let l_formType = alloc !p_formType in
-    jdrop (j_PaintableForm__m_init_2__hOO !this !l_rectangle !l_formType);
+    jdrop (j_PaintableForm__m_init_2__hOO__xRectangle_FormType !this !l_rectangle !l_formType);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -305,7 +305,7 @@ and j_ScrollSelectionForm__m_init_2__pOO (this:int) (p_rectangle:int) (p_formTyp
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
+and j_ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_index = alloc p_index in
@@ -323,7 +323,7 @@ and j_ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII (this:int) (p_graphic
     ) else (
       (ji (jw ((ji (jw (!l_x + !l_width))) + (j_ScrollSelectionForm__uget_border !this))))
     )
-and j_ScrollSelectionForm__m_paintItemVertical_5__pOIOII (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
+and j_ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_index = alloc p_index in
@@ -341,7 +341,7 @@ and j_ScrollSelectionForm__m_paintItemVertical_5__pOIOII (this:int) (p_graphics:
     ) else (
       (ji (jw ((ji (jw (!l_y + !l_height))) + (j_ScrollSelectionForm__uget_border !this))))
     )
-and j_ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
+and j_ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_index = alloc p_index in
@@ -354,7 +354,7 @@ and j_ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII (this:int) (p_gra
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
     0
-and j_ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+and j_ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_item = alloc p_item in
@@ -365,7 +365,7 @@ and j_ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII (this
     let l_dx = alloc !p_dx in
     let l_dy = alloc !p_dy in
     (ji (jw (!l_dx - (j_ScrollSelectionForm__uget_halfBorder !this))))
-and j_ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+and j_ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_item = alloc p_item in
@@ -375,8 +375,8 @@ and j_ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII (this:i
     let l_item = alloc !p_item in
     let l_dx = alloc !p_dx in
     let l_dy = alloc !p_dy in
-    (ji (jw (!l_dx + (jm_getDiffX_1__hO !this !l_item))))
-and j_ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+    (ji (jw (!l_dx + (jm_getDiffX_1__hO__xABCustomItem !this !l_item))))
+and j_ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int (this:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_item = alloc p_item in
@@ -386,17 +386,17 @@ and j_ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII (
     let l_item = alloc !p_item in
     let l_dx = alloc !p_dx in
     let l_dy = alloc !p_dy in
-    (ji (jw (!l_dx + (jm_getDiffX_1__hO !this !l_item))))
-and j_ScrollSelectionForm__m_append_1__pO (this:int) (p_item:int) : ML int =
+    (ji (jw (!l_dx + (jm_getDiffX_1__hO__xABCustomItem !this !l_item))))
+and j_ScrollSelectionForm__m_append_1__pO__xABCustomItem (this:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_item = alloc p_item in
     let l_item = alloc !p_item in
-    (j_PaintableForm__m_append_1__hO !this !l_item)
-and j_ScrollSelectionForm__m_getSelectedItem_1__pO (this:int) (p_point:int) : ML int =
+    (j_PaintableForm__m_append_1__hO__xABCustomItem !this !l_item)
+and j_ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint (this:int) (p_point:int) : ML int =
   let this = alloc this in
   let p_point = alloc p_point in
     let l_point = alloc !p_point in
-    let l_index = alloc (jm_getSelectedIndexForPoint_1__hO !this !l_point) in
+    let l_index = alloc (jm_getSelectedIndexForPoint_1__hO__xGPoint !this !l_point) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -406,7 +406,7 @@ and j_ScrollSelectionForm__m_getSelectedItem_1__pO (this:int) (p_point:int) : ML
         (j_ABCustomItem__s_getNullInstance_0 ())
       )
     )
-and j_ScrollSelectionForm__m_getItemIndex_1__pO (this:int) (p_item:int) : ML int =
+and j_ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem (this:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_item = alloc p_item in
   let jres = alloc 0 in
@@ -418,15 +418,15 @@ and j_ScrollSelectionForm__m_getItemIndex_1__pO (this:int) (p_item:int) : ML int
       0
     ) else (
       let l_index = alloc 0 in
-      let jfirst_N84409 = alloc true in
+      let jfirst_N84507 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N84409 then (
+              (if not !jfirst_N84507 then (
                 l_index := (ji (jw (!l_index + 1)))
               ));
-              jfirst_N84409 := false;
+              jfirst_N84507 := false;
               (if not (!l_index < !l_size) then (
                 raise JBreak
               ));
@@ -453,7 +453,7 @@ and j_ScrollSelectionForm__m_getItemIndex_1__pO (this:int) (p_item:int) : ML int
 and j_ScrollSelectionForm__m_getStartIndex_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO (this:int) (p_point:int) : ML int =
+and j_ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint (this:int) (p_point:int) : ML int =
   let this = alloc this in
   let p_point = alloc p_point in
   let jres = alloc 0 in
@@ -516,15 +516,15 @@ and j_ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO (this:int) (p_point:
                               let l_height = alloc 0 in
                               let l_diffX = alloc 0 in
                               let l_index = alloc !l_start in
-                              let jfirst_N85371 = alloc true in
+                              let jfirst_N85469 = alloc true in
                               (try (
                                 let rec jloop1 () : ML unit =
                                   if true then (
                                     (
-                                      (if not !jfirst_N85371 then (
+                                      (if not !jfirst_N85469 then (
                                         l_index := (ji (jw (!l_index + 1)))
                                       ));
-                                      jfirst_N85371 := false;
+                                      jfirst_N85469 := false;
                                       (if not (!l_index < !l_size) then (
                                         raise JBreak
                                       ));
@@ -540,7 +540,7 @@ and j_ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO (this:int) (p_point:
                                       (if (!jexc <> 0) then (
                                         raise JBreak
                                       ));
-                                      l_diffX := (jm_getDx_4__hIOII (j_ScrollSelectionForm__uget_formTypeItemIndexDx !this) !l_index !l_item !l_dx !l_dy);
+                                      l_diffX := (jm_getDx_4__hIOII__xint_ABCustomItem_int_int (j_ScrollSelectionForm__uget_formTypeItemIndexDx !this) !l_index !l_item !l_dx !l_dy);
                                       (if (!jexc <> 0) then (
                                         raise JBreak
                                       ));
@@ -696,12 +696,12 @@ and j_ScrollSelectionForm__m_processInputKey_1__pI (this:int) (p_gameKeyCode:int
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ScrollSelectionForm__m_isInForm_1__pO (this:int) (p_point:int) : ML int =
+and j_ScrollSelectionForm__m_isInForm_1__pO__xGPoint (this:int) (p_point:int) : ML int =
   let this = alloc this in
   let p_point = alloc p_point in
     let l_point = alloc !p_point in
     if (jm_isInside_6__hUUIIII (j_ScrollSelectionForm__uget_rectangleCollisionUtil !this) (j_ScrollSelectionForm__uget_x !this) (ji (jw ((j_ScrollSelectionForm__uget_y !this) - (j_ScrollSelectionForm__uget_halfBorder !this)))) (ji (jw ((jm_getMaxX_0 (j_ScrollSelectionForm__uget_rectangle !this)) + (j_ScrollSelectionForm__uget_border !this)))) (ji (jw ((jm_getMaxY_0 (j_ScrollSelectionForm__uget_rectangle !this)) + (j_ScrollSelectionForm__uget_border !this)))) (jm_getX_0 !l_point) (jm_getY_0 !l_point) <> 0) then (
-      jdrop (jm_putF_3__hSOS (j_ScrollSelectionForm__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_point)) (j_ScrollSelectionForm__sget_INSIDE_FORM ()))) !this (j_ScrollSelectionForm__sget_IS_IN_FORM ()));
+      jdrop (jm_putF_3__hSOS (j_ScrollSelectionForm__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jm_toString_1__hO__xGPoint (j_StringUtil__s_getInstance_0 ()) !l_point)) (j_ScrollSelectionForm__sget_INSIDE_FORM ()))) !this (j_ScrollSelectionForm__sget_IS_IN_FORM ()));
       if (!jexc <> 0) then (
         0
       ) else (
@@ -710,7 +710,7 @@ and j_ScrollSelectionForm__m_isInForm_1__pO (this:int) (p_point:int) : ML int =
     ) else (
       0
     )
-and j_ScrollSelectionForm__m_paintItem_5__pOIOII (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
+and j_ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_index = alloc p_index in
@@ -722,7 +722,7 @@ and j_ScrollSelectionForm__m_paintItem_5__pOIOII (this:int) (p_graphics:int) (p_
     let l_item = alloc !p_item in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_paintXY_3__hOII !l_item !l_graphics !l_x !l_y);
+    jdrop (jm_paintXY_3__hOII__xGraphics_int_int !l_item !l_graphics !l_x !l_y);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -743,13 +743,13 @@ and j_ScrollSelectionForm__m_paintItem_5__pOIOII (this:int) (p_graphics:int) (p_
             if (!jexc <> 0) then (
               0
             ) else (
-              (jm_paint_5__hOIOII (j_ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable !this) !l_graphics !l_index !l_item !l_x !l_y)
+              (jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (j_ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable !this) !l_graphics !l_index !l_item !l_x !l_y)
             )
           )
         )
       )
     )
-and j_ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
+and j_ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_index = alloc p_index in
@@ -765,14 +765,14 @@ and j_ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII (this:int) (p_graphic
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintUnselected_3__hOII !l_item !l_graphics !l_x !l_y);
+      jdrop (jm_paintUnselected_3__hOII__xGraphics_int_int !l_item !l_graphics !l_x !l_y);
       if (!jexc <> 0) then (
         0
       ) else (
-        (jm_paint_5__hOIOII (j_ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable !this) !l_graphics !l_index !l_item !l_x !l_y)
+        (jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (j_ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable !this) !l_graphics !l_index !l_item !l_x !l_y)
       )
     )
-and j_ScrollSelectionForm__m_getDiffX_1__pO (this:int) (p_item:int) : ML int =
+and j_ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem (this:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_item = alloc p_item in
     let l_item = alloc !p_item in
@@ -783,7 +783,7 @@ and j_ScrollSelectionForm__m_getDx_0 (this:int) : ML int =
 and j_ScrollSelectionForm__m_getDy_0 (this:int) : ML int =
   let this = alloc this in
     (j_ScrollSelectionForm__uget_y !this)
-and j_ScrollSelectionForm__m_setButtonBasicColor_1__pO (this:int) (p_buttonBasicColor:int) : ML int =
+and j_ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor (this:int) (p_buttonBasicColor:int) : ML int =
   let this = alloc this in
   let p_buttonBasicColor = alloc p_buttonBasicColor in
     let l_buttonBasicColor = alloc !p_buttonBasicColor in

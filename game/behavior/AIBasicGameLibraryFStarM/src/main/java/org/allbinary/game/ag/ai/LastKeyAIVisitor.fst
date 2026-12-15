@@ -56,7 +56,7 @@ and j_LastKeyAIVisitor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_LastKeyAIVisitor__m_visit_1__pO (this:int) (p_anyType:int) : ML int =
+and j_LastKeyAIVisitor__m_visit_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let jres = alloc 0 in

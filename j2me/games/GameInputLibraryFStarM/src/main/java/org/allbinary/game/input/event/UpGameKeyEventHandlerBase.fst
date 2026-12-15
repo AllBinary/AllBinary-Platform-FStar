@@ -71,14 +71,14 @@ and j_UpGameKeyEventHandlerBase__new_0 () : ML int =
     ) else (
       !this
     )
-and j_UpGameKeyEventHandlerBase__m_addListener_1__pO (this:int) (p_playerGameInput:int) : ML int =
+and j_UpGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput (this:int) (p_playerGameInput:int) : ML int =
   let this = alloc this in
   let p_playerGameInput = alloc p_playerGameInput in
   let jres = alloc 0 in
   (try jres := (
     let l_playerGameInput = alloc !p_playerGameInput in
-    (if ((jm_contains_1__hO (j_UpGameKeyEventHandlerBase__uget_list !this) !l_playerGameInput) = 0) then (
-      jdrop (jm_add_1__hO (j_UpGameKeyEventHandlerBase__uget_list !this) !l_playerGameInput);
+    (if ((jm_contains_1__hO__xPlayerGameInput (j_UpGameKeyEventHandlerBase__uget_list !this) !l_playerGameInput) = 0) then (
+      jdrop (jm_add_1__hO__xPlayerGameInput (j_UpGameKeyEventHandlerBase__uget_list !this) !l_playerGameInput);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -99,37 +99,37 @@ and j_UpGameKeyEventHandlerBase__m_removeAllListeners_0 (this:int) : ML int =
         0
       )
     )
-and j_UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (jm_remove_1__hO (j_UpGameKeyEventHandlerBase__uget_list !this) !l_eventListenerInterface);
+    jdrop (jm_remove_1__hO__xEventListenerInterface (j_UpGameKeyEventHandlerBase__uget_list !this) !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BasicEventHandler__m_removeListenerSingleThreaded_1__hO !this !l_eventListenerInterface);
+      jdrop (j_BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface !this !l_eventListenerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_UpGameKeyEventHandlerBase__m_removeListener_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_UpGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (jm_remove_1__hO (j_UpGameKeyEventHandlerBase__uget_list !this) !l_eventListenerInterface);
+    jdrop (jm_remove_1__hO__xEventListenerInterface (j_UpGameKeyEventHandlerBase__uget_list !this) !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BasicEventHandler__m_removeListener_1__hO !this !l_eventListenerInterface);
+      jdrop (j_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface !this !l_eventListenerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_UpGameKeyEventHandlerBase__m_fireEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_UpGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -152,7 +152,7 @@ and j_UpGameKeyEventHandlerBase__m_fireEvent_1__pO (this:int) (p_eventObject:int
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_onUpGameKeyEvent_1__hO !l_playerGameInput !l_eventObject);
+                      jdrop (jm_onUpGameKeyEvent_1__hO__xGameKeyEvent !l_playerGameInput !l_eventObject);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -182,21 +182,21 @@ and j_UpGameKeyEventHandlerBase__m_fireEvent_1__pO (this:int) (p_eventObject:int
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BasicEventHandler__m_fireEvent_1__hO !this !l_eventObject);
+      jdrop (j_BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject !this !l_eventObject);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_UpGameKeyEventHandlerBase__m_process_2__pOO (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
+and j_UpGameKeyEventHandlerBase__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventObject = alloc !p_eventObject in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
     let l_upGameKeyEventListenerInterface = alloc !l_eventListenerInterface in
-    jdrop (jm_onUpGameKeyEvent_1__hO !l_upGameKeyEventListenerInterface !l_eventObject);
+    jdrop (jm_onUpGameKeyEvent_1__hO__xGameKeyEvent !l_upGameKeyEventListenerInterface !l_eventObject);
     if (!jexc <> 0) then (
       0
     ) else (

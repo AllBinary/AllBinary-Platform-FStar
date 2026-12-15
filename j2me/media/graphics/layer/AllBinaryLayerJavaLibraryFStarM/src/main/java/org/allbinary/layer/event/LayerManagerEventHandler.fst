@@ -74,14 +74,14 @@ and j_LayerManagerEventHandler__new_0 () : ML int =
     ) else (
       !this
     )
-and j_LayerManagerEventHandler__m_addListener_1__pO (this:int) (p_layerManagerEventListener:int) : ML int =
+and j_LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener (this:int) (p_layerManagerEventListener:int) : ML int =
   let this = alloc this in
   let p_layerManagerEventListener = alloc p_layerManagerEventListener in
   let jres = alloc 0 in
   (try jres := (
     let l_layerManagerEventListener = alloc !p_layerManagerEventListener in
-    (if ((jm_contains_1__hO (j_LayerManagerEventHandler__uget_list !this) !l_layerManagerEventListener) = 0) then (
-      jdrop (jm_add_1__hO (j_LayerManagerEventHandler__uget_list !this) !l_layerManagerEventListener);
+    (if ((jm_contains_1__hO__xLayerManagerEventListener (j_LayerManagerEventHandler__uget_list !this) !l_layerManagerEventListener) = 0) then (
+      jdrop (jm_add_1__hO__xLayerManagerEventListener (j_LayerManagerEventHandler__uget_list !this) !l_layerManagerEventListener);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -102,22 +102,22 @@ and j_LayerManagerEventHandler__m_removeAllListeners_0 (this:int) : ML int =
         0
       )
     )
-and j_LayerManagerEventHandler__m_removeListener_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (jm_remove_1__hO (j_LayerManagerEventHandler__uget_list !this) !l_eventListenerInterface);
+    jdrop (jm_remove_1__hO__xEventListenerInterface (j_LayerManagerEventHandler__uget_list !this) !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BasicEventHandler__m_removeListener_1__hO !this !l_eventListenerInterface);
+      jdrop (j_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface !this !l_eventListenerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_LayerManagerEventHandler__m_fireEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -140,7 +140,7 @@ and j_LayerManagerEventHandler__m_fireEvent_1__pO (this:int) (p_eventObject:int)
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_onCreateLayerManagerEvent_1__hO !l_layerManagerEventListener !l_eventObject);
+                      jdrop (jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent !l_layerManagerEventListener !l_eventObject);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -170,14 +170,14 @@ and j_LayerManagerEventHandler__m_fireEvent_1__pO (this:int) (p_eventObject:int)
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BasicEventHandler__m_fireEvent_1__hO !this !l_eventObject);
+      jdrop (j_BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject !this !l_eventObject);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_LayerManagerEventHandler__m_fireDeleteEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -200,7 +200,7 @@ and j_LayerManagerEventHandler__m_fireDeleteEvent_1__pO (this:int) (p_eventObjec
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_onDeleteLayerManagerEvent_1__hO !l_layerManagerEventListener !l_eventObject);
+                      jdrop (jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent !l_layerManagerEventListener !l_eventObject);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -247,7 +247,7 @@ and j_LayerManagerEventHandler__m_fireDeleteEvent_1__pO (this:int) (p_eventObjec
                         raise JBreak
                       ));
                       l_layerManagerEventListenerInterface := !l_eventListenerInterface;
-                      jdrop (jm_onDeleteLayerManagerEvent_1__hO !l_layerManagerEventListenerInterface !l_eventObject);
+                      jdrop (jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent !l_layerManagerEventListenerInterface !l_eventObject);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -280,14 +280,14 @@ and j_LayerManagerEventHandler__m_fireDeleteEvent_1__pO (this:int) (p_eventObjec
         0
       )
     )
-and j_LayerManagerEventHandler__m_process_2__pOO (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
+and j_LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventObject = alloc !p_eventObject in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
     let l_layerManagerEventListenerInterface = alloc !l_eventListenerInterface in
-    jdrop (jm_onCreateLayerManagerEvent_1__hO !l_layerManagerEventListenerInterface !l_eventObject);
+    jdrop (jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent !l_layerManagerEventListenerInterface !l_eventObject);
     if (!jexc <> 0) then (
       0
     ) else (

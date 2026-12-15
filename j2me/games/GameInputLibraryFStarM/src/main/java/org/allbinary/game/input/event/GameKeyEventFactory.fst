@@ -152,7 +152,7 @@ and j_GameKeyEventFactory__m_init_0 (this:int) : ML int =
         )
       )
     )
-and j_GameKeyEventFactory__m_getInstanceForKey_2__pOI (this:int) (p_anyType:int) (p_key:int) : ML int =
+and j_GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int (this:int) (p_anyType:int) (p_key:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let p_key = alloc p_key in
@@ -164,7 +164,7 @@ and j_GameKeyEventFactory__m_getInstanceForKey_2__pOI (this:int) (p_anyType:int)
     ) else (
       !l_gameKeyEvent
     )
-and j_GameKeyEventFactory__m_getInstanceForInput_2__pOO (this:int) (p_anyType:int) (p_input:int) : ML int =
+and j_GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input (this:int) (p_anyType:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let p_input = alloc p_input in

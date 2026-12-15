@@ -57,7 +57,7 @@ and j_InputProcessor__m_keyPressedByDevice_2__pII (this:int) (p_keyCode:int) (p_
     let l_keyCode = alloc !p_keyCode in
     let l_deviceId = alloc !p_deviceId in
     0
-and j_InputProcessor__m_keyReleasedByDevice_3__pOII (this:int) (p_canvas:int) (p_keyCode:int) (p_deviceId:int) : ML int =
+and j_InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (this:int) (p_canvas:int) (p_keyCode:int) (p_deviceId:int) : ML int =
   let this = alloc this in
   let p_canvas = alloc p_canvas in
   let p_keyCode = alloc p_keyCode in

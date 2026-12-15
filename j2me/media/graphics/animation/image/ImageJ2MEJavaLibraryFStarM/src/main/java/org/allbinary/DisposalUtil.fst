@@ -57,12 +57,12 @@ and j_DisposalUtil__new_0 () : ML int =
 and j_DisposalUtil__s_getInstance_0 () : ML int =
     jdrop (j_DisposalUtil__clinit ());
     (j_DisposalUtil__sget_instance ())
-and j_DisposalUtil__m_disposeImage_1__pO (this:int) (p_image:int) : ML int =
+and j_DisposalUtil__m_disposeImage_1__pO__xImage (this:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
     let l_image = alloc !p_image in
     0
-and j_DisposalUtil__m_disposeResource_1__pO (this:int) (p_resource:int) : ML int =
+and j_DisposalUtil__m_disposeResource_1__pO__xResource (this:int) (p_resource:int) : ML int =
   let this = alloc this in
   let p_resource = alloc p_resource in
   let jres = alloc 0 in

@@ -102,7 +102,7 @@ and j_GroupFactory__m_getNextGroupByName_1__pS (this:int) (p_name:int) : ML int 
         !l_group
       )
     )
-and j_GroupFactory__m_init_2__pIA (this:int) (p_groups:int) (p_nameArray:int) : ML int =
+and j_GroupFactory__m_init_2__pIA__xshort_StringA (this:int) (p_groups:int) (p_nameArray:int) : ML int =
   let this = alloc this in
   let p_groups = alloc p_groups in
   let p_nameArray = alloc p_nameArray in
@@ -147,7 +147,7 @@ and j_GroupFactory__m_init_2__pIA (this:int) (p_groups:int) (p_nameArray:int) : 
                         raise JBreak
                       ))
                     ));
-                    jdrop (jm_add_1__hO (j_GroupFactory__uget_list !this) (j_Group__new_2 !l_name (jr_i16 (ji (jw (!l_size + 3))))));
+                    jdrop (jm_add_1__hO__xGroup (j_GroupFactory__uget_list !this) (j_Group__new_2 !l_name (jr_i16 (ji (jw (!l_size + 3))))));
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));

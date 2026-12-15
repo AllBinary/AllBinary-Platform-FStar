@@ -60,7 +60,7 @@ and j_BasicWeaponPartCircularPool__new_0 () : ML int =
     ) else (
       !this
     )
-and j_BasicWeaponPartCircularPool__m_init_1__pO (this:int) (p_basicWeaponPartFactoryInterface:int) : ML int =
+and j_BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface (this:int) (p_basicWeaponPartFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_basicWeaponPartFactoryInterface = alloc p_basicWeaponPartFactoryInterface in
     let l_basicWeaponPartFactoryInterface = alloc !p_basicWeaponPartFactoryInterface in
@@ -70,7 +70,7 @@ and j_BasicWeaponPartCircularPool__m_init_1__pO (this:int) (p_basicWeaponPartFac
     ) else (
       0
     )
-and j_BasicWeaponPartCircularPool__m_getInstance_4__pOOOO (this:int) (p_sourceLayerInterface:int) (p_weaponProperties:int) (p_scoreableInterface:int) (p_relativeRelationship:int) : ML int =
+and j_BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship (this:int) (p_sourceLayerInterface:int) (p_weaponProperties:int) (p_scoreableInterface:int) (p_relativeRelationship:int) : ML int =
   let this = alloc this in
   let p_sourceLayerInterface = alloc p_sourceLayerInterface in
   let p_weaponProperties = alloc p_weaponProperties in
@@ -80,7 +80,7 @@ and j_BasicWeaponPartCircularPool__m_getInstance_4__pOOOO (this:int) (p_sourceLa
     let l_weaponProperties = alloc !p_weaponProperties in
     let l_scoreableInterface = alloc !p_scoreableInterface in
     let l_relativeRelationship = alloc !p_relativeRelationship in
-    jdrop (jm_init_4__hOOOO (j_BasicWeaponPartCircularPool__uget_basicWeaponPart !this) !l_sourceLayerInterface !l_weaponProperties !l_scoreableInterface !l_relativeRelationship);
+    jdrop (jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship (j_BasicWeaponPartCircularPool__uget_basicWeaponPart !this) !l_sourceLayerInterface !l_weaponProperties !l_scoreableInterface !l_relativeRelationship);
     if (!jexc <> 0) then (
       0
     ) else (

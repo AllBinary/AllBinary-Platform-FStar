@@ -83,7 +83,7 @@ and j_CombatGameCanvas__m_CombatGameCanvas_init_0 (this:int) : ML int =
         0
       )
     )
-and j_CombatGameCanvas__m_initApp_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
     let l_abeClientInformation = alloc !p_abeClientInformation in
@@ -91,7 +91,7 @@ and j_CombatGameCanvas__m_initApp_1__pO (this:int) (p_abeClientInformation:int) 
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_AllBinaryGameCanvas__m_initApp_1__hO !this !l_abeClientInformation);
+      jdrop (j_AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -158,12 +158,12 @@ and j_CombatGameCanvas__m_processPlayingGame_0 (this:int) : ML int =
     ) else (
       (
         let l_index = alloc (jr_alen (j_CombatGameCanvas__sget_basicLayerProcessor ())) in
-        let jfirst_N84425 = alloc true in
+        let jfirst_N84503 = alloc true in
         (try (
           let rec jloop2 () : ML unit =
             if true then (
               (
-                jfirst_N84425 := false;
+                jfirst_N84503 := false;
                 (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                   raise JBreak
                 ));
@@ -191,12 +191,12 @@ and j_CombatGameCanvas__m_cleanupGame_0 (this:int) : ML int =
     ) else (
       (
         let l_index = alloc (jr_alen (j_CombatGameCanvas__sget_basicLayerProcessor ())) in
-        let jfirst_N84620 = alloc true in
+        let jfirst_N84698 = alloc true in
         (try (
           let rec jloop2 () : ML unit =
             if true then (
               (
-                jfirst_N84620 := false;
+                jfirst_N84698 := false;
                 (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                   raise JBreak
                 ));

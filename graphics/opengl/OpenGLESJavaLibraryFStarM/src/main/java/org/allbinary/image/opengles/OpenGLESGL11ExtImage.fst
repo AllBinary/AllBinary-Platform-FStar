@@ -70,7 +70,7 @@ and j_OpenGLESGL11ExtImage__new_3 (p_image:int) (p_bitmapFactory:int) (p_texture
     ) else (
       !this
     )
-and j_OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO (this:int) (p_displayChangeEvent:int) : ML int =
+and j_OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this:int) (p_displayChangeEvent:int) : ML int =
   let this = alloc this in
   let p_displayChangeEvent = alloc p_displayChangeEvent in
   let jres = alloc 0 in
@@ -109,7 +109,7 @@ and j_OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO (this:int) (p_displayCh
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLESGL11ExtImage__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLESGL11ExtImage__m_set_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let jres = alloc 0 in
@@ -120,7 +120,7 @@ and j_OpenGLESGL11ExtImage__m_set_1__pO (this:int) (p_gl:int) : ML int =
       0
     ) else (
       let l_gl11 = alloc !l_gl in
-      (if (j_OpenGLESImage__m_initTexture_1__hO !this !l_gl11 <> 0) then (
+      (if (j_OpenGLESImage__m_initTexture_1__hO__xGL11 !this !l_gl11 <> 0) then (
         jdrop (jm_load_6__hOIIOIZ (j_OpenGLESGL11ExtImage__uget_textureFactory !this) !l_gl11 (j_GL10__sget_GL_TEXTURE_2D ()) 0 !this 0 1);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
@@ -142,7 +142,7 @@ and j_OpenGLESGL11ExtImage__m_set_1__pO (this:int) (p_gl:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLESGL11ExtImage__m_draw_4__pOIII (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_x = alloc p_x in

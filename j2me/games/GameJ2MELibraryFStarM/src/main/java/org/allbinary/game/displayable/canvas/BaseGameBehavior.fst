@@ -70,7 +70,7 @@ and j_BaseGameBehavior__m_init_0 (this:int) : ML int =
         0
       )
     )
-and j_BaseGameBehavior__m_pause_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
   let jres = alloc 0 in
@@ -94,7 +94,7 @@ and j_BaseGameBehavior__m_pause_1__pO (this:int) (p_allBinaryGameCanvas:int) : M
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BaseGameBehavior__m_unPause_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
   let jres = alloc 0 in
@@ -109,7 +109,7 @@ and j_BaseGameBehavior__m_unPause_1__pO (this:int) (p_allBinaryGameCanvas:int) :
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (jm_setDisplayable_1__hO !l_currentDisplayableFactory !l_allBinaryGameCanvas);
+      jdrop (jm_setDisplayable_1__hO__xAllBinaryGameCanvas !l_currentDisplayableFactory !l_allBinaryGameCanvas);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -117,7 +117,7 @@ and j_BaseGameBehavior__m_unPause_1__pO (this:int) (p_allBinaryGameCanvas:int) :
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BaseGameBehavior__m_updateTouch_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
@@ -127,7 +127,7 @@ and j_BaseGameBehavior__m_updateTouch_1__pO (this:int) (p_allBinaryGameCanvas:in
     ) else (
       0
     )
-and j_BaseGameBehavior__m_updateScreenButtonPaintable_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
@@ -137,7 +137,7 @@ and j_BaseGameBehavior__m_updateScreenButtonPaintable_1__pO (this:int) (p_allBin
     ) else (
       0
     )
-and j_BaseGameBehavior__m_setGameState_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
@@ -147,7 +147,7 @@ and j_BaseGameBehavior__m_setGameState_1__pO (this:int) (p_allBinaryGameCanvas:i
     ) else (
       0
     )
-and j_BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
@@ -157,7 +157,7 @@ and j_BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO (this:int) (p_all
     ) else (
       0
     )
-and j_BaseGameBehavior__m_updateEndGameProcessor_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
@@ -167,7 +167,7 @@ and j_BaseGameBehavior__m_updateEndGameProcessor_1__pO (this:int) (p_allBinaryGa
     ) else (
       0
     )
-and j_BaseGameBehavior__m_buildGame_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
@@ -177,7 +177,7 @@ and j_BaseGameBehavior__m_buildGame_1__pO (this:int) (p_allBinaryGameCanvas:int)
     ) else (
       0
     )
-and j_BaseGameBehavior__m_run_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML int =
+and j_BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas (this:int) (p_allBinaryGameCanvas:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
     let l_allBinaryGameCanvas = alloc !p_allBinaryGameCanvas in
@@ -187,7 +187,7 @@ and j_BaseGameBehavior__m_run_1__pO (this:int) (p_allBinaryGameCanvas:int) : ML 
     ) else (
       0
     )
-and j_BaseGameBehavior__m_setHighScore_6__pOOSLZZ (this:int) (p_abeClientInformation:int) (p_allBinaryGameCanvas:int) (p_name:int) (p_score:int) (p_autoSubmit:int) (p_isLast:int) : ML int =
+and j_BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean (this:int) (p_abeClientInformation:int) (p_allBinaryGameCanvas:int) (p_name:int) (p_score:int) (p_autoSubmit:int) (p_isLast:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_allBinaryGameCanvas = alloc p_allBinaryGameCanvas in
@@ -201,7 +201,7 @@ and j_BaseGameBehavior__m_setHighScore_6__pOOSLZZ (this:int) (p_abeClientInforma
     let l_score = alloc !p_score in
     let l_autoSubmit = alloc !p_autoSubmit in
     let l_isLast = alloc !p_isLast in
-    jdrop (jm_setHighScore2_5__hOSLZZ !l_allBinaryGameCanvas !l_abeClientInformation !l_name !l_score !l_autoSubmit !l_isLast);
+    jdrop (jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean !l_allBinaryGameCanvas !l_abeClientInformation !l_name !l_score !l_autoSubmit !l_isLast);
     if (!jexc <> 0) then (
       0
     ) else (

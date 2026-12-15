@@ -45,7 +45,7 @@ and j_PCGameInputMapping__new_0 () : ML int =
     ) else (
       !this
     )
-and j_PCGameInputMapping__m_init_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let jres = alloc 0 in
@@ -59,7 +59,7 @@ and j_PCGameInputMapping__m_init_1__pO (this:int) (p_abeClientInformation:int) :
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (j_PersistentInputMapping__m_init_1__hO !this !l_abeClientInformation);
+        jdrop (j_PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -68,7 +68,7 @@ and j_PCGameInputMapping__m_init_1__pO (this:int) (p_abeClientInformation:int) :
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            jdrop (jm_save_1__hO !this !l_abeClientInformation);
+            jdrop (jm_save_1__hO__xAbeClientInformationInterface !this !l_abeClientInformation);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -79,7 +79,7 @@ and j_PCGameInputMapping__m_init_1__pO (this:int) (p_abeClientInformation:int) :
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_PCGameInputMapping__m_isDelete_1__pO (this:int) (p_input:int) : ML int =
+and j_PCGameInputMapping__m_isDelete_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -88,7 +88,7 @@ and j_PCGameInputMapping__m_isDelete_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_PCGameInputMapping__m_isSystemInput_1__pO (this:int) (p_input:int) : ML int =
+and j_PCGameInputMapping__m_isSystemInput_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in

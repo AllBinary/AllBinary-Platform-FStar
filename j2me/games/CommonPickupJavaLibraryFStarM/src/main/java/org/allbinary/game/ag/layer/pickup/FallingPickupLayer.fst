@@ -58,7 +58,7 @@ and j_FallingPickupLayer__new_1 (p_remoteInfo:int) : ML int =
     ) else (
       !this
     )
-and j_FallingPickupLayer__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in

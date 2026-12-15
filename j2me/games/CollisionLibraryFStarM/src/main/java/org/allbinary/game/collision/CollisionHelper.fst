@@ -50,7 +50,7 @@ and j_CollisionHelper__new_1 (p_sourceLayerInterface:int) : ML int =
     ) else (
       !this
     )
-and j_CollisionHelper__m_isCollidable_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
@@ -58,7 +58,7 @@ and j_CollisionHelper__m_isCollidable_1__pO (this:int) (p_layerInterface:int) : 
 and j_CollisionHelper__m_getOwnerLayerInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_CollisionHelper__uget_sourceLayerInterface !this)
-and j_CollisionHelper__m_setOwnerLayerInterface_1__pO (this:int) (p_sourceLayerInterface:int) : ML int =
+and j_CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer (this:int) (p_sourceLayerInterface:int) : ML int =
   let this = alloc this in
   let p_sourceLayerInterface = alloc p_sourceLayerInterface in
     let l_sourceLayerInterface = alloc !p_sourceLayerInterface in

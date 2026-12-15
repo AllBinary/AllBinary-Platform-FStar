@@ -44,7 +44,7 @@ and j_VelocityBehaviorBase__new_0 () : ML int =
     ) else (
       !this
     )
-and j_VelocityBehaviorBase__m_reduce_3__pOII (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
+and j_VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
   let p_nominator = alloc p_nominator in
@@ -53,7 +53,7 @@ and j_VelocityBehaviorBase__m_reduce_3__pOII (this:int) (p_velocityProperties:in
     let l_nominator = alloc !p_nominator in
     let l_denominator = alloc !p_denominator in
     0
-and j_VelocityBehaviorBase__m_reduceX_3__pOII (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
+and j_VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
   let p_nominator = alloc p_nominator in
@@ -62,7 +62,7 @@ and j_VelocityBehaviorBase__m_reduceX_3__pOII (this:int) (p_velocityProperties:i
     let l_nominator = alloc !p_nominator in
     let l_denominator = alloc !p_denominator in
     0
-and j_VelocityBehaviorBase__m_reduceY_3__pOII (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
+and j_VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int (this:int) (p_velocityProperties:int) (p_nominator:int) (p_denominator:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
   let p_nominator = alloc p_nominator in

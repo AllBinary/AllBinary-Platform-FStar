@@ -69,22 +69,22 @@ and j_PathUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_PathUtil__m_getExtensionWithAbFilePath_1__pO (this:int) (p_abFilePath:int) : ML int =
+and j_PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath (this:int) (p_abFilePath:int) : ML int =
   let this = alloc this in
   let p_abFilePath = alloc p_abFilePath in
     let l_abFilePath = alloc !p_abFilePath in
     (jm_getExtension_1__hS (j_PathUtil__uget_abPathData !this) (jm_toString_0 !l_abFilePath))
-and j_PathUtil__m_getExtensionWithAbPath_1__pO (this:int) (p_abPath:int) : ML int =
+and j_PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath (this:int) (p_abPath:int) : ML int =
   let this = alloc this in
   let p_abPath = alloc p_abPath in
     let l_abPath = alloc !p_abPath in
     (jm_getExtension_1__hS (j_PathUtil__uget_abPathData !this) (jm_toString_0 !l_abPath))
-and j_PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO (this:int) (p_abFilePath:int) : ML int =
+and j_PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath (this:int) (p_abFilePath:int) : ML int =
   let this = alloc this in
   let p_abFilePath = alloc p_abFilePath in
     let l_abFilePath = alloc !p_abFilePath in
     (jm_getWithoutExtension_1__hS !this (jm_toString_0 !l_abFilePath))
-and j_PathUtil__m_getWithoutExtensionWithAbPath_1__pO (this:int) (p_abPath:int) : ML int =
+and j_PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath (this:int) (p_abPath:int) : ML int =
   let this = alloc this in
   let p_abPath = alloc p_abPath in
     let l_abPath = alloc !p_abPath in

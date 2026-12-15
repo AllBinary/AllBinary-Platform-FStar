@@ -55,11 +55,11 @@ and j_HighScoresHelper__new_0 () : ML int =
     ) else (
       !this
     )
-and j_HighScoresHelper__m_setHighScoresArray_1__pA (this:int) (p_highScoresArrayP:int) : ML int =
+and j_HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA (this:int) (p_highScoresArrayP:int) : ML int =
   let this = alloc this in
   let p_highScoresArrayP = alloc p_highScoresArrayP in
     let l_highScoresArrayP = alloc !p_highScoresArrayP in
-    jdrop (j_HighScoresHelperBase__m_setHighScoresArray_1__hA !this !l_highScoresArrayP);
+    jdrop (j_HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA !this !l_highScoresArrayP);
     if (!jexc <> 0) then (
       0
     ) else (

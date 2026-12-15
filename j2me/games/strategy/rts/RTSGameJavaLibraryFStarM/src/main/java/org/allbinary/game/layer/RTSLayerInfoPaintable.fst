@@ -59,23 +59,23 @@ and j_RTSLayerInfoPaintable__m_update_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_RTSLayerInfoPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_RTSLayerInfoPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_RTSLayerInfoPaintable__uget_initUpdatePaintable !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_RTSLayerInfoPaintable__uget_initUpdatePaintable !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO (this:int) (p_hudPaintable:int) : ML int =
+and j_RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable (this:int) (p_hudPaintable:int) : ML int =
   let this = alloc this in
   let p_hudPaintable = alloc p_hudPaintable in
     let l_hudPaintable = alloc !p_hudPaintable in
     jdrop (j_RTSLayerInfoPaintable__uset_initUpdatePaintable !this !l_hudPaintable);
     0
-and j_RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO (this:int) (p_hudPaintable:int) : ML int =
+and j_RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable (this:int) (p_hudPaintable:int) : ML int =
   let this = alloc this in
   let p_hudPaintable = alloc p_hudPaintable in
     let l_hudPaintable = alloc !p_hudPaintable in

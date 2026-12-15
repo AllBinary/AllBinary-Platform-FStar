@@ -174,7 +174,7 @@ and j_SVGAsJSONSimpleLoader__m_load_1__pS (this:int) (p_svgAsJson:int) : ML int 
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              let l_svg = alloc (if (!l_svgValue = 0) then !l_root else (jm_asObject_2__hOS !this !l_svgValue (j_SVGAsJSONSimpleLoader__uget_KEY_SVG !this))) in
+              let l_svg = alloc (if (!l_svgValue = 0) then !l_root else (jm_asObject_2__hOS__xAny_String !this !l_svgValue (j_SVGAsJSONSimpleLoader__uget_KEY_SVG !this))) in
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
@@ -189,15 +189,15 @@ and j_SVGAsJSONSimpleLoader__m_load_1__pS (this:int) (p_svgAsJson:int) : ML int 
               let l_size = alloc (jr_alen !l_objectArray) in
               (
                 let l_index = alloc 0 in
-                let jfirst_N70519 = alloc true in
+                let jfirst_N71140 = alloc true in
                 (try (
                   let rec jloop2 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N70519 then (
+                        (if not !jfirst_N71140 then (
                           l_index := (ji (jw (!l_index + 1)))
                         ));
-                        jfirst_N70519 := false;
+                        jfirst_N71140 := false;
                         (if not (!l_index < !l_size) then (
                           raise JBreak
                         ));
@@ -238,7 +238,7 @@ and j_SVGAsJSONSimpleLoader__m_load_1__pS (this:int) (p_svgAsJson:int) : ML int 
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              (jres := (jm_toPoints_1__hO !this !l_pointVector); raise JRet)
+              (jres := (jm_toPoints_1__hO__xBasicArrayList !this !l_pointVector); raise JRet)
             );
             jloop1 ()
           ) in
@@ -260,7 +260,7 @@ and j_SVGAsJSONSimpleLoader__m_load_1__pS (this:int) (p_svgAsJson:int) : ML int 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (this:int) (p_pointVector:int) (p_value:int) (p_shapeType:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType (this:int) (p_pointVector:int) (p_value:int) (p_shapeType:int) : ML int =
   let this = alloc this in
   let p_pointVector = alloc p_pointVector in
   let p_value = alloc p_value in
@@ -278,15 +278,15 @@ and j_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (this:int) (p_pointVector:int) 
       ));
       (
         let l_index = alloc 0 in
-        let jfirst_N71414 = alloc true in
+        let jfirst_N72035 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N71414 then (
+                (if not !jfirst_N72035 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N71414 := false;
+                jfirst_N72035 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -304,7 +304,7 @@ and j_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (this:int) (p_pointVector:int) 
         (jres := 0; raise JRet)
       ))
     ) else (
-      jdrop (jm_addShape_3__hOOO !this !l_pointVector !l_value !l_shapeType);
+      jdrop (jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType !this !l_pointVector !l_value !l_shapeType);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -312,7 +312,7 @@ and j_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO (this:int) (p_pointVector:int) 
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_SVGAsJSONSimpleLoader__m_addShape_3__pOOO (this:int) (p_pointVector:int) (p_value:int) (p_shapeType:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType (this:int) (p_pointVector:int) (p_value:int) (p_shapeType:int) : ML int =
   let this = alloc this in
   let p_pointVector = alloc p_pointVector in
   let p_value = alloc p_value in
@@ -322,23 +322,23 @@ and j_SVGAsJSONSimpleLoader__m_addShape_3__pOOO (this:int) (p_pointVector:int) (
     let l_pointVector = alloc !p_pointVector in
     let l_value = alloc !p_value in
     let l_shapeType = alloc !p_shapeType in
-    let l_shape = alloc (jm_asObject_2__hOS !this !l_value (jm_getName_0 !l_shapeType)) in
+    let l_shape = alloc (jm_asObject_2__hOS__xAny_String !this !l_value (jm_getName_0 !l_shapeType)) in
     if (!jexc <> 0) then (
       0
     ) else (
       (if (!l_shapeType = (jgetf_LINE (j_SVGAsJSONSimpleLoader__uget_shapeTypeFactory !this))) then (
-        jdrop (jm_addLine_2__hOO !this !l_pointVector !l_shape);
+        jdrop (jm_addLine_2__hOO__xBasicArrayList_JSONObject !this !l_pointVector !l_shape);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
       ) else (
         (if (!l_shapeType = (jgetf_CIRCLE (j_SVGAsJSONSimpleLoader__uget_shapeTypeFactory !this))) then (
-          jdrop (jm_addCircle_2__hOO !this !l_pointVector !l_shape);
+          jdrop (jm_addCircle_2__hOO__xBasicArrayList_JSONObject !this !l_pointVector !l_shape);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
         ) else (
-          jdrop (jm_addRectangle_2__hOO !this !l_pointVector !l_shape);
+          jdrop (jm_addRectangle_2__hOO__xBasicArrayList_JSONObject !this !l_pointVector !l_shape);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -348,21 +348,21 @@ and j_SVGAsJSONSimpleLoader__m_addShape_3__pOOO (this:int) (p_pointVector:int) (
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_SVGAsJSONSimpleLoader__m_addLine_2__pOO (this:int) (p_pointVector:int) (p_line:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject (this:int) (p_pointVector:int) (p_line:int) : ML int =
   let this = alloc this in
   let p_pointVector = alloc p_pointVector in
   let p_line = alloc p_line in
     let l_pointVector = alloc !p_pointVector in
     let l_line = alloc !p_line in
-    jdrop (jm_addPoint_3__hOII !this !l_pointVector (jm_readInt_2__hOS !this !l_line (j_SVGAsJSONSimpleLoader__uget_KEY_X1 !this)) (jm_readInt_2__hOS !this !l_line (j_SVGAsJSONSimpleLoader__uget_KEY_Y1 !this)));
+    jdrop (jm_addPoint_3__hOII__xBasicArrayList_int_int !this !l_pointVector (jm_readInt_2__hOS__xJSONObject_String !this !l_line (j_SVGAsJSONSimpleLoader__uget_KEY_X1 !this)) (jm_readInt_2__hOS__xJSONObject_String !this !l_line (j_SVGAsJSONSimpleLoader__uget_KEY_Y1 !this)));
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_addPoint_3__hOII !this !l_pointVector (jm_readInt_2__hOS !this !l_line (j_SVGAsJSONSimpleLoader__uget_KEY_X2 !this)) (jm_readInt_2__hOS !this !l_line (j_SVGAsJSONSimpleLoader__uget_KEY_Y2 !this)));
+      jdrop (jm_addPoint_3__hOII__xBasicArrayList_int_int !this !l_pointVector (jm_readInt_2__hOS__xJSONObject_String !this !l_line (j_SVGAsJSONSimpleLoader__uget_KEY_X2 !this)) (jm_readInt_2__hOS__xJSONObject_String !this !l_line (j_SVGAsJSONSimpleLoader__uget_KEY_Y2 !this)));
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_addSeparator_1__hO !this !l_pointVector);
+        jdrop (jm_addSeparator_1__hO__xBasicArrayList !this !l_pointVector);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -370,35 +370,35 @@ and j_SVGAsJSONSimpleLoader__m_addLine_2__pOO (this:int) (p_pointVector:int) (p_
         )
       )
     )
-and j_SVGAsJSONSimpleLoader__m_addCircle_2__pOO (this:int) (p_pointVector:int) (p_circle:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject (this:int) (p_pointVector:int) (p_circle:int) : ML int =
   let this = alloc this in
   let p_pointVector = alloc p_pointVector in
   let p_circle = alloc p_circle in
     let l_pointVector = alloc !p_pointVector in
     let l_circle = alloc !p_circle in
-    let l_cx = alloc (jm_readInt_2__hOS !this !l_circle (j_SVGAsJSONSimpleLoader__uget_KEY_CX !this)) in
+    let l_cx = alloc (jm_readInt_2__hOS__xJSONObject_String !this !l_circle (j_SVGAsJSONSimpleLoader__uget_KEY_CX !this)) in
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_cy = alloc (jm_readInt_2__hOS !this !l_circle (j_SVGAsJSONSimpleLoader__uget_KEY_CY !this)) in
+      let l_cy = alloc (jm_readInt_2__hOS__xJSONObject_String !this !l_circle (j_SVGAsJSONSimpleLoader__uget_KEY_CY !this)) in
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_radius = alloc (jm_readInt_2__hOS !this !l_circle (j_SVGAsJSONSimpleLoader__uget_KEY_R !this)) in
+        let l_radius = alloc (jm_readInt_2__hOS__xJSONObject_String !this !l_circle (j_SVGAsJSONSimpleLoader__uget_KEY_R !this)) in
         if (!jexc <> 0) then (
           0
         ) else (
           (
             let l_index = alloc 0 in
-            let jfirst_N72506 = alloc true in
+            let jfirst_N73127 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N72506 then (
+                    (if not !jfirst_N73127 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N72506 := false;
+                    jfirst_N73127 := false;
                     (if not (!l_index <= (j_SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS !this)) then (
                       raise JBreak
                     ));
@@ -411,7 +411,7 @@ and j_SVGAsJSONSimpleLoader__m_addCircle_2__pOO (this:int) (p_pointVector:int) (
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_addPoint_3__hOII !this !l_pointVector !l_x !l_y);
+                    jdrop (jm_addPoint_3__hOII__xBasicArrayList_int_int !this !l_pointVector !l_x !l_y);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))
@@ -424,7 +424,7 @@ and j_SVGAsJSONSimpleLoader__m_addCircle_2__pOO (this:int) (p_pointVector:int) (
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_addSeparator_1__hO !this !l_pointVector);
+            jdrop (jm_addSeparator_1__hO__xBasicArrayList !this !l_pointVector);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -434,49 +434,49 @@ and j_SVGAsJSONSimpleLoader__m_addCircle_2__pOO (this:int) (p_pointVector:int) (
         )
       )
     )
-and j_SVGAsJSONSimpleLoader__m_addRectangle_2__pOO (this:int) (p_pointVector:int) (p_rectangle:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject (this:int) (p_pointVector:int) (p_rectangle:int) : ML int =
   let this = alloc this in
   let p_pointVector = alloc p_pointVector in
   let p_rectangle = alloc p_rectangle in
     let l_pointVector = alloc !p_pointVector in
     let l_rectangle = alloc !p_rectangle in
-    let l_x = alloc (jm_readInt_3__hOSI !this !l_rectangle (j_SVGAsJSONSimpleLoader__uget_KEY_X !this) 0) in
+    let l_x = alloc (jm_readInt_3__hOSI__xJSONObject_String_int !this !l_rectangle (j_SVGAsJSONSimpleLoader__uget_KEY_X !this) 0) in
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_y = alloc (jm_readInt_3__hOSI !this !l_rectangle (j_SVGAsJSONSimpleLoader__uget_KEY_Y !this) 0) in
+      let l_y = alloc (jm_readInt_3__hOSI__xJSONObject_String_int !this !l_rectangle (j_SVGAsJSONSimpleLoader__uget_KEY_Y !this) 0) in
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_width = alloc (jm_readInt_2__hOS !this !l_rectangle (jgetf_WIDTH (j_SVGAsJSONSimpleLoader__uget_graphicsStrings !this))) in
+        let l_width = alloc (jm_readInt_2__hOS__xJSONObject_String !this !l_rectangle (jgetf_WIDTH (j_SVGAsJSONSimpleLoader__uget_graphicsStrings !this))) in
         if (!jexc <> 0) then (
           0
         ) else (
-          let l_height = alloc (jm_readInt_2__hOS !this !l_rectangle (jgetf_HEIGHT (j_SVGAsJSONSimpleLoader__uget_graphicsStrings !this))) in
+          let l_height = alloc (jm_readInt_2__hOS__xJSONObject_String !this !l_rectangle (jgetf_HEIGHT (j_SVGAsJSONSimpleLoader__uget_graphicsStrings !this))) in
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_addPoint_3__hOII !this !l_pointVector !l_x !l_y);
+            jdrop (jm_addPoint_3__hOII__xBasicArrayList_int_int !this !l_pointVector !l_x !l_y);
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_addPoint_3__hOII !this !l_pointVector (ji (jw (!l_x + !l_width))) !l_y);
+              jdrop (jm_addPoint_3__hOII__xBasicArrayList_int_int !this !l_pointVector (ji (jw (!l_x + !l_width))) !l_y);
               if (!jexc <> 0) then (
                 0
               ) else (
-                jdrop (jm_addPoint_3__hOII !this !l_pointVector (ji (jw (!l_x + !l_width))) (ji (jw (!l_y + !l_height))));
+                jdrop (jm_addPoint_3__hOII__xBasicArrayList_int_int !this !l_pointVector (ji (jw (!l_x + !l_width))) (ji (jw (!l_y + !l_height))));
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  jdrop (jm_addPoint_3__hOII !this !l_pointVector !l_x (ji (jw (!l_y + !l_height))));
+                  jdrop (jm_addPoint_3__hOII__xBasicArrayList_int_int !this !l_pointVector !l_x (ji (jw (!l_y + !l_height))));
                   if (!jexc <> 0) then (
                     0
                   ) else (
-                    jdrop (jm_addPoint_3__hOII !this !l_pointVector !l_x !l_y);
+                    jdrop (jm_addPoint_3__hOII__xBasicArrayList_int_int !this !l_pointVector !l_x !l_y);
                     if (!jexc <> 0) then (
                       0
                     ) else (
-                      jdrop (jm_addSeparator_1__hO !this !l_pointVector);
+                      jdrop (jm_addSeparator_1__hO__xBasicArrayList !this !l_pointVector);
                       if (!jexc <> 0) then (
                         0
                       ) else (
@@ -491,7 +491,7 @@ and j_SVGAsJSONSimpleLoader__m_addRectangle_2__pOO (this:int) (p_pointVector:int
         )
       )
     )
-and j_SVGAsJSONSimpleLoader__m_addPoint_3__pOII (this:int) (p_pointVector:int) (p_x:int) (p_y:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int (this:int) (p_pointVector:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_pointVector = alloc p_pointVector in
   let p_x = alloc p_x in
@@ -499,23 +499,23 @@ and j_SVGAsJSONSimpleLoader__m_addPoint_3__pOII (this:int) (p_pointVector:int) (
     let l_pointVector = alloc !p_pointVector in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_add_1__hA !l_pointVector (jr_arrayOf [!l_x; !l_y]));
+    jdrop (jm_add_1__hA__xintA !l_pointVector (jr_arrayOf [!l_x; !l_y]));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_SVGAsJSONSimpleLoader__m_addSeparator_1__pO (this:int) (p_pointVector:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList (this:int) (p_pointVector:int) : ML int =
   let this = alloc this in
   let p_pointVector = alloc p_pointVector in
     let l_pointVector = alloc !p_pointVector in
-    jdrop (jm_add_1__hA !l_pointVector (jr_arrayOf [jr_aget (j_SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR !this) 0; jr_aget (j_SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR !this) 1]));
+    jdrop (jm_add_1__hA__xintA !l_pointVector (jr_arrayOf [jr_aget (j_SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR !this) 0; jr_aget (j_SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR !this) 1]));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_SVGAsJSONSimpleLoader__m_readInt_2__pOS (this:int) (p_anyType:int) (p_key:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String (this:int) (p_anyType:int) (p_key:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let p_key = alloc p_key in
@@ -533,11 +533,11 @@ and j_SVGAsJSONSimpleLoader__m_readInt_2__pOS (this:int) (p_anyType:int) (p_key:
           (jres := 0; raise JRet)
         ))
       ));
-      (jm_toInt_2__hOS !this !l_value !l_key)
+      (jm_toInt_2__hOS__xAny_String !this !l_value !l_key)
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_SVGAsJSONSimpleLoader__m_readInt_3__pOSI (this:int) (p_anyType:int) (p_key:int) (p_defaultValue:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int (this:int) (p_anyType:int) (p_key:int) (p_defaultValue:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let p_key = alloc p_key in
@@ -556,7 +556,7 @@ and j_SVGAsJSONSimpleLoader__m_readInt_3__pOSI (this:int) (p_anyType:int) (p_key
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              (jres := (jm_toInt_2__hOS !this !l_value !l_key); raise JRet)
+              (jres := (jm_toInt_2__hOS__xAny_String !this !l_value !l_key); raise JRet)
             ));
             raise JBreak
           );
@@ -579,7 +579,7 @@ and j_SVGAsJSONSimpleLoader__m_readInt_3__pOSI (this:int) (p_anyType:int) (p_key
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_SVGAsJSONSimpleLoader__m_toInt_2__pOS (this:int) (p_value:int) (p_key:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String (this:int) (p_value:int) (p_key:int) : ML int =
   let this = alloc this in
   let p_value = alloc p_value in
   let p_key = alloc p_key in
@@ -589,7 +589,7 @@ and j_SVGAsJSONSimpleLoader__m_toInt_2__pOS (this:int) (p_value:int) (p_key:int)
       (ji (j_Math__s_round_1 (jm_doubleValue_0 !l_value)))
     ) else (
       if jisa (jclass !l_value) jcid_String then (
-        (ji (j_Math__s_round_1 (j_Double__s_parseDouble_1__hO !l_value)))
+        (ji (j_Math__s_round_1 (j_Double__s_parseDouble_1__hO__xString !l_value)))
       ) else (
         jdrop (jthrow (j_IllegalArgumentException__new_1 (jr_concat (j_SVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX !this) !l_key)));
         if (!jexc <> 0) then (
@@ -599,7 +599,7 @@ and j_SVGAsJSONSimpleLoader__m_toInt_2__pOS (this:int) (p_value:int) (p_key:int)
         )
       )
     )
-and j_SVGAsJSONSimpleLoader__m_asObject_2__pOS (this:int) (p_value:int) (p_name:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String (this:int) (p_value:int) (p_name:int) : ML int =
   let this = alloc this in
   let p_value = alloc p_value in
   let p_name = alloc p_name in
@@ -615,7 +615,7 @@ and j_SVGAsJSONSimpleLoader__m_asObject_2__pOS (this:int) (p_value:int) (p_name:
         0
       )
     )
-and j_SVGAsJSONSimpleLoader__m_toPoints_1__pO (this:int) (p_pointVector:int) : ML int =
+and j_SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList (this:int) (p_pointVector:int) : ML int =
   let this = alloc this in
   let p_pointVector = alloc p_pointVector in
     let l_pointVector = alloc !p_pointVector in
@@ -628,15 +628,15 @@ and j_SVGAsJSONSimpleLoader__m_toPoints_1__pO (this:int) (p_pointVector:int) : M
       ) else (
         (
           let l_index = alloc 0 in
-          let jfirst_N75136 = alloc true in
+          let jfirst_N75757 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N75136 then (
+                  (if not !jfirst_N75757 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N75136 := false;
+                  jfirst_N75757 := false;
                   (if not (!l_index < (jm_size_0 !l_pointVector)) then (
                     raise JBreak
                   ));
@@ -677,15 +677,15 @@ and j_SVGAsJSONSimpleLoader__s_main_1__pA (p_args:int) : ML int =
         let l_size = alloc (jr_alen !l_points) in
         (
           let l_index = alloc 0 in
-          let jfirst_N75695 = alloc true in
+          let jfirst_N76316 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N75695 then (
+                  (if not !jfirst_N76316 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N75695 := false;
+                  jfirst_N76316 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -695,15 +695,15 @@ and j_SVGAsJSONSimpleLoader__s_main_1__pA (p_args:int) : ML int =
                   ));
                   (
                     let l_index2 = alloc 0 in
-                    let jfirst_N75761 = alloc true in
+                    let jfirst_N76382 = alloc true in
                     (try (
                       let rec jloop2 () : ML unit =
                         if true then (
                           (
-                            (if not !jfirst_N75761 then (
+                            (if not !jfirst_N76382 then (
                               l_index2 := (ji (jw (!l_index2 + 1)))
                             ));
-                            jfirst_N75761 := false;
+                            jfirst_N76382 := false;
                             (if not (!l_index2 < !l_size2) then (
                               raise JBreak
                             ));

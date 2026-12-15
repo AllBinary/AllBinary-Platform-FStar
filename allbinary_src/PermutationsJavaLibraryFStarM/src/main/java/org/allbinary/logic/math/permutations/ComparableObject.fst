@@ -44,14 +44,14 @@ and j_ComparableObject__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ComparableObject__m_compareTo_1__pO (this:int) (p_anyType:int) : ML int =
+and j_ComparableObject__m_compareTo_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
-    if ((jm_hashCode_1__hO (j_TsUtil__s_getInstance_0 ()) !this) < (jm_hashCode_1__hO (j_TsUtil__s_getInstance_0 ()) !l_anyType)) then (
+    if ((jm_hashCode_1__hO (j_TsUtil__s_getInstance_0 ()) !this) < (jm_hashCode_1__hO__xAny (j_TsUtil__s_getInstance_0 ()) !l_anyType)) then (
       (-1)
     ) else (
-      if ((jm_hashCode_1__hO (j_TsUtil__s_getInstance_0 ()) !this) > (jm_hashCode_1__hO (j_TsUtil__s_getInstance_0 ()) !l_anyType)) then (
+      if ((jm_hashCode_1__hO (j_TsUtil__s_getInstance_0 ()) !this) > (jm_hashCode_1__hO__xAny (j_TsUtil__s_getInstance_0 ()) !l_anyType)) then (
         1
       ) else (
         0

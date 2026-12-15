@@ -78,7 +78,7 @@ and j_InGameOptionsFormFactory__s_getInstance_0 () : ML int =
     (j_InGameOptionsFormFactory__sget_instance ())
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_InGameOptionsFormFactory__m_init_5__pOOSOO (this:int) (p_commandListener:int) (p_initInterface:int) (p_title:int) (p_backgrounBasicColor:int) (p_foregroundBasicColor:int) : ML int =
+and j_InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor (this:int) (p_commandListener:int) (p_initInterface:int) (p_title:int) (p_backgrounBasicColor:int) (p_foregroundBasicColor:int) : ML int =
   let this = alloc this in
   let p_commandListener = alloc p_commandListener in
   let p_initInterface = alloc p_initInterface in

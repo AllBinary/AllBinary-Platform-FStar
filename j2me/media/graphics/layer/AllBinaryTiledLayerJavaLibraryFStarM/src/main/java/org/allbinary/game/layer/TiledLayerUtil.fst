@@ -57,7 +57,7 @@ and j_TiledLayerUtil__new_0 () : ML int =
 and j_TiledLayerUtil__s_getInstance_0 () : ML int =
     jdrop (j_TiledLayerUtil__clinit ());
     (j_TiledLayerUtil__sget_instance ())
-and j_TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII (this:int) (p_terrainTiledLayer:int) (p_x:int) (p_width:int) (p_mapBorderBufferWidth:int) : ML int =
+and j_TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int (this:int) (p_terrainTiledLayer:int) (p_x:int) (p_width:int) (p_mapBorderBufferWidth:int) : ML int =
   let this = alloc this in
   let p_terrainTiledLayer = alloc p_terrainTiledLayer in
   let p_x = alloc p_x in
@@ -80,7 +80,7 @@ and j_TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII (this:int) (p_terrainTiledLay
       ));
       !l_newX
     )
-and j_TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII (this:int) (p_terrainTiledLayer:int) (p_y:int) (p_height:int) (p_mapBorderBufferHeight:int) : ML int =
+and j_TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int (this:int) (p_terrainTiledLayer:int) (p_y:int) (p_height:int) (p_mapBorderBufferHeight:int) : ML int =
   let this = alloc this in
   let p_terrainTiledLayer = alloc p_terrainTiledLayer in
   let p_y = alloc p_y in
@@ -103,7 +103,7 @@ and j_TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII (this:int) (p_terrainTiledLay
       ));
       !l_newY
     )
-and j_TiledLayerUtil__m_keepOnMapX_3__pOII (this:int) (p_terrainTiledLayer:int) (p_x:int) (p_width:int) : ML int =
+and j_TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int (this:int) (p_terrainTiledLayer:int) (p_x:int) (p_width:int) : ML int =
   let this = alloc this in
   let p_terrainTiledLayer = alloc p_terrainTiledLayer in
   let p_x = alloc p_x in
@@ -124,7 +124,7 @@ and j_TiledLayerUtil__m_keepOnMapX_3__pOII (this:int) (p_terrainTiledLayer:int) 
       ));
       !l_newX
     )
-and j_TiledLayerUtil__m_keepOnMapY_3__pOII (this:int) (p_terrainTiledLayer:int) (p_y:int) (p_height:int) : ML int =
+and j_TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int (this:int) (p_terrainTiledLayer:int) (p_y:int) (p_height:int) : ML int =
   let this = alloc this in
   let p_terrainTiledLayer = alloc p_terrainTiledLayer in
   let p_y = alloc p_y in

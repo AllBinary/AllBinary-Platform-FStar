@@ -44,7 +44,7 @@ and j_TouchButtonVisitor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_TouchButtonVisitor__m_process_2__pOS (this:int) (p_touchButtonInput:int) (p_string:int) : ML int =
+and j_TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String (this:int) (p_touchButtonInput:int) (p_string:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
   let p_string = alloc p_string in

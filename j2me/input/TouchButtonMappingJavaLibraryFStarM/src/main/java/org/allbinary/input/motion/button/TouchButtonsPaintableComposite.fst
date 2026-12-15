@@ -103,7 +103,7 @@ and j_TouchButtonsPaintableComposite__new_2 (p_inputMappingInterface:int) (p_bas
     ) else (
       !this
     )
-and j_TouchButtonsPaintableComposite__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -113,7 +113,7 @@ and j_TouchButtonsPaintableComposite__m_onEvent_1__pO (this:int) (p_eventObject:
     ) else (
       0
     )
-and j_TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO (this:int) (p_completeMotionGestureInputEvent:int) : ML int =
+and j_TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent (this:int) (p_completeMotionGestureInputEvent:int) : ML int =
   let this = alloc this in
   let p_completeMotionGestureInputEvent = alloc p_completeMotionGestureInputEvent in
   let jres = alloc 0 in
@@ -163,11 +163,11 @@ and j_TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO 
               (jres := 0; raise JRet)
             ));
             jdrop (j_TouchButtonsPaintableComposite__uset_released !this 0);
-            jdrop (jm_putF_3__hSOS (j_TouchButtonsPaintableComposite__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "GameKey: ")) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_gameKey)) (jr_str " MotionGestureInput: ")) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_motionGestureInput))) !this (j_TouchButtonsPaintableComposite__uget_METHOD_NAME !this));
+            jdrop (jm_putF_3__hSOS (j_TouchButtonsPaintableComposite__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "GameKey: ")) (jm_toString_1__hO__xGameKey (j_StringUtil__s_getInstance_0 ()) !l_gameKey)) (jr_str " MotionGestureInput: ")) (jm_toString_1__hO__xMotionGestureInput (j_StringUtil__s_getInstance_0 ()) !l_motionGestureInput))) !this (j_TouchButtonsPaintableComposite__uget_METHOD_NAME !this));
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_processInputMapping_2__hOO (j_TouchButtonsPaintableComposite__uget_inputMappingInterface !this) !l_gameKey !l_motionGestureInput);
+            jdrop (jm_processInputMapping_2__hOO__xGameKey_MotionGestureInput (j_TouchButtonsPaintableComposite__uget_inputMappingInterface !this) !l_gameKey !l_motionGestureInput);
             (if (!jexc <> 0) then (
               raise JBreak
             ));

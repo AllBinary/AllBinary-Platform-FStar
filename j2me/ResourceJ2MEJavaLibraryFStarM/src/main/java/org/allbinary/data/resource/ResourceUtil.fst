@@ -257,7 +257,7 @@ and j_ResourceUtil__m_getResourceAsStreamAtStart_2__pSI (this:int) (p_resource:i
         )
       )
     )
-and j_ResourceUtil__m_addResource_2__pSO (this:int) (p_resource:int) (p_value:int) : ML int =
+and j_ResourceUtil__m_addResource_2__pSO__xString_Integer (this:int) (p_resource:int) (p_value:int) : ML int =
   let this = alloc this in
   let p_resource = alloc p_resource in
   let p_value = alloc p_value in

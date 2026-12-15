@@ -57,17 +57,17 @@ and j_EnumerationUtil__new_0 () : ML int =
 and j_EnumerationUtil__s_getInstance_0 () : ML int =
     jdrop (j_EnumerationUtil__clinit ());
     (j_EnumerationUtil__sget_instance ())
-and j_EnumerationUtil__m_hasMoreElements_1__pO (this:int) (p_enumeration:int) : ML int =
+and j_EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration (this:int) (p_enumeration:int) : ML int =
   let this = alloc this in
   let p_enumeration = alloc p_enumeration in
     let l_enumeration = alloc !p_enumeration in
     (jm_hasMoreElements_0 !l_enumeration)
-and j_EnumerationUtil__m_nextElement_1__pO (this:int) (p_enumeration:int) : ML int =
+and j_EnumerationUtil__m_nextElement_1__pO__xEnumeration (this:int) (p_enumeration:int) : ML int =
   let this = alloc this in
   let p_enumeration = alloc p_enumeration in
     let l_enumeration = alloc !p_enumeration in
     (jm_nextElement_0 !l_enumeration)
-and j_EnumerationUtil__m_getAsArray_1__pO (this:int) (p_enumeration:int) : ML int =
+and j_EnumerationUtil__m_getAsArray_1__pO__xEnumeration (this:int) (p_enumeration:int) : ML int =
   let this = alloc this in
   let p_enumeration = alloc p_enumeration in
     let l_enumeration = alloc !p_enumeration in
@@ -77,9 +77,9 @@ and j_EnumerationUtil__m_getAsArray_1__pO (this:int) (p_enumeration:int) : ML in
     ) else (
       (try (
         let rec jloop1 () : ML unit =
-          if (jm_hasMoreElements_1__hO !this !l_enumeration <> 0) then (
+          if (jm_hasMoreElements_1__hO__xEnumeration !this !l_enumeration <> 0) then (
             (
-              jdrop (jm_add_1__hO !l_basicArrayList (jm_nextElement_1__hO !this !l_enumeration));
+              jdrop (jm_add_1__hO !l_basicArrayList (jm_nextElement_1__hO__xEnumeration !this !l_enumeration));
               (if (!jexc <> 0) then (
                 raise JBreak
               ))

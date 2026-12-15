@@ -50,11 +50,11 @@ and j_MultipleScrollSelectionFormRectPaintable__new_1 (p_multipleScrollSelection
     ) else (
       !this
     )
-and j_MultipleScrollSelectionFormRectPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_fillRect_1__hO (j_MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm !this) !l_graphics);
+    jdrop (jm_fillRect_1__hO__xGraphics (j_MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (

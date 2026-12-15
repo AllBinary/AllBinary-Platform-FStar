@@ -189,14 +189,14 @@ and j_LicenseServerInitFileUtil__m_write_0 (this:int) : ML int =
         (jres := 0; raise JRet)
       ))
     ));
-    let jsave_N71670 = alloc !jexc in
+    let jsave_N72461 = alloc !jexc in
     jexc := 0;
-    jdrop (jm_close_1__hO (j_StreamUtil__s_getInstance_0 ()) !l_fileOutputStream);
+    jdrop (jm_close_1__hO__xOutputStream (j_StreamUtil__s_getInstance_0 ()) !l_fileOutputStream);
     if (!jexc <> 0) then (
       0
     ) else (
       (if (!jexc = 0) then (
-        jexc := !jsave_N71670
+        jexc := !jsave_N72461
       ));
       if (!jexc <> 0) then (
         0

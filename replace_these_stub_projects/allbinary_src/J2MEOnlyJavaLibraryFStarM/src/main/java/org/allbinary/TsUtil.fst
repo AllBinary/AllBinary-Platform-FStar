@@ -57,12 +57,12 @@ and j_TsUtil__new_0 () : ML int =
 and j_TsUtil__s_getInstance_0 () : ML int =
     jdrop (j_TsUtil__clinit ());
     (j_TsUtil__sget_instance ())
-and j_TsUtil__m_hashCode_1__pO (this:int) (p_anyType:int) : ML int =
+and j_TsUtil__m_hashCode_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
     (jm_hashCode_0 !l_anyType)
-and j_TsUtil__m_waitFor_2__pOL (this:int) (p_any:int) (p_timeoutMillis:int) : ML int =
+and j_TsUtil__m_waitFor_2__pOL__xAny_long (this:int) (p_any:int) (p_timeoutMillis:int) : ML int =
   let this = alloc this in
   let p_any = alloc p_any in
   let p_timeoutMillis = alloc p_timeoutMillis in
@@ -75,7 +75,7 @@ and j_TsUtil__m_waitFor_2__pOL (this:int) (p_any:int) (p_timeoutMillis:int) : ML
     ) else (
       0
     )
-and j_TsUtil__m_getRecord_2__pOI (this:int) (p_anyType:int) (p_recordId:int) : ML int =
+and j_TsUtil__m_getRecord_2__pOI__xAny_int (this:int) (p_anyType:int) (p_recordId:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let p_recordId = alloc p_recordId in
@@ -87,7 +87,7 @@ and j_TsUtil__m_getRecord_2__pOI (this:int) (p_anyType:int) (p_recordId:int) : M
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_getRecord_3__hIAI !l_recordStore !l_recordId !l_data 0);
+      jdrop (jm_getRecord_3__hIAI__xint_byteA_int !l_recordStore !l_recordId !l_data 0);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -108,13 +108,13 @@ and j_TsUtil__m_equalIgnoreCase_2__pSS (this:int) (p_a:int) (p_b:int) : ML int =
     let l_a = alloc !p_a in
     let l_b = alloc !p_b in
     (jm_equalsIgnoreCase_1__hS !l_a !l_b)
-and j_TsUtil__m_equalsNotstring_2__pOO (this:int) (p_anyType:int) (p_object2:int) : ML int =
+and j_TsUtil__m_equalsNotstring_2__pOO__xAny_Any (this:int) (p_anyType:int) (p_object2:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let p_object2 = alloc p_object2 in
     let l_anyType = alloc !p_anyType in
     let l_object2 = alloc !p_object2 in
-    (jm_equals_1__hO !l_anyType !l_object2)
+    (jm_equals_1__hO__xAny !l_anyType !l_object2)
 and j_TsUtil__m_toNumberFromChar_1__pC (this:int) (p_value:int) : ML int =
   let this = alloc this in
   let p_value = alloc p_value in
@@ -130,7 +130,7 @@ and j_TsUtil__m_getByteArray_1__pS (this:int) (p_string:int) : ML int =
   let p_string = alloc p_string in
     let l_string = alloc !p_string in
     (jm_getBytes_0 !l_string)
-and j_TsUtil__m_isItemListener_1__pO (this:int) (p_owner:int) : ML int =
+and j_TsUtil__m_isItemListener_1__pO__xDisplayable (this:int) (p_owner:int) : ML int =
   let this = alloc this in
   let p_owner = alloc p_owner in
     let l_owner = alloc !p_owner in
@@ -139,7 +139,7 @@ and j_TsUtil__m_isItemListener_1__pO (this:int) (p_owner:int) : ML int =
     ) else (
       0
     )
-and j_TsUtil__m_printAvailableMethods_1__pO (this:int) (p_anyType:int) : ML int =
+and j_TsUtil__m_printAvailableMethods_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in

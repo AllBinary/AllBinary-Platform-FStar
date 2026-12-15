@@ -61,7 +61,7 @@ and j_OpenGLOptions__m_init_0 (this:int) : ML int =
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_add_2__hSO (j_GameFeatureChoiceGroups__s_getMultipleInstance_0 ()) (jr_str "OpenGL (Complete Restart)") !l_openGLMultipleList);
+        jdrop (jm_add_2__hSO__xString_BasicArrayList (j_GameFeatureChoiceGroups__s_getMultipleInstance_0 ()) (jr_str "OpenGL (Complete Restart)") !l_openGLMultipleList);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -77,7 +77,7 @@ and j_OpenGLOptions__m_init_0 (this:int) : ML int =
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_add_2__hSO (j_GameFeatureChoiceGroups__s_getExclusiveInstance_0 ()) (jr_str "OpenGL Version Selector") !l_openGLVersionSelectorMultipleList);
+        jdrop (jm_add_2__hSO__xString_BasicArrayList (j_GameFeatureChoiceGroups__s_getExclusiveInstance_0 ()) (jr_str "OpenGL Version Selector") !l_openGLVersionSelectorMultipleList);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -93,7 +93,7 @@ and j_OpenGLOptions__m_init_0 (this:int) : ML int =
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_add_2__hSO (j_GameFeatureChoiceGroups__s_getExclusiveInstance_0 ()) (jr_str "OpenGL Image Color RGBA") !l_openGLImageColorMultipleList);
+        jdrop (jm_add_2__hSO__xString_BasicArrayList (j_GameFeatureChoiceGroups__s_getExclusiveInstance_0 ()) (jr_str "OpenGL Image Color RGBA") !l_openGLImageColorMultipleList);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))

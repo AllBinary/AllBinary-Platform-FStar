@@ -58,21 +58,21 @@ and j_GameInputProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GameInputProcessor__m_processEvent_2__pOO (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_allbinaryLayerManager = alloc !p_allbinaryLayerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_GameInputProcessor__m_processReleasedEvent_2__pOO (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_allbinaryLayerManager = alloc !p_allbinaryLayerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_GameInputProcessor__m_processAnalog_3__pOOI (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) (p_analogValue:int) : ML int =
+and j_GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) (p_analogValue:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
@@ -81,14 +81,14 @@ and j_GameInputProcessor__m_processAnalog_3__pOOI (this:int) (p_allbinaryLayerMa
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     let l_analogValue = alloc !p_analogValue in
     0
-and j_GameInputProcessor__m_process_2__pOO (this:int) (p_allbinaryLayerManager:int) (p_keyAsInteger:int) : ML int =
+and j_GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer (this:int) (p_allbinaryLayerManager:int) (p_keyAsInteger:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_keyAsInteger = alloc p_keyAsInteger in
     let l_allbinaryLayerManager = alloc !p_allbinaryLayerManager in
     let l_keyAsInteger = alloc !p_keyAsInteger in
     0
-and j_GameInputProcessor__m_processReleased_2__pOO (this:int) (p_allbinaryLayerManager:int) (p_keyAsInteger:int) : ML int =
+and j_GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer (this:int) (p_allbinaryLayerManager:int) (p_keyAsInteger:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_keyAsInteger = alloc p_keyAsInteger in

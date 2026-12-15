@@ -151,7 +151,7 @@ and j_InputMappingHelpPaintable__new_3 (p_gameInputMappingArray:int) (p_backgrou
     ) else (
       !this
     )
-and j_InputMappingHelpPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -220,7 +220,7 @@ and j_InputMappingHelpPaintable__m_updateMeasurement_1__pO (this:int) (p_graphic
                                   (if (!jexc <> 0) then (
                                     raise JBreak
                                   ));
-                                  l_keyMappings := (jm_get_1__hO !this !l_list);
+                                  l_keyMappings := (jm_get_1__hO__xBasicArrayList !this !l_list);
                                   (if (!jexc <> 0) then (
                                     raise JBreak
                                   ));
@@ -335,7 +335,7 @@ and j_InputMappingHelpPaintable__m_updateMeasurement_1__pO (this:int) (p_graphic
                           0
                         ) else (
                           jdrop (j_InputMappingHelpPaintable__uset_updateMyFontProperties !this !l_updateMyFontProperties);
-                          jdrop (j_HelpPaintable__m_updateMeasurement_1__hO !this !l_graphics);
+                          jdrop (j_HelpPaintable__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
                           if (!jexc <> 0) then (
                             0
                           ) else (
@@ -352,7 +352,7 @@ and j_InputMappingHelpPaintable__m_updateMeasurement_1__pO (this:int) (p_graphic
         )
       )
     )
-and j_InputMappingHelpPaintable__m_update_2__pOO (this:int) (p_selectedGameKey:int) (p_selectedInput:int) : ML int =
+and j_InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input (this:int) (p_selectedGameKey:int) (p_selectedInput:int) : ML int =
   let this = alloc this in
   let p_selectedGameKey = alloc p_selectedGameKey in
   let p_selectedInput = alloc p_selectedInput in
@@ -362,7 +362,7 @@ and j_InputMappingHelpPaintable__m_update_2__pOO (this:int) (p_selectedGameKey:i
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_putF_3__hSOS (j_InputMappingHelpPaintable__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS !l_stringMaker (jgetf_START_LABEL (j_CommonLabels__s_getInstance_0 ()))) (jr_str "selected GameKey: ")) (jm_toString_1__hO (j_InputMappingHelpPaintable__uget_stringUtil !this) !l_selectedGameKey)) (jr_str " Input: ")) (jm_toString_1__hO (j_InputMappingHelpPaintable__uget_stringUtil !this) !l_selectedInput))) !this (jgetf_UPDATE (j_InputMappingHelpPaintable__uget_commonStrings !this)));
+      jdrop (jm_putF_3__hSOS (j_InputMappingHelpPaintable__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS !l_stringMaker (jgetf_START_LABEL (j_CommonLabels__s_getInstance_0 ()))) (jr_str "selected GameKey: ")) (jm_toString_1__hO__xGameKey (j_InputMappingHelpPaintable__uget_stringUtil !this) !l_selectedGameKey)) (jr_str " Input: ")) (jm_toString_1__hO__xInput (j_InputMappingHelpPaintable__uget_stringUtil !this) !l_selectedInput))) !this (jgetf_UPDATE (j_InputMappingHelpPaintable__uget_commonStrings !this)));
       if (!jexc <> 0) then (
         0
       ) else (
@@ -412,7 +412,7 @@ and j_InputMappingHelpPaintable__m_update_2__pOO (this:int) (p_selectedGameKey:i
                             (if (!jexc <> 0) then (
                               raise JBreak
                             ));
-                            l_list := (jm_getMappedInput_1__hO (jm_getInputMapping_0 !l_gameKeyMapping) !l_gameKey);
+                            l_list := (jm_getMappedInput_1__hO__xGameKey (jm_getInputMapping_0 !l_gameKeyMapping) !l_gameKey);
                             (if (!jexc <> 0) then (
                               raise JBreak
                             ));
@@ -456,7 +456,7 @@ and j_InputMappingHelpPaintable__m_update_2__pOO (this:int) (p_selectedGameKey:i
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ));
-                              jdrop (jm_putF_3__hSOS (j_InputMappingHelpPaintable__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS !l_stringMaker (jr_str "Found: selected GameKey: ")) (jm_toString_1__hO (j_InputMappingHelpPaintable__uget_stringUtil !this) !l_selectedGameKey))) !this (jgetf_UPDATE (j_InputMappingHelpPaintable__uget_commonStrings !this)));
+                              jdrop (jm_putF_3__hSOS (j_InputMappingHelpPaintable__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS !l_stringMaker (jr_str "Found: selected GameKey: ")) (jm_toString_1__hO__xGameKey (j_InputMappingHelpPaintable__uget_stringUtil !this) !l_selectedGameKey))) !this (jgetf_UPDATE (j_InputMappingHelpPaintable__uget_commonStrings !this)));
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ));
@@ -464,7 +464,7 @@ and j_InputMappingHelpPaintable__m_update_2__pOO (this:int) (p_selectedGameKey:i
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ));
-                              let l_indexOfSelectedInput = alloc (jm_indexOf_1__hO !l_list !l_selectedInput) in
+                              let l_indexOfSelectedInput = alloc (jm_indexOf_1__hO__xInput !l_list !l_selectedInput) in
                               (if (!jexc <> 0) then (
                                 raise JBreak
                               ));
@@ -473,7 +473,7 @@ and j_InputMappingHelpPaintable__m_update_2__pOO (this:int) (p_selectedGameKey:i
                                 (if (!jexc <> 0) then (
                                   raise JBreak
                                 ));
-                                jdrop (jm_putF_3__hSOS (j_InputMappingHelpPaintable__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS !l_stringMaker (jr_str "Found: selected Input: ")) (jm_toString_1__hO (j_InputMappingHelpPaintable__uget_stringUtil !this) !l_selectedInput))) !this (jgetf_UPDATE (j_InputMappingHelpPaintable__uget_commonStrings !this)));
+                                jdrop (jm_putF_3__hSOS (j_InputMappingHelpPaintable__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS !l_stringMaker (jr_str "Found: selected Input: ")) (jm_toString_1__hO__xInput (j_InputMappingHelpPaintable__uget_stringUtil !this) !l_selectedInput))) !this (jgetf_UPDATE (j_InputMappingHelpPaintable__uget_commonStrings !this)));
                                 (if (!jexc <> 0) then (
                                   raise JBreak
                                 ));
@@ -508,7 +508,7 @@ and j_InputMappingHelpPaintable__m_update_2__pOO (this:int) (p_selectedGameKey:i
                     jdrop (j_InputMappingHelpPaintable__uset_keyMappingArray !this !l_keyMappingArray);
                     jdrop (j_InputMappingHelpPaintable__uset_actionBasicColor !this !l_actionBasicColor);
                     jdrop (j_InputMappingHelpPaintable__uset_inputBasicColorArray !this !l_inputBasicColorArray);
-                    jdrop (j_HelpPaintable__m_setInputInfoP_1__hA !this !l_keyInfo);
+                    jdrop (j_HelpPaintable__m_setInputInfoP_1__hA__xStringA !this !l_keyInfo);
                     if (!jexc <> 0) then (
                       0
                     ) else (
@@ -523,7 +523,7 @@ and j_InputMappingHelpPaintable__m_update_2__pOO (this:int) (p_selectedGameKey:i
         )
       )
     )
-and j_InputMappingHelpPaintable__m_get_1__pO (this:int) (p_keyList:int) : ML int =
+and j_InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList (this:int) (p_keyList:int) : ML int =
   let this = alloc this in
   let p_keyList = alloc p_keyList in
     let l_keyList = alloc !p_keyList in
@@ -591,11 +591,11 @@ and j_InputMappingHelpPaintable__m_get_1__pO (this:int) (p_keyList:int) : ML int
         )
       )
     )
-and j_InputMappingHelpPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_InputMappingHelpPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_InputMappingHelpPaintable__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_InputMappingHelpPaintable__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (

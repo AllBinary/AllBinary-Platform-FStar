@@ -82,7 +82,7 @@ and j_MotionGestureEvent__init_3 (this:int) (p_source:int) (p_id:int) (p_motionG
     ) else (
       jdrop (j_MotionGestureEvent__initFields !this);
       jdrop (j_MotionGestureEvent__uset_id !this !l_id);
-      jdrop (jm_setMotionGesture_1__hO !this !l_motionGesture);
+      jdrop (jm_setMotionGesture_1__hO__xMotionGestureInput !this !l_motionGesture);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -104,7 +104,7 @@ and j_MotionGestureEvent__new_3 (p_source:int) (p_id:int) (p_motionGesture:int) 
 and j_MotionGestureEvent__m_getMotionGesture_0 (this:int) : ML int =
   let this = alloc this in
     (j_MotionGestureEvent__uget_motionGesture !this)
-and j_MotionGestureEvent__m_setMotionGesture_1__pO (this:int) (p_motionGesture:int) : ML int =
+and j_MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput (this:int) (p_motionGesture:int) : ML int =
   let this = alloc this in
   let p_motionGesture = alloc p_motionGesture in
     let l_motionGesture = alloc !p_motionGesture in
@@ -113,7 +113,7 @@ and j_MotionGestureEvent__m_setMotionGesture_1__pO (this:int) (p_motionGesture:i
 and j_MotionGestureEvent__m_getPreviousPoint_0 (this:int) : ML int =
   let this = alloc this in
     (j_MotionGestureEvent__uget_previousPoint !this)
-and j_MotionGestureEvent__m_setPreviousPoint_1__pO (this:int) (p_previousPoint:int) : ML int =
+and j_MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint (this:int) (p_previousPoint:int) : ML int =
   let this = alloc this in
   let p_previousPoint = alloc p_previousPoint in
     let l_previousPoint = alloc !p_previousPoint in
@@ -122,7 +122,7 @@ and j_MotionGestureEvent__m_setPreviousPoint_1__pO (this:int) (p_previousPoint:i
 and j_MotionGestureEvent__m_getCurrentPoint_0 (this:int) : ML int =
   let this = alloc this in
     (j_MotionGestureEvent__uget_currentPoint !this)
-and j_MotionGestureEvent__m_setCurrentPoint_1__pO (this:int) (p_currentPoint:int) : ML int =
+and j_MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint (this:int) (p_currentPoint:int) : ML int =
   let this = alloc this in
   let p_currentPoint = alloc p_currentPoint in
     let l_currentPoint = alloc !p_currentPoint in

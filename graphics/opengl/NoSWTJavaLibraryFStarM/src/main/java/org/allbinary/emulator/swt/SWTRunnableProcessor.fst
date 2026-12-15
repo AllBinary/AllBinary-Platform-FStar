@@ -57,7 +57,7 @@ and j_SWTRunnableProcessor__new_0 () : ML int =
 and j_SWTRunnableProcessor__s_getInstance_0 () : ML int =
     jdrop (j_SWTRunnableProcessor__clinit ());
     (j_SWTRunnableProcessor__sget_instanceR ())
-and j_SWTRunnableProcessor__m_process_1__pO (this:int) (p_display:int) : ML int =
+and j_SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay (this:int) (p_display:int) : ML int =
   let this = alloc this in
   let p_display = alloc p_display in
     let l_display = alloc !p_display in

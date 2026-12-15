@@ -94,12 +94,12 @@ and j_ImageCopyUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ImageCopyUtil__m_createImageForRotation_1__pO (this:int) (p_originalImage:int) : ML int =
+and j_ImageCopyUtil__m_createImageForRotation_1__pO__xImage (this:int) (p_originalImage:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
     let l_originalImage = alloc !p_originalImage in
-    (jm_createImage_1__hO !this !l_originalImage)
-and j_ImageCopyUtil__m_createImage_1__pO (this:int) (p_originalImage:int) : ML int =
+    (jm_createImage_1__hO__xImage !this !l_originalImage)
+and j_ImageCopyUtil__m_createImage_1__pO__xImage (this:int) (p_originalImage:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
     let l_originalImage = alloc !p_originalImage in
@@ -116,7 +116,7 @@ and j_ImageCopyUtil__m_createImage_1__pO (this:int) (p_originalImage:int) : ML i
         0
       ) else (
         if (jm_isMutable_0 !l_image <> 0) then (
-          jdrop (jm_drawImage_4__hOIII (jm_getGraphics_0 !l_image) !l_originalImage 0 0 (j_ImageCopyUtil__uget_anchor !this));
+          jdrop (jm_drawImage_4__hOIII__xImage_int_int_int (jm_getGraphics_0 !l_image) !l_originalImage 0 0 (j_ImageCopyUtil__uget_anchor !this));
           if (!jexc <> 0) then (
             0
           ) else (
@@ -132,7 +132,7 @@ and j_ImageCopyUtil__m_createImage_1__pO (this:int) (p_originalImage:int) : ML i
         )
       )
     )
-and j_ImageCopyUtil__m_createImageScale_3__pODZ (this:int) (p_originalImage:int) (p_canvasScale:int) (p_resize:int) : ML int =
+and j_ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean (this:int) (p_originalImage:int) (p_canvasScale:int) (p_resize:int) : ML int =
   let this = alloc this in
   let p_originalImage = alloc p_originalImage in
   let p_canvasScale = alloc p_canvasScale in
@@ -181,7 +181,7 @@ and j_ImageCopyUtil__m_createImageScale_3__pODZ (this:int) (p_originalImage:int)
                   if (!jexc <> 0) then (
                     0
                   ) else (
-                    jdrop (jm_drawImage_4__hOIII !l_graphics !l_originalImage !l_halfWidthDelta !l_halfHeightDelta (j_ImageCopyUtil__uget_anchor !this));
+                    jdrop (jm_drawImage_4__hOIII__xImage_int_int_int !l_graphics !l_originalImage !l_halfWidthDelta !l_halfHeightDelta (j_ImageCopyUtil__uget_anchor !this));
                     if (!jexc <> 0) then (
                       0
                     ) else (

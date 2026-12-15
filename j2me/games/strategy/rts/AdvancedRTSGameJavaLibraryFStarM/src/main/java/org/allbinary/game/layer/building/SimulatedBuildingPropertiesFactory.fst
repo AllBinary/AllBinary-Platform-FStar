@@ -57,12 +57,12 @@ and j_SimulatedBuildingPropertiesFactory__new_0 () : ML int =
 and j_SimulatedBuildingPropertiesFactory__s_getInstance_0 () : ML int =
     jdrop (j_SimulatedBuildingPropertiesFactory__clinit ());
     (j_SimulatedBuildingPropertiesFactory__sget_instanceC ())
-and j_SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO (this:int) (p_buildingLayer:int) : ML int =
+and j_SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer (this:int) (p_buildingLayer:int) : ML int =
   let this = alloc this in
   let p_buildingLayer = alloc p_buildingLayer in
     let l_buildingLayer = alloc !p_buildingLayer in
     0
-and j_SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO (this:int) (p_buildingLayer:int) : ML int =
+and j_SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer (this:int) (p_buildingLayer:int) : ML int =
   let this = alloc this in
   let p_buildingLayer = alloc p_buildingLayer in
     let l_buildingLayer = alloc !p_buildingLayer in
@@ -73,7 +73,7 @@ and j_SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO (this:int) (
       jdrop (j_SimulatedBuildingPropertiesFactory__uset_damageFloatersPaintableInterface !this !l_damageFloaters);
       !l_damageFloaters
     )
-and j_SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO (this:int) (p_buildingLayer:int) : ML int =
+and j_SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer (this:int) (p_buildingLayer:int) : ML int =
   let this = alloc this in
   let p_buildingLayer = alloc p_buildingLayer in
     let l_buildingLayer = alloc !p_buildingLayer in
@@ -81,7 +81,7 @@ and j_SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO (this:int) (p_bui
 and j_SimulatedBuildingPropertiesFactory__m_getHashtable_0 (this:int) : ML int =
   let this = alloc this in
     (jgetf_NULL_TABLE (j_StdUtil__s_getInstance_0 ()))
-and j_SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO (this:int) (p_buildingLayer:int) : ML int =
+and j_SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer (this:int) (p_buildingLayer:int) : ML int =
   let this = alloc this in
   let p_buildingLayer = alloc p_buildingLayer in
     let l_buildingLayer = alloc !p_buildingLayer in

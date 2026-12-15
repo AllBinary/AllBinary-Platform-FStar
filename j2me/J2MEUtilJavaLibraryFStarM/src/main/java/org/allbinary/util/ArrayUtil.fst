@@ -49,14 +49,14 @@ and j_ArrayUtil__new_0 () : ML int =
 and j_ArrayUtil__s_getInstance_0 () : ML int =
     jdrop (j_ArrayUtil__clinit ());
     (j_ArrayUtil__sget_instance ())
-and j_ArrayUtil__m_copyOf_2__pAI (this:int) (p_original:int) (p_newLength:int) : ML int =
+and j_ArrayUtil__m_copyOf_2__pAI__xAnyA_int (this:int) (p_original:int) (p_newLength:int) : ML int =
   let this = alloc this in
   let p_original = alloc p_original in
   let p_newLength = alloc p_newLength in
     let l_original = alloc !p_original in
     let l_newLength = alloc !p_newLength in
     (jm_copyOfType_3__hAIU !this !l_original !l_newLength (jr_classNameOf !l_original))
-and j_ArrayUtil__m_copyOfType_3__pAIO (this:int) (p_original:int) (p_newLength:int) (p_newType:int) : ML int =
+and j_ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class (this:int) (p_original:int) (p_newLength:int) (p_newType:int) : ML int =
   let this = alloc this in
   let p_original = alloc p_original in
   let p_newLength = alloc p_newLength in
@@ -75,7 +75,7 @@ and j_ArrayUtil__m_copyOfType_3__pAIO (this:int) (p_original:int) (p_newLength:i
         !l_copy
       )
     )
-and j_ArrayUtil__m_copyOfbyte_2__pAI (this:int) (p_original:int) (p_newLength:int) : ML int =
+and j_ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int (this:int) (p_original:int) (p_newLength:int) : ML int =
   let this = alloc this in
   let p_original = alloc p_original in
   let p_newLength = alloc p_newLength in
@@ -92,7 +92,7 @@ and j_ArrayUtil__m_copyOfbyte_2__pAI (this:int) (p_original:int) (p_newLength:in
         !l_copy
       )
     )
-and j_ArrayUtil__m_copyOfshort_2__pAI (this:int) (p_original:int) (p_newLength:int) : ML int =
+and j_ArrayUtil__m_copyOfshort_2__pAI__xshortA_int (this:int) (p_original:int) (p_newLength:int) : ML int =
   let this = alloc this in
   let p_original = alloc p_original in
   let p_newLength = alloc p_newLength in
@@ -109,7 +109,7 @@ and j_ArrayUtil__m_copyOfshort_2__pAI (this:int) (p_original:int) (p_newLength:i
         !l_copy
       )
     )
-and j_ArrayUtil__m_copyOfint_2__pAI (this:int) (p_original:int) (p_newLength:int) : ML int =
+and j_ArrayUtil__m_copyOfint_2__pAI__xintA_int (this:int) (p_original:int) (p_newLength:int) : ML int =
   let this = alloc this in
   let p_original = alloc p_original in
   let p_newLength = alloc p_newLength in
@@ -126,7 +126,7 @@ and j_ArrayUtil__m_copyOfint_2__pAI (this:int) (p_original:int) (p_newLength:int
         !l_copy
       )
     )
-and j_ArrayUtil__m_copyOflong_2__pAI (this:int) (p_original:int) (p_newLength:int) : ML int =
+and j_ArrayUtil__m_copyOflong_2__pAI__xlongA_int (this:int) (p_original:int) (p_newLength:int) : ML int =
   let this = alloc this in
   let p_original = alloc p_original in
   let p_newLength = alloc p_newLength in
@@ -143,7 +143,7 @@ and j_ArrayUtil__m_copyOflong_2__pAI (this:int) (p_original:int) (p_newLength:in
         !l_copy
       )
     )
-and j_ArrayUtil__m_copyOfchar_2__pAI (this:int) (p_original:int) (p_newLength:int) : ML int =
+and j_ArrayUtil__m_copyOfchar_2__pAI__xcharA_int (this:int) (p_original:int) (p_newLength:int) : ML int =
   let this = alloc this in
   let p_original = alloc p_original in
   let p_newLength = alloc p_newLength in
@@ -160,7 +160,7 @@ and j_ArrayUtil__m_copyOfchar_2__pAI (this:int) (p_original:int) (p_newLength:in
         !l_copy
       )
     )
-and j_ArrayUtil__m_copyOffloat_2__pAI (this:int) (p_original:int) (p_newLength:int) : ML int =
+and j_ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int (this:int) (p_original:int) (p_newLength:int) : ML int =
   let this = alloc this in
   let p_original = alloc p_original in
   let p_newLength = alloc p_newLength in
@@ -177,7 +177,7 @@ and j_ArrayUtil__m_copyOffloat_2__pAI (this:int) (p_original:int) (p_newLength:i
         !l_copy
       )
     )
-and j_ArrayUtil__m_copyOfdouble_2__pAI (this:int) (p_original:int) (p_newLength:int) : ML int =
+and j_ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int (this:int) (p_original:int) (p_newLength:int) : ML int =
   let this = alloc this in
   let p_original = alloc p_original in
   let p_newLength = alloc p_newLength in
@@ -194,7 +194,7 @@ and j_ArrayUtil__m_copyOfdouble_2__pAI (this:int) (p_original:int) (p_newLength:
         !l_copy
       )
     )
-and j_ArrayUtil__m_copyOfboolean_2__pAI (this:int) (p_original:int) (p_newLength:int) : ML int =
+and j_ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int (this:int) (p_original:int) (p_newLength:int) : ML int =
   let this = alloc this in
   let p_original = alloc p_original in
   let p_newLength = alloc p_newLength in
@@ -211,7 +211,7 @@ and j_ArrayUtil__m_copyOfboolean_2__pAI (this:int) (p_original:int) (p_newLength
         !l_copy
       )
     )
-and j_ArrayUtil__m_reverse_1__pA (this:int) (p_intArray:int) : ML int =
+and j_ArrayUtil__m_reverse_1__pA__xintA (this:int) (p_intArray:int) : ML int =
   let this = alloc this in
   let p_intArray = alloc p_intArray in
     let l_intArray = alloc !p_intArray in
@@ -255,7 +255,7 @@ and j_ArrayUtil__m_reverse_1__pA (this:int) (p_intArray:int) : ML int =
     ) else (
       0
     )
-and j_ArrayUtil__m_flip_3__pAII (this:int) (p_intArray:int) (p_width:int) (p_height:int) : ML int =
+and j_ArrayUtil__m_flip_3__pAII__xintA_int_int (this:int) (p_intArray:int) (p_width:int) (p_height:int) : ML int =
   let this = alloc this in
   let p_intArray = alloc p_intArray in
   let p_width = alloc p_width in
@@ -329,7 +329,7 @@ and j_ArrayUtil__m_flip_3__pAII (this:int) (p_intArray:int) (p_width:int) (p_hei
     ) else (
       0
     )
-and j_ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA (this:int) (p_twoDimensionalIntArray:int) : ML int =
+and j_ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA (this:int) (p_twoDimensionalIntArray:int) : ML int =
   let this = alloc this in
   let p_twoDimensionalIntArray = alloc p_twoDimensionalIntArray in
     let l_twoDimensionalIntArray = alloc !p_twoDimensionalIntArray in
@@ -417,7 +417,7 @@ and j_ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA (this:int) (p_twoDimensi
         )
       )
     )
-and j_ArrayUtil__m_toStringFromObjectArray_1__pA (this:int) (p_objectArray:int) : ML int =
+and j_ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA (this:int) (p_objectArray:int) : ML int =
   let this = alloc this in
   let p_objectArray = alloc p_objectArray in
     let l_objectArray = alloc !p_objectArray in
@@ -464,7 +464,7 @@ and j_ArrayUtil__m_toStringFromObjectArray_1__pA (this:int) (p_objectArray:int) 
         )
       )
     )
-and j_ArrayUtil__m_toStringFromByteArray_1__pA (this:int) (p_byteArray:int) : ML int =
+and j_ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA (this:int) (p_byteArray:int) : ML int =
   let this = alloc this in
   let p_byteArray = alloc p_byteArray in
     let l_byteArray = alloc !p_byteArray in

@@ -80,7 +80,7 @@ and j_ImageAnimationFactory__m_getInstance_1__pI (this:int) (p_instanceId:int) :
       if (!jexc <> 0) then (
         0
       ) else (
-        l_scaledImage := (jm_addImage_1__hO !l_openGLUtil !l_scaledImage);
+        l_scaledImage := (jm_addImage_1__hO__xImage !l_openGLUtil !l_scaledImage);
         if (!jexc <> 0) then (
           0
         ) else (

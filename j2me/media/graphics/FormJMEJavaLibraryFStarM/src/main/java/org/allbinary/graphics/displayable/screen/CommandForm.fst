@@ -131,7 +131,7 @@ and j_CommandForm__new_4 (p_commandListener:int) (p_formTitle:int) (p_backgrounB
     ) else (
       !this
     )
-and j_CommandForm__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_CommandForm__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -163,15 +163,15 @@ and j_CommandForm__m_update_0 (this:int) : ML int =
 and j_CommandForm__m_getSourceId_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_CommandForm__m_addCommand_1__pO (this:int) (p_command:int) : ML int =
+and j_CommandForm__m_addCommand_1__pO__xCommand (this:int) (p_command:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
     let l_command = alloc !p_command in
-    jdrop (jm_push_1__hO (j_CommandForm__uget_commandStack !this) !l_command);
+    jdrop (jm_push_1__hO__xCommand (j_CommandForm__uget_commandStack !this) !l_command);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_Form__m_addCommand_1__hO !this !l_command);
+      jdrop (j_Form__m_addCommand_1__hO__xCommand !this !l_command);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -186,19 +186,19 @@ and j_CommandForm__m_removeAllCommands_0 (this:int) : ML int =
     ) else (
       (
         let l_index = alloc 0 in
-        let jfirst_N77903 = alloc true in
+        let jfirst_N78666 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N77903 then (
+                (if not !jfirst_N78666 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N77903 := false;
+                jfirst_N78666 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
-                jdrop (j_Form__m_removeCommand_1__hO !this (jm_pop_0 (j_CommandForm__uget_commandStack !this)));
+                jdrop (j_Form__m_removeCommand_1__hO__xCommand !this (jm_pop_0 (j_CommandForm__uget_commandStack !this)));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

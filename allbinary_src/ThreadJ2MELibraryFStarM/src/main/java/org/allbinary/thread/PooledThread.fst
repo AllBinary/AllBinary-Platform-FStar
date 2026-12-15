@@ -95,7 +95,7 @@ and j_PooledThread__m_run_0 (this:int) : ML int =
                         raise JBreak
                       ));
                       jdrop (jsetf_runningTask (j_PooledThread__uget_threadPool !this) 1);
-                      jdrop (jm_startTask_1__hO (j_PooledThread__uget_threadPool !this) !l_task2);
+                      jdrop (jm_startTask_1__hO__xRunnable (j_PooledThread__uget_threadPool !this) !l_task2);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -132,7 +132,7 @@ and j_PooledThread__m_run_0 (this:int) : ML int =
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_completedTask_1__hO (j_PooledThread__uget_threadPool !this) !l_task2);
+                      jdrop (jm_completedTask_1__hO__xRunnable (j_PooledThread__uget_threadPool !this) !l_task2);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -150,7 +150,7 @@ and j_PooledThread__m_run_0 (this:int) : ML int =
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_put_4__hSOSU !l_logUtil (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_EXCEPTION_LABEL (j_PooledThread__uget_commonStrings !this))) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_task2))) !this (jgetf_RUN (j_PooledThread__uget_commonStrings !this)) !l_e);
+                jdrop (jm_put_4__hSOSU !l_logUtil (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_EXCEPTION_LABEL (j_PooledThread__uget_commonStrings !this))) (jm_toString_1__hO__xRunnable (j_StringUtil__s_getInstance_0 ()) !l_task2))) !this (jgetf_RUN (j_PooledThread__uget_commonStrings !this)) !l_e);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

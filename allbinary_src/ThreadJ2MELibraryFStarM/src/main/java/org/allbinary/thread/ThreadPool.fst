@@ -171,7 +171,7 @@ and j_ThreadPool__m_runAPriorityTask_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_ThreadPool__m_runTaskWithPriority_1__pO (this:int) (p_task:int) : ML int =
+and j_ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable (this:int) (p_task:int) : ML int =
   let this = alloc this in
   let p_task = alloc p_task in
   let jres = alloc 0 in
@@ -222,16 +222,16 @@ and j_ThreadPool__m_runTaskWithPriority_1__pO (this:int) (p_task:int) : ML int =
         (jres := 0; raise JRet)
       ));
       (if (!l_lowerPriorityRunnable = (jgetf_NULL_PRIORITY_RUNNABLE (j_ThreadPool__uget_threadObjectUtil !this))) then (
-        jdrop (jm_add_1__hO (j_ThreadPool__uget_taskQueue !this) !l_task);
+        jdrop (jm_add_1__hO__xPriorityRunnable (j_ThreadPool__uget_taskQueue !this) !l_task);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
       ) else (
-        let l_index = alloc (jm_indexOf_1__hO (j_ThreadPool__uget_taskQueue !this) !l_lowerPriorityRunnable) in
+        let l_index = alloc (jm_indexOf_1__hO__xPriorityRunnable (j_ThreadPool__uget_taskQueue !this) !l_lowerPriorityRunnable) in
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_addAt_2__hIO (j_ThreadPool__uget_taskQueue !this) !l_index !l_task);
+        jdrop (jm_addAt_2__hIO__xint_PriorityRunnable (j_ThreadPool__uget_taskQueue !this) !l_index !l_task);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -244,7 +244,7 @@ and j_ThreadPool__m_runTaskWithPriority_1__pO (this:int) (p_task:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ThreadPool__m_runTask_1__pO (this:int) (p_task:int) : ML int =
+and j_ThreadPool__m_runTask_1__pO__xRunnable (this:int) (p_task:int) : ML int =
   let this = alloc this in
   let p_task = alloc p_task in
   let jres = alloc 0 in
@@ -257,7 +257,7 @@ and j_ThreadPool__m_runTask_1__pO (this:int) (p_task:int) : ML int =
       ))
     ));
     (if (!l_task <> 0) then (
-      jdrop (jm_add_1__hO (j_ThreadPool__uget_taskQueue !this) !l_task);
+      jdrop (jm_add_1__hO__xRunnable (j_ThreadPool__uget_taskQueue !this) !l_task);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -374,12 +374,12 @@ and j_ThreadPool__m_threadStopped_0 (this:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ThreadPool__m_startTask_1__pO (this:int) (p_task:int) : ML int =
+and j_ThreadPool__m_startTask_1__pO__xRunnable (this:int) (p_task:int) : ML int =
   let this = alloc this in
   let p_task = alloc p_task in
     let l_task = alloc !p_task in
     0
-and j_ThreadPool__m_completedTask_1__pO (this:int) (p_task:int) : ML int =
+and j_ThreadPool__m_completedTask_1__pO__xRunnable (this:int) (p_task:int) : ML int =
   let this = alloc this in
   let p_task = alloc p_task in
     let l_task = alloc !p_task in

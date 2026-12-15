@@ -45,7 +45,7 @@ and j_NoThirdPartyStore__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NoThirdPartyStore__m_authorize_1__pO (this:int) (p_clientInformationInterface:int) : ML int =
+and j_NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface (this:int) (p_clientInformationInterface:int) : ML int =
   let this = alloc this in
   let p_clientInformationInterface = alloc p_clientInformationInterface in
     let l_clientInformationInterface = alloc !p_clientInformationInterface in

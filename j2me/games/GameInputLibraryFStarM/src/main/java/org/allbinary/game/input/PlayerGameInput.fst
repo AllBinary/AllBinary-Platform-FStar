@@ -61,47 +61,47 @@ and j_PlayerGameInput__new_3 (p_gameKeyEventList:int) (p_removalGameKeyEventList
     ) else (
       !this
     )
-and j_PlayerGameInput__m_onPressGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    jdrop (jm_add_1__hO !this !l_gameKeyEvent);
+    jdrop (jm_add_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_addForRemoval_1__hO !this !l_gameKeyEvent);
+      jdrop (jm_addForRemoval_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_PlayerGameInput__m_onDownGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    jdrop (jm_add_1__hO !this !l_gameKeyEvent);
+    jdrop (jm_add_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_PlayerGameInput__m_onDownKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    jdrop (jm_add_1__hO !this !l_gameKeyEvent);
+    jdrop (jm_add_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_addForRemoval_1__hO !this !l_gameKeyEvent);
+      jdrop (jm_addForRemoval_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_PlayerGameInput__m_onDownKey_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_PlayerGameInput__m_onDownKey_1__pO__xInteger (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
@@ -111,22 +111,22 @@ and j_PlayerGameInput__m_onDownKey_1__pO (this:int) (p_gameKeyEvent:int) : ML in
     ) else (
       0
     )
-and j_PlayerGameInput__m_onUpGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    jdrop (jm_addForRemoval_1__hO !this !l_gameKeyEvent);
+    jdrop (jm_addForRemoval_1__hO__xGameKeyEvent !this !l_gameKeyEvent);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_PlayerGameInput__m_onUpKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
     0
-and j_PlayerGameInput__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in

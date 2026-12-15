@@ -105,7 +105,7 @@ and j_IndexedAnimation__m_isLastFrame_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_IndexedAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_IndexedAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in
@@ -113,7 +113,7 @@ and j_IndexedAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int
 and j_IndexedAnimation__m_getSequence_0 (this:int) : ML int =
   let this = alloc this in
     (j_PrimitiveIntUtil__s_getArrayInstance_0 ())
-and j_IndexedAnimation__m_setState_1__pO (this:int) (p_indexedAnimation:int) : ML int =
+and j_IndexedAnimation__m_setState_1__pO__xIndexedAnimation (this:int) (p_indexedAnimation:int) : ML int =
   let this = alloc this in
   let p_indexedAnimation = alloc p_indexedAnimation in
     let l_indexedAnimation = alloc !p_indexedAnimation in

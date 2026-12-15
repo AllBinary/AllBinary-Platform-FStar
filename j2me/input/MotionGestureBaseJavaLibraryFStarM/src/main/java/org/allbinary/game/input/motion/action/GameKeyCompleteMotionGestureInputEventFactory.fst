@@ -68,11 +68,11 @@ and j_GameKeyCompleteMotionGestureInputEventFactory__new_0 () : ML int =
 and j_GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0 () : ML int =
     jdrop (j_GameKeyCompleteMotionGestureInputEventFactory__clinit ());
     (j_GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON ())
-and j_GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO (this:int) (p_gameKeyCompleteMotionGestureInputEvent:int) : ML int =
+and j_GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent (this:int) (p_gameKeyCompleteMotionGestureInputEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyCompleteMotionGestureInputEvent = alloc p_gameKeyCompleteMotionGestureInputEvent in
     let l_gameKeyCompleteMotionGestureInputEvent = alloc !p_gameKeyCompleteMotionGestureInputEvent in
-    jdrop (jm_add_1__hO (j_GameKeyCompleteMotionGestureInputEventFactory__uget_eventList !this) !l_gameKeyCompleteMotionGestureInputEvent);
+    jdrop (jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent (j_GameKeyCompleteMotionGestureInputEventFactory__uget_eventList !this) !l_gameKeyCompleteMotionGestureInputEvent);
     if (!jexc <> 0) then (
       0
     ) else (

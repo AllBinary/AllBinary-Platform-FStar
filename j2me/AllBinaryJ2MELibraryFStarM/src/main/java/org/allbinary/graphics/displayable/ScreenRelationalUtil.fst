@@ -43,7 +43,7 @@ and j_ScreenRelationalUtil__new_0 () : ML int =
 and j_ScreenRelationalUtil__s_getInstance_0 () : ML int =
     jdrop (j_ScreenRelationalUtil__clinit ());
     (j_ScreenRelationalUtil__sget_instance ())
-and j_ScreenRelationalUtil__m_getScaleImage_1__pO (this:int) (p_image:int) : ML int =
+and j_ScreenRelationalUtil__m_getScaleImage_1__pO__xImage (this:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
     let l_image = alloc !p_image in

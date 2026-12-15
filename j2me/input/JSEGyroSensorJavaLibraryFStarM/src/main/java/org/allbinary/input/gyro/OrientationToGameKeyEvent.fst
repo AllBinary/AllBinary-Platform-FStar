@@ -66,7 +66,7 @@ and j_OrientationToGameKeyEvent__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO (this:int) (p_allBinaryGyroSensor:int) : ML int =
+and j_OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor (this:int) (p_allBinaryGyroSensor:int) : ML int =
   let this = alloc this in
   let p_allBinaryGyroSensor = alloc p_allBinaryGyroSensor in
     let l_allBinaryGyroSensor = alloc !p_allBinaryGyroSensor in
@@ -78,7 +78,7 @@ and j_OrientationToGameKeyEvent__m_getAllBinaryGyroSensor_0 (this:int) : ML int 
 and j_OrientationToGameKeyEvent__m_process_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII (this:int) (p_orientation:int) (p_yaw:int) (p_pitch:int) (p_roll:int) : ML int =
+and j_OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int (this:int) (p_orientation:int) (p_yaw:int) (p_pitch:int) (p_roll:int) : ML int =
   let this = alloc this in
   let p_orientation = alloc p_orientation in
   let p_yaw = alloc p_yaw in

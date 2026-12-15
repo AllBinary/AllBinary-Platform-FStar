@@ -36,14 +36,14 @@ and j_OpenGLObject3dProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OpenGLObject3dProcessor__m_process_2__pOO (this:int) (p_gl:int) (p_object3d:int) : ML int =
+and j_OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any (this:int) (p_gl:int) (p_object3d:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_object3d = alloc p_object3d in
     let l_gl = alloc !p_gl in
     let l_object3d = alloc !p_object3d in
     0
-and j_OpenGLObject3dProcessor__m_process_3__pOOI (this:int) (p_gl:int) (p_object3d:int) (p_index:int) : ML int =
+and j_OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int (this:int) (p_gl:int) (p_object3d:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_object3d = alloc p_object3d in

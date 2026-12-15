@@ -82,7 +82,7 @@ and j_WeaponLayer__init_8 (this:int) (p_name:int) (p_remoteInfo:int) (p_multiPla
     ) else (
       jdrop (j_WeaponLayer__initFields !this);
       jdrop (j_WeaponLayer__uset_initAnimationInterface !this !l_animationInterface);
-      jdrop (jm_setAnimationInterface_1__hO !this !l_animationInterface);
+      jdrop (jm_setAnimationInterface_1__hO__xAnimation !this !l_animationInterface);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -109,11 +109,11 @@ and j_WeaponLayer__new_8 (p_name:int) (p_remoteInfo:int) (p_multiPlayerType:int)
     ) else (
       !this
     )
-and j_WeaponLayer__m_setCollidableInferface_1__pO (this:int) (p_collidableInferface:int) : ML int =
+and j_WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior (this:int) (p_collidableInferface:int) : ML int =
   let this = alloc this in
   let p_collidableInferface = alloc p_collidableInferface in
     let l_collidableInferface = alloc !p_collidableInferface in
-    jdrop (j_MultiPlayerGameLayer__m_setCollidableInferface_1__hO !this !l_collidableInferface);
+    jdrop (j_MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior !this !l_collidableInferface);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -136,7 +136,7 @@ and j_WeaponLayer__m_initXYZ_3__pIII (this:int) (p_x:int) (p_y:int) (p_z:int) : 
     jdrop (j_WeaponLayer__uset_y !this !l_y);
     jdrop (j_WeaponLayer__uset_z !this !l_z);
     0
-and j_WeaponLayer__m_init_5__pOIIOO (this:int) (p_sourceLayerInterface:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreable:int) : ML int =
+and j_WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface (this:int) (p_sourceLayerInterface:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreable:int) : ML int =
   let this = alloc this in
   let p_sourceLayerInterface = alloc p_sourceLayerInterface in
   let p_angle = alloc p_angle in
@@ -148,7 +148,7 @@ and j_WeaponLayer__m_init_5__pOIIOO (this:int) (p_sourceLayerInterface:int) (p_a
     let l_otherAngle = alloc !p_otherAngle in
     let l_weaponProperties = alloc !p_weaponProperties in
     let l_scoreable = alloc !p_scoreable in
-    jdrop (jm_setWeaponPropertiesP_1__hO !this !l_weaponProperties);
+    jdrop (jm_setWeaponPropertiesP_1__hO__xWeaponProperties !this !l_weaponProperties);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -160,11 +160,11 @@ and j_WeaponLayer__m_init_5__pOIIOO (this:int) (p_sourceLayerInterface:int) (p_a
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_setOwnerLayerInterface_1__hO !this !l_sourceLayerInterface);
+          jdrop (jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer !this !l_sourceLayerInterface);
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_init_1__hO (j_WeaponLayer__uget_collidableWeaponBehavior !this) !l_sourceLayerInterface);
+            jdrop (jm_init_1__hO__xAllBinaryLayer (j_WeaponLayer__uget_collidableWeaponBehavior !this) !l_sourceLayerInterface);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -221,7 +221,7 @@ and j_WeaponLayer__m_setGroupInterfaces_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_WeaponLayer__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -357,7 +357,7 @@ and j_WeaponLayer__m_setDestroyed_1__pZ (this:int) (p_destroyed:int) : ML int =
 and j_WeaponLayer__m_getInitDamage_0 (this:int) : ML int =
   let this = alloc this in
     (j_WeaponLayer__uget_initDamage !this)
-and j_WeaponLayer__m_setAnimationInterface_1__pO (this:int) (p_animationInterface:int) : ML int =
+and j_WeaponLayer__m_setAnimationInterface_1__pO__xAnimation (this:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_animationInterface = alloc p_animationInterface in
     let l_animationInterface = alloc !p_animationInterface in
@@ -369,7 +369,7 @@ and j_WeaponLayer__m_getAnimationInterface_0 (this:int) : ML int =
 and j_WeaponLayer__m_getInitAnimationInterfaceP_0 (this:int) : ML int =
   let this = alloc this in
     (j_WeaponLayer__uget_initAnimationInterface !this)
-and j_WeaponLayer__m_setInitAnimationInterfaceP_1__pO (this:int) (p_initAnimationInterface:int) : ML int =
+and j_WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation (this:int) (p_initAnimationInterface:int) : ML int =
   let this = alloc this in
   let p_initAnimationInterface = alloc p_initAnimationInterface in
     let l_initAnimationInterface = alloc !p_initAnimationInterface in
@@ -381,13 +381,13 @@ and j_WeaponLayer__m_getDestroyedAnimationInterface_0 (this:int) : ML int =
 and j_WeaponLayer__m_getOwnerLayerInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_WeaponLayer__uget_sourceLayerInterface !this)
-and j_WeaponLayer__m_setOwnerLayerInterface_1__pO (this:int) (p_sourceLayerInterface:int) : ML int =
+and j_WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer (this:int) (p_sourceLayerInterface:int) : ML int =
   let this = alloc this in
   let p_sourceLayerInterface = alloc p_sourceLayerInterface in
     let l_sourceLayerInterface = alloc !p_sourceLayerInterface in
     jdrop (j_WeaponLayer__uset_sourceLayerInterface !this !l_sourceLayerInterface);
     0
-and j_WeaponLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_WeaponLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -395,14 +395,14 @@ and j_WeaponLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintXY_3__hOII (j_WeaponLayer__uget_animationInterface !this) !l_graphics (ji (jw ((jm_getX_0 !l_viewPosition) - (jm_getHalfWidth_0 !this)))) (ji (jw ((jm_getY_0 !l_viewPosition) - (jm_getHalfHeight_0 !this)))));
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_WeaponLayer__uget_animationInterface !this) !l_graphics (ji (jw ((jm_getX_0 !l_viewPosition) - (jm_getHalfWidth_0 !this)))) (ji (jw ((jm_getY_0 !l_viewPosition) - (jm_getHalfHeight_0 !this)))));
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_WeaponLayer__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_WeaponLayer__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -410,7 +410,7 @@ and j_WeaponLayer__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintThreedXYZ_4__hOIII (j_WeaponLayer__uget_animationInterface !this) !l_graphics (ji (jw ((jm_getX_0 !l_viewPosition) - (jm_getHalfWidth_0 !this)))) (ji (jw ((jm_getY_0 !l_viewPosition) - (jm_getHalfHeight_0 !this)))) (ji (jw ((jm_getZ_0 !l_viewPosition) - (jm_getHalfDepth_0 !this)))));
+      jdrop (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (j_WeaponLayer__uget_animationInterface !this) !l_graphics (ji (jw ((jm_getX_0 !l_viewPosition) - (jm_getHalfWidth_0 !this)))) (ji (jw ((jm_getY_0 !l_viewPosition) - (jm_getHalfHeight_0 !this)))) (ji (jw ((jm_getZ_0 !l_viewPosition) - (jm_getHalfDepth_0 !this)))));
       if (!jexc <> 0) then (
         0
       ) else (
@@ -420,7 +420,7 @@ and j_WeaponLayer__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
 and j_WeaponLayer__m_getMovement_0 (this:int) : ML int =
   let this = alloc this in
     (j_WeaponLayer__uget_movement !this)
-and j_WeaponLayer__m_setMovement_1__pO (this:int) (p_movement:int) : ML int =
+and j_WeaponLayer__m_setMovement_1__pO__xMovement (this:int) (p_movement:int) : ML int =
   let this = alloc this in
   let p_movement = alloc p_movement in
     let l_movement = alloc !p_movement in
@@ -435,7 +435,7 @@ and j_WeaponLayer__s_getStaticType_0 () : ML int =
 and j_WeaponLayer__m_getMultiPlayerType_0 (this:int) : ML int =
   let this = alloc this in
     (j_WeaponLayer__uget_multiPlayerType !this)
-and j_WeaponLayer__m_setWeaponPropertiesP_1__pO (this:int) (p_weaponProperties:int) : ML int =
+and j_WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties (this:int) (p_weaponProperties:int) : ML int =
   let this = alloc this in
   let p_weaponProperties = alloc p_weaponProperties in
     let l_weaponProperties = alloc !p_weaponProperties in
@@ -447,11 +447,11 @@ and j_WeaponLayer__m_getWeaponPropertiesP_0 (this:int) : ML int =
 and j_WeaponLayer__m_implmentsTickableInterface_0 (this:int) : ML int =
   let this = alloc this in
     1
-and j_WeaponLayer__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_WeaponLayer__m_set_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
-    jdrop (jm_set_1__hO (j_WeaponLayer__uget_initAnimationInterface !this) !l_gl);
+    jdrop (jm_set_1__hO__xGL (j_WeaponLayer__uget_initAnimationInterface !this) !l_gl);
     if (!jexc <> 0) then (
       0
     ) else (

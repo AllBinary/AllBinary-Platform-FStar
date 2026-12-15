@@ -95,7 +95,7 @@ and j_PressStartMenuPaintable__new_0 () : ML int =
     ) else (
       !this
     )
-and j_PressStartMenuPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -107,7 +107,7 @@ and j_PressStartMenuPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (j_PressStartMenuPaintable__uset_line !this (ji (jw ((ji (jw (4 * (j_MyFontProcessor__s_defaultCharWidth_1__hO !l_font)))) + (jishr (jm_getHeight_0 !l_font) 1)))));
+        jdrop (j_PressStartMenuPaintable__uset_line !this (ji (jw ((ji (jw (4 * (j_MyFontProcessor__s_defaultCharWidth_1__hO__xFont !l_font)))) + (jishr (jm_getHeight_0 !l_font) 1)))));
         if (!jexc <> 0) then (
           0
         ) else (
@@ -120,7 +120,7 @@ and j_PressStartMenuPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:
         )
       )
     )
-and j_PressStartMenuPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PressStartMenuPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -140,7 +140,7 @@ and j_PressStartMenuPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML in
       ))
     ));
     (if (jm_isFlash_0 !this <> 0) then (
-      jdrop (jm_process_1__hO (j_PressStartMenuPaintable__uget_myFontProcessor !this) !l_graphics);
+      jdrop (jm_process_1__hO__xGraphics (j_PressStartMenuPaintable__uget_myFontProcessor !this) !l_graphics);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));

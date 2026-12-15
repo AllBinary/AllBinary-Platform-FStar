@@ -91,7 +91,7 @@ and j_AllBinaryTiledLayer__new_5 (p_dataId:int) (p_width:int) (p_height:int) (p_
     ) else (
       !this
     )
-and j_AllBinaryTiledLayer__m_setCells_1__pA (this:int) (p_mapTwoDArray:int) : ML int =
+and j_AllBinaryTiledLayer__m_setCells_1__pA__xintAA (this:int) (p_mapTwoDArray:int) : ML int =
   let this = alloc this in
   let p_mapTwoDArray = alloc p_mapTwoDArray in
     let l_mapTwoDArray = alloc !p_mapTwoDArray in
@@ -207,7 +207,7 @@ and j_AllBinaryTiledLayer__m_setCells_1__pA (this:int) (p_mapTwoDArray:int) : ML
         )
       )
     )
-and j_AllBinaryTiledLayer__m_updateCells_3__pAII (this:int) (p_mapTwoDArray:int) (p_fromTileId:int) (p_toTileId:int) : ML int =
+and j_AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int (this:int) (p_mapTwoDArray:int) (p_fromTileId:int) (p_toTileId:int) : ML int =
   let this = alloc this in
   let p_mapTwoDArray = alloc p_mapTwoDArray in
   let p_fromTileId = alloc p_fromTileId in
@@ -286,12 +286,12 @@ and j_AllBinaryTiledLayer__m_updateCells_3__pAII (this:int) (p_mapTwoDArray:int)
 and j_AllBinaryTiledLayer__m_getName_0 (this:int) : ML int =
   let this = alloc this in
     (jr_classNameOf !this)
-and j_AllBinaryTiledLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryTiledLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
     0
-and j_AllBinaryTiledLayer__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

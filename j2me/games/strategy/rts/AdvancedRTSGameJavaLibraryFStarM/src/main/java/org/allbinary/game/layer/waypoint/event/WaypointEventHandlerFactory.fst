@@ -68,15 +68,15 @@ and j_WaypointEventHandlerFactory__s_removeAll_0 () : ML int =
     jdrop (j_WaypointEventHandlerFactory__clinit ());
     (
       let l_index = alloc (ji (jw ((jr_alen (j_WaypointEventHandlerFactory__sget_eventHandlerArray ())) - 1))) in
-      let jfirst_N67895 = alloc true in
+      let jfirst_N69105 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N67895 then (
+              (if not !jfirst_N69105 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N67895 := false;
+              jfirst_N69105 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));

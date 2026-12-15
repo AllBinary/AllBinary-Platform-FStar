@@ -70,7 +70,7 @@ and j_PlayerQueue__new_1 (p_max:int) : ML int =
     ) else (
       !this
     )
-and j_PlayerQueue__m_add_1__pO (this:int) (p_sound:int) : ML int =
+and j_PlayerQueue__m_add_1__pO__xSound (this:int) (p_sound:int) : ML int =
   let this = alloc this in
   let p_sound = alloc p_sound in
   let jres = alloc 0 in
@@ -80,8 +80,8 @@ and j_PlayerQueue__m_add_1__pO (this:int) (p_sound:int) : ML int =
       let rec jloop1 () : ML unit =
         if true then (
           (
-            (if ((jm_contains_1__hO (j_PlayerQueue__uget_list !this) !l_sound) = 0) then (
-              jdrop (jm_add_1__hO (j_PlayerQueue__uget_list !this) !l_sound);
+            (if ((jm_contains_1__hO__xSound (j_PlayerQueue__uget_list !this) !l_sound) = 0) then (
+              jdrop (jm_add_1__hO__xSound (j_PlayerQueue__uget_list !this) !l_sound);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))

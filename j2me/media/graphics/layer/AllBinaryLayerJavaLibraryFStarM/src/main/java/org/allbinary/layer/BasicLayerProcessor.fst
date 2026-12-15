@@ -66,14 +66,14 @@ and j_BasicLayerProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_BasicLayerProcessor__m_add_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let jres = alloc 0 in
   (try jres := (
     let l_layerInterface = alloc !p_layerInterface in
-    (if ((jm_contains_1__hO (j_BasicLayerProcessor__uget_list !this) !l_layerInterface) = 0) then (
-      jdrop (jm_add_1__hO (j_BasicLayerProcessor__uget_list !this) !l_layerInterface);
+    (if ((jm_contains_1__hO__xAllBinaryLayer (j_BasicLayerProcessor__uget_list !this) !l_layerInterface) = 0) then (
+      jdrop (jm_add_1__hO__xAllBinaryLayer (j_BasicLayerProcessor__uget_list !this) !l_layerInterface);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -81,7 +81,7 @@ and j_BasicLayerProcessor__m_add_1__pO (this:int) (p_layerInterface:int) : ML in
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicLayerProcessor__m_process_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in

@@ -68,7 +68,7 @@ and j_ColorFromEventUtil__new_0 () : ML int =
 and j_ColorFromEventUtil__s_getInstance_0 () : ML int =
     jdrop (j_ColorFromEventUtil__clinit ());
     (j_ColorFromEventUtil__sget_instance ())
-and j_ColorFromEventUtil__m_getForegroundColor_1__pO (this:int) (p_gameCanvasInterface:int) : ML int =
+and j_ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas (this:int) (p_gameCanvasInterface:int) : ML int =
   let this = alloc this in
   let p_gameCanvasInterface = alloc p_gameCanvasInterface in
   let jres = alloc 0 in

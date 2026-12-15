@@ -90,13 +90,13 @@ and j_PathFindingNodeCost__new_3 (p_parent:int) (p_geographicMapCellPosition:int
 and j_PathFindingNodeCost__m_getPathFindingNodeCostInfo_0 (this:int) : ML int =
   let this = alloc this in
     (j_PathFindingNodeCost__uget_pathFindingNodeCostInfoP !this)
-and j_PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO (this:int) (p_pathFindingNodeCostInfo:int) : ML int =
+and j_PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo (this:int) (p_pathFindingNodeCostInfo:int) : ML int =
   let this = alloc this in
   let p_pathFindingNodeCostInfo = alloc p_pathFindingNodeCostInfo in
     let l_pathFindingNodeCostInfo = alloc !p_pathFindingNodeCostInfo in
     jdrop (j_PathFindingNodeCost__uset_pathFindingNodeCostInfoP !this !l_pathFindingNodeCostInfo);
     0
-and j_PathFindingNodeCost__m_compareTo_1__pO (this:int) (p_pathFindingNodeCost:int) : ML int =
+and j_PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost (this:int) (p_pathFindingNodeCost:int) : ML int =
   let this = alloc this in
   let p_pathFindingNodeCost = alloc p_pathFindingNodeCost in
     let l_pathFindingNodeCost = alloc !p_pathFindingNodeCost in

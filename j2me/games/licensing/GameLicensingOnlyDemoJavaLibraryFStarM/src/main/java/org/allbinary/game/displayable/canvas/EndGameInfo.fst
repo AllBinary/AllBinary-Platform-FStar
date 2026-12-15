@@ -70,7 +70,7 @@ and j_EndGameInfo__new_0 () : ML int =
     ) else (
       !this
     )
-and j_EndGameInfo__m_update_2__pOO (this:int) (p_gameInfo:int) (p_myCanvas:int) : ML int =
+and j_EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas (this:int) (p_gameInfo:int) (p_myCanvas:int) : ML int =
   let this = alloc this in
   let p_gameInfo = alloc p_gameInfo in
   let p_myCanvas = alloc p_myCanvas in

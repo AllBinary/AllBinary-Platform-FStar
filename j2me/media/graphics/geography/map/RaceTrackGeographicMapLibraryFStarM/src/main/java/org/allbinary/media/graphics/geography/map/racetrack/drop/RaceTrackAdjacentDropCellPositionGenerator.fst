@@ -120,12 +120,12 @@ and j_RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellP
                 let l_raceTrackGeographicMapCellType = alloc 0 in
                 (
                   let l_index = alloc (jr_alen (j_RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions !this)) in
-                  let jfirst_N75470 = alloc true in
+                  let jfirst_N75528 = alloc true in
                   (try (
                     let rec jloop2 () : ML unit =
                       if true then (
                         (
-                          jfirst_N75470 := false;
+                          jfirst_N75528 := false;
                           (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                             raise JBreak
                           ));
@@ -133,11 +133,11 @@ and j_RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellP
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ));
-                          l_raceTrackGeographicMapCellType := (jm_getCellTypeAt_1__hO (j_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap !this) !l_geographicMapCellPosition);
+                          l_raceTrackGeographicMapCellType := (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (j_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap !this) !l_geographicMapCellPosition);
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ));
-                          (if ((jm_isPath_1__hO !l_raceTrackGeographicMapCellTypeFactory !l_raceTrackGeographicMapCellType) = 0) then (
+                          (if ((jm_isPath_1__hO__xRaceTrackGeographicMapCellType !l_raceTrackGeographicMapCellTypeFactory !l_raceTrackGeographicMapCellType) = 0) then (
                             l_nonRoadGeographicMapCellPosition := !l_geographicMapCellPosition;
                             raise JBreak
                           ))
@@ -158,7 +158,7 @@ and j_RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellP
         )
       )
     )
-and j_RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO (this:int) (p_allBinaryGameLayerManager:int) (p_geographicMapInterface:int) : ML int =
+and j_RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this:int) (p_allBinaryGameLayerManager:int) (p_geographicMapInterface:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
@@ -168,14 +168,14 @@ and j_RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO (this:int) (p_
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_RaceTrackDropCellPositionGenerator__m_update_2__hOO !this !l_allBinaryGameLayerManager !l_geographicMapInterface);
+      jdrop (j_RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap !this !l_allBinaryGameLayerManager !l_geographicMapInterface);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI (this:int) (p_allBinaryLayerManager:int) (p_index:int) : ML int =
+and j_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int (this:int) (p_allBinaryLayerManager:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let p_index = alloc p_index in
@@ -198,8 +198,8 @@ and j_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI (this:int) (p_al
           if (!jexc <> 0) then (
             0
           ) else (
-            (if ((jm_isCellPositionWithDrop_1__hO !l_dropCellPositionHistory !l_geographicMapCellPosition) = 0) then (
-              let l_direction = alloc (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO (j_RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil !this) !l_randomGeographicMapCellPosition !l_geographicMapCellPosition) in
+            (if ((jm_isCellPositionWithDrop_1__hO__xGeographicMapCellPosition !l_dropCellPositionHistory !l_geographicMapCellPosition) = 0) then (
+              let l_direction = alloc (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (j_RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil !this) !l_randomGeographicMapCellPosition !l_geographicMapCellPosition) in
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));
@@ -215,7 +215,7 @@ and j_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI (this:int) (p_al
                   (jres := 0; raise JRet)
                 ))
               ));
-              jdrop (jm_put_2__hSO (j_RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable !this) (jgetf_NAME (j_DirectionFactory__s_getInstance_0 ())) !l_direction);
+              jdrop (jm_put_2__hSO__xString_Direction (j_RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable !this) (jgetf_NAME (j_DirectionFactory__s_getInstance_0 ())) !l_direction);
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));
@@ -235,35 +235,35 @@ and j_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI (this:int) (p_al
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));
-              let l_layerInterface = alloc (jm_getNextInstance_4__hOIII (jm_getRandomInstance_0 (j_RaceTrackAdjacentDropLayerFactory__s_getInstance_0 ())) (j_RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable !this) !l_x !l_y !l_z) in
+              let l_layerInterface = alloc (jm_getNextInstance_4__hOIII__xABHashtable_int_int_int (jm_getRandomInstance_0 (j_RaceTrackAdjacentDropLayerFactory__s_getInstance_0 ())) (j_RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable !this) !l_x !l_y !l_z) in
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));
               let l_baseRaceTrackGeographicMap = alloc (j_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap !this) in
-              let l_list = alloc (jm_getAll_4__hOOOO (j_RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil !this) !l_baseRaceTrackGeographicMap !l_randomGeographicMapCellPosition !l_layerInterface (j_BasicArrayListD__new_0 ())) in
+              let l_list = alloc (jm_getAll_4__hOOOO__xBaseRaceTrackGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayListD (j_RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil !this) !l_baseRaceTrackGeographicMap !l_randomGeographicMapCellPosition !l_layerInterface (j_BasicArrayListD__new_0 ())) in
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));
-              (if (jm_anyCellPositionWithDrop_1__hO !l_dropCellPositionHistory !l_list <> 0) then (
+              (if (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList !l_dropCellPositionHistory !l_list <> 0) then (
                 (jres := 0; raise JRet)
               ));
               let l_geographicMapCellType = alloc 0 in
               (
                 let l_index2 = alloc (jm_size_0 !l_list) in
-                let jfirst_N77226 = alloc true in
+                let jfirst_N77284 = alloc true in
                 (try (
                   let rec jloop2 () : ML unit =
                     if true then (
                       (
-                        jfirst_N77226 := false;
+                        jfirst_N77284 := false;
                         (if not ((let jt1 = ji (!l_index2 - 1) in l_index2 := jt1; jt1) >= 0) then (
                           raise JBreak
                         ));
-                        l_geographicMapCellType := (jm_getCellTypeAt_1__hO (j_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap !this) (jm_get_1__hI !l_list !l_index2));
+                        l_geographicMapCellType := (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (j_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap !this) (jm_get_1__hI !l_list !l_index2));
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));
-                        (if (jm_isPath_1__hO (j_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory !this) !l_geographicMapCellType <> 0) then (
+                        (if (jm_isPath_1__hO__xGeographicMapCellType (j_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory !this) !l_geographicMapCellType <> 0) then (
                           (jres := 0; raise JRet)
                         ))
                       );
@@ -275,7 +275,7 @@ and j_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI (this:int) (p_al
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));
-              jdrop (jm_addAll_2__hOO !l_dropCellPositionHistory !l_list !l_layerInterface);
+              jdrop (jm_addAll_2__hOO__xBasicArrayList_AllBinaryLayer !l_dropCellPositionHistory !l_list !l_layerInterface);
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));

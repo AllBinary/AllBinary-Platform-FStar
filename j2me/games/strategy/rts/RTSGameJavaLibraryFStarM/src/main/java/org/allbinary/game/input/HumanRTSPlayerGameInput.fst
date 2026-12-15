@@ -161,7 +161,7 @@ and j_HumanRTSPlayerGameInput__new_8 (p_gameCanvas:int) (p_inputList:int) (p_pla
     ) else (
       !this
     )
-and j_HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
@@ -177,7 +177,7 @@ and j_HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (
         0
       )
     )
-and j_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let jres = alloc 0 in
@@ -200,7 +200,7 @@ and j_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this:int) (p_
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            (if (jm_isInForm_1__hO (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 !this)) !l_point <> 0) then (
+            (if (jm_isInForm_1__hO__xGPoint (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 !this)) !l_point <> 0) then (
               jdrop (j_HumanRTSPlayerGameInput__uset_isDragging !this (jm_processSticky_4__hOUOO !l_rtsFormInput (jm_getSelectedRtsLayer_0 !this) (jm_getRtsPlayerLayerInterface_0 !this) !l_layerManager !l_point));
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
@@ -212,7 +212,7 @@ and j_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this:int) (p_
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ));
-              (if (jm_isInForm_1__hO (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 !this)) !l_point <> 0) then (
+              (if (jm_isInForm_1__hO__xGPoint (jm_getCurrentScrollSelectionForm_0 (jm_getRtsPlayerLayerInterface_0 !this)) !l_point <> 0) then (
                 jdrop (jm_processAtPoint_4__hOUOO !l_rtsFormInput (jm_getSelectedRtsLayer_0 !this) (jm_getRtsPlayerLayerInterface_0 !this) !l_layerManager !l_point);
                 (if (!jexc <> 0) then (
                   (jres := 0; raise JRet)
@@ -220,7 +220,7 @@ and j_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this:int) (p_
               ) else (
                 (if (jm_isStickyItemSelected_0 !l_rtsFormInput <> 0) then (
                   let l_previousRtsFormInput = alloc !l_rtsFormInput in
-                  jdrop (jm_select_1__hO !this !l_motionGestureEvent);
+                  jdrop (jm_select_1__hO__xMotionGestureEvent !this !l_motionGestureEvent);
                   (if (!jexc <> 0) then (
                     (jres := 0; raise JRet)
                   ));
@@ -237,7 +237,7 @@ and j_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO (this:int) (p_
                     (jres := 0; raise JRet)
                   ))
                 ) else (
-                  jdrop (jm_select_1__hO !this !l_motionGestureEvent);
+                  jdrop (jm_select_1__hO__xMotionGestureEvent !this !l_motionGestureEvent);
                   (if (!jexc <> 0) then (
                     (jres := 0; raise JRet)
                   ))
@@ -345,15 +345,15 @@ and j_HumanRTSPlayerGameInput__m_makeSelection_0 (this:int) : ML int =
                                   let l_rtsLayer = alloc 0 in
                                   (
                                     let l_index = alloc (ji (jw ((jm_size_0 !l_rtsLayerList) - 1))) in
-                                    let jfirst_N100889 = alloc true in
+                                    let jfirst_N101017 = alloc true in
                                     (try (
                                       let rec jloop1 () : ML unit =
                                         if true then (
                                           (
-                                            (if not !jfirst_N100889 then (
+                                            (if not !jfirst_N101017 then (
                                               l_index := (ji (jw (!l_index - 1)))
                                             ));
-                                            jfirst_N100889 := false;
+                                            jfirst_N101017 := false;
                                             (if not (!l_index >= 0) then (
                                               raise JBreak
                                             ));
@@ -410,7 +410,7 @@ and j_HumanRTSPlayerGameInput__m_makeSelection_0 (this:int) : ML int =
                                               (if (!jexc <> 0) then (
                                                 raise JBreak
                                               ));
-                                              jdrop (jm_addSelectedRTSLayer_1__hO (jm_getSelectedBuildingPlayerGameInput_0 !this) !l_rtsLayer);
+                                              jdrop (jm_addSelectedRTSLayer_1__hO__xRTSLayer (jm_getSelectedBuildingPlayerGameInput_0 !this) !l_rtsLayer);
                                               (if (!jexc <> 0) then (
                                                 raise JBreak
                                               ))
@@ -435,7 +435,7 @@ and j_HumanRTSPlayerGameInput__m_makeSelection_0 (this:int) : ML int =
                                           (if (!jexc <> 0) then (
                                             (jres := 0; raise JRet)
                                           ));
-                                          jdrop (jm_setSelectedRtsLayer_1__hO !this !l_lastRTSLayer);
+                                          jdrop (jm_setSelectedRtsLayer_1__hO__xRTSLayer !this !l_lastRTSLayer);
                                           (if (!jexc <> 0) then (
                                             (jres := 0; raise JRet)
                                           ))
@@ -466,21 +466,21 @@ and j_HumanRTSPlayerGameInput__m_makeSelection_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
     let l_layerManager = alloc !p_layerManager in
     (
       let l_index = alloc (ji (jw ((jm_size_0 (jm_getMotionGestureInputList_0 !this)) - 1))) in
-      let jfirst_N102105 = alloc true in
+      let jfirst_N102233 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N102105 then (
+              (if not !jfirst_N102233 then (
                 l_index := (ji (jw (!l_index - 1)))
               ));
-              jfirst_N102105 := false;
+              jfirst_N102233 := false;
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
@@ -529,19 +529,19 @@ and j_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO (this:int)
     ) else (
       0
     )
-and j_HumanRTSPlayerGameInput__m_processMotionInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let jres = alloc 0 in
   (try jres := (
     let l_layerManager = alloc !p_layerManager in
     (if ((jm_size_0 (jm_getMotionGestureInputList_0 !this)) > 0) then (
-      let l_endDrag = alloc (jm_processDraggingMotionInput_1__hO !this !l_layerManager) in
+      let l_endDrag = alloc (jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager !this !l_layerManager) in
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
       (if ((j_HumanRTSPlayerGameInput__uget_isDragging !this) = 0) then (
-        jdrop (jm_processSelectionBoxMotionInput_1__hO !this !l_layerManager);
+        jdrop (jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager !this !l_layerManager);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -558,7 +558,7 @@ and j_HumanRTSPlayerGameInput__m_processMotionInput_1__pO (this:int) (p_layerMan
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (this:int) (p_selectedRtsFormInput:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput (this:int) (p_selectedRtsFormInput:int) : ML int =
   let this = alloc this in
   let p_selectedRtsFormInput = alloc p_selectedRtsFormInput in
     let l_selectedRtsFormInput = alloc !p_selectedRtsFormInput in
@@ -566,11 +566,11 @@ and j_HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (this:int) (p_sel
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_putF_3__hSOS (j_HumanRTSPlayerGameInput__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START (j_CommonLabels__s_getInstance_0 ()))) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_selectedRtsFormInput))) !this (jr_str "setSelectedRtsFormInput"));
+      jdrop (jm_putF_3__hSOS (j_HumanRTSPlayerGameInput__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_START (j_CommonLabels__s_getInstance_0 ()))) (jm_toString_1__hO__xRTSFormInput (j_StringUtil__s_getInstance_0 ()) !l_selectedRtsFormInput))) !this (jr_str "setSelectedRtsFormInput"));
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (j_RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO !this !l_selectedRtsFormInput);
+        jdrop (j_RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput !this !l_selectedRtsFormInput);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -583,7 +583,7 @@ and j_HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (this:int) (p_sel
         )
       )
     )
-and j_HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
   let jres = alloc 0 in
@@ -602,7 +602,7 @@ and j_HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO (this:int) (p_rtsLayer
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_setSelectedRtsLayer_1__hO !this !l_rtsLayer);
+        jdrop (jm_setSelectedRtsLayer_1__hO__xRTSLayer !this !l_rtsLayer);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -624,24 +624,24 @@ and j_HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO (this:int) (p_rtsLayer
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_HumanRTSPlayerGameInput__m_updateForm_2__pOO (this:int) (p_scrollSelectionForm:int) (p_rtfFormInput:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_updateForm_2__pOO__xScrollSelectionForm_RTSFormInput (this:int) (p_scrollSelectionForm:int) (p_rtfFormInput:int) : ML int =
   let this = alloc this in
   let p_scrollSelectionForm = alloc p_scrollSelectionForm in
   let p_rtfFormInput = alloc p_rtfFormInput in
     let l_scrollSelectionForm = alloc !p_scrollSelectionForm in
     let l_rtfFormInput = alloc !p_rtfFormInput in
-    jdrop (jm_setCurrentScrollSelectionForm_1__hO (jm_getRtsPlayerLayerInterface_0 !this) !l_scrollSelectionForm);
+    jdrop (jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm (jm_getRtsPlayerLayerInterface_0 !this) !l_scrollSelectionForm);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setSelectedRtsFormInput_1__hO !this !l_rtfFormInput);
+      jdrop (jm_setSelectedRtsFormInput_1__hO__xRTSFormInput !this !l_rtfFormInput);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this:int) (p_rtSLayer:int) (p_geographicMapCellPosition:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition (this:int) (p_rtSLayer:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_rtSLayer = alloc p_rtSLayer in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
@@ -676,18 +676,18 @@ and j_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this:int) (p_rtSLay
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          jdrop (jm_updateFormForLayer_1__hO !this !l_rtsLayer);
+          jdrop (jm_updateFormForLayer_1__hO__xRTSLayer !this !l_rtsLayer);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
           (if ((jm_getGameState_0 !l_gameCanvas) = (jgetf_PLAYING_GAME_STATE (j_HumanRTSPlayerGameInput__uget_gameStateFactory !this))) then (
             (if (jm_isSelfUpgradeable_0 !l_rtsLayer <> 0) then (
-              jdrop (jm_updateCurrentTouchInputFactory_1__hO !l_gameCanvas (j_RTSTouchButtonsBuilder__new_0 ()));
+              jdrop (jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder !l_gameCanvas (j_RTSTouchButtonsBuilder__new_0 ()));
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ))
             ) else (
-              jdrop (jm_updateCurrentTouchInputFactory_1__hO !l_gameCanvas (j_NoBuildingSelectedTouchButtonsBuilder__new_0 ()));
+              jdrop (jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder !l_gameCanvas (j_NoBuildingSelectedTouchButtonsBuilder__new_0 ()));
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ))
@@ -703,7 +703,7 @@ and j_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this:int) (p_rtSLay
                 (jres := 0; raise JRet)
               ))
             ));
-            jdrop (jm_updateCurrentTouchInputFactory_1__hO !l_gameCanvas !l_endLevelTouchButtonsBuilder);
+            jdrop (jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder !l_gameCanvas !l_endLevelTouchButtonsBuilder);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -726,7 +726,7 @@ and j_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this:int) (p_rtSLay
             (jres := 0; raise JRet)
           ));
           (if ((jm_getGameState_0 !l_gameCanvas) = (jgetf_PLAYING_GAME_STATE (j_HumanRTSPlayerGameInput__uget_gameStateFactory !this))) then (
-            jdrop (jm_updateCurrentTouchInputFactory_1__hO !l_gameCanvas (j_NoBuildingSelectedTouchButtonsBuilder__new_0 ()));
+            jdrop (jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder !l_gameCanvas (j_NoBuildingSelectedTouchButtonsBuilder__new_0 ()));
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -741,17 +741,17 @@ and j_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this:int) (p_rtSLay
                 (jres := 0; raise JRet)
               ))
             ));
-            jdrop (jm_updateCurrentTouchInputFactory_1__hO !l_gameCanvas !l_endLevelNoBuildingSelectedTouchButtonsBuilder);
+            jdrop (jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder !l_gameCanvas !l_endLevelNoBuildingSelectedTouchButtonsBuilder);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
           ))
         ));
-        jdrop (jm_setSelectedGeographicCellPosition_1__hO (jm_getSelectedRtsFormInput_0 !this) !l_geographicMapCellPosition);
+        jdrop (jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition (jm_getSelectedRtsFormInput_0 !this) !l_geographicMapCellPosition);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_setSelectedRTSLayer_1__hO (jm_getSelectedBuildingPlayerGameInput_0 !this) !l_rtSLayer);
+          jdrop (jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer (jm_getSelectedBuildingPlayerGameInput_0 !this) !l_rtSLayer);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -788,7 +788,7 @@ and j_HumanRTSPlayerGameInput__m_updatePaintable_0 (this:int) : ML int =
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_update_1__hO (j_HumanRTSPlayerGameInput__uget_multiSelectPaintable !this) !l_list);
+        jdrop (jm_update_1__hO__xBasicArrayList (j_HumanRTSPlayerGameInput__uget_multiSelectPaintable !this) !l_list);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
@@ -817,13 +817,13 @@ and j_HumanRTSPlayerGameInput__m_updatePaintable_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_HumanRTSPlayerGameInput__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
   (try jres := (
     let l_graphics = alloc !p_graphics in
-    jdrop (j_RTSPlayerGameInput__m_paint_1__hO !this !l_graphics);
+    jdrop (j_RTSPlayerGameInput__m_paint_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -871,17 +871,17 @@ and j_HumanRTSPlayerGameInput__m_paint_1__pO (this:int) (p_graphics:int) : ML in
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO (this:int) (p_motionGestureEvent:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_motionGestureEvent:int) : ML int =
   let this = alloc this in
   let p_motionGestureEvent = alloc p_motionGestureEvent in
     let l_motionGestureEvent = alloc !p_motionGestureEvent in
-    jdrop (jm_add_1__hO (jm_getMotionGestureInputList_0 !this) !l_motionGestureEvent);
+    jdrop (jm_add_1__hO__xMotionGestureEvent (jm_getMotionGestureInputList_0 !this) !l_motionGestureEvent);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO (this:int) (p_motionGestureEvent:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent (this:int) (p_motionGestureEvent:int) : ML int =
   let this = alloc this in
   let p_motionGestureEvent = alloc p_motionGestureEvent in
     let l_motionGestureEvent = alloc !p_motionGestureEvent in
@@ -889,7 +889,7 @@ and j_HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO (this:int) (
 and j_HumanRTSPlayerGameInput__m_getSelectedRtsLayer_0 (this:int) : ML int =
   let this = alloc this in
     (j_HumanRTSPlayerGameInput__uget_selectedRtsLayer !this)
-and j_HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO (this:int) (p_selectedRtsLayer:int) : ML int =
+and j_HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO__xCollidableDestroyableDamageableLayer (this:int) (p_selectedRtsLayer:int) : ML int =
   let this = alloc this in
   let p_selectedRtsLayer = alloc p_selectedRtsLayer in
     let l_selectedRtsLayer = alloc !p_selectedRtsLayer in

@@ -148,14 +148,14 @@ and j_OpenGLESGL11VBOImage__m_initVertices_0 (this:int) : ML int =
         )
       )
     )
-and j_OpenGLESGL11VBOImage__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLESGL11VBOImage__m_set_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let jres = alloc 0 in
   (try jres := (
     let l_gl = alloc !p_gl in
     let l_gl10 = alloc !l_gl in
-    (if (j_OpenGLESImage__m_initTexture_1__hO !this !l_gl10 <> 0) then (
+    (if (j_OpenGLESImage__m_initTexture_1__hO__xGL10 !this !l_gl10 <> 0) then (
       jdrop (jm_load_6__hOIIOIZ (j_OpenGLESGL11VBOImage__uget_textureFactory !this) !l_gl10 (j_GL10__sget_GL_TEXTURE_2D ()) 0 !this 0 1);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
@@ -172,7 +172,7 @@ and j_OpenGLESGL11VBOImage__m_set_1__pO (this:int) (p_gl:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII (this:int) (p_gl:int) (p_viewHeight:int) (p_x_src:int) (p_y_src:int) (p_width:int) (p_height:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (this:int) (p_gl:int) (p_viewHeight:int) (p_x_src:int) (p_y_src:int) (p_width:int) (p_height:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_viewHeight = alloc p_viewHeight in
@@ -325,7 +325,7 @@ and j_OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII (this:int) (p_gl:int) (p_
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLESGL11VBOImage__m_draw_4__pOIII (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_x = alloc p_x in

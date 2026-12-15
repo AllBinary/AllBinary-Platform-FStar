@@ -74,21 +74,21 @@ and j_PlayerComposite__new_2 (p_player:int) (p_repeatTime:int) : ML int =
     ) else (
       !this
     )
-and j_PlayerComposite__m_addPlayerListener_1__pO (this:int) (p_playerListener:int) : ML int =
+and j_PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener (this:int) (p_playerListener:int) : ML int =
   let this = alloc this in
   let p_playerListener = alloc p_playerListener in
     let l_playerListener = alloc !p_playerListener in
-    jdrop (jm_addPlayerListener_1__hO (j_PlayerComposite__uget_player !this) !l_playerListener);
+    jdrop (jm_addPlayerListener_1__hO__xPlayerListener (j_PlayerComposite__uget_player !this) !l_playerListener);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_PlayerComposite__m_removePlayerListener_1__pO (this:int) (p_playerListener:int) : ML int =
+and j_PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener (this:int) (p_playerListener:int) : ML int =
   let this = alloc this in
   let p_playerListener = alloc p_playerListener in
     let l_playerListener = alloc !p_playerListener in
-    jdrop (jm_removePlayerListener_1__hO (j_PlayerComposite__uget_player !this) !l_playerListener);
+    jdrop (jm_removePlayerListener_1__hO__xPlayerListener (j_PlayerComposite__uget_player !this) !l_playerListener);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -122,11 +122,11 @@ and j_PlayerComposite__m_getMediaTime_0 (this:int) : ML int =
 and j_PlayerComposite__m_getTimeBase_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getTimeBase_0 (j_PlayerComposite__uget_player !this))
-and j_PlayerComposite__m_setTimeBase_1__pO (this:int) (p_timeBase:int) : ML int =
+and j_PlayerComposite__m_setTimeBase_1__pO__xTimeBase (this:int) (p_timeBase:int) : ML int =
   let this = alloc this in
   let p_timeBase = alloc p_timeBase in
     let l_timeBase = alloc !p_timeBase in
-    jdrop (jm_setTimeBase_1__hO (j_PlayerComposite__uget_player !this) !l_timeBase);
+    jdrop (jm_setTimeBase_1__hO__xTimeBase (j_PlayerComposite__uget_player !this) !l_timeBase);
     if (!jexc <> 0) then (
       0
     ) else (

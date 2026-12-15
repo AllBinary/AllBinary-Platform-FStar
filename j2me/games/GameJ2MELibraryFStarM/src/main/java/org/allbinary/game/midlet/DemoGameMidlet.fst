@@ -71,7 +71,7 @@ and j_DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0 (this:int) : ML 
     ) else (
       (j_NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE ())
     )
-and j_DemoGameMidlet__m_createGameCanvasRunnable_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
@@ -104,7 +104,7 @@ and j_DemoGameMidlet__m_setDemo_0 (this:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_runTask_1__hO (j_PrimaryThreadPool__s_getInstance_0 ()) (j_DemoRunnable__new_1 !this));
+          jdrop (jm_runTask_1__hO__xDemoRunnable (j_PrimaryThreadPool__s_getInstance_0 ()) (j_DemoRunnable__new_1 !this));
           if (!jexc <> 0) then (
             0
           ) else (
@@ -136,7 +136,7 @@ and j_DemoGameMidlet__m_createGame_0 (this:int) : ML int =
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_runTask_1__hO (j_PrimaryThreadPool__s_getInstance_0 ()) (j_CreateGameRunnable__new_2 !this !l_hashtable));
+              jdrop (jm_runTask_1__hO__xCreateGameRunnable (j_PrimaryThreadPool__s_getInstance_0 ()) (j_CreateGameRunnable__new_2 !this !l_hashtable));
               if (!jexc <> 0) then (
                 0
               ) else (

@@ -97,7 +97,7 @@ and j_PooledImageArrayRotationAnimationFactory__init_7 (this:int) (p_image:int) 
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_imageArray = alloc (jm_generate_3__hOII (j_ImageToRotationImageArrayUtil__s_getInstance_0 ()) !l_image !l_angleIncrement !l_totalAngle) in
+        let l_imageArray = alloc (jm_generate_3__hOII__xImage_int_int (j_ImageToRotationImageArrayUtil__s_getInstance_0 ()) !l_image !l_angleIncrement !l_totalAngle) in
         if (!jexc <> 0) then (
           0
         ) else (
@@ -131,7 +131,7 @@ and j_PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI (this:int) (
   let p_instanceId = alloc p_instanceId in
     let l_instanceId = alloc !p_instanceId in
     (j_AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU (j_PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo !this) (jm_getOrCreateInstance_0 (j_PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory !this)))
-and j_PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO (this:int) (p_scaleProperties:int) : ML int =
+and j_PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this:int) (p_scaleProperties:int) : ML int =
   let this = alloc this in
   let p_scaleProperties = alloc p_scaleProperties in
     let l_scaleProperties = alloc !p_scaleProperties in

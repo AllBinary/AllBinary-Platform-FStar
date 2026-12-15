@@ -78,7 +78,7 @@ and j_GameNotificationEventHandler__m_removeAllListeners_0 (this:int) : ML int =
       0
     ) else (
       (if (!l_eventListenerInterface <> (j_NullEventListener__sget_NULL_EVENT_LISTENER ())) then (
-        jdrop (jm_addListenerInterface_1__hO !this !l_eventListenerInterface);
+        jdrop (jm_addListenerInterface_1__hO__xEventListenerInterface !this !l_eventListenerInterface);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -90,7 +90,7 @@ and j_GameNotificationEventHandler__m_removeAllListeners_0 (this:int) : ML int =
 and j_GameNotificationEventHandler__s_getInstance_0 () : ML int =
     jdrop (j_GameNotificationEventHandler__clinit ());
     (j_GameNotificationEventHandler__sget_instance ())
-and j_GameNotificationEventHandler__m_process_2__pOO (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
+and j_GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
@@ -100,7 +100,7 @@ and j_GameNotificationEventHandler__m_process_2__pOO (this:int) (p_eventObject:i
       0
     ) else (
       let l_gameNotificationListenerInterface = alloc !l_eventListenerInterface in
-      jdrop (jm_onGameNotificationEvent_1__hO !l_gameNotificationListenerInterface !l_eventObject);
+      jdrop (jm_onGameNotificationEvent_1__hO__xGameNotificationEvent !l_gameNotificationListenerInterface !l_eventObject);
       if (!jexc <> 0) then (
         0
       ) else (

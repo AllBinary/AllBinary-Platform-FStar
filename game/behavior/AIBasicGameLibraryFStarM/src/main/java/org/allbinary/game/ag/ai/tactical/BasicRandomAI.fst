@@ -75,7 +75,7 @@ and j_BasicRandomAI__new_4 (p_ownerLayerInterface:int) (p_gameInput:int) (p_inpu
     ) else (
       !this
     )
-and j_BasicRandomAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -107,15 +107,15 @@ and j_BasicRandomAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) 
         let l_likelyhoodIntegerKeyArray = alloc 0 in
         (
           let l_index = alloc 0 in
-          let jfirst_N78216 = alloc true in
+          let jfirst_N78309 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N78216 then (
+                  (if not !jfirst_N78309 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N78216 := false;
+                  jfirst_N78309 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));

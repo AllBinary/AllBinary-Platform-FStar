@@ -60,7 +60,7 @@ and j_TileLayerPositionIntoViewPosition__m_getY_0 (this:int) : ML int =
 and j_TileLayerPositionIntoViewPosition__m_getZ_0 (this:int) : ML int =
   let this = alloc this in
     (ji (jw ((j_ViewPosition__m_getZ_0 !this) - (jm_getZP_0 (j_TileLayerPositionIntoViewPosition__uget_tiledLayer !this)))))
-and j_TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO (this:int) (p_tiledLayer:int) : ML int =
+and j_TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer (this:int) (p_tiledLayer:int) : ML int =
   let this = alloc this in
   let p_tiledLayer = alloc p_tiledLayer in
     let l_tiledLayer = alloc !p_tiledLayer in

@@ -57,7 +57,7 @@ and j_FullScreenUtil__new_0 () : ML int =
 and j_FullScreenUtil__s_getInstance_0 () : ML int =
     jdrop (j_FullScreenUtil__clinit ());
     (j_FullScreenUtil__sget_instance ())
-and j_FullScreenUtil__m_initOnRun_2__pOO (this:int) (p_fullScreenInterface:int) (p_commandListener:int) : ML int =
+and j_FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener (this:int) (p_fullScreenInterface:int) (p_commandListener:int) : ML int =
   let this = alloc this in
   let p_fullScreenInterface = alloc p_fullScreenInterface in
   let p_commandListener = alloc p_commandListener in
@@ -70,7 +70,7 @@ and j_FullScreenUtil__m_initOnRun_2__pOO (this:int) (p_fullScreenInterface:int) 
       0
     ) else (
       (if (!l_commandListener <> 0) then (
-        jdrop (jm_init_1__hO !this !l_fullScreenInterface);
+        jdrop (jm_init_1__hO__xCanvas !this !l_fullScreenInterface);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -79,7 +79,7 @@ and j_FullScreenUtil__m_initOnRun_2__pOO (this:int) (p_fullScreenInterface:int) 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_FullScreenUtil__m_init_1__pO (this:int) (p_fullScreenInterface:int) : ML int =
+and j_FullScreenUtil__m_init_1__pO__xCanvas (this:int) (p_fullScreenInterface:int) : ML int =
   let this = alloc this in
   let p_fullScreenInterface = alloc p_fullScreenInterface in
   let jres = alloc 0 in
@@ -128,7 +128,7 @@ and j_FullScreenUtil__m_isScreenChange_1__pZ (this:int) (p_isFullScreen:int) : M
         )
       )
     )
-and j_FullScreenUtil__m_isScreenChangeCanvas_1__pO (this:int) (p_fullScreenInterface:int) : ML int =
+and j_FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas (this:int) (p_fullScreenInterface:int) : ML int =
   let this = alloc this in
   let p_fullScreenInterface = alloc p_fullScreenInterface in
     let l_fullScreenInterface = alloc !p_fullScreenInterface in

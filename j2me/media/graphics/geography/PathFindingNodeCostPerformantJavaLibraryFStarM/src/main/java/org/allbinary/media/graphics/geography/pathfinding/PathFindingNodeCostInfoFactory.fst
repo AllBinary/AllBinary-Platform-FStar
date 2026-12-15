@@ -48,7 +48,7 @@ and j_PathFindingNodeCostInfoFactory__new_1 (p_max:int) : ML int =
     ) else (
       !this
     )
-and j_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (this:int) (p_geographicMapInterface:int) (p_goingToGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) (p_costFromStart:int) (p_costToEnd:int) : ML int =
+and j_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long (this:int) (p_geographicMapInterface:int) (p_goingToGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) (p_costFromStart:int) (p_costToEnd:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_goingToGeographicMapCellPosition = alloc p_goingToGeographicMapCellPosition in
@@ -61,7 +61,7 @@ and j_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (this:int) (p_geographi
     let l_costFromStart = alloc !p_costFromStart in
     let l_costToEnd = alloc !p_costToEnd in
     0
-and j_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (this:int) (p_geographicMapInterface:int) (p_comingFromGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) : ML int =
+and j_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition (this:int) (p_geographicMapInterface:int) (p_comingFromGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_comingFromGeographicMapCellPosition = alloc p_comingFromGeographicMapCellPosition in
@@ -69,11 +69,11 @@ and j_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (this:int) (p_geogr
     let l_geographicMapInterface = alloc !p_geographicMapInterface in
     let l_comingFromGeographicMapCellPosition = alloc !p_comingFromGeographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
-    let l_geographicMapCellType = alloc (jm_getCellTypeAt_1__hO !l_geographicMapInterface !l_comingFromGeographicMapCellPosition) in
+    let l_geographicMapCellType = alloc (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition !l_geographicMapInterface !l_comingFromGeographicMapCellPosition) in
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_geographicMapCellType2 = alloc (jm_getCellTypeAt_1__hO !l_geographicMapInterface !l_geographicMapCellPosition) in
+      let l_geographicMapCellType2 = alloc (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition !l_geographicMapInterface !l_geographicMapCellPosition) in
       if (!jexc <> 0) then (
         0
       ) else (

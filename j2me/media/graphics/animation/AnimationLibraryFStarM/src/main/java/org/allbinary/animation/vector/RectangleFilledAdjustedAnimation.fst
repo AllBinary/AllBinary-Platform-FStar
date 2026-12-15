@@ -47,7 +47,7 @@ and j_RectangleFilledAdjustedAnimation__init_5 (this:int) (p_width:int) (p_heigh
       jdrop (j_RectangleFilledAdjustedAnimation__initFields !this);
       jdrop (j_RectangleFilledAdjustedAnimation__uset_offsetX !this !l_offsetX);
       jdrop (j_RectangleFilledAdjustedAnimation__uset_offsetY !this !l_offsetY);
-      jdrop (jm_setBasicColorP_1__hO !this !l_basicColor);
+      jdrop (jm_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -71,7 +71,7 @@ and j_RectangleFilledAdjustedAnimation__new_5 (p_width:int) (p_height:int) (p_of
 and j_RectangleFilledAdjustedAnimation__m_nextFrame_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_RectangleFilledAdjustedAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -83,7 +83,7 @@ and j_RectangleFilledAdjustedAnimation__m_paintXY_3__pOII (this:int) (p_graphics
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_RectangleFilledAnimation__m_paintXY_3__hOII !this !l_graphics (ji (jw (!l_x + (j_RectangleFilledAdjustedAnimation__uget_offsetX !this)))) (ji (jw (!l_y + (j_RectangleFilledAdjustedAnimation__uget_offsetY !this)))));
+      jdrop (j_RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int !this !l_graphics (ji (jw (!l_x + (j_RectangleFilledAdjustedAnimation__uget_offsetX !this)))) (ji (jw (!l_y + (j_RectangleFilledAdjustedAnimation__uget_offsetY !this)))));
       if (!jexc <> 0) then (
         0
       ) else (
@@ -105,11 +105,11 @@ and j_RectangleFilledAdjustedAnimation__m_setOffsetY_1__pI (this:int) (p_offsetY
 and j_RectangleFilledAdjustedAnimation__m_getBasicColorP_0 (this:int) : ML int =
   let this = alloc this in
     (j_RectangleFilledAnimation__m_getBasicColorP_0 !this)
-and j_RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
-    jdrop (j_RectangleFilledAnimation__m_setBasicColorP_1__hO !this !l_basicColor);
+    jdrop (j_RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (

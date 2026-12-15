@@ -99,17 +99,17 @@ and j_MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI (this:int) (p_range:i
     ) else (
       (jm_abs_1__hI (j_MyRandomFactory__uget_mathUtil !this) (jm_getNextInt_1__hI !this !l_range))
     )
-and j_MyRandomFactory__m_shuffle_1__pA (this:int) (p_intArray:int) : ML int =
+and j_MyRandomFactory__m_shuffle_1__pA__xintA (this:int) (p_intArray:int) : ML int =
   let this = alloc this in
   let p_intArray = alloc p_intArray in
     let l_intArray = alloc !p_intArray in
-    jdrop (jm_shuffleTotal_2__hAI !this !l_intArray (ji (jw ((jr_alen !l_intArray) * 7))));
+    jdrop (jm_shuffleTotal_2__hAI__xintA_int !this !l_intArray (ji (jw ((jr_alen !l_intArray) * 7))));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_MyRandomFactory__m_shuffleTotal_2__pAI (this:int) (p_intArray:int) (p_shuffleTotal:int) : ML int =
+and j_MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int (this:int) (p_intArray:int) (p_shuffleTotal:int) : ML int =
   let this = alloc this in
   let p_intArray = alloc p_intArray in
   let p_shuffleTotal = alloc p_shuffleTotal in
@@ -164,19 +164,19 @@ and j_MyRandomFactory__m_shuffleTotal_2__pAI (this:int) (p_intArray:int) (p_shuf
     ) else (
       0
     )
-and j_MyRandomFactory__m_shuffle2_2__pAA (this:int) (p_intArray:int) (p_intArray2:int) : ML int =
+and j_MyRandomFactory__m_shuffle2_2__pAA__xintA_intA (this:int) (p_intArray:int) (p_intArray2:int) : ML int =
   let this = alloc this in
   let p_intArray = alloc p_intArray in
   let p_intArray2 = alloc p_intArray2 in
     let l_intArray = alloc !p_intArray in
     let l_intArray2 = alloc !p_intArray2 in
-    jdrop (jm_shuffle2Total_3__hAAI !this !l_intArray !l_intArray2 (ji (jw ((jr_alen !l_intArray) * 7))));
+    jdrop (jm_shuffle2Total_3__hAAI__xintA_intA_int !this !l_intArray !l_intArray2 (ji (jw ((jr_alen !l_intArray) * 7))));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_MyRandomFactory__m_shuffle2Total_3__pAAI (this:int) (p_intArray:int) (p_intArray2:int) (p_shuffleTotal:int) : ML int =
+and j_MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int (this:int) (p_intArray:int) (p_intArray2:int) (p_shuffleTotal:int) : ML int =
   let this = alloc this in
   let p_intArray = alloc p_intArray in
   let p_intArray2 = alloc p_intArray2 in
@@ -338,7 +338,7 @@ and j_MyRandomFactory__s_main_1__pA (p_args:int) : ML int =
                     if (!jexc <> 0) then (
                       0
                     ) else (
-                      jdrop (jm_shuffle2_2__hAA !l_randomFactory !l_intArray !l_intArray2);
+                      jdrop (jm_shuffle2_2__hAA__xintA_intA !l_randomFactory !l_intArray !l_intArray2);
                       if (!jexc <> 0) then (
                         0
                       ) else (

@@ -68,7 +68,7 @@ and j_MakeCountedPartsSingletonArrayFactory__new_0 () : ML int =
 and j_MakeCountedPartsSingletonArrayFactory__s_getInstance_0 () : ML int =
     jdrop (j_MakeCountedPartsSingletonArrayFactory__clinit ());
     (j_MakeCountedPartsSingletonArrayFactory__sget_instance ())
-and j_MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA (this:int) (p_partInterfaceArray:int) : ML int =
+and j_MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA (this:int) (p_partInterfaceArray:int) : ML int =
   let this = alloc this in
   let p_partInterfaceArray = alloc p_partInterfaceArray in
     let l_partInterfaceArray = alloc !p_partInterfaceArray in
@@ -130,7 +130,7 @@ and j_MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA (this:int) (p_pa
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_add_1__hO (j_MakeCountedPartsSingletonArrayFactory__uget_list !this) (j_CountedLayerInterfaceFactoryPart__new_2 0 !l_layerInterfaceFactoryInterface));
+                      jdrop (jm_add_1__hO__xCountedLayerInterfaceFactoryPart (j_MakeCountedPartsSingletonArrayFactory__uget_list !this) (j_CountedLayerInterfaceFactoryPart__new_2 0 !l_layerInterfaceFactoryInterface));
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))

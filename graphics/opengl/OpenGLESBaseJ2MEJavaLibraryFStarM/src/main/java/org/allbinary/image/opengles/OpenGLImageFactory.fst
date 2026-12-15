@@ -54,7 +54,7 @@ and j_OpenGLImageFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OpenGLImageFactory__m_getInstance_3__pOOO (this:int) (p_image:int) (p_bitmapFactory:int) (p_textureFactory:int) : ML int =
+and j_OpenGLImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory (this:int) (p_image:int) (p_bitmapFactory:int) (p_textureFactory:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
   let p_bitmapFactory = alloc p_bitmapFactory in

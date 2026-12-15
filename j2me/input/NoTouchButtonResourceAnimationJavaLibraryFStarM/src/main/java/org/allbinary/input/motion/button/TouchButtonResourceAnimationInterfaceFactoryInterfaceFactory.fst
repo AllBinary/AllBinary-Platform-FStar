@@ -61,7 +61,7 @@ and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI
     ) else (
       0
     )
-and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI (this:int) (p_imageCache:int) (p_level:int) : ML int =
+and j_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int (this:int) (p_imageCache:int) (p_level:int) : ML int =
   let this = alloc this in
   let p_imageCache = alloc p_imageCache in
   let p_level = alloc p_level in

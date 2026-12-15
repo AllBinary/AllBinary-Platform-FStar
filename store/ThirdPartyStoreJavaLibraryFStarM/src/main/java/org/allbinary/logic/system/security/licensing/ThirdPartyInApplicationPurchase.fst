@@ -44,12 +44,12 @@ and j_ThirdPartyInApplicationPurchase__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ThirdPartyInApplicationPurchase__m_isPurchased_1__pO (this:int) (p_lockableFeature:int) : ML int =
+and j_ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature (this:int) (p_lockableFeature:int) : ML int =
   let this = alloc this in
   let p_lockableFeature = alloc p_lockableFeature in
     let l_lockableFeature = alloc !p_lockableFeature in
     0
-and j_ThirdPartyInApplicationPurchase__m_onCreate_2__pOO (this:int) (p_anyType:int) (p_stateObject:int) : ML int =
+and j_ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any (this:int) (p_anyType:int) (p_stateObject:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let p_stateObject = alloc p_stateObject in
@@ -62,7 +62,7 @@ and j_ThirdPartyInApplicationPurchase__m_onDestroy_0 (this:int) : ML int =
 and j_ThirdPartyInApplicationPurchase__m_onStart_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO (this:int) (p_requestCode:int) (p_resultCode:int) (p_dataObject:int) : ML int =
+and j_ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any (this:int) (p_requestCode:int) (p_resultCode:int) (p_dataObject:int) : ML int =
   let this = alloc this in
   let p_requestCode = alloc p_requestCode in
   let p_resultCode = alloc p_resultCode in
@@ -71,7 +71,7 @@ and j_ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO (this:int) (p_
     let l_resultCode = alloc !p_resultCode in
     let l_dataObject = alloc !p_dataObject in
     0
-and j_ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO (this:int) (p_anyType:int) : ML int =
+and j_ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
@@ -79,7 +79,7 @@ and j_ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO (this:int) (p
 and j_ThirdPartyInApplicationPurchase__m_onStop_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO (this:int) (p_lockableFeature:int) : ML int =
+and j_ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature (this:int) (p_lockableFeature:int) : ML int =
   let this = alloc this in
   let p_lockableFeature = alloc p_lockableFeature in
     let l_lockableFeature = alloc !p_lockableFeature in
@@ -87,7 +87,7 @@ and j_ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO (this:int) (p_loc
 and j_ThirdPartyInApplicationPurchase__m_requestReceipts_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_ThirdPartyInApplicationPurchase__m_add_1__pO (this:int) (p_lockableFeature:int) : ML int =
+and j_ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature (this:int) (p_lockableFeature:int) : ML int =
   let this = alloc this in
   let p_lockableFeature = alloc p_lockableFeature in
     let l_lockableFeature = alloc !p_lockableFeature in

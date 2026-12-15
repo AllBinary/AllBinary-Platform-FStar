@@ -154,7 +154,7 @@ and j_BasicTouchInputFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_BasicTouchInputFactory__m_init_1__pO (this:int) (p_inputToGameKeyMapping:int) : ML int =
+and j_BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping (this:int) (p_inputToGameKeyMapping:int) : ML int =
   let this = alloc this in
   let p_inputToGameKeyMapping = alloc p_inputToGameKeyMapping in
   let jres = alloc 0 in
@@ -222,7 +222,7 @@ and j_BasicTouchInputFactory__m_init_1__pO (this:int) (p_inputToGameKeyMapping:i
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicTouchInputFactory__m_updateAll_1__pO (this:int) (p_inputToGameKeyMapping:int) : ML int =
+and j_BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping (this:int) (p_inputToGameKeyMapping:int) : ML int =
   let this = alloc this in
   let p_inputToGameKeyMapping = alloc p_inputToGameKeyMapping in
     let l_inputToGameKeyMapping = alloc !p_inputToGameKeyMapping in
@@ -232,7 +232,7 @@ and j_BasicTouchInputFactory__m_updateAll_1__pO (this:int) (p_inputToGameKeyMapp
     ) else (
       0
     )
-and j_BasicTouchInputFactory__m_updateAllFromList_2__pOO (this:int) (p_list:int) (p_inputToGameKeyMapping:int) : ML int =
+and j_BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping (this:int) (p_list:int) (p_inputToGameKeyMapping:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let p_inputToGameKeyMapping = alloc p_inputToGameKeyMapping in
@@ -261,7 +261,7 @@ and j_BasicTouchInputFactory__m_updateAllFromList_2__pOO (this:int) (p_list:int)
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_update_1__hO !l_touchButtonInput !l_inputToGameKeyMapping);
+                jdrop (jm_update_1__hO__xInputToGameKeyMapping !l_touchButtonInput !l_inputToGameKeyMapping);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

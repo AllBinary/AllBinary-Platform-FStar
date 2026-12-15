@@ -98,14 +98,14 @@ and j_AdvancedRTSGameLayer__init_18 (this:int) (p_remoteInfo:int) (p_parentLayer
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setWaypointBehavior_1__hO !this (j_WaypointBehaviorBase__new_0 ()));
+        jdrop (jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase !this (j_WaypointBehaviorBase__new_0 ()));
         if (!jexc <> 0) then (
           0
         ) else (
           jdrop (j_AdvancedRTSGameLayer__uset_shakeListener !this (jgetf_shakeListener !l_advancedRTSProperties));
           jdrop (j_AdvancedRTSGameLayer__uset_vibration !this (jgetf_vibration !l_advancedRTSProperties));
           jdrop (j_AdvancedRTSGameLayer__uset_duration !this (jgetf_duration !l_advancedRTSProperties));
-          jdrop (jm_setParentLayer_1__hO !this !l_parentLayer);
+          jdrop (jm_setParentLayer_1__hO__xPathFindingLayerInterface !this !l_parentLayer);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -141,11 +141,11 @@ and j_AdvancedRTSGameLayer__new_18 (p_remoteInfo:int) (p_parentLayer:int) (p_adv
     ) else (
       !this
     )
-and j_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO (this:int) (p_geographicMapInterface:int) : ML int =
+and j_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap (this:int) (p_geographicMapInterface:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
     let l_geographicMapInterface = alloc !p_geographicMapInterface in
-    jdrop (j_RTSLayer__m_updateWaypointBehavior_1__hO !this !l_geographicMapInterface);
+    jdrop (j_RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap !this !l_geographicMapInterface);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -156,7 +156,7 @@ and j_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO (this:int) (p_geograp
         0
       )
     )
-and j_AdvancedRTSGameLayer__m_initVisibility_1__pO (this:int) (p_rtsPlayerLayerInterface:int) : ML int =
+and j_AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface (this:int) (p_rtsPlayerLayerInterface:int) : ML int =
   let this = alloc this in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
   let jres = alloc 0 in
@@ -177,15 +177,15 @@ and j_AdvancedRTSGameLayer__m_initVisibility_1__pO (this:int) (p_rtsPlayerLayerI
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AdvancedRTSGameLayer__m_construct_1__pO (this:int) (p_rtsPlayerLayerInterface:int) : ML int =
+and j_AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this:int) (p_rtsPlayerLayerInterface:int) : ML int =
   let this = alloc this in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
     let l_rtsPlayerLayerInterface = alloc !p_rtsPlayerLayerInterface in
-    jdrop (j_RTSLayer__m_construct_1__hO !this !l_rtsPlayerLayerInterface);
+    jdrop (j_RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface !this !l_rtsPlayerLayerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_initVisibility_1__hO !this !l_rtsPlayerLayerInterface);
+      jdrop (jm_initVisibility_1__hO__xRTSPlayerLayerInterface !this !l_rtsPlayerLayerInterface);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -232,7 +232,7 @@ and j_AdvancedRTSGameLayer__m_setDestroyed_1__pZ (this:int) (p_destroyed:int) : 
 and j_AdvancedRTSGameLayer__m_getParentLayer_0 (this:int) : ML int =
   let this = alloc this in
     (j_AdvancedRTSGameLayer__uget_parentLayer !this)
-and j_AdvancedRTSGameLayer__m_setParentLayer_1__pO (this:int) (p_parentLayer:int) : ML int =
+and j_AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface (this:int) (p_parentLayer:int) : ML int =
   let this = alloc this in
   let p_parentLayer = alloc p_parentLayer in
     let l_parentLayer = alloc !p_parentLayer in
@@ -241,7 +241,7 @@ and j_AdvancedRTSGameLayer__m_setParentLayer_1__pO (this:int) (p_parentLayer:int
 and j_AdvancedRTSGameLayer__m_getWaypointBehavior_0 (this:int) : ML int =
   let this = alloc this in
     (j_AdvancedRTSGameLayer__uget_waypointBehaviorBase !this)
-and j_AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO (this:int) (p_unitWaypointHelper:int) : ML int =
+and j_AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase (this:int) (p_unitWaypointHelper:int) : ML int =
   let this = alloc this in
   let p_unitWaypointHelper = alloc p_unitWaypointHelper in
     let l_unitWaypointHelper = alloc !p_unitWaypointHelper in
@@ -276,7 +276,7 @@ and j_AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0 (this:int) : ML
     ) else (
       0
     )
-and j_AdvancedRTSGameLayer__m_buildingChase_2__pOO (this:int) (p_allbinaryLayer:int) (p_cellPosition:int) : ML int =
+and j_AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this:int) (p_allbinaryLayer:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayer = alloc p_allbinaryLayer in
   let p_cellPosition = alloc p_cellPosition in
@@ -288,7 +288,7 @@ and j_AdvancedRTSGameLayer__m_buildingChase_2__pOO (this:int) (p_allbinaryLayer:
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_buildingDirection = alloc (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO (j_GeographicMapDirectionUtil__s_getInstance_0 ()) !l_geographicMapCellPosition !l_cellPosition) in
+      let l_buildingDirection = alloc (jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition (j_GeographicMapDirectionUtil__s_getInstance_0 ()) !l_geographicMapCellPosition !l_cellPosition) in
       if (!jexc <> 0) then (
         0
       ) else (
@@ -448,7 +448,7 @@ and j_AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0 (thi
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_update_1__hO (j_AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase !this) !l_geographicMapInterface);
+      jdrop (jm_update_1__hO__xBasicGeographicMap (j_AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase !this) !l_geographicMapInterface);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -498,7 +498,7 @@ and j_AdvancedRTSGameLayer__m_setSelected_1__pZ (this:int) (p_selected:int) : ML
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AdvancedRTSGameLayer__m_onDestroyed_1__pO (this:int) (p_destroyedEvent:int) : ML int =
+and j_AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent (this:int) (p_destroyedEvent:int) : ML int =
   let this = alloc this in
   let p_destroyedEvent = alloc p_destroyedEvent in
   let jres = alloc 0 in

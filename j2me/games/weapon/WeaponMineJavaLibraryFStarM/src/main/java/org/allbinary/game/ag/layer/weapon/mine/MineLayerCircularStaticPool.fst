@@ -62,7 +62,7 @@ and j_MineLayerCircularStaticPool__s_init_1__pO (p_viewPositionFactoryInterface:
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_initAllBinaryLayerCircularPool_2__hOI (j_MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL ()) (j_MineLayerFactory__new_1 !l_viewPositionFactoryInterface) 20);
+      jdrop (jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int (j_MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL ()) (j_MineLayerFactory__new_1 !l_viewPositionFactoryInterface) 20);
       if (!jexc <> 0) then (
         0
       ) else (

@@ -190,7 +190,7 @@ and j_GameKeyMappingFactory__m_getGameKey_1__pI (this:int) (p_key:int) : ML int 
   let p_key = alloc p_key in
     let l_key = alloc !p_key in
     (jr_aget (j_GameKeyMappingFactory__uget_intKeyToGameKey !this) !l_key)
-and j_GameKeyMappingFactory__m_setGameKey_1__pO (this:int) (p_gameKey:int) : ML int =
+and j_GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey (this:int) (p_gameKey:int) : ML int =
   let this = alloc this in
   let p_gameKey = alloc p_gameKey in
     let l_gameKey = alloc !p_gameKey in

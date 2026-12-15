@@ -50,26 +50,26 @@ and j_KeyPressesAI__init_3 (this:int) (p_hashtable:int) (p_ownerLayerInterface:i
       if (!jexc <> 0) then (
         0
       ) else (
-        let l_objectArray = alloc (jm_getKeysAsArray_1__hO (j_HashtableUtil__s_getInstance_0 ()) !l_hashtable) in
+        let l_objectArray = alloc (jm_getKeysAsArray_1__hO__xABHashtable (j_HashtableUtil__s_getInstance_0 ()) !l_hashtable) in
         if (!jexc <> 0) then (
           0
         ) else (
           let l_size = alloc (jr_alen !l_objectArray) in
           (
             let l_index = alloc 0 in
-            let jfirst_N71134 = alloc true in
+            let jfirst_N71192 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N71134 then (
+                    (if not !jfirst_N71192 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N71134 := false;
+                    jfirst_N71192 := false;
                     (if not (!l_index < !l_size) then (
                       raise JBreak
                     ));
-                    jdrop (jr_aset (j_KeyPressesAI__uget_keys !this) !l_index (jm_get_1__hO !l_hashtable (jr_aget !l_objectArray !l_index)));
+                    jdrop (jr_aset (j_KeyPressesAI__uget_keys !this) !l_index (jm_get_1__hO__xAny !l_hashtable (jr_aget !l_objectArray !l_index)));
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))
@@ -99,7 +99,7 @@ and j_KeyPressesAI__new_3 (p_hashtable:int) (p_ownerLayerInterface:int) (p_gameI
     ) else (
       !this
     )
-and j_KeyPressesAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -108,15 +108,15 @@ and j_KeyPressesAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) :
     (if (j_KeyPressesAI__uget_on !this <> 0) then (
       (
         let l_index = alloc 0 in
-        let jfirst_N71417 = alloc true in
+        let jfirst_N71475 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N71417 then (
+                (if not !jfirst_N71475 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N71417 := false;
+                jfirst_N71475 := false;
                 (if not (!l_index < (jr_alen (j_KeyPressesAI__uget_keys !this))) then (
                   raise JBreak
                 ));

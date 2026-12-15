@@ -54,17 +54,17 @@ and j_NullEmulatorView__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NullEmulatorView__m_setMidlet_1__pO (this:int) (p_midlet:int) : ML int =
+and j_NullEmulatorView__m_setMidlet_1__pO__xMIDlet (this:int) (p_midlet:int) : ML int =
   let this = alloc this in
   let p_midlet = alloc p_midlet in
     let l_midlet = alloc !p_midlet in
     0
-and j_NullEmulatorView__m_onEmulatorInitComplete_1__pO (this:int) (p_midletActivity:int) : ML int =
+and j_NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny (this:int) (p_midletActivity:int) : ML int =
   let this = alloc this in
   let p_midletActivity = alloc p_midletActivity in
     let l_midletActivity = alloc !p_midletActivity in
     0
-and j_NullEmulatorView__m_onSetDisplayable_1__pO (this:int) (p_displayable:int) : ML int =
+and j_NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable (this:int) (p_displayable:int) : ML int =
   let this = alloc this in
   let p_displayable = alloc p_displayable in
     let l_displayable = alloc !p_displayable in

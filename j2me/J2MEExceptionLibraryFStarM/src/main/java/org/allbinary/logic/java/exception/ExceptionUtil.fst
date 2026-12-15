@@ -69,7 +69,7 @@ and j_ExceptionUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ExceptionUtil__m_getStackTrace_1__pO (this:int) (p_e:int) : ML int =
+and j_ExceptionUtil__m_getStackTrace_1__pO__xThrowable (this:int) (p_e:int) : ML int =
   let this = alloc this in
   let p_e = alloc p_e in
     let l_e = alloc !p_e in

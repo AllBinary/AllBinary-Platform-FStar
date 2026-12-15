@@ -44,7 +44,7 @@ and j_RaceTracksPathPrinter__new_0 () : ML int =
     ) else (
       !this
     )
-and j_RaceTracksPathPrinter__m_printPath_1__pO (this:int) (p_list:int) : ML int =
+and j_RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -86,7 +86,7 @@ and j_RaceTracksPathPrinter__m_printPath_1__pO (this:int) (p_list:int) : ML int 
         0
       )
     )
-and j_RaceTracksPathPrinter__m_printPaths_1__pO (this:int) (p_list:int) : ML int =
+and j_RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -112,7 +112,7 @@ and j_RaceTracksPathPrinter__m_printPaths_1__pO (this:int) (p_list:int) : ML int
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_printPath_1__hO !this (jm_get_1__hI !l_list !l_index));
+                jdrop (jm_printPath_1__hO__xBasicArrayList !this (jm_get_1__hI !l_list !l_index));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

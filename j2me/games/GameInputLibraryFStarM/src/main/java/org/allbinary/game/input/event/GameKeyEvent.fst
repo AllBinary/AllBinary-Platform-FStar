@@ -100,11 +100,11 @@ and j_GameKeyEvent__new_6 (p_anyType:int) (p_sourceId:int) (p_originalKey:int) (
     ) else (
       !this
     )
-and j_GameKeyEvent__m_init_1__pO (this:int) (p_anyType:int) : ML int =
+and j_GameKeyEvent__m_init_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
-    jdrop (jm_setSource_1__hO !this !l_anyType);
+    jdrop (jm_setSource_1__hO__xAny !this !l_anyType);
     if (!jexc <> 0) then (
       0
     ) else (

@@ -62,15 +62,15 @@ and j_DatabaseEncoder__s_encode_1__pA (p_value:int) : ML int =
             ));
             (
               let l_index = alloc 0 in
-              let jfirst_N67942 = alloc true in
+              let jfirst_N69125 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N67942 then (
+                      (if not !jfirst_N69125 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N67942 := false;
+                      jfirst_N69125 := false;
                       (if not (!l_index < (jr_alen !l_array)) then (
                         raise JBreak
                       ));
@@ -136,7 +136,7 @@ and j_DatabaseEncoder__s_decode_1__pS (p_value:int) : ML int =
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            let l_vector = alloc (jm_getTokensFromString_2__hSO !l_tokenizer !l_value (j_BasicArrayListD__new_0 ())) in
+            let l_vector = alloc (jm_getTokensFromString_2__hSO__xString_BasicArrayListD !l_tokenizer !l_value (j_BasicArrayListD__new_0 ())) in
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -151,15 +151,15 @@ and j_DatabaseEncoder__s_decode_1__pS (p_value:int) : ML int =
             let l_byteOfData = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N68725 = alloc true in
+              let jfirst_N69908 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N68725 then (
+                      (if not !jfirst_N69908 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N68725 := false;
+                      jfirst_N69908 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));

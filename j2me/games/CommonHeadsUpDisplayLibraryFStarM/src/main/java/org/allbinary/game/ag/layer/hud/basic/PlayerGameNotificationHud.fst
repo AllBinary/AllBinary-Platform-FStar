@@ -143,7 +143,7 @@ and j_PlayerGameNotificationHud__new_4 (p_location:int) (p_direction:int) (p_buf
     ) else (
       !this
     )
-and j_PlayerGameNotificationHud__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -153,7 +153,7 @@ and j_PlayerGameNotificationHud__m_updateMeasurement_1__pO (this:int) (p_graphic
       let rec jloop1 () : ML unit =
         if true then (
           (
-            jdrop (j_GameNotificationHud__m_updateMeasurement_1__hO !this !l_graphics);
+            jdrop (j_GameNotificationHud__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -224,7 +224,7 @@ and j_PlayerGameNotificationHud__m_getPoint_2__pII (this:int) (p_x:int) (p_y:int
         )
       )
     )
-and j_PlayerGameNotificationHud__m_add_4__pSOOO (this:int) (p_string:int) (p_seconds:int) (p_basicColor:int) (p_permanent:int) : ML int =
+and j_PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean (this:int) (p_string:int) (p_seconds:int) (p_basicColor:int) (p_permanent:int) : ML int =
   let this = alloc this in
   let p_string = alloc p_string in
   let p_seconds = alloc p_seconds in
@@ -244,7 +244,7 @@ and j_PlayerGameNotificationHud__m_add_4__pSOOO (this:int) (p_string:int) (p_sec
           (jres := 0; raise JRet)
         ))
       ));
-      jdrop (jm_add_3__hSOO (j_PlayerGameNotificationHud__uget_permanentGameNotification !this) !l_string !l_seconds !l_basicColor);
+      jdrop (jm_add_3__hSOO__xString_Integer_BasicColor (j_PlayerGameNotificationHud__uget_permanentGameNotification !this) !l_string !l_seconds !l_basicColor);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -253,7 +253,7 @@ and j_PlayerGameNotificationHud__m_add_4__pSOOO (this:int) (p_string:int) (p_sec
         (jres := 0; raise JRet)
       ))
     ) else (
-      jdrop (jm_add_3__hSOO (j_PlayerGameNotificationHud__uget_gameNotification !this) !l_string !l_seconds !l_basicColor);
+      jdrop (jm_add_3__hSOO__xString_Integer_BasicColor (j_PlayerGameNotificationHud__uget_gameNotification !this) !l_string !l_seconds !l_basicColor);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -329,7 +329,7 @@ and j_PlayerGameNotificationHud__m_setAndRemoveProcess_0 (this:int) : ML int =
                 l_iTime := 500
               ));
               jdrop (jsetf_delay (j_PlayerGameNotificationHud__uget_timeDelayHelper !this) !l_iTime);
-              jdrop (jm_setBasicColorP_1__hO !this (jm_removeAt_1__hI (jgetf_colorList (j_PlayerGameNotificationHud__uget_gameNotification !this)) 0));
+              jdrop (jm_setBasicColorP_1__hO__xBasicColor !this (jm_removeAt_1__hI (jgetf_colorList (j_PlayerGameNotificationHud__uget_gameNotification !this)) 0));
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -380,7 +380,7 @@ and j_PlayerGameNotificationHud__m_setNextUnremoveableProcess_0 (this:int) : ML 
               if (!jexc <> 0) then (
                 0
               ) else (
-                jdrop (jm_setBasicColorP_1__hO !this (jr_aget (jgetf_objectArray (jgetf_colorList (j_PlayerGameNotificationHud__uget_permanentGameNotification !this))) !l_index));
+                jdrop (jm_setBasicColorP_1__hO__xBasicColor !this (jr_aget (jgetf_objectArray (jgetf_colorList (j_PlayerGameNotificationHud__uget_permanentGameNotification !this))) !l_index));
                 if (!jexc <> 0) then (
                   0
                 ) else (
@@ -410,15 +410,15 @@ and j_PlayerGameNotificationHud__m_clear_0 (this:int) : ML int =
         0
       )
     )
-and j_PlayerGameNotificationHud__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PlayerGameNotificationHud__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_PlayerGameNotificationHud__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_PlayerGameNotificationHud__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_GameNotificationHud__m_paintString_2__hOS !this !l_graphics (j_PlayerGameNotificationHud__uget_string !this));
+      jdrop (j_GameNotificationHud__m_paintString_2__hOS__xGraphics_String !this !l_graphics (j_PlayerGameNotificationHud__uget_string !this));
       if (!jexc <> 0) then (
         0
       ) else (

@@ -64,7 +64,7 @@ and j_HardwareFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_HardwareFactory__m_getInstance_1__pO (this:int) (p_os:int) : ML int =
+and j_HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface (this:int) (p_os:int) : ML int =
   let this = alloc this in
   let p_os = alloc p_os in
   let jres = alloc 0 in

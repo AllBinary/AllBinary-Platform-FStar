@@ -64,7 +64,7 @@ and j_Unit3DecalGameResources__init_0 (this:int) : ML int =
       let l_SIZE_FIVE = alloc !l_SMALL in
       let l_SIZE_SIX = alloc !l_SMALL in
       let l_SIZE = alloc (jr_arrayOf [!l_SMALL; !l_MEDIUM; !l_SIZE_FOUR; !l_SIZE_FIVE; !l_SIZE_SIX]) in
-      jdrop (j_BasicGameResources__m_init_2__hSA !this !l_ROOT !l_SIZE);
+      jdrop (j_BasicGameResources__m_init_2__hSA__xString_StringA !this !l_ROOT !l_SIZE);
       if (!jexc <> 0) then (
         0
       ) else (

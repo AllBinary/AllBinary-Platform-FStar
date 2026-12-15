@@ -81,7 +81,7 @@ and j_ViewPosition__m_getY2_0 (this:int) : ML int =
 and j_ViewPosition__m_getZ2_0 (this:int) : ML int =
   let this = alloc this in
     (ji (jladd (jm_getZ_0 !this) (jm_getDepth_0 (j_ViewPosition__uget_allbinaryLayer !this))))
-and j_ViewPosition__m_setAllbinaryLayer_1__pO (this:int) (p_allbinaryLayer:int) : ML int =
+and j_ViewPosition__m_setAllbinaryLayer_1__pO__xAny (this:int) (p_allbinaryLayer:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayer = alloc p_allbinaryLayer in
     let l_allbinaryLayer = alloc !p_allbinaryLayer in

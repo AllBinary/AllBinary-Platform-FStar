@@ -58,14 +58,14 @@ and j_PathGenerator__new_0 () : ML int =
     ) else (
       !this
     )
-and j_PathGenerator__m_init_2__pOI (this:int) (p_geographicMapInterface:int) (p_totalPaths:int) : ML int =
+and j_PathGenerator__m_init_2__pOI__xAny_int (this:int) (p_geographicMapInterface:int) (p_totalPaths:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_totalPaths = alloc p_totalPaths in
     let l_geographicMapInterface = alloc !p_geographicMapInterface in
     let l_totalPaths = alloc !p_totalPaths in
     0
-and j_PathGenerator__m_getInstanceNoCache_3__pOOI (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_totalPaths:int) : ML int =
+and j_PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_totalPaths:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_pathFindingInfo = alloc p_pathFindingInfo in
@@ -73,13 +73,13 @@ and j_PathGenerator__m_getInstanceNoCache_3__pOOI (this:int) (p_geographicMapInt
     let l_geographicMapInterface = alloc !p_geographicMapInterface in
     let l_pathFindingInfo = alloc !p_pathFindingInfo in
     let l_totalPaths = alloc !p_totalPaths in
-    let l_geographicMapCellPositionBasicArrayList = alloc (jm_create_3__hOOI !this !l_geographicMapInterface !l_pathFindingInfo !l_totalPaths) in
+    let l_geographicMapCellPositionBasicArrayList = alloc (jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int !this !l_geographicMapInterface !l_pathFindingInfo !l_totalPaths) in
     if (!jexc <> 0) then (
       0
     ) else (
       !l_geographicMapCellPositionBasicArrayList
     )
-and j_PathGenerator__m_createList_4__pOOOI (this:int) (p_geographicMapInterface:int) (p_geographicMapCellHistory:int) (p_pathFindingInfo:int) (p_totalPaths:int) : ML int =
+and j_PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int (this:int) (p_geographicMapInterface:int) (p_geographicMapCellHistory:int) (p_pathFindingInfo:int) (p_totalPaths:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_geographicMapCellHistory = alloc p_geographicMapCellHistory in
@@ -95,7 +95,7 @@ and j_PathGenerator__m_createList_4__pOOOI (this:int) (p_geographicMapInterface:
     ) else (
       0
     )
-and j_PathGenerator__m_create_3__pOOI (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_totalPaths:int) : ML int =
+and j_PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_totalPaths:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_pathFindingInfo = alloc p_pathFindingInfo in
@@ -115,7 +115,7 @@ and j_PathGenerator__m_create_3__pOOI (this:int) (p_geographicMapInterface:int) 
         if (!jexc <> 0) then (
           0
         ) else (
-          let l_geographicMapCellPositionBasicArrayList = alloc (jm_searchTotalPath_3__hOOI !l_geographicPathFinderInterface !l_startPathFindingNodeList !l_endPathFindingNodeList !l_totalPaths) in
+          let l_geographicMapCellPositionBasicArrayList = alloc (jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int !l_geographicPathFinderInterface !l_startPathFindingNodeList !l_endPathFindingNodeList !l_totalPaths) in
           if (!jexc <> 0) then (
             0
           ) else (
@@ -124,7 +124,7 @@ and j_PathGenerator__m_create_3__pOOI (this:int) (p_geographicMapInterface:int) 
         )
       )
     )
-and j_PathGenerator__m_createN_4__pOOIO (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_totalPaths:int) (p_multipassState:int) : ML int =
+and j_PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_totalPaths:int) (p_multipassState:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_pathFindingInfo = alloc p_pathFindingInfo in
@@ -146,7 +146,7 @@ and j_PathGenerator__m_createN_4__pOOIO (this:int) (p_geographicMapInterface:int
         if (!jexc <> 0) then (
           0
         ) else (
-          let l_geographicMapCellPositionBasicArrayList = alloc (jm_searchTotalPathN_4__hOOIO !l_geographicPathFinderInterface !l_startPathFindingNodeList !l_endPathFindingNodeList !l_totalPaths !l_multipassState) in
+          let l_geographicMapCellPositionBasicArrayList = alloc (jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState !l_geographicPathFinderInterface !l_startPathFindingNodeList !l_endPathFindingNodeList !l_totalPaths !l_multipassState) in
           if (!jexc <> 0) then (
             0
           ) else (
@@ -155,7 +155,7 @@ and j_PathGenerator__m_createN_4__pOOIO (this:int) (p_geographicMapInterface:int
         )
       )
     )
-and j_PathGenerator__m_isValid_2__pOO (this:int) (p_pathList:int) (p_geographicMapCellHistory:int) : ML int =
+and j_PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory (this:int) (p_pathList:int) (p_geographicMapCellHistory:int) : ML int =
   let this = alloc this in
   let p_pathList = alloc p_pathList in
   let p_geographicMapCellHistory = alloc p_geographicMapCellHistory in

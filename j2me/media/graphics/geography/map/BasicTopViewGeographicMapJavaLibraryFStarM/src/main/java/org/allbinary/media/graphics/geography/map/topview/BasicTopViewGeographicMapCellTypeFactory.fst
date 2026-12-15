@@ -81,7 +81,7 @@ and j_BasicTopViewGeographicMapCellTypeFactory__init_2 (this:int) (p_tileTypeToT
                   let l_STAIRS_UP_CELL_TYPE = alloc !l_BLOCK_CELL_TYPE in
                   let l_STAIRS_DOWN_CELL_TYPE = alloc !l_BLOCK_CELL_TYPE in
                   let l_OTHER_CELL_TYPE = alloc !l_BLOCK_CELL_TYPE in
-                  let l_keyArray = alloc (jm_getKeysAsArray_1__hO (j_HashtableUtil__s_getInstance_0 ()) !l_tileTypeToTileIdsMap) in
+                  let l_keyArray = alloc (jm_getKeysAsArray_1__hO__xABHashtable (j_HashtableUtil__s_getInstance_0 ()) !l_tileTypeToTileIdsMap) in
                   if (!jexc <> 0) then (
                     0
                   ) else (
@@ -91,15 +91,15 @@ and j_BasicTopViewGeographicMapCellTypeFactory__init_2 (this:int) (p_tileTypeToT
                     let l_basicPlatormGeographicMapCellType = alloc 0 in
                     (
                       let l_index = alloc 0 in
-                      let jfirst_N69310 = alloc true in
+                      let jfirst_N69353 = alloc true in
                       (try (
                         let rec jloop1 () : ML unit =
                           if true then (
                             (
-                              (if not !jfirst_N69310 then (
+                              (if not !jfirst_N69353 then (
                                 l_index := (ji (jw (!l_index + 1)))
                               ));
-                              jfirst_N69310 := false;
+                              jfirst_N69353 := false;
                               (if not (!l_index < !l_size) then (
                                 raise JBreak
                               ));
@@ -232,11 +232,11 @@ and j_BasicTopViewGeographicMapCellTypeFactory__m_getEndType_0 (this:int) : ML i
 and j_BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0 (this:int) : ML int =
   let this = alloc this in
     (jr_aget (jm_getTypes_0 (j_BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE !this)) 0)
-and j_BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO (this:int) (p_cellType:int) : ML int =
+and j_BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType (this:int) (p_cellType:int) : ML int =
   let this = alloc this in
   let p_cellType = alloc p_cellType in
     let l_cellType = alloc !p_cellType in
-    if (jm_isType_1__hO (j_BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE !this) !l_cellType <> 0) then (
+    if (jm_isType_1__hO__xGeographicMapCellType (j_BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE !this) !l_cellType <> 0) then (
       1
     ) else (
       0

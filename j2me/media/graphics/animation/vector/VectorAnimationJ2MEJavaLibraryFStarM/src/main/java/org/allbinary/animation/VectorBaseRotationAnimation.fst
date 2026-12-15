@@ -48,11 +48,11 @@ and j_VectorBaseRotationAnimation__init_4 (this:int) (p_angleInfo:int) (p_curren
       0
     ) else (
       jdrop (j_VectorBaseRotationAnimation__initFields !this);
-      jdrop (jm_setPoints_1__hA !this !l_currentPoints);
+      jdrop (jm_setPoints_1__hA__xintAAA !this !l_currentPoints);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setBasicColorP_1__hO !this !l_basicColor);
+        jdrop (jm_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -108,7 +108,7 @@ and j_VectorBaseRotationAnimation__m_previousFrame_0 (this:int) : ML int =
 and j_VectorBaseRotationAnimation__m_getSize_0 (this:int) : ML int =
   let this = alloc this in
     (jr_alen (j_VectorBaseRotationAnimation__uget_currentPoints !this))
-and j_VectorBaseRotationAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_VectorBaseRotationAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in
@@ -116,7 +116,7 @@ and j_VectorBaseRotationAnimation__m_setSequence_1__pA (this:int) (p_sequence:in
 and j_VectorBaseRotationAnimation__m_getSequence_0 (this:int) : ML int =
   let this = alloc this in
     (j_PrimitiveIntUtil__s_getArrayInstance_0 ())
-and j_VectorBaseRotationAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -207,7 +207,7 @@ and j_VectorBaseRotationAnimation__m_getPoints_1__pI (this:int) (p_frame:int) : 
   let p_frame = alloc p_frame in
     let l_frame = alloc !p_frame in
     (jr_aget (j_VectorBaseRotationAnimation__uget_currentPoints !this) !l_frame)
-and j_VectorBaseRotationAnimation__m_setPoints_1__pA (this:int) (p_currentPoints:int) : ML int =
+and j_VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA (this:int) (p_currentPoints:int) : ML int =
   let this = alloc this in
   let p_currentPoints = alloc p_currentPoints in
     let l_currentPoints = alloc !p_currentPoints in
@@ -221,11 +221,11 @@ and j_VectorBaseRotationAnimation__m_setPoints_1__pA (this:int) (p_currentPoints
 and j_VectorBaseRotationAnimation__m_getBasicColorP_0 (this:int) : ML int =
   let this = alloc this in
     (j_RotationAnimation__m_getBasicColorP_0 !this)
-and j_VectorBaseRotationAnimation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
-    jdrop (j_RotationAnimation__m_setBasicColorP_1__hO !this !l_basicColor);
+    jdrop (j_RotationAnimation__m_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (

@@ -44,12 +44,12 @@ and j_NoCrypt__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NoCrypt__m_encrypt_1__pA (this:int) (p_array:int) : ML int =
+and j_NoCrypt__m_encrypt_1__pA__xbyteA (this:int) (p_array:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
     let l_array = alloc !p_array in
     !l_array
-and j_NoCrypt__m_decrypt_1__pA (this:int) (p_array:int) : ML int =
+and j_NoCrypt__m_decrypt_1__pA__xbyteA (this:int) (p_array:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
     let l_array = alloc !p_array in

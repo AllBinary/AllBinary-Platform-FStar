@@ -55,7 +55,7 @@ and j_CommandTextItemArrayFactory__new_1 (p_visitorInterface:int) : ML int =
     ) else (
       !this
     )
-and j_CommandTextItemArrayFactory__m_getInstance_3__pOOO (this:int) (p_vector:int) (p_backgroundBasicColor:int) (p_foregroundBasicColor:int) : ML int =
+and j_CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor (this:int) (p_vector:int) (p_backgroundBasicColor:int) (p_foregroundBasicColor:int) : ML int =
   let this = alloc this in
   let p_vector = alloc p_vector in
   let p_backgroundBasicColor = alloc p_backgroundBasicColor in
@@ -67,7 +67,7 @@ and j_CommandTextItemArrayFactory__m_getInstance_3__pOOO (this:int) (p_vector:in
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_size = alloc (jm_getSize_1__hO !l_vectorUtil !l_vector) in
+      let l_size = alloc (jm_getSize_1__hO__xAny !l_vectorUtil !l_vector) in
       if (!jexc <> 0) then (
         0
       ) else (
@@ -91,24 +91,24 @@ and j_CommandTextItemArrayFactory__m_getInstance_3__pOOO (this:int) (p_vector:in
               let l_command = alloc 0 in
               (
                 let l_index = alloc 0 in
-                let jfirst_N73682 = alloc true in
+                let jfirst_N73899 = alloc true in
                 (try (
                   let rec jloop1 () : ML unit =
                     if true then (
                       (
-                        (if not !jfirst_N73682 then (
+                        (if not !jfirst_N73899 then (
                           l_index := (ji (jw (!l_index + 1)))
                         ));
-                        jfirst_N73682 := false;
+                        jfirst_N73899 := false;
                         (if not (!l_index < !l_size) then (
                           raise JBreak
                         ));
-                        l_command := (jm_elementAt_2__hOI !l_vectorUtil !l_vector !l_index);
+                        l_command := (jm_elementAt_2__hOI__xAny_int !l_vectorUtil !l_vector !l_index);
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));
                         (if ((jm_getPriority_0 !l_command) < !l_priorityLimit) then (
-                          let l_aBoolean = alloc (jm_visit_1__hO (j_CommandTextItemArrayFactory__uget_visitorInterface !this) !l_command) in
+                          let l_aBoolean = alloc (jm_visit_1__hO__xCommand (j_CommandTextItemArrayFactory__uget_visitorInterface !this) !l_command) in
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ));
@@ -117,7 +117,7 @@ and j_CommandTextItemArrayFactory__m_getInstance_3__pOOO (this:int) (p_vector:in
                             (if (!jexc <> 0) then (
                               raise JBreak
                             ));
-                            jdrop (jm_add_1__hO (j_CommandTextItemArrayFactory__uget_list !this) !l_textItem);
+                            jdrop (jm_add_1__hO__xCommandTextItem (j_CommandTextItemArrayFactory__uget_list !this) !l_textItem);
                             (if (!jexc <> 0) then (
                               raise JBreak
                             ))
@@ -139,15 +139,15 @@ and j_CommandTextItemArrayFactory__m_getInstance_3__pOOO (this:int) (p_vector:in
                   let l_size2 = alloc (jr_alen !l_textItemArray) in
                   (
                     let l_index = alloc 0 in
-                    let jfirst_N74217 = alloc true in
+                    let jfirst_N74434 = alloc true in
                     (try (
                       let rec jloop2 () : ML unit =
                         if true then (
                           (
-                            (if not !jfirst_N74217 then (
+                            (if not !jfirst_N74434 then (
                               l_index := (ji (jw (!l_index + 1)))
                             ));
-                            jfirst_N74217 := false;
+                            jfirst_N74434 := false;
                             (if not (!l_index < !l_size2) then (
                               raise JBreak
                             ));

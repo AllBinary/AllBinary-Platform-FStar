@@ -45,7 +45,7 @@ and j_ArtificialIntelligenceLayerProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI (this:int) (p_allBinaryLayerManager:int) (p_layerInterface:int) (p_index:int) : ML int =
+and j_ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this:int) (p_allBinaryLayerManager:int) (p_layerInterface:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let p_layerInterface = alloc p_layerInterface in
@@ -54,13 +54,13 @@ and j_ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI (this:int) (p_al
     let l_layerInterface = alloc !p_layerInterface in
     let l_index = alloc !p_index in
     let l_artificialIntelligenceCompositeInterface = alloc !l_layerInterface in
-    jdrop (jm_processAI_1__hO (jm_getArtificialIntelligenceInterface_0 !l_artificialIntelligenceCompositeInterface) !l_allBinaryLayerManager);
+    jdrop (jm_processAI_1__hO__xAllBinaryLayerManager (jm_getArtificialIntelligenceInterface_0 !l_artificialIntelligenceCompositeInterface) !l_allBinaryLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in

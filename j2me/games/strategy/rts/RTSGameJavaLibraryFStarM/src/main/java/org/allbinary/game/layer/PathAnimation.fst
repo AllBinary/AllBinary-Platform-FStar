@@ -79,7 +79,7 @@ and j_PathAnimation__new_2 (p_pathFindingLayer:int) (p_linePathAnimation:int) : 
     ) else (
       !this
     )
-and j_PathAnimation__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
@@ -88,7 +88,7 @@ and j_PathAnimation__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinar
 and j_PathAnimation__m_nextFrame_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_PathAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_PathAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -135,15 +135,15 @@ and j_PathAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_
                 let l_start = alloc (ji (jw (!l_size - 2))) in
                 (
                   let l_index = alloc 0 in
-                  let jfirst_N76923 = alloc true in
+                  let jfirst_N76938 = alloc true in
                   (try (
                     let rec jloop2 () : ML unit =
                       if true then (
                         (
-                          (if not !jfirst_N76923 then (
+                          (if not !jfirst_N76938 then (
                             l_index := (ji (jw (!l_index + 1)))
                           ));
-                          jfirst_N76923 := false;
+                          jfirst_N76938 := false;
                           (if not (!l_index < (ji (jw (!l_size - 1)))) then (
                             raise JBreak
                           ));
@@ -157,7 +157,7 @@ and j_PathAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_
                               raise JBreak
                             ))
                           ) else (
-                            (if (jm_isVisited_1__hO !l_geographicMapCellHistory !l_geographicMapCellPosition <> 0) then (
+                            (if (jm_isVisited_1__hO__xGeographicMapCellPosition !l_geographicMapCellHistory !l_geographicMapCellPosition <> 0) then (
                               jdrop (jm_setBasicColorP_1__hO !this (j_PathAnimation__uget_endColor !this));
                               (if (!jexc <> 0) then (
                                 raise JBreak
@@ -193,7 +193,7 @@ and j_PathAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ));
-                          jdrop (jm_paint_4__hOOOO (j_PathAnimation__uget_linePathAnimation !this) !l_graphics !l_point !l_nextPoint !l_tiledLayer);
+                          jdrop (jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer (j_PathAnimation__uget_linePathAnimation !this) !l_graphics !l_point !l_nextPoint !l_tiledLayer);
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ))

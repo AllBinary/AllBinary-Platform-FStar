@@ -60,7 +60,7 @@ and j_AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO (p_image:int) (
     jdrop (j_AllBinarySpriteRotationAnimationFactory__clinit ());
     let l_image = alloc !p_image in
     let l_animationBehaviorFactory = alloc !p_animationBehaviorFactory in
-    (j_AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO !l_image 0 0 !l_animationBehaviorFactory)
+    (j_AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory !l_image 0 0 !l_animationBehaviorFactory)
 and j_AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO (p_image:int) (p_dx:int) (p_dy:int) (p_animationBehaviorFactory:int) : ML int =
   let p_image = alloc p_image in
   let p_dx = alloc p_dx in
@@ -203,7 +203,7 @@ and j_AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI (this:int) (p
         (j_AllBinarySpriteRotationAnimation__new_3 !l_sprite (jm_getImage_0 !this) (jm_getOrCreateInstance_0 (j_AllBinarySpriteRotationAnimationFactory__uget_animationBehaviorFactory !this)))
       )
     )
-and j_AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO (this:int) (p_animationInterface:int) : ML int =
+and j_AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_animationInterface = alloc p_animationInterface in
     let l_animationInterface = alloc !p_animationInterface in

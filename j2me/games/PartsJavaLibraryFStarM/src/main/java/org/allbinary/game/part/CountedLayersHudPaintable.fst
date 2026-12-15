@@ -86,7 +86,7 @@ and j_CountedLayersHudPaintable__new_5 (p_partInterfaceArray:int) (p_dropSize:in
     ) else (
       !this
     )
-and j_CountedLayersHudPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -120,13 +120,13 @@ and j_CountedLayersHudPaintable__m_updateMeasurement_1__pO (this:int) (p_graphic
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CountedLayersHudPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CountedLayersHudPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
   (try jres := (
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_CountedLayersHudPaintable__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_CountedLayersHudPaintable__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -144,15 +144,15 @@ and j_CountedLayersHudPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML 
         let l_charArray = alloc 0 in
         (
           let l_index = alloc (j_CountedLayersHudPaintable__uget_startIndex !this) in
-          let jfirst_N73070 = alloc true in
+          let jfirst_N73085 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N73070 then (
+                  (if not !jfirst_N73085 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N73070 := false;
+                  jfirst_N73085 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -174,7 +174,7 @@ and j_CountedLayersHudPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML 
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_paint_1__hO !l_layerInterface !l_graphics);
+                    jdrop (jm_paint_1__hO__xGraphics !l_layerInterface !l_graphics);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -182,7 +182,7 @@ and j_CountedLayersHudPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML 
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_paint_1__hO !l_countedLayerInterfaceFactory !l_graphics);
+                    jdrop (jm_paint_1__hO__xGraphics !l_countedLayerInterfaceFactory !l_graphics);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -190,7 +190,7 @@ and j_CountedLayersHudPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML 
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_drawChars_6__hAIIIII !l_graphics !l_charArray 0 (jr_alen !l_charArray) (ji (jw (!l_widthEdge - (jm_getXOffset_0 !l_countedLayerInterfaceFactory)))) !l_y 0);
+                    jdrop (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int !l_graphics !l_charArray 0 (jr_alen !l_charArray) (ji (jw (!l_widthEdge - (jm_getXOffset_0 !l_countedLayerInterfaceFactory)))) !l_y 0);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -221,7 +221,7 @@ and j_CountedLayersHudPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CountedLayersHudPaintable__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

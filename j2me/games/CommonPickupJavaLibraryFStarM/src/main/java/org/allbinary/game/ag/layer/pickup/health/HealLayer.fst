@@ -45,12 +45,12 @@ and j_HealLayer__new_0 () : ML int =
     ) else (
       !this
     )
-and j_HealLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_HealLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
     0
-and j_HealLayer__m_visit_1__pO (this:int) (p_healthInterface:int) : ML int =
+and j_HealLayer__m_visit_1__pO__xHealthInterface (this:int) (p_healthInterface:int) : ML int =
   let this = alloc this in
   let p_healthInterface = alloc p_healthInterface in
   let jres = alloc 0 in

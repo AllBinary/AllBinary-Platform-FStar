@@ -204,7 +204,7 @@ and j_SimultaneousCompoundRotationAnimation__m_nextRotation_0 (this:int) : ML in
     ) else (
       0
     )
-and j_SimultaneousCompoundRotationAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_SimultaneousCompoundRotationAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in
@@ -212,7 +212,7 @@ and j_SimultaneousCompoundRotationAnimation__m_setSequence_1__pA (this:int) (p_s
 and j_SimultaneousCompoundRotationAnimation__m_getSequence_0 (this:int) : ML int =
   let this = alloc this in
     (j_PrimitiveIntUtil__s_getArrayInstance_0 ())
-and j_SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -231,7 +231,7 @@ and j_SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII (this:int) (p_gra
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
-              jdrop (jm_paintXY_3__hOII (jr_aget (j_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray !this) !l_index) !l_graphics !l_x !l_y);
+              jdrop (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (j_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray !this) !l_index) !l_graphics !l_x !l_y);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -246,7 +246,7 @@ and j_SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII (this:int) (p_gra
     ) else (
       0
     )
-and j_SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -267,7 +267,7 @@ and j_SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII (this:int
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
-              jdrop (jm_paintThreedXYZ_4__hOIII (jr_aget (j_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray !this) !l_index) !l_graphics !l_x !l_y !l_z);
+              jdrop (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (j_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray !this) !l_index) !l_graphics !l_x !l_y !l_z);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -282,7 +282,7 @@ and j_SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII (this:int
     ) else (
       0
     )
-and j_SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO (this:int) (p_direction:int) : ML int =
+and j_SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection (this:int) (p_direction:int) : ML int =
   let this = alloc this in
   let p_direction = alloc p_direction in
     let l_direction = alloc !p_direction in
@@ -297,7 +297,7 @@ and j_SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO (this:i
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
-              jdrop (jm_setFrameByDirection_1__hO (jr_aget (j_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray !this) !l_index) !l_direction);
+              jdrop (jm_setFrameByDirection_1__hO__xDirection (jr_aget (j_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray !this) !l_index) !l_direction);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -312,7 +312,7 @@ and j_SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO (this:i
     ) else (
       0
     )
-and j_SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO (this:int) (p_angle:int) : ML int =
+and j_SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle (this:int) (p_angle:int) : ML int =
   let this = alloc this in
   let p_angle = alloc p_angle in
     let l_angle = alloc !p_angle in
@@ -327,7 +327,7 @@ and j_SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO (this:int) 
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
-              jdrop (jm_setFrameToAngle_1__hO (jr_aget (j_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray !this) !l_index) !l_angle);
+              jdrop (jm_setFrameToAngle_1__hO__xAngle (jr_aget (j_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray !this) !l_index) !l_angle);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -342,7 +342,7 @@ and j_SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO (this:int) 
     ) else (
       0
     )
-and j_SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO (this:int) (p_newAngle:int) : ML int =
+and j_SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle (this:int) (p_newAngle:int) : ML int =
   let this = alloc this in
   let p_newAngle = alloc p_newAngle in
     let l_newAngle = alloc !p_newAngle in
@@ -388,13 +388,13 @@ and j_SimultaneousCompoundRotationAnimation__m_getAngleInfoP_0 (this:int) : ML i
 and j_SimultaneousCompoundRotationAnimation__m_getAnimationInterfaceArray_0 (this:int) : ML int =
   let this = alloc this in
     (j_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray !this)
-and j_SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA (this:int) (p_animationInterfaceArray:int) : ML int =
+and j_SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA (this:int) (p_animationInterfaceArray:int) : ML int =
   let this = alloc this in
   let p_animationInterfaceArray = alloc p_animationInterfaceArray in
     let l_animationInterfaceArray = alloc !p_animationInterfaceArray in
     jdrop (j_SimultaneousCompoundRotationAnimation__uset_animationInterfaceArray !this !l_animationInterfaceArray);
     0
-and j_SimultaneousCompoundRotationAnimation__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
@@ -409,7 +409,7 @@ and j_SimultaneousCompoundRotationAnimation__m_set_1__pO (this:int) (p_gl:int) :
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
-              jdrop (jm_set_1__hO (jr_aget (j_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray !this) !l_index) !l_gl);
+              jdrop (jm_set_1__hO__xGL (jr_aget (j_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray !this) !l_index) !l_gl);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))

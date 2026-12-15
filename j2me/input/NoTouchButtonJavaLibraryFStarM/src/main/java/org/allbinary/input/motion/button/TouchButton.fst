@@ -95,11 +95,11 @@ and j_TouchButton__new_6 (p_touchButtonInput:int) (p_animationInterface:int) (p_
     ) else (
       !this
     )
-and j_TouchButton__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_TouchButton__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paintXY_3__hOII (j_TouchButton__uget_animationInterface !this) !l_graphics (j_TouchButton__uget_animationX !this) (j_TouchButton__uget_animationY !this));
+    jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_TouchButton__uget_animationInterface !this) !l_graphics (j_TouchButton__uget_animationX !this) (j_TouchButton__uget_animationY !this));
     if (!jexc <> 0) then (
       0
     ) else (

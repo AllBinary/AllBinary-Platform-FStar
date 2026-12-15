@@ -59,26 +59,26 @@ and j_VectorRotationAnimation__new_3 (p_currentPoints:int) (p_basicColor:int) (p
     ) else (
       !this
     )
-and j_VectorRotationAnimation__m_setFrameByDirection_1__pO (this:int) (p_direction:int) : ML int =
+and j_VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection (this:int) (p_direction:int) : ML int =
   let this = alloc this in
   let p_direction = alloc p_direction in
     let l_direction = alloc !p_direction in
-    let l_angle = alloc (jm_getFrameAngle_1__hO (j_VectorRotationAnimation__uget_directionUtil !this) !l_direction) in
+    let l_angle = alloc (jm_getFrameAngle_1__hO__xDirection (j_VectorRotationAnimation__uget_directionUtil !this) !l_direction) in
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_adjustFrameToAngle_1__hO !this !l_angle);
+      jdrop (jm_adjustFrameToAngle_1__hO__xAngle !this !l_angle);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_VectorRotationAnimation__m_setFrameToAngle_1__pO (this:int) (p_angle:int) : ML int =
+and j_VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle (this:int) (p_angle:int) : ML int =
   let this = alloc this in
   let p_angle = alloc p_angle in
     let l_angle = alloc !p_angle in
-    jdrop (jm_adjustFrameToAngle_1__hO !this !l_angle);
+    jdrop (jm_adjustFrameToAngle_1__hO__xAngle !this !l_angle);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -109,7 +109,7 @@ and j_VectorRotationAnimation__m_adjustFrame_1__pI (this:int) (p_newAngle:int) :
     ) else (
       0
     )
-and j_VectorRotationAnimation__m_adjustFrameToAngle_1__pO (this:int) (p_newAngle:int) : ML int =
+and j_VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle (this:int) (p_newAngle:int) : ML int =
   let this = alloc this in
   let p_newAngle = alloc p_newAngle in
     let l_newAngle = alloc !p_newAngle in

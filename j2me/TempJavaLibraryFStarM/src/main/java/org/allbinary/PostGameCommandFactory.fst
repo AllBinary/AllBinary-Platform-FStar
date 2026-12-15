@@ -62,7 +62,7 @@ and j_PostGameCommandFactory__s_getInstance_0 () : ML int =
     ) else (
       0
     )
-and j_PostGameCommandFactory__m_addCommands_1__pO (this:int) (p_canvas:int) : ML int =
+and j_PostGameCommandFactory__m_addCommands_1__pO__xCanvas (this:int) (p_canvas:int) : ML int =
   let this = alloc this in
   let p_canvas = alloc p_canvas in
     let l_canvas = alloc !p_canvas in

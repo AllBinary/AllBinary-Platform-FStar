@@ -54,7 +54,7 @@ and j_PathFindingNodeCostInfoFactory__new_1 (p_max:int) : ML int =
     ) else (
       !this
     )
-and j_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (this:int) (p_geographicMapInterface:int) (p_goingToGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) (p_costFromStart:int) (p_costToEnd:int) : ML int =
+and j_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long (this:int) (p_geographicMapInterface:int) (p_goingToGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) (p_costFromStart:int) (p_costToEnd:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_goingToGeographicMapCellPosition = alloc p_goingToGeographicMapCellPosition in
@@ -66,13 +66,13 @@ and j_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL (this:int) (p_geographi
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
     let l_costFromStart = alloc !p_costFromStart in
     let l_costToEnd = alloc !p_costToEnd in
-    jdrop (jm_getInstance_4__hOOLL !this !l_goingToGeographicMapCellPosition !l_geographicMapCellPosition !l_costFromStart !l_costToEnd);
+    jdrop (jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long !this !l_goingToGeographicMapCellPosition !l_geographicMapCellPosition !l_costFromStart !l_costToEnd);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL (this:int) (p_goingToGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) (p_costFromStart:int) (p_costToEnd:int) : ML int =
+and j_PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long (this:int) (p_goingToGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) (p_costFromStart:int) (p_costToEnd:int) : ML int =
   let this = alloc this in
   let p_goingToGeographicMapCellPosition = alloc p_goingToGeographicMapCellPosition in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
@@ -84,7 +84,7 @@ and j_PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL (this:int) (p_going
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
     let l_costFromStart = alloc !p_costFromStart in
     let l_costToEnd = alloc !p_costToEnd in
-    let l_pathFindingNodeCostInfo = alloc (jm_getInstance_2__hOO !this !l_goingToGeographicMapCellPosition !l_geographicMapCellPosition) in
+    let l_pathFindingNodeCostInfo = alloc (jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition !this !l_goingToGeographicMapCellPosition !l_geographicMapCellPosition) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -119,14 +119,14 @@ and j_PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL (this:int) (p_going
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_PathFindingNodeCostInfoFactory__m_getInstance_2__pOO (this:int) (p_goingToFromGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) : ML int =
+and j_PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this:int) (p_goingToFromGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_goingToFromGeographicMapCellPosition = alloc p_goingToFromGeographicMapCellPosition in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_goingToFromGeographicMapCellPosition = alloc !p_goingToFromGeographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
     (jr_aget (jr_aget (j_PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList !this) (jm_getId_0 !l_geographicMapCellPosition)) (jm_getId_0 !l_goingToFromGeographicMapCellPosition))
-and j_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (this:int) (p_geographicMapInterface:int) (p_comingFromGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) : ML int =
+and j_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition (this:int) (p_geographicMapInterface:int) (p_comingFromGeographicMapCellPosition:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_comingFromGeographicMapCellPosition = alloc p_comingFromGeographicMapCellPosition in
@@ -134,5 +134,5 @@ and j_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO (this:int) (p_geogr
     let l_geographicMapInterface = alloc !p_geographicMapInterface in
     let l_comingFromGeographicMapCellPosition = alloc !p_comingFromGeographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
-    (jgetf_totalCostP (jm_getInstance_2__hOO !this !l_comingFromGeographicMapCellPosition !l_geographicMapCellPosition))
+    (jgetf_totalCostP (jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition !this !l_comingFromGeographicMapCellPosition !l_geographicMapCellPosition))
 

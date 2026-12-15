@@ -57,7 +57,7 @@ and j_ConstantVelocityNotifyViewChangeMovement__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII (this:int) (p_speedBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
+and j_ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int (this:int) (p_speedBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
   let this = alloc this in
   let p_speedBasicDecimal = alloc p_speedBasicDecimal in
   let p_angle = alloc p_angle in
@@ -77,7 +77,7 @@ and j_ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII (this:int) (p_spe
         0
       )
     )
-and j_ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII (this:int) (p_layer:int) (p_radius:int) (p_angle:int) (p_otherAngle:int) : ML int =
+and j_ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int (this:int) (p_layer:int) (p_radius:int) (p_angle:int) (p_otherAngle:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
   let p_radius = alloc p_radius in
@@ -113,7 +113,7 @@ and j_ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII (th
         )
       )
     )
-and j_ConstantVelocityNotifyViewChangeMovement__m_process_1__pO (this:int) (p_layer:int) : ML int =
+and j_ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer (this:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
   let jres = alloc 0 in

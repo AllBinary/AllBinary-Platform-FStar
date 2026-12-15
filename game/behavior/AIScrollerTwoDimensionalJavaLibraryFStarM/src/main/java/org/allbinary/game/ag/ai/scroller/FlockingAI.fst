@@ -65,7 +65,7 @@ and j_FlockingAI__new_3 (p_hashtable:int) (p_ownerLayerInterface:int) (p_gameInp
     ) else (
       !this
     )
-and j_FlockingAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -89,15 +89,15 @@ and j_FlockingAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : M
           let l_ownerLayerInterface = alloc 0 in
           (
             let l_index = alloc 0 in
-            let jfirst_N80771 = alloc true in
+            let jfirst_N80907 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N80771 then (
+                    (if not !jfirst_N80907 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N80771 := false;
+                    jfirst_N80907 := false;
                     (if not (!l_index < !l_size) then (
                       raise JBreak
                     ));
@@ -106,7 +106,7 @@ and j_FlockingAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : M
                       raise JBreak
                     ));
                     (if ((jm_getType_0 !l_allBinaryLayer) <> (j_WeaponLayer__s_getStaticType_0 ())) then (
-                      let l_distance = alloc (jm_getXYDistance_1__hO !this !l_allBinaryLayer) in
+                      let l_distance = alloc (jm_getXYDistance_1__hO__xAllBinaryLayer !this !l_allBinaryLayer) in
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
@@ -169,7 +169,7 @@ and j_FlockingAI__m_processAI_1__pO (this:int) (p_allBinaryLayerManager:int) : M
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_FlockingAI__m_getXYDistance_1__pO (this:int) (p_allBinaryLayer:int) : ML int =
+and j_FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer (this:int) (p_allBinaryLayer:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayer = alloc p_allBinaryLayer in
     let l_allBinaryLayer = alloc !p_allBinaryLayer in

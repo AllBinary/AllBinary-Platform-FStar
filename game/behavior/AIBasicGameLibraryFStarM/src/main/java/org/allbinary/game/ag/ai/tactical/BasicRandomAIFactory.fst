@@ -44,7 +44,7 @@ and j_BasicRandomAIFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_BasicRandomAIFactory__m_getInstance_3__pOOO (this:int) (p_hashtable:int) (p_ownerLayerInterface:int) (p_gameInput:int) : ML int =
+and j_BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (this:int) (p_hashtable:int) (p_ownerLayerInterface:int) (p_gameInput:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
   let p_ownerLayerInterface = alloc p_ownerLayerInterface in
@@ -54,7 +54,7 @@ and j_BasicRandomAIFactory__m_getInstance_3__pOOO (this:int) (p_hashtable:int) (
     let l_hashtable = alloc !p_hashtable in
     let l_ownerLayerInterface = alloc !p_ownerLayerInterface in
     let l_gameInput = alloc !p_gameInput in
-    let l_visitor = alloc (jm_get_1__hO !l_hashtable (j_BasicAI__sget_AI_VISITOR ())) in
+    let l_visitor = alloc (jm_get_1__hO__xAny !l_hashtable (j_BasicAI__sget_AI_VISITOR ())) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -64,7 +64,7 @@ and j_BasicRandomAIFactory__m_getInstance_3__pOOO (this:int) (p_hashtable:int) (
           (jres := 0; raise JRet)
         ))
       ));
-      let l_inputProbability = alloc (jm_get_1__hO !l_hashtable (j_InputProbability__sget_INPUT_PROBABILITY ())) in
+      let l_inputProbability = alloc (jm_get_1__hO__xAny !l_hashtable (j_InputProbability__sget_INPUT_PROBABILITY ())) in
       if (!jexc <> 0) then (
         0
       ) else (

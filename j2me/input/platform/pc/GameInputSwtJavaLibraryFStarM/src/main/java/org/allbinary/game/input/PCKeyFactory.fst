@@ -395,7 +395,7 @@ and j_PCKeyFactory__new_0 () : ML int =
 and j_PCKeyFactory__s_getInstance_0 () : ML int =
     jdrop (j_PCKeyFactory__clinit ());
     (j_PCKeyFactory__sget_SINGLETON ())
-and j_PCKeyFactory__m_isSubmission_1__pO (this:int) (p_input:int) : ML int =
+and j_PCKeyFactory__m_isSubmission_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -404,7 +404,7 @@ and j_PCKeyFactory__m_isSubmission_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_PCKeyFactory__m_isDelete_1__pO (this:int) (p_input:int) : ML int =
+and j_PCKeyFactory__m_isDelete_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -413,7 +413,7 @@ and j_PCKeyFactory__m_isDelete_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_PCKeyFactory__m_isBackSpace_1__pO (this:int) (p_input:int) : ML int =
+and j_PCKeyFactory__m_isBackSpace_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -422,7 +422,7 @@ and j_PCKeyFactory__m_isBackSpace_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_PCKeyFactory__m_isUp_1__pO (this:int) (p_input:int) : ML int =
+and j_PCKeyFactory__m_isUp_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -431,7 +431,7 @@ and j_PCKeyFactory__m_isUp_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_PCKeyFactory__m_isDown_1__pO (this:int) (p_input:int) : ML int =
+and j_PCKeyFactory__m_isDown_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -440,7 +440,7 @@ and j_PCKeyFactory__m_isDown_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_PCKeyFactory__m_isLeft_1__pO (this:int) (p_input:int) : ML int =
+and j_PCKeyFactory__m_isLeft_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -449,7 +449,7 @@ and j_PCKeyFactory__m_isLeft_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_PCKeyFactory__m_isRight_1__pO (this:int) (p_input:int) : ML int =
+and j_PCKeyFactory__m_isRight_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -458,7 +458,7 @@ and j_PCKeyFactory__m_isRight_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_PCKeyFactory__m_isEnter_1__pO (this:int) (p_input:int) : ML int =
+and j_PCKeyFactory__m_isEnter_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in

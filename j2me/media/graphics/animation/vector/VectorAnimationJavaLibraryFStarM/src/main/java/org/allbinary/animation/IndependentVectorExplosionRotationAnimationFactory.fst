@@ -81,7 +81,7 @@ and j_IndependentVectorExplosionRotationAnimationFactory__m_init_0 (this:int) : 
     ) else (
       0
     )
-and j_IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO (this:int) (p_animationInterface:int) : ML int =
+and j_IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_animationInterface = alloc p_animationInterface in
   let jres = alloc 0 in

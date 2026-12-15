@@ -97,7 +97,7 @@ and j_VelocityWidget__new_4 (p_powerOfTenVelocity:int) (p_location:int) (p_direc
     ) else (
       !this
     )
-and j_VelocityWidget__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_VelocityWidget__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -109,15 +109,15 @@ and j_VelocityWidget__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (j_BasicHud__m_updateMeasurement_1__hO !this !l_graphics);
+        jdrop (j_BasicHud__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (j_VelocityWidget__uset_offset !this (ji (jw ((j_MyFontProcessor__s_defaultStringWidth_2__hOI !l_font (jm_getMaxDigits_0 (j_VelocityWidget__uget_primitiveLongUtil !this))) + (j_MyFontProcessor__s_defaultStringWidth_2__hOI !l_font 2)))));
+          jdrop (j_VelocityWidget__uset_offset !this (ji (jw ((j_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int !l_font (jm_getMaxDigits_0 (j_VelocityWidget__uget_primitiveLongUtil !this))) + (j_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int !l_font 2)))));
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (j_VelocityWidget__uset_offset2 !this (ji (jw ((ji (jw ((j_VelocityWidget__uget_offset !this) - (j_MyFontProcessor__s_defaultStringWidth_2__hOI !l_font (j_VelocityWidget__uget_totalDigits !this))))) - (j_MyFontProcessor__s_defaultStringWidth_2__hOI !l_font 2)))));
+            jdrop (j_VelocityWidget__uset_offset2 !this (ji (jw ((ji (jw ((j_VelocityWidget__uget_offset !this) - (j_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int !l_font (j_VelocityWidget__uget_totalDigits !this))))) - (j_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int !l_font 2)))));
             if (!jexc <> 0) then (
               0
             ) else (
@@ -182,7 +182,7 @@ and j_VelocityWidget__m_reduce_1__pI (this:int) (p_value:int) : ML int =
     ) else (
       0
     )
-and j_VelocityWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_VelocityWidget__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

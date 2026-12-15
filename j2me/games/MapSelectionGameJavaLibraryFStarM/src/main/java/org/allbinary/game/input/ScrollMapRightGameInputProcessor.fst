@@ -48,7 +48,7 @@ and j_ScrollMapRightGameInputProcessor__new_1 (p_scrollMapPlayerGameInput:int) :
     ) else (
       !this
     )
-and j_ScrollMapRightGameInputProcessor__m_processEvent_2__pOO (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_ScrollMapRightGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in

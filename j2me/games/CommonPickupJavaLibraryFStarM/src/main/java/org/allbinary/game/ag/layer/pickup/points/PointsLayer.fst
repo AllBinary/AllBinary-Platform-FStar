@@ -50,12 +50,12 @@ and j_PointsLayer__new_1 (p_points:int) : ML int =
     ) else (
       !this
     )
-and j_PointsLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PointsLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
     0
-and j_PointsLayer__m_visit_1__pO (this:int) (p_scoreableInterface:int) : ML int =
+and j_PointsLayer__m_visit_1__pO__xScoreableInterface (this:int) (p_scoreableInterface:int) : ML int =
   let this = alloc this in
   let p_scoreableInterface = alloc p_scoreableInterface in
     let l_scoreableInterface = alloc !p_scoreableInterface in

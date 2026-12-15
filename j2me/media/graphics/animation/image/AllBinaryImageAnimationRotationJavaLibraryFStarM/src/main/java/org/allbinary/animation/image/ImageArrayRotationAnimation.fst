@@ -51,7 +51,7 @@ and j_ImageArrayRotationAnimation__init_4 (this:int) (p_imageArray:int) (p_angle
       0
     ) else (
       jdrop (j_ImageArrayRotationAnimation__initFields !this);
-      jdrop (jm_initImageArray_3__hAOI !this !l_imageArray !l_angleInfo !l_totalAngle);
+      jdrop (jm_initImageArray_3__hAOI__xImageA_AngleInfo_int !this !l_imageArray !l_angleInfo !l_totalAngle);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -71,7 +71,7 @@ and j_ImageArrayRotationAnimation__new_4 (p_imageArray:int) (p_angleInfo:int) (p
     ) else (
       !this
     )
-and j_ImageArrayRotationAnimation__m_initImageArray_3__pAOI (this:int) (p_imageArray:int) (p_angleInfo:int) (p_totalAngle:int) : ML int =
+and j_ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int (this:int) (p_imageArray:int) (p_angleInfo:int) (p_totalAngle:int) : ML int =
   let this = alloc this in
   let p_imageArray = alloc p_imageArray in
   let p_angleInfo = alloc p_angleInfo in
@@ -100,11 +100,11 @@ and j_ImageArrayRotationAnimation__m_initImageArray_3__pAOI (this:int) (p_imageA
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ImageArrayRotationAnimation__m_setImageArray_1__pA (this:int) (p_imageArray:int) : ML int =
+and j_ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA (this:int) (p_imageArray:int) : ML int =
   let this = alloc this in
   let p_imageArray = alloc p_imageArray in
     let l_imageArray = alloc !p_imageArray in
-    jdrop (j_ImageArrayBaseRotationAnimation__m_setImageArray_1__hA !this !l_imageArray);
+    jdrop (j_ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA !this !l_imageArray);
     if (!jexc <> 0) then (
       0
     ) else (

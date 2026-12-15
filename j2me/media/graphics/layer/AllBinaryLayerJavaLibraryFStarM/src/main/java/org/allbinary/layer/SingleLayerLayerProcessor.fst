@@ -45,7 +45,7 @@ and j_SingleLayerLayerProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_SingleLayerLayerProcessor__m_process_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
@@ -53,7 +53,7 @@ and j_SingleLayerLayerProcessor__m_process_1__pO (this:int) (p_allBinaryLayerMan
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_processAt_3__hOOI !this !l_allBinaryLayerManager (jm_getLayerAt_1__hI !l_layerManager 0) 0);
+      jdrop (jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int !this !l_allBinaryLayerManager (jm_getLayerAt_1__hI !l_layerManager 0) 0);
       if (!jexc <> 0) then (
         0
       ) else (

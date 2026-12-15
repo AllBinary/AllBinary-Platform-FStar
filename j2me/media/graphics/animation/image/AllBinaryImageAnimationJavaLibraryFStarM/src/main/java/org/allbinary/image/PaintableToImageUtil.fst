@@ -70,7 +70,7 @@ and j_PaintableToImageUtil__s_getImage_3__pOII (p_paintableInterface:int) (p_wid
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_paint_1__hO !l_paintableInterface !l_graphics);
+        jdrop (jm_paint_1__hO__xGraphics !l_paintableInterface !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (

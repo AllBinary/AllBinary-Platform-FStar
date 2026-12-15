@@ -63,7 +63,7 @@ and j_AlwaysRepaintBehavior__new_0 () : ML int =
 and j_AlwaysRepaintBehavior__s_getInstance_0 () : ML int =
     jdrop (j_AlwaysRepaintBehavior__clinit ());
     (j_AlwaysRepaintBehavior__sget_instanceC ())
-and j_AlwaysRepaintBehavior__m_repaint_1__pO (this:int) (p_canvas:int) : ML int =
+and j_AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas (this:int) (p_canvas:int) : ML int =
   let this = alloc this in
   let p_canvas = alloc p_canvas in
   let jres = alloc 0 in
@@ -97,7 +97,7 @@ and j_AlwaysRepaintBehavior__m_repaint_1__pO (this:int) (p_canvas:int) : ML int 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AlwaysRepaintBehavior__m_onChangeRepaint_1__pO (this:int) (p_canvas:int) : ML int =
+and j_AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas (this:int) (p_canvas:int) : ML int =
   let this = alloc this in
   let p_canvas = alloc p_canvas in
     let l_canvas = alloc !p_canvas in

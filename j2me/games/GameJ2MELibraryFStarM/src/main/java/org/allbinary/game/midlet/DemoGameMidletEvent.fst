@@ -53,17 +53,17 @@ and j_DemoGameMidletEvent__new_2 (p_anyType:int) (p_demoGameMidletState:int) : M
     ) else (
       !this
     )
-and j_DemoGameMidletEvent__m_init_1__pO (this:int) (p_anyType:int) : ML int =
+and j_DemoGameMidletEvent__m_init_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
-    jdrop (jm_setSource_1__hO !this !l_anyType);
+    jdrop (jm_setSource_1__hO__xAny !this !l_anyType);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_DemoGameMidletEvent__m_setDemoGameMidletState_1__pO (this:int) (p_demoGameMidletState:int) : ML int =
+and j_DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState (this:int) (p_demoGameMidletState:int) : ML int =
   let this = alloc this in
   let p_demoGameMidletState = alloc p_demoGameMidletState in
     let l_demoGameMidletState = alloc !p_demoGameMidletState in

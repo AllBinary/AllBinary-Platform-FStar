@@ -51,15 +51,15 @@ and j_AnimationDamageFloaters__init_4 (this:int) (p_layerInterface:int) (p_anima
       jdrop (j_AnimationDamageFloaters__uset_animationInterfaceArray !this !l_animationInterfaceArray);
       (
         let l_index = alloc (ji (jw ((jr_alen (j_AnimationDamageFloaters__uget_animationInterfaceArray !this)) - 1))) in
-        let jfirst_N71420 = alloc true in
+        let jfirst_N71435 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N71420 then (
+                (if not !jfirst_N71435 then (
                   l_index := (ji (jw (!l_index - 1)))
                 ));
-                jfirst_N71420 := false;
+                jfirst_N71435 := false;
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
@@ -120,7 +120,7 @@ and j_AnimationDamageFloaters__m_add_1__pI (this:int) (p_damage:int) : ML int =
         )
       )
     )
-and j_AnimationDamageFloaters__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AnimationDamageFloaters__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -144,15 +144,15 @@ and j_AnimationDamageFloaters__m_paint_1__pO (this:int) (p_graphics:int) : ML in
             ));
             (
               let l_index = alloc 0 in
-              let jfirst_N72148 = alloc true in
+              let jfirst_N72163 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N72148 then (
+                      (if not !jfirst_N72163 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N72148 := false;
+                      jfirst_N72163 := false;
                       (if not (!l_index < (jr_alen (j_AnimationDamageFloaters__uget_animationInterfaceArray !this))) then (
                         raise JBreak
                       ));
@@ -165,7 +165,7 @@ and j_AnimationDamageFloaters__m_paint_1__pO (this:int) (p_graphics:int) : ML in
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));
-                        jdrop (jm_paintXY_3__hOII !l_animationInterface !l_graphics (ji (jw (!l_x + (j_AnimationDamageFloaters__uget_dx !this)))) (ji (jw ((ji (jw (!l_y - !l_delta))) + (j_AnimationDamageFloaters__uget_dy !this)))));
+                        jdrop (jm_paintXY_3__hOII__xGraphics_int_int !l_animationInterface !l_graphics (ji (jw (!l_x + (j_AnimationDamageFloaters__uget_dx !this)))) (ji (jw ((ji (jw (!l_y - !l_delta))) + (j_AnimationDamageFloaters__uget_dy !this)))));
                         (if (!jexc <> 0) then (
                           raise JBreak
                         ));

@@ -51,7 +51,7 @@ and j_ABTextItem__m_keyPressed_1__pI (this:int) (p_keyCode:int) : ML int =
   let p_keyCode = alloc p_keyCode in
     let l_keyCode = alloc !p_keyCode in
     0
-and j_ABTextItem__m_paintUnselected_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -72,7 +72,7 @@ and j_ABTextItem__m_getMinimumHeight_0 (this:int) : ML int =
 and j_ABTextItem__m_getLabel_0 (this:int) : ML int =
   let this = alloc this in
     (j_CustomCustomItem__m_getLabel_0 !this)
-and j_ABTextItem__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_ABTextItem__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -80,7 +80,7 @@ and j_ABTextItem__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:i
     let l_graphics = alloc !p_graphics in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (j_CustomCustomItem__m_paintXY_3__hOII !this !l_graphics !l_x !l_y);
+    jdrop (j_CustomCustomItem__m_paintXY_3__hOII__xGraphics_int_int !this !l_graphics !l_x !l_y);
     if (!jexc <> 0) then (
       0
     ) else (

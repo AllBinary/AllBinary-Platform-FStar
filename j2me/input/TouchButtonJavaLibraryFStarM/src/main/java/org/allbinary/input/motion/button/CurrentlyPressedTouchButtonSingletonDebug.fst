@@ -103,7 +103,7 @@ and j_CurrentlyPressedTouchButtonSingletonDebug__new_0 () : ML int =
 and j_CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0 () : ML int =
     jdrop (j_CurrentlyPressedTouchButtonSingletonDebug__clinit ());
     (j_CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC ())
-and j_CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO (this:int) (p_append:int) (p_touchButtonInput:int) : ML int =
+and j_CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput (this:int) (p_append:int) (p_touchButtonInput:int) : ML int =
   let this = alloc this in
   let p_append = alloc p_append in
   let p_touchButtonInput = alloc p_touchButtonInput in
@@ -180,51 +180,51 @@ and j_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0 (this:in
     ) else (
       0
     )
-and j_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO (this:int) (p_touchButtonInput:int) : ML int =
+and j_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput (this:int) (p_touchButtonInput:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
     let l_touchButtonInput = alloc !p_touchButtonInput in
-    jdrop (jm_appendTouchButtonInput_2__hSO !this (j_CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED !this) !l_touchButtonInput);
+    jdrop (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput !this (j_CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED !this) !l_touchButtonInput);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO (this:int) (p_touchButtonInput:int) : ML int =
+and j_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput (this:int) (p_touchButtonInput:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
     let l_touchButtonInput = alloc !p_touchButtonInput in
-    jdrop (jm_appendTouchButtonInput_2__hSO !this (j_CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 !this) !l_touchButtonInput);
+    jdrop (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput !this (j_CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2 !this) !l_touchButtonInput);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO (this:int) (p_touchButtonInput:int) : ML int =
+and j_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput (this:int) (p_touchButtonInput:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
     let l_touchButtonInput = alloc !p_touchButtonInput in
-    jdrop (jm_appendTouchButtonInput_2__hSO !this (j_CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED !this) !l_touchButtonInput);
+    jdrop (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput !this (j_CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED !this) !l_touchButtonInput);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO (this:int) (p_touchButtonInput:int) : ML int =
+and j_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput (this:int) (p_touchButtonInput:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
     let l_touchButtonInput = alloc !p_touchButtonInput in
-    jdrop (jm_appendTouchButtonInput_2__hSO !this (j_CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED !this) !l_touchButtonInput);
+    jdrop (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput !this (j_CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED !this) !l_touchButtonInput);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO (this:int) (p_touchButtonInput:int) : ML int =
+and j_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput (this:int) (p_touchButtonInput:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
     let l_touchButtonInput = alloc !p_touchButtonInput in
-    jdrop (jm_appendTouchButtonInput_2__hSO !this (j_CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED !this) !l_touchButtonInput);
+    jdrop (jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput !this (j_CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED !this) !l_touchButtonInput);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -250,11 +250,11 @@ and j_CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI (this:int) (p_
         )
       )
     )
-and j_CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO (this:int) (p_touchButtonInput:int) : ML int =
+and j_CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput (this:int) (p_touchButtonInput:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
     let l_touchButtonInput = alloc !p_touchButtonInput in
-    let l_isRemoved = alloc (j_CurrentlyPressedTouchButtonSingleton__m_remove_1__hO !this !l_touchButtonInput) in
+    let l_isRemoved = alloc (j_CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput !this !l_touchButtonInput) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -270,11 +270,11 @@ and j_CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO (this:int) (p_to
         )
       )
     )
-and j_CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO (this:int) (p_touchButtonInput:int) : ML int =
+and j_CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput (this:int) (p_touchButtonInput:int) : ML int =
   let this = alloc this in
   let p_touchButtonInput = alloc p_touchButtonInput in
     let l_touchButtonInput = alloc !p_touchButtonInput in
-    jdrop (j_CurrentlyPressedTouchButtonSingleton__m_add_1__hO !this !l_touchButtonInput);
+    jdrop (j_CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput !this !l_touchButtonInput);
     if (!jexc <> 0) then (
       0
     ) else (

@@ -51,7 +51,7 @@ and j_BouncyCastleProvider__new_0 () : ML int =
     ) else (
       !this
     )
-and j_BouncyCastleProvider__m_setParameter_2__pSO (this:int) (p_parameterName:int) (p_parameter:int) : ML int =
+and j_BouncyCastleProvider__m_setParameter_2__pSO__xString_Any (this:int) (p_parameterName:int) (p_parameter:int) : ML int =
   let this = alloc this in
   let p_parameterName = alloc p_parameterName in
   let p_parameter = alloc p_parameter in

@@ -63,12 +63,12 @@ and j_BuildingPropertiesFactory__new_0 () : ML int =
 and j_BuildingPropertiesFactory__s_getInstance_0 () : ML int =
     jdrop (j_BuildingPropertiesFactory__clinit ());
     (j_BuildingPropertiesFactory__sget_instance ())
-and j_BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO (this:int) (p_buildingLayer:int) : ML int =
+and j_BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer (this:int) (p_buildingLayer:int) : ML int =
   let this = alloc this in
   let p_buildingLayer = alloc p_buildingLayer in
     let l_buildingLayer = alloc !p_buildingLayer in
     (ji (jw ((jidiv 10000 (jm_getMaxLevel_0 !l_buildingLayer)) + (jirem 10000 (jm_getMaxLevel_0 !l_buildingLayer)))))
-and j_BuildingPropertiesFactory__m_getDamageFloaters_1__pO (this:int) (p_buildingLayer:int) : ML int =
+and j_BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer (this:int) (p_buildingLayer:int) : ML int =
   let this = alloc this in
   let p_buildingLayer = alloc p_buildingLayer in
   let jres = alloc 0 in
@@ -94,7 +94,7 @@ and j_BuildingPropertiesFactory__m_getDamageFloaters_1__pO (this:int) (p_buildin
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BuildingPropertiesFactory__m_getHealthBar_1__pO (this:int) (p_buildingLayer:int) : ML int =
+and j_BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer (this:int) (p_buildingLayer:int) : ML int =
   let this = alloc this in
   let p_buildingLayer = alloc p_buildingLayer in
   let jres = alloc 0 in
@@ -117,7 +117,7 @@ and j_BuildingPropertiesFactory__m_getHealthBar_1__pO (this:int) (p_buildingLaye
 and j_BuildingPropertiesFactory__m_getHashtable_0 (this:int) : ML int =
   let this = alloc this in
     (jm_createHashtable_0 (j_StdUtil__s_getInstance_0 ()))
-and j_BuildingPropertiesFactory__m_getTrackingEvent_1__pO (this:int) (p_buildingLayer:int) : ML int =
+and j_BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer (this:int) (p_buildingLayer:int) : ML int =
   let this = alloc this in
   let p_buildingLayer = alloc p_buildingLayer in
     let l_buildingLayer = alloc !p_buildingLayer in

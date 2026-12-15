@@ -63,7 +63,7 @@ and j_HashtableUtil__new_0 () : ML int =
 and j_HashtableUtil__s_getInstance_0 () : ML int =
     jdrop (j_HashtableUtil__clinit ());
     (j_HashtableUtil__sget_instance ())
-and j_HashtableUtil__m_putAll_2__pOO (this:int) (p_fromHashtable:int) (p_hashtable:int) : ML int =
+and j_HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable (this:int) (p_fromHashtable:int) (p_hashtable:int) : ML int =
   let this = alloc this in
   let p_fromHashtable = alloc p_fromHashtable in
   let p_hashtable = alloc p_hashtable in
@@ -77,20 +77,20 @@ and j_HashtableUtil__m_putAll_2__pOO (this:int) (p_fromHashtable:int) (p_hashtab
       let l_valueCanBeNull = alloc 0 in
       (try (
         let rec jloop1 () : ML unit =
-          if (jm_hasMoreElements_1__hO (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration <> 0) then (
+          if (jm_hasMoreElements_1__hO__xEnumeration (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration <> 0) then (
             (
-              l_keyCanBeNull := (jm_nextElement_1__hO (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration);
+              l_keyCanBeNull := (jm_nextElement_1__hO__xEnumeration (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              l_valueCanBeNull := (jm_get_1__hO !l_hashtable !l_keyCanBeNull);
+              l_valueCanBeNull := (jm_get_1__hO__xAny !l_hashtable !l_keyCanBeNull);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
               (if (!l_valueCanBeNull = 0) then (
                 ()
               ) else (
-                jdrop (jm_put_2__hOO !l_hashtable !l_keyCanBeNull !l_valueCanBeNull);
+                jdrop (jm_put_2__hOO__xAny_Any !l_hashtable !l_keyCanBeNull !l_valueCanBeNull);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -106,7 +106,7 @@ and j_HashtableUtil__m_putAll_2__pOO (this:int) (p_fromHashtable:int) (p_hashtab
         0
       )
     )
-and j_HashtableUtil__m_getKeysAsArray_1__pO (this:int) (p_hashtable:int) : ML int =
+and j_HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable (this:int) (p_hashtable:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
     let l_hashtable = alloc !p_hashtable in
@@ -121,9 +121,9 @@ and j_HashtableUtil__m_getKeysAsArray_1__pO (this:int) (p_hashtable:int) : ML in
       ) else (
         (try (
           let rec jloop2 () : ML unit =
-            if (jm_hasMoreElements_1__hO (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration <> 0) then (
+            if (jm_hasMoreElements_1__hO__xEnumeration (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration <> 0) then (
               (
-                jdrop (jr_aset !l_objectArray (let jt1 = !l_index in l_index := ji (jt1 + 1); jt1) (jm_nextElement_1__hO (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration));
+                jdrop (jr_aset !l_objectArray (let jt1 = !l_index in l_index := ji (jt1 + 1); jt1) (jm_nextElement_1__hO__xEnumeration (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -139,7 +139,7 @@ and j_HashtableUtil__m_getKeysAsArray_1__pO (this:int) (p_hashtable:int) : ML in
         )
       )
     )
-and j_HashtableUtil__m_getKeysAsList_1__pO (this:int) (p_hashtable:int) : ML int =
+and j_HashtableUtil__m_getKeysAsList_1__pO__xABHashtable (this:int) (p_hashtable:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
     let l_hashtable = alloc !p_hashtable in
@@ -153,9 +153,9 @@ and j_HashtableUtil__m_getKeysAsList_1__pO (this:int) (p_hashtable:int) : ML int
       ) else (
         (try (
           let rec jloop1 () : ML unit =
-            if (jm_hasMoreElements_1__hO (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration <> 0) then (
+            if (jm_hasMoreElements_1__hO__xEnumeration (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration <> 0) then (
               (
-                jdrop (jm_add_1__hU !l_list (jm_nextElement_1__hO (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration));
+                jdrop (jm_add_1__hU !l_list (jm_nextElement_1__hO__xEnumeration (j_HashtableUtil__uget_enumerationUtil !this) !l_enumeration));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

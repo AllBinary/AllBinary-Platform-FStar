@@ -63,7 +63,7 @@ and j_AllBinaryEventObject__new_1 (p_anyType:int) : ML int =
 and j_AllBinaryEventObject__m_getSource_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryEventObject__uget_source !this)
-and j_AllBinaryEventObject__m_setSource_1__pO (this:int) (p_source:int) : ML int =
+and j_AllBinaryEventObject__m_setSource_1__pO__xAny (this:int) (p_source:int) : ML int =
   let this = alloc this in
   let p_source = alloc p_source in
     let l_source = alloc !p_source in

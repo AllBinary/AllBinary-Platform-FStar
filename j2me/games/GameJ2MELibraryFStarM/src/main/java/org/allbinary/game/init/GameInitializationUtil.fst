@@ -60,7 +60,7 @@ and j_GameInitializationUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GameInitializationUtil__m_initDemo_3__pOOO (this:int) (p_abeClientInformation:int) (p_canvas:int) (p_gameInitializationInterfaceFactoryInterface:int) : ML int =
+and j_GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory (this:int) (p_abeClientInformation:int) (p_canvas:int) (p_gameInitializationInterfaceFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_canvas = alloc p_canvas in
@@ -84,7 +84,7 @@ and j_GameInitializationUtil__m_initDemo_3__pOOO (this:int) (p_abeClientInformat
           (jres := 0; raise JRet)
         ));
         (if (jm_isFeature_1__hU !l_features (jgetf_LOAD_ALL !l_mainFeatureFactory) <> 0) then (
-          jdrop (jm_initGame_3__hOOO !this !l_abeClientInformation !l_canvas !l_gameInitializationInterfaceFactoryInterface);
+          jdrop (jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory !this !l_abeClientInformation !l_canvas !l_gameInitializationInterfaceFactoryInterface);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -118,7 +118,7 @@ and j_GameInitializationUtil__m_initDemo_3__pOOO (this:int) (p_abeClientInformat
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameInitializationUtil__m_initGame_3__pOOO (this:int) (p_abeClientInformation:int) (p_canvas:int) (p_gameInitializationInterfaceFactoryInterface:int) : ML int =
+and j_GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory (this:int) (p_abeClientInformation:int) (p_canvas:int) (p_gameInitializationInterfaceFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_canvas = alloc p_canvas in

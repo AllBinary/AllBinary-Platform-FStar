@@ -45,7 +45,7 @@ and j_TrackingEvent__init_1 (this:int) (p_allBinaryLayerInterface:int) : ML int 
     ) else (
       jdrop (j_TrackingEvent__initFields !this);
       (if (!l_allBinaryLayerInterface <> (j_TrackingEventHandler__s_getInstance_0 ())) then (
-        jdrop (jm_setLayerInterface_1__hO !this !l_allBinaryLayerInterface);
+        jdrop (jm_setLayerInterface_1__hO__xAllBinaryLayer !this !l_allBinaryLayerInterface);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -64,11 +64,11 @@ and j_TrackingEvent__new_1 (p_allBinaryLayerInterface:int) : ML int =
     ) else (
       !this
     )
-and j_TrackingEvent__m_init_1__pO (this:int) (p_anyType:int) : ML int =
+and j_TrackingEvent__m_init_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
-    jdrop (jm_setSource_1__hO !this !l_anyType);
+    jdrop (jm_setSource_1__hO__xAny !this !l_anyType);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -77,13 +77,13 @@ and j_TrackingEvent__m_init_1__pO (this:int) (p_anyType:int) : ML int =
 and j_TrackingEvent__m_getLayerInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_TrackingEvent__uget_layerInterface !this)
-and j_TrackingEvent__m_setLayerInterface_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
     jdrop (j_TrackingEvent__uset_layerInterface !this !l_layerInterface);
     0
-and j_TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in

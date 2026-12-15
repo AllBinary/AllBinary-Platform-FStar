@@ -57,14 +57,14 @@ and j_RTSLayerLogHelper__new_0 () : ML int =
 and j_RTSLayerLogHelper__s_getInstance_0 () : ML int =
     jdrop (j_RTSLayerLogHelper__clinit ());
     (j_RTSLayerLogHelper__sget_instance ())
-and j_RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_pathsList:int) : ML int =
+and j_RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_pathsList:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_pathsList = alloc p_pathsList in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     let l_pathsList = alloc !p_pathsList in
     0
-and j_RTSLayerLogHelper__m_trackTo_5__pOOIIS (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_nextUnvisitedPathGeographicMapCellPosition:int) (p_dx:int) (p_dy:int) (p_reason:int) : ML int =
+and j_RTSLayerLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_nextUnvisitedPathGeographicMapCellPosition:int) (p_dx:int) (p_dy:int) (p_reason:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_nextUnvisitedPathGeographicMapCellPosition = alloc p_nextUnvisitedPathGeographicMapCellPosition in
@@ -77,7 +77,7 @@ and j_RTSLayerLogHelper__m_trackTo_5__pOOIIS (this:int) (p_associatedAdvancedRTS
     let l_dy = alloc !p_dy in
     let l_reason = alloc !p_reason in
     0
-and j_RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_dx:int) (p_dy:int) (p_angleInfo:int) (p_angle:int) (p_movementAngle:int) (p_evading:int) (p_targetAngle:int) : ML int =
+and j_RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_dx:int) (p_dy:int) (p_angleInfo:int) (p_angle:int) (p_movementAngle:int) (p_evading:int) (p_targetAngle:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_dx = alloc p_dx in
@@ -96,69 +96,69 @@ and j_RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI (this:int) (p_associatedAdvancedR
     let l_evading = alloc !p_evading in
     let l_targetAngle = alloc !p_targetAngle in
     0
-and j_RTSLayerLogHelper__m_doneMoving_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     0
-and j_RTSLayerLogHelper__m_closeEnough_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     0
-and j_RTSLayerLogHelper__m_movingLeft_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     0
-and j_RTSLayerLogHelper__m_movingRight_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     0
-and j_RTSLayerLogHelper__m_movingUp_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     0
-and j_RTSLayerLogHelper__m_movingDown_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     0
-and j_RTSLayerLogHelper__m_currentMoveEnded_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     0
-and j_RTSLayerLogHelper__m_evade_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerLogHelper__m_evade_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     0
-and j_RTSLayerLogHelper__m_rotateLeft_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     0
-and j_RTSLayerLogHelper__m_rotateRight_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     0
-and j_RTSLayerLogHelper__m_handle_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_movementAngle:int) : ML int =
+and j_RTSLayerLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_movementAngle:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_movementAngle = alloc p_movementAngle in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     let l_movementAngle = alloc !p_movementAngle in
     0
-and j_RTSLayerLogHelper__m_noRotation_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
     0
-and j_RTSLayerLogHelper__m_notOnPath_4__pOOOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_geographicMapCellHistory:int) (p_currentGeographicMapCellPosition:int) (p_pathList:int) : ML int =
+and j_RTSLayerLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_geographicMapCellHistory:int) (p_currentGeographicMapCellPosition:int) (p_pathList:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_geographicMapCellHistory = alloc p_geographicMapCellHistory in

@@ -74,7 +74,7 @@ and j_HighScoresCanvasLevelChangeInputProcessor__new_1 (p_highScoresCanvas:int) 
     ) else (
       !this
     )
-and j_HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -122,15 +122,15 @@ and j_HighScoresCanvasLevelChangeInputProcessor__m_update_0 (this:int) : ML int 
       ) else (
         (
           let l_index = alloc 0 in
-          let jfirst_N79925 = alloc true in
+          let jfirst_N80030 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N79925 then (
+                  (if not !jfirst_N80030 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N79925 := false;
+                  jfirst_N80030 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -138,7 +138,7 @@ and j_HighScoresCanvasLevelChangeInputProcessor__m_update_0 (this:int) : ML int 
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  let l_key = alloc (j_GameKeyEventUtil__s_getKey_1__hO !l_anyType) in
+                  let l_key = alloc (j_GameKeyEventUtil__s_getKey_1__hO__xAny !l_anyType) in
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
@@ -177,11 +177,11 @@ and j_HighScoresCanvasLevelChangeInputProcessor__m_update_0 (this:int) : ML int 
         )
       )
     )
-and j_HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (

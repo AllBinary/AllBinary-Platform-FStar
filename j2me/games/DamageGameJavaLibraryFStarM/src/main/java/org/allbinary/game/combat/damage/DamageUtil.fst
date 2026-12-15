@@ -69,7 +69,7 @@ and j_DamageUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_DamageUtil__m_process_2__pOO (this:int) (p_damageableInterface:int) (p_damageableInterface2:int) : ML int =
+and j_DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface (this:int) (p_damageableInterface:int) (p_damageableInterface2:int) : ML int =
   let this = alloc this in
   let p_damageableInterface = alloc p_damageableInterface in
   let p_damageableInterface2 = alloc p_damageableInterface2 in
@@ -81,7 +81,7 @@ and j_DamageUtil__m_process_2__pOO (this:int) (p_damageableInterface:int) (p_dam
     ) else (
       0
     )
-and j_DamageUtil__m_debugDamage_2__pOO (this:int) (p_collidableInterfaceCompositeInterface1:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
+and j_DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this:int) (p_collidableInterfaceCompositeInterface1:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
   let this = alloc this in
   let p_collidableInterfaceCompositeInterface1 = alloc p_collidableInterfaceCompositeInterface1 in
   let p_collidableInterfaceCompositeInterface = alloc p_collidableInterfaceCompositeInterface in
@@ -123,7 +123,7 @@ and j_DamageUtil__m_debugDamage_2__pOO (this:int) (p_collidableInterfaceComposit
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_putF_3__hSOS (j_DamageUtil__uget_logUtil !this) (jm_toString_0 !l_stringBuffer) !l_collidableInterfaceCompositeInterface1 (j_DamageUtil__uget_COLLIDE !this));
+        jdrop (jm_putF_3__hSOS__xString_CollidableCompositeLayer_String (j_DamageUtil__uget_logUtil !this) (jm_toString_0 !l_stringBuffer) !l_collidableInterfaceCompositeInterface1 (j_DamageUtil__uget_COLLIDE !this));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))

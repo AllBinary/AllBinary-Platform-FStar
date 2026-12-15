@@ -159,7 +159,7 @@ and j_GameConfigurationCentral__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GameConfigurationCentral__m_load_1__pO (this:int) (p_abeClientInformation:int) : ML int =
+and j_GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface (this:int) (p_abeClientInformation:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let jres = alloc 0 in
@@ -185,7 +185,7 @@ and j_GameConfigurationCentral__m_load_1__pO (this:int) (p_abeClientInformation:
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_loadAll_1__hO !l_keyValuePersistance !l_abeClientInformation);
+              jdrop (jm_loadAll_1__hO__xAbeClientInformationInterface !l_keyValuePersistance !l_abeClientInformation);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
@@ -202,7 +202,7 @@ and j_GameConfigurationCentral__m_load_1__pO (this:int) (p_abeClientInformation:
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                let l_value = alloc (jm_get_1__hO !l_hashtable !l_anyType) in
+                let l_value = alloc (jm_get_1__hO__xAny !l_hashtable !l_anyType) in
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));

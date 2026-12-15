@@ -68,7 +68,7 @@ and j_OpenGLImageSpecificFactory__new_0 () : ML int =
 and j_OpenGLImageSpecificFactory__s_getInstance_0 () : ML int =
     jdrop (j_OpenGLImageSpecificFactory__clinit ());
     (j_OpenGLImageSpecificFactory__sget_instance ())
-and j_OpenGLImageSpecificFactory__m_setImageFactory_1__pO (this:int) (p_imageFactory:int) : ML int =
+and j_OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory (this:int) (p_imageFactory:int) : ML int =
   let this = alloc this in
   let p_imageFactory = alloc p_imageFactory in
     let l_imageFactory = alloc !p_imageFactory in

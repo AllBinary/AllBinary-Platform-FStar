@@ -44,17 +44,17 @@ and j_Paintable__new_0 () : ML int =
     ) else (
       !this
     )
-and j_Paintable__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_Paintable__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
     0
-and j_Paintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_Paintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
     0
-and j_Paintable__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_Paintable__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

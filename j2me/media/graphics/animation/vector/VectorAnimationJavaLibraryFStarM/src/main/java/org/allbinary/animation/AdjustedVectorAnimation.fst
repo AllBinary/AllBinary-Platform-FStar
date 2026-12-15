@@ -63,7 +63,7 @@ and j_AdjustedVectorAnimation__new_5 (p_currentPoints:int) (p_basicColor:int) (p
     ) else (
       !this
     )
-and j_AdjustedVectorAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_AdjustedVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -71,7 +71,7 @@ and j_AdjustedVectorAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_
     let l_graphics = alloc !p_graphics in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (j_VectorAnimation__m_paintXY_3__hOII !this !l_graphics (ji (jw (!l_x + (j_AdjustedVectorAnimation__uget_dx !this)))) (ji (jw (!l_y + (j_AdjustedVectorAnimation__uget_dy !this)))));
+    jdrop (j_VectorAnimation__m_paintXY_3__hOII__xGraphics_int_int !this !l_graphics (ji (jw (!l_x + (j_AdjustedVectorAnimation__uget_dx !this)))) (ji (jw (!l_y + (j_AdjustedVectorAnimation__uget_dy !this)))));
     if (!jexc <> 0) then (
       0
     ) else (

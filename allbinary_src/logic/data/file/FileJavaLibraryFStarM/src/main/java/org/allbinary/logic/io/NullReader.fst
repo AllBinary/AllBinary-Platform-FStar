@@ -57,7 +57,7 @@ and j_NullReader__new_0 () : ML int =
 and j_NullReader__m_read_0 (this:int) : ML int =
   let this = alloc this in
     (-1)
-and j_NullReader__m_read_3__pAII (this:int) (p_cbuf:int) (p_off:int) (p_len:int) : ML int =
+and j_NullReader__m_read_3__pAII__xcharA_int_int (this:int) (p_cbuf:int) (p_off:int) (p_len:int) : ML int =
   let this = alloc this in
   let p_cbuf = alloc p_cbuf in
   let p_off = alloc p_off in

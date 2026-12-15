@@ -44,7 +44,7 @@ and j_TimedVectorAnimationFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_TimedVectorAnimationFactory__m_getInstance_2__pAO (this:int) (p_points:int) (p_basicColor:int) : ML int =
+and j_TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor (this:int) (p_points:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_points = alloc p_points in
   let p_basicColor = alloc p_basicColor in

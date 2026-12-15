@@ -71,7 +71,7 @@ and j_PickupLayer__init_7 (this:int) (p_name:int) (p_remoteInfo:int) (p_total:in
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_init_2__hOO !this !l_pickedUpLayerInterfaceFactoryInterface !l_animationInterface);
+            jdrop (jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation !this !l_pickedUpLayerInterfaceFactoryInterface !l_animationInterface);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -97,7 +97,7 @@ and j_PickupLayer__new_7 (p_name:int) (p_remoteInfo:int) (p_total:int) (p_picked
     ) else (
       !this
     )
-and j_PickupLayer__m_init_2__pOO (this:int) (p_pickedUpLayerInterfaceFactoryInterface:int) (p_animationInterface:int) : ML int =
+and j_PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation (this:int) (p_pickedUpLayerInterfaceFactoryInterface:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_pickedUpLayerInterfaceFactoryInterface = alloc p_pickedUpLayerInterfaceFactoryInterface in
   let p_animationInterface = alloc p_animationInterface in
@@ -125,7 +125,7 @@ and j_PickupLayer__m_initXYZ_3__pIII (this:int) (p_x:int) (p_y:int) (p_z:int) : 
     ) else (
       0
     )
-and j_PickupLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PickupLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -141,7 +141,7 @@ and j_PickupLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_paintXY_3__hOII (j_PickupLayer__uget_animationInterface !this) !l_graphics !l_viewX !l_viewY);
+          jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_PickupLayer__uget_animationInterface !this) !l_graphics !l_viewX !l_viewY);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -150,7 +150,7 @@ and j_PickupLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         )
       )
     )
-and j_PickupLayer__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PickupLayer__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -166,7 +166,7 @@ and j_PickupLayer__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_paintThreedXYZ_4__hOIII (j_PickupLayer__uget_animationInterface !this) !l_graphics !l_viewX !l_viewY 3);
+          jdrop (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (j_PickupLayer__uget_animationInterface !this) !l_graphics !l_viewX !l_viewY 3);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -217,12 +217,12 @@ and j_PickupLayer__m_getDamage_1__pI (this:int) (p_damageType:int) : ML int =
   let p_damageType = alloc p_damageType in
     let l_damageType = alloc !p_damageType in
     0
-and j_PickupLayer__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_PickupLayer__m_set_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
     let l_openGLSurfaceChangedInterface = alloc (j_PickupLayer__uget_animationInterface !this) in
-    jdrop (jm_set_1__hO !l_openGLSurfaceChangedInterface !l_gl);
+    jdrop (jm_set_1__hO__xGL !l_openGLSurfaceChangedInterface !l_gl);
     if (!jexc <> 0) then (
       0
     ) else (

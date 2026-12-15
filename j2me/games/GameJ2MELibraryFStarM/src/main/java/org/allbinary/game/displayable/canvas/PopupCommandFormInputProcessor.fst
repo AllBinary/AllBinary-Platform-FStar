@@ -65,11 +65,11 @@ and j_PopupCommandFormInputProcessor__m_processInput_1__pI (this:int) (p_key:int
   let p_key = alloc p_key in
     let l_key = alloc !p_key in
     (j_CommandFormInputProcessor__m_processInput_1__hI !this !l_key)
-and j_PopupCommandFormInputProcessor__m_processMotionInput_1__pO (this:int) (p_motionGestureEvent:int) : ML int =
+and j_PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (this:int) (p_motionGestureEvent:int) : ML int =
   let this = alloc this in
   let p_motionGestureEvent = alloc p_motionGestureEvent in
     let l_motionGestureEvent = alloc !p_motionGestureEvent in
-    jdrop (j_CommandFormInputProcessor__m_processMotionInput_1__hO !this !l_motionGestureEvent);
+    jdrop (j_CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent !this !l_motionGestureEvent);
     if (!jexc <> 0) then (
       0
     ) else (

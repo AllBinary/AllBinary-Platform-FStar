@@ -50,14 +50,14 @@ and j_XmlRpcClient__m_setBasicAuthentication_2__pSS (this:int) (p_user:int) (p_p
     let l_user = alloc !p_user in
     let l_password = alloc !p_password in
     0
-and j_XmlRpcClient__m_execute_2__pSO (this:int) (p_method:int) (p_params:int) : ML int =
+and j_XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList (this:int) (p_method:int) (p_params:int) : ML int =
   let this = alloc this in
   let p_method = alloc p_method in
   let p_params = alloc p_params in
     let l_method = alloc !p_method in
     let l_params = alloc !p_params in
     (jgetf_NULL_OBJECT (j_NullUtil__s_getInstance_0 ()))
-and j_XmlRpcClient__m_executeWithCrypt_3__pSOO (this:int) (p_method:int) (p_params:int) (p_cryptInterface:int) : ML int =
+and j_XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface (this:int) (p_method:int) (p_params:int) (p_cryptInterface:int) : ML int =
   let this = alloc this in
   let p_method = alloc p_method in
   let p_params = alloc p_params in

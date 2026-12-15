@@ -60,7 +60,7 @@ and j_GeographicPathFinderBase__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GeographicPathFinderBase__m_searchTotalPath_3__pOOI (this:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) (p_totalPaths:int) : ML int =
+and j_GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int (this:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) (p_totalPaths:int) : ML int =
   let this = alloc this in
   let p_startPathFindingNodeList = alloc p_startPathFindingNodeList in
   let p_endPathFindingNodeList = alloc p_endPathFindingNodeList in
@@ -74,7 +74,7 @@ and j_GeographicPathFinderBase__m_searchTotalPath_3__pOOI (this:int) (p_startPat
     ) else (
       0
     )
-and j_GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO (this:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) (p_totalPaths:int) (p_multipassState:int) : ML int =
+and j_GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState (this:int) (p_startPathFindingNodeList:int) (p_endPathFindingNodeList:int) (p_totalPaths:int) (p_multipassState:int) : ML int =
   let this = alloc this in
   let p_startPathFindingNodeList = alloc p_startPathFindingNodeList in
   let p_endPathFindingNodeList = alloc p_endPathFindingNodeList in

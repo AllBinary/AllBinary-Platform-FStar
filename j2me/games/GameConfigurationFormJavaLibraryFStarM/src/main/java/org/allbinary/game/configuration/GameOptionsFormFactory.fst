@@ -64,7 +64,7 @@ and j_GameOptionsFormFactory__new_0 () : ML int =
 and j_GameOptionsFormFactory__s_getInstance_0 () : ML int =
     jdrop (j_GameOptionsFormFactory__clinit ());
     (j_GameOptionsFormFactory__sget_instance ())
-and j_GameOptionsFormFactory__m_init_4__pOSOO (this:int) (p_commandListener:int) (p_title:int) (p_backgrounBasicColor:int) (p_foregroundBasicColor:int) : ML int =
+and j_GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor (this:int) (p_commandListener:int) (p_title:int) (p_backgrounBasicColor:int) (p_foregroundBasicColor:int) : ML int =
   let this = alloc this in
   let p_commandListener = alloc p_commandListener in
   let p_title = alloc p_title in

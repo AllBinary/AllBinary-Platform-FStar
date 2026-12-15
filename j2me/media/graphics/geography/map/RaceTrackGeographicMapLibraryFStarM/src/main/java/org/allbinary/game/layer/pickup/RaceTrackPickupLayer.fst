@@ -61,7 +61,7 @@ and j_RaceTrackPickupLayer__new_0 () : ML int =
     ) else (
       !this
     )
-and j_RaceTrackPickupLayer__m_setTiledLayer_1__pO (this:int) (p_tiledLayer:int) : ML int =
+and j_RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer (this:int) (p_tiledLayer:int) : ML int =
   let this = alloc this in
   let p_tiledLayer = alloc p_tiledLayer in
     let l_tiledLayer = alloc !p_tiledLayer in
@@ -69,11 +69,11 @@ and j_RaceTrackPickupLayer__m_setTiledLayer_1__pO (this:int) (p_tiledLayer:int) 
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setTiledLayer_1__hO !l_viewPosition !l_tiledLayer);
+      jdrop (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer !l_viewPosition !l_tiledLayer);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_addListener_1__hO (j_RaceTrackPickupLayer__uget_viewPositionEventHandler !this) !this);
+        jdrop (jm_addListener_1__hO__xAllBinaryLayer (j_RaceTrackPickupLayer__uget_viewPositionEventHandler !this) !this);
         if (!jexc <> 0) then (
           0
         ) else (

@@ -50,7 +50,7 @@ and j_ABRunnable__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ABRunnable__m_setThread_1__pO (this:int) (p_thread:int) : ML int =
+and j_ABRunnable__m_setThread_1__pO__xThread (this:int) (p_thread:int) : ML int =
   let this = alloc this in
   let p_thread = alloc p_thread in
     let l_thread = alloc !p_thread in

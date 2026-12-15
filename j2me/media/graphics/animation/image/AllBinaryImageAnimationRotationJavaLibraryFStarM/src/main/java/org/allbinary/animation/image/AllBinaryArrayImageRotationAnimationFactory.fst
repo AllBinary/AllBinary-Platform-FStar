@@ -146,19 +146,19 @@ and j_AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI (this:int
       ) else (
         (
           let l_index = alloc 0 in
-          let jfirst_N74391 = alloc true in
+          let jfirst_N74418 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N74391 then (
+                  (if not !jfirst_N74418 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N74391 := false;
+                  jfirst_N74418 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
-                  jdrop (jr_aset !l_scaledImageArray !l_index (jm_createImage_5__hOIIII (j_AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil !this) !l_image (jm_getWidth_0 !l_image) (jm_getHeight_0 !l_image) (jgetf_scaleWidth (j_AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties !this)) (jgetf_scaleHeight (j_AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties !this))));
+                  jdrop (jr_aset !l_scaledImageArray !l_index (jm_createImage_5__hOIIII__xImage_int_int_int_int (j_AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil !this) !l_image (jm_getWidth_0 !l_image) (jm_getHeight_0 !l_image) (jgetf_scaleWidth (j_AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties !this)) (jgetf_scaleHeight (j_AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties !this))));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -184,7 +184,7 @@ and j_AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI (this:int
         )
       )
     )
-and j_AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA (this:int) (p_imageArray:int) : ML int =
+and j_AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA (this:int) (p_imageArray:int) : ML int =
   let this = alloc this in
   let p_imageArray = alloc p_imageArray in
     let l_imageArray = alloc !p_imageArray in

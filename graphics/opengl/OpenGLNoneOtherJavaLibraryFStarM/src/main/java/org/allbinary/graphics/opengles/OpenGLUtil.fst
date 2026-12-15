@@ -43,7 +43,7 @@ and j_OpenGLUtil__new_0 () : ML int =
 and j_OpenGLUtil__s_getInstance_0 () : ML int =
     jdrop (j_OpenGLUtil__clinit ());
     (j_OpenGLUtil__sget_instance ())
-and j_OpenGLUtil__m_addImage_1__pO (this:int) (p_image:int) : ML int =
+and j_OpenGLUtil__m_addImage_1__pO__xImage (this:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
     let l_image = alloc !p_image in
@@ -51,7 +51,7 @@ and j_OpenGLUtil__m_addImage_1__pO (this:int) (p_image:int) : ML int =
 and j_OpenGLUtil__m_clear_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_OpenGLUtil__m_addRunnable_1__pO (this:int) (p_runnable:int) : ML int =
+and j_OpenGLUtil__m_addRunnable_1__pO__xRunnable (this:int) (p_runnable:int) : ML int =
   let this = alloc this in
   let p_runnable = alloc p_runnable in
     let l_runnable = alloc !p_runnable in

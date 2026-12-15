@@ -51,7 +51,7 @@ and j_CustomCustomItem__new_3 (p_label:int) (p_backgroundBasicColor:int) (p_fore
     ) else (
       !this
     )
-and j_CustomCustomItem__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CustomCustomItem__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

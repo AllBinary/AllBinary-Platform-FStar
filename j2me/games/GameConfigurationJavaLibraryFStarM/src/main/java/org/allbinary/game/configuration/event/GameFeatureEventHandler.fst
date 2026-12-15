@@ -58,14 +58,14 @@ and j_GameFeatureEventHandler__new_0 () : ML int =
 and j_GameFeatureEventHandler__s_getInstance_0 () : ML int =
     jdrop (j_GameFeatureEventHandler__clinit ());
     (j_GameFeatureEventHandler__sget_gameKeyEventHandler ())
-and j_GameFeatureEventHandler__m_process_2__pOO (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
+and j_GameFeatureEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventObject = alloc !p_eventObject in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
     let l_gameFeatureListenerInterface = alloc !l_eventListenerInterface in
-    jdrop (jm_onGameFeatureChange_1__hO !l_gameFeatureListenerInterface !l_eventObject);
+    jdrop (jm_onGameFeatureChange_1__hO__xGameFeatureEvent !l_gameFeatureListenerInterface !l_eventObject);
     if (!jexc <> 0) then (
       0
     ) else (

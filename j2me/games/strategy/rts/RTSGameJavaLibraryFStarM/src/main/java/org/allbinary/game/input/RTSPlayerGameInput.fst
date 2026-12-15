@@ -132,18 +132,18 @@ and j_RTSPlayerGameInput__new_7 (p_gameCanvas:int) (p_inputList:int) (p_playerIn
     ) else (
       !this
     )
-and j_RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
   let jres = alloc 0 in
   (try jres := (
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
-    jdrop (jm_setAllBinaryGameLayerManager_1__hO (j_RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput !this) !l_allBinaryGameLayerManager);
+    jdrop (jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (j_RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput !this) !l_allBinaryGameLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (
       (if ((j_RTSPlayerGameInput__uget_selectedRtsFormInput !this) <> (j_NullRTSFormInputFactory__s_getInstance_0 ())) then (
-        jdrop (jm_setAllBinaryGameLayerManager_1__hO (j_RTSPlayerGameInput__uget_selectedRtsFormInput !this) !l_allBinaryGameLayerManager);
+        jdrop (jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager (j_RTSPlayerGameInput__uget_selectedRtsFormInput !this) !l_allBinaryGameLayerManager);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -152,7 +152,7 @@ and j_RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_all
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO (this:int) (p_displayChangeEvent:int) : ML int =
+and j_RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this:int) (p_displayChangeEvent:int) : ML int =
   let this = alloc this in
   let p_displayChangeEvent = alloc p_displayChangeEvent in
   let jres = alloc 0 in
@@ -275,7 +275,7 @@ and j_RTSPlayerGameInput__m_initInputProcessors_0 (this:int) : ML int =
         )
       )
     )
-and j_RTSPlayerGameInput__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
   let jres = alloc 0 in
@@ -285,7 +285,7 @@ and j_RTSPlayerGameInput__m_processInput_1__pO (this:int) (p_layerManager:int) :
       let rec jloop1 () : ML unit =
         if true then (
           (
-            jdrop (jm_processMotionInput_1__hO !this !l_layerManager);
+            jdrop (jm_processMotionInput_1__hO__xAllBinaryLayerManager !this !l_layerManager);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -296,15 +296,15 @@ and j_RTSPlayerGameInput__m_processInput_1__pO (this:int) (p_layerManager:int) :
             let l_key = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N97708 = alloc true in
+              let jfirst_N97809 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N97708 then (
+                      (if not !jfirst_N97809 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N97708 := false;
+                      jfirst_N97809 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -324,11 +324,11 @@ and j_RTSPlayerGameInput__m_processInput_1__pO (this:int) (p_layerManager:int) :
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_processEvent_2__hOO (jr_aget (j_RTSPlayerGameInput__uget_inputProcessorArray !this) !l_key) !l_layerManager !l_gameKeyEvent);
+                      jdrop (jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent (jr_aget (j_RTSPlayerGameInput__uget_inputProcessorArray !this) !l_key) !l_layerManager !l_gameKeyEvent);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_processEvent_2__hOO (jr_aget (j_RTSPlayerGameInput__uget_removeInputProcessorArray !this) !l_key) !l_layerManager !l_gameKeyEvent);
+                      jdrop (jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent (jr_aget (j_RTSPlayerGameInput__uget_removeInputProcessorArray !this) !l_key) !l_layerManager !l_gameKeyEvent);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))
@@ -373,12 +373,12 @@ and j_RTSPlayerGameInput__m_processInput_1__pO (this:int) (p_layerManager:int) :
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_RTSPlayerGameInput__m_processMotionInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_RTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
     let l_layerManager = alloc !p_layerManager in
     0
-and j_RTSPlayerGameInput__m_select_1__pO (this:int) (p_motionGestureEvent:int) : ML int =
+and j_RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent (this:int) (p_motionGestureEvent:int) : ML int =
   let this = alloc this in
   let p_motionGestureEvent = alloc p_motionGestureEvent in
   let jres = alloc 0 in
@@ -417,7 +417,7 @@ and j_RTSPlayerGameInput__m_select_1__pO (this:int) (p_motionGestureEvent:int) :
                     (if (!jexc <> 0) then (
                       (jres := 0; raise JRet)
                     ));
-                    let l_layer = alloc (jm_getLayerInterface_1__hO (j_RTSPlayerGameInput__uget_layerPositionFinderInterface !this) !l_geographicMapCellPosition) in
+                    let l_layer = alloc (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (j_RTSPlayerGameInput__uget_layerPositionFinderInterface !this) !l_geographicMapCellPosition) in
                     (if (!jexc <> 0) then (
                       (jres := 0; raise JRet)
                     ));
@@ -433,7 +433,7 @@ and j_RTSPlayerGameInput__m_select_1__pO (this:int) (p_motionGestureEvent:int) :
                       ))
                     ));
                     let l_foundRTSLayer = alloc !l_layer in
-                    jdrop (jm_setSelectedRTSLayer_2__hOO !this !l_foundRTSLayer !l_geographicMapCellPosition);
+                    jdrop (jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition !this !l_foundRTSLayer !l_geographicMapCellPosition);
                     (if (!jexc <> 0) then (
                       (jres := 0; raise JRet)
                     ))
@@ -457,19 +457,19 @@ and j_RTSPlayerGameInput__m_select_1__pO (this:int) (p_motionGestureEvent:int) :
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO (this:int) (p_rtsLayer:int) (p_geographicMapCellPosition:int) : ML int =
+and j_RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition (this:int) (p_rtsLayer:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_rtsLayer = alloc !p_rtsLayer in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
-    jdrop (jm_setSelectedRTSLayer_1__hO (jm_getSelectedBuildingPlayerGameInput_0 !this) !l_rtsLayer);
+    jdrop (jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer (jm_getSelectedBuildingPlayerGameInput_0 !this) !l_rtsLayer);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_RTSPlayerGameInput__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_RTSPlayerGameInput__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -504,15 +504,15 @@ and j_RTSPlayerGameInput__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
                 (if ((jm_size_0 !l_list) > 0) then (
                   (
                     let l_index = alloc (ji (jw ((jm_size_0 !l_list) - 1))) in
-                    let jfirst_N100237 = alloc true in
+                    let jfirst_N100338 = alloc true in
                     (try (
                       let rec jloop1 () : ML unit =
                         if true then (
                           (
-                            (if not !jfirst_N100237 then (
+                            (if not !jfirst_N100338 then (
                               l_index := (ji (jw (!l_index - 1)))
                             ));
-                            jfirst_N100237 := false;
+                            jfirst_N100338 := false;
                             (if not (!l_index >= 0) then (
                               raise JBreak
                             ));
@@ -579,11 +579,11 @@ and j_RTSPlayerGameInput__m_getSelectedBuildingPlayerGameInput_0 (this:int) : ML
 and j_RTSPlayerGameInput__m_getSelectedRtsFormInput_0 (this:int) : ML int =
   let this = alloc this in
     (j_RTSPlayerGameInput__uget_selectedRtsFormInput !this)
-and j_RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO (this:int) (p_selectedRtsFormInput:int) : ML int =
+and j_RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput (this:int) (p_selectedRtsFormInput:int) : ML int =
   let this = alloc this in
   let p_selectedRtsFormInput = alloc p_selectedRtsFormInput in
     let l_selectedRtsFormInput = alloc !p_selectedRtsFormInput in
-    jdrop (jm_putF_3__hSOS (j_RTSPlayerGameInput__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "RTSFormInput: ")) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_selectedRtsFormInput))) !this (jr_str "setSelectedRtsFormInput"));
+    jdrop (jm_putF_3__hSOS (j_RTSPlayerGameInput__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "RTSFormInput: ")) (jm_toString_1__hO__xRTSFormInput (j_StringUtil__s_getInstance_0 ()) !l_selectedRtsFormInput))) !this (jr_str "setSelectedRtsFormInput"));
     if (!jexc <> 0) then (
       0
     ) else (

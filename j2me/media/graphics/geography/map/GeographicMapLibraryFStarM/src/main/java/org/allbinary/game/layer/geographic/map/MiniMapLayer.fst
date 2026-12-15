@@ -100,7 +100,7 @@ and j_MiniMapLayer__m_init_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_MiniMapLayer__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -110,7 +110,7 @@ and j_MiniMapLayer__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
     ) else (
       0
     )
-and j_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO (this:int) (p_geographicMapCellPositionEvent:int) : ML int =
+and j_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent (this:int) (p_geographicMapCellPositionEvent:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPositionEvent = alloc p_geographicMapCellPositionEvent in
   let jres = alloc 0 in
@@ -120,7 +120,7 @@ and j_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO (this:int) (p
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_index = alloc (jm_indexOf_1__hO (j_MiniMapLayer__uget_list !this) !l_colorCompositeInterface) in
+      let l_index = alloc (jm_indexOf_1__hO__xColorCompositeInterface (j_MiniMapLayer__uget_list !this) !l_colorCompositeInterface) in
       if (!jexc <> 0) then (
         0
       ) else (
@@ -143,7 +143,7 @@ and j_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO (this:int) (p
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO (this:int) (p_geographicMapCellPositionEvent:int) : ML int =
+and j_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent (this:int) (p_geographicMapCellPositionEvent:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPositionEvent = alloc p_geographicMapCellPositionEvent in
   let jres = alloc 0 in
@@ -161,15 +161,15 @@ and j_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO (this:int) (p_geogr
         let l_nextColorCompositeInterface = alloc 0 in
         (
           let l_index = alloc 0 in
-          let jfirst_N73839 = alloc true in
+          let jfirst_N73866 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N73839 then (
+                  (if not !jfirst_N73866 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N73839 := false;
+                  jfirst_N73866 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -199,7 +199,7 @@ and j_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO (this:int) (p_geogr
               0
             ) else (
               (if (!l_layerIndex = (-1)) then (
-                jdrop (jm_add_1__hO (j_MiniMapLayer__uget_list !this) !l_colorCompositeInterface);
+                jdrop (jm_add_1__hO__xColorCompositeInterface (j_MiniMapLayer__uget_list !this) !l_colorCompositeInterface);
                 (if (!jexc <> 0) then (
                   (jres := 0; raise JRet)
                 ));
@@ -207,11 +207,11 @@ and j_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO (this:int) (p_geogr
                 (if (!jexc <> 0) then (
                   (jres := 0; raise JRet)
                 ));
-                jdrop (jm_add_1__hO (j_MiniMapLayer__uget_basicColorList !this) !l_basicColor);
+                jdrop (jm_add_1__hO__xBasicColor (j_MiniMapLayer__uget_basicColorList !this) !l_basicColor);
                 (if (!jexc <> 0) then (
                   (jres := 0; raise JRet)
                 ));
-                jdrop (jm_add_1__hO (j_MiniMapLayer__uget_positionList !this) !l_point);
+                jdrop (jm_add_1__hO__xGPoint (j_MiniMapLayer__uget_positionList !this) !l_point);
                 (if (!jexc <> 0) then (
                   (jres := 0; raise JRet)
                 ));
@@ -220,7 +220,7 @@ and j_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO (this:int) (p_geogr
                   (jres := 0; raise JRet)
                 ))
               ) else (
-                jdrop (jm_set_2__hIO (j_MiniMapLayer__uget_positionList !this) !l_layerIndex !l_point);
+                jdrop (jm_set_2__hIO__xint_GPoint (j_MiniMapLayer__uget_positionList !this) !l_layerIndex !l_point);
                 (if (!jexc <> 0) then (
                   (jres := 0; raise JRet)
                 ))
@@ -233,7 +233,7 @@ and j_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO (this:int) (p_geogr
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_MiniMapLayer__m_paintDots_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MiniMapLayer__m_paintDots_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -247,12 +247,12 @@ and j_MiniMapLayer__m_paintDots_1__pO (this:int) (p_graphics:int) : ML int =
       let l_basicColor = alloc 0 in
       (
         let l_index = alloc !l_length in
-        let jfirst_N74695 = alloc true in
+        let jfirst_N74722 = alloc true in
         (try (
           let rec jloop2 () : ML unit =
             if true then (
               (
-                jfirst_N74695 := false;
+                jfirst_N74722 := false;
                 (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                   raise JBreak
                 ));
@@ -268,7 +268,7 @@ and j_MiniMapLayer__m_paintDots_1__pO (this:int) (p_graphics:int) : ML int =
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_setBasicColorP_1__hO (j_MiniMapLayer__uget_animationInterface !this) !l_basicColor);
+                jdrop (jm_setBasicColorP_1__hO__xBasicColor (j_MiniMapLayer__uget_animationInterface !this) !l_basicColor);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
@@ -288,15 +288,15 @@ and j_MiniMapLayer__m_paintDots_1__pO (this:int) (p_graphics:int) : ML int =
         0
       )
     )
-and j_MiniMapLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MiniMapLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_MiniMapLayer__uget_allBinaryTiledLayer !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_MiniMapLayer__uget_allBinaryTiledLayer !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintDots_1__hO !this !l_graphics);
+      jdrop (jm_paintDots_1__hO__xGraphics !this !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (

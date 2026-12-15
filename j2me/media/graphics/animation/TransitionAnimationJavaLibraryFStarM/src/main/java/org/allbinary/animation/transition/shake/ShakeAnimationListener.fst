@@ -53,7 +53,7 @@ and j_ShakeAnimationListener__m_onMediumShakeEvent_0 (this:int) : ML int =
 and j_ShakeAnimationListener__m_onLargeShakeEvent_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_ShakeAnimationListener__m_onShakeEvent_1__pO (this:int) (p_shakeEvent:int) : ML int =
+and j_ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent (this:int) (p_shakeEvent:int) : ML int =
   let this = alloc this in
   let p_shakeEvent = alloc p_shakeEvent in
     let l_shakeEvent = alloc !p_shakeEvent in

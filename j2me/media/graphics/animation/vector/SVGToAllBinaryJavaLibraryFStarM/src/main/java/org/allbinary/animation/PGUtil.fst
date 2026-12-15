@@ -43,7 +43,7 @@ and j_PGUtil__new_0 () : ML int =
 and j_PGUtil__s_getInstance_0 () : ML int =
     jdrop (j_PGUtil__clinit ());
     (j_PGUtil__sget_instance ())
-and j_PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI (this:int) (p_x0:int) (p_y0:int) (p_x1:int) (p_y1:int) (p_x2:int) (p_y2:int) (p_x3:int) (p_y3:int) (p_outX:int) (p_outY:int) (p_count:int) (p_maxPoints:int) : ML int =
+and j_PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int (this:int) (p_x0:int) (p_y0:int) (p_x1:int) (p_y1:int) (p_x2:int) (p_y2:int) (p_x3:int) (p_y3:int) (p_outX:int) (p_outY:int) (p_count:int) (p_maxPoints:int) : ML int =
   let this = alloc this in
   let p_x0 = alloc p_x0 in
   let p_y0 = alloc p_y0 in

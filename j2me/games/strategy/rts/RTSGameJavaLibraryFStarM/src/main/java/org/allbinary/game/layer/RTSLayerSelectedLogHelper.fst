@@ -78,7 +78,7 @@ and j_RTSLayerSelectedLogHelper__new_0 () : ML int =
 and j_RTSLayerSelectedLogHelper__s_getInstance_0 () : ML int =
     jdrop (j_RTSLayerSelectedLogHelper__clinit ());
     (j_RTSLayerSelectedLogHelper__sget_instanceC ())
-and j_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_pathsList:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_pathsList:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_pathsList = alloc p_pathsList in
@@ -108,7 +108,7 @@ and j_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO (th
               if (!jexc <> 0) then (
                 0
               ) else (
-                jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_pathsList));
+                jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xBasicArrayList (j_StringUtil__s_getInstance_0 ()) !l_pathsList));
                 if (!jexc <> 0) then (
                   0
                 ) else (
@@ -125,7 +125,7 @@ and j_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO (th
         )
       )
     )
-and j_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_nextUnvisitedPathGeographicMapCellPosition:int) (p_dx:int) (p_dy:int) (p_reason:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_nextUnvisitedPathGeographicMapCellPosition:int) (p_dx:int) (p_dy:int) (p_reason:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_nextUnvisitedPathGeographicMapCellPosition = alloc p_nextUnvisitedPathGeographicMapCellPosition in
@@ -149,7 +149,7 @@ and j_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS (this:int) (p_associatedAdv
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_nextUnvisitedPathGeographicMapCellPosition));
+          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xGeographicMapCellPosition (j_StringUtil__s_getInstance_0 ()) !l_nextUnvisitedPathGeographicMapCellPosition));
           if (!jexc <> 0) then (
             0
           ) else (
@@ -198,7 +198,7 @@ and j_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS (this:int) (p_associatedAdv
         )
       )
     )
-and j_RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_dx:int) (p_dy:int) (p_angleInfo:int) (p_angle:int) (p_movementAngle:int) (p_evading:int) (p_targetAngle:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_dx:int) (p_dy:int) (p_angleInfo:int) (p_angle:int) (p_movementAngle:int) (p_evading:int) (p_targetAngle:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_dx = alloc p_dx in
@@ -320,7 +320,7 @@ and j_RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI (this:int) (p_associatedA
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_RTSLayerSelectedLogHelper__m_doneMoving_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -330,7 +330,7 @@ and j_RTSLayerSelectedLogHelper__m_doneMoving_1__pO (this:int) (p_associatedAdva
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_closeEnough_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -340,7 +340,7 @@ and j_RTSLayerSelectedLogHelper__m_closeEnough_1__pO (this:int) (p_associatedAdv
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_movingLeft_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -350,7 +350,7 @@ and j_RTSLayerSelectedLogHelper__m_movingLeft_1__pO (this:int) (p_associatedAdva
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_movingRight_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -360,7 +360,7 @@ and j_RTSLayerSelectedLogHelper__m_movingRight_1__pO (this:int) (p_associatedAdv
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_movingUp_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -370,7 +370,7 @@ and j_RTSLayerSelectedLogHelper__m_movingUp_1__pO (this:int) (p_associatedAdvanc
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_movingDown_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -380,7 +380,7 @@ and j_RTSLayerSelectedLogHelper__m_movingDown_1__pO (this:int) (p_associatedAdva
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -390,7 +390,7 @@ and j_RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO (this:int) (p_associat
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_evade_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -400,7 +400,7 @@ and j_RTSLayerSelectedLogHelper__m_evade_1__pO (this:int) (p_associatedAdvancedR
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_rotateLeft_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -410,7 +410,7 @@ and j_RTSLayerSelectedLogHelper__m_rotateLeft_1__pO (this:int) (p_associatedAdva
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_rotateRight_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -420,7 +420,7 @@ and j_RTSLayerSelectedLogHelper__m_rotateRight_1__pO (this:int) (p_associatedAdv
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_handle_2__pOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_movementAngle:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_movementAngle:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_movementAngle = alloc p_movementAngle in
@@ -432,7 +432,7 @@ and j_RTSLayerSelectedLogHelper__m_handle_2__pOO (this:int) (p_associatedAdvance
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_noRotation_1__pO (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface (this:int) (p_associatedAdvancedRTSGameLayer:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
     let l_associatedAdvancedRTSGameLayer = alloc !p_associatedAdvancedRTSGameLayer in
@@ -442,7 +442,7 @@ and j_RTSLayerSelectedLogHelper__m_noRotation_1__pO (this:int) (p_associatedAdva
     ) else (
       0
     )
-and j_RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_geographicMapCellHistory:int) (p_currentGeographicMapCellPosition:int) (p_pathList:int) : ML int =
+and j_RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList (this:int) (p_associatedAdvancedRTSGameLayer:int) (p_geographicMapCellHistory:int) (p_currentGeographicMapCellPosition:int) (p_pathList:int) : ML int =
   let this = alloc this in
   let p_associatedAdvancedRTSGameLayer = alloc p_associatedAdvancedRTSGameLayer in
   let p_geographicMapCellHistory = alloc p_geographicMapCellHistory in
@@ -456,7 +456,7 @@ and j_RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO (this:int) (p_associatedAd
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_putF_3__hSOS (j_RTSLayerSelectedLogHelper__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jm_getName_0 !l_associatedAdvancedRTSGameLayer)) (jgetf_SPACE (j_CommonSeps__s_getInstance_0 ()))) (jm_getTotalVisited_0 !l_geographicMapCellHistory)) (jgetf_SPACE (j_CommonSeps__s_getInstance_0 ()))) (jm_toString_1__hO !l_stringUtil !l_currentGeographicMapCellPosition)) (jr_str " - trying to move but not on path: ")) (jm_toString_1__hO !l_stringUtil !l_pathList))) !this (jr_str "turnTo"));
+      jdrop (jm_putF_3__hSOS (j_RTSLayerSelectedLogHelper__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jm_getName_0 !l_associatedAdvancedRTSGameLayer)) (jgetf_SPACE (j_CommonSeps__s_getInstance_0 ()))) (jm_getTotalVisited_0 !l_geographicMapCellHistory)) (jgetf_SPACE (j_CommonSeps__s_getInstance_0 ()))) (jm_toString_1__hO__xGeographicMapCellPosition !l_stringUtil !l_currentGeographicMapCellPosition)) (jr_str " - trying to move but not on path: ")) (jm_toString_1__hO__xBasicArrayList !l_stringUtil !l_pathList))) !this (jr_str "turnTo"));
       if (!jexc <> 0) then (
         0
       ) else (

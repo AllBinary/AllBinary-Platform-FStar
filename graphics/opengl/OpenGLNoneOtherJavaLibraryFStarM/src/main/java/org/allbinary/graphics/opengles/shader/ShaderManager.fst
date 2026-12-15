@@ -77,7 +77,7 @@ and j_ShaderManager__new_2 (p_GL_VERTEX_SHADER:int) (p_GL_FRAGMENT_SHADER:int) :
     ) else (
       !this
     )
-and j_ShaderManager__m_load_4__pOSAI (this:int) (p_gl:int) (p_resource:int) (p_shaderAsStringArray:int) (p_shaderType:int) : ML int =
+and j_ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int (this:int) (p_gl:int) (p_resource:int) (p_shaderAsStringArray:int) (p_shaderType:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_resource = alloc p_resource in
@@ -88,7 +88,7 @@ and j_ShaderManager__m_load_4__pOSAI (this:int) (p_gl:int) (p_resource:int) (p_s
     let l_shaderAsStringArray = alloc !p_shaderAsStringArray in
     let l_shaderType = alloc !p_shaderType in
     (-1)
-and j_ShaderManager__m_loadShader_4__pOSOI (this:int) (p_gl:int) (p_resource:int) (p_stringList:int) (p_shaderType:int) : ML int =
+and j_ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int (this:int) (p_gl:int) (p_resource:int) (p_stringList:int) (p_shaderType:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_resource = alloc p_resource in

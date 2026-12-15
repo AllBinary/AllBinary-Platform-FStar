@@ -57,11 +57,11 @@ and j_MidletExitProcessorFactory__new_0 () : ML int =
 and j_MidletExitProcessorFactory__s_getInstance_0 () : ML int =
     jdrop (j_MidletExitProcessorFactory__clinit ());
     (j_MidletExitProcessorFactory__sget_instance ())
-and j_MidletExitProcessorFactory__m_getExitInstance_1__pO (this:int) (p_midlet:int) : ML int =
+and j_MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet (this:int) (p_midlet:int) : ML int =
   let this = alloc this in
   let p_midlet = alloc p_midlet in
     let l_midlet = alloc !p_midlet in
-    if (if (j_AppletUtil__s_isAppletLoader_1__hO !l_midlet <> 0) then true else (j_J2MEUtil__s_isJ2ME_0 () <> 0)) then (
+    if (if (j_AppletUtil__s_isAppletLoader_1__hO__xMIDlet !l_midlet <> 0) then true else (j_J2MEUtil__s_isJ2ME_0 () <> 0)) then (
       (j_Processor__s_getInstance_0 ())
     ) else (
       (j_MidletExitProcessor__new_1 !l_midlet)

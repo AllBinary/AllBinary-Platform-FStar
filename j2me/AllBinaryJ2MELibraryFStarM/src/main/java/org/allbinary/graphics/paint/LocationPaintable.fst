@@ -57,7 +57,7 @@ and j_LocationPaintable__new_0 () : ML int =
 and j_LocationPaintable__s_getInstance_0 () : ML int =
     jdrop (j_LocationPaintable__clinit ());
     (j_LocationPaintable__sget_instance ())
-and j_LocationPaintable__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_LocationPaintable__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in

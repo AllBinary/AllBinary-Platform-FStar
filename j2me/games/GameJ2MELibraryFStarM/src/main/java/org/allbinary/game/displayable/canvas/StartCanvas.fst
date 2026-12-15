@@ -217,7 +217,7 @@ and j_StartCanvas__init_7 (this:int) (p_abeClientInformation:int) (p_commandList
           ) else (
             jdrop (j_StartCanvas__uset_overlayPaintable !this !l_overlayPaintable);
             jdrop (j_StartCanvas__uset_highScoresFactoryInterface !this !l_highScoresFactoryInterface);
-            jdrop (jm_setDefaultPaintableInterface_1__hO !this !l_paintable);
+            jdrop (jm_setDefaultPaintableInterface_1__hO__xPaintable !this !l_paintable);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -267,7 +267,7 @@ and j_StartCanvas__new_7 (p_abeClientInformation:int) (p_commandListener:int) (p
     ) else (
       !this
     )
-and j_StartCanvas__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -277,7 +277,7 @@ and j_StartCanvas__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
     ) else (
       0
     )
-and j_StartCanvas__m_onDisplayChangeEvent_1__pO (this:int) (p_displayChangeEvent:int) : ML int =
+and j_StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent (this:int) (p_displayChangeEvent:int) : ML int =
   let this = alloc this in
   let p_displayChangeEvent = alloc p_displayChangeEvent in
   let jres = alloc 0 in
@@ -300,7 +300,7 @@ and j_StartCanvas__m_onDisplayChangeEvent_1__pO (this:int) (p_displayChangeEvent
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_init_2__hOO !l_scrollSelectionForm !l_rectangle !l_formType);
+              jdrop (jm_init_2__hOO__xRectangle_FormType !l_scrollSelectionForm !l_rectangle !l_formType);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -363,7 +363,7 @@ and j_StartCanvas__m_getCustomCommands_0 (this:int) : ML int =
                 (if (!jexc <> 0) then (
                   (jres := 0; raise JRet)
                 ));
-                (if (if ((jm_size_0 !l_list) > 0) then ((jm_isPurchased_1__hO !l_inApplicationPurchaseFactory (jm_get_1__hI !l_list 0)) = 0) else false) then (
+                (if (if ((jm_size_0 !l_list) > 0) then ((jm_isPurchased_1__hO__xLockableFeature !l_inApplicationPurchaseFactory (jm_get_1__hI !l_list 0)) = 0) else false) then (
                   jdrop (jm_add_1__hU !l_commandList (jgetf_BUY_COMMAND !l_gameCommandsFactory));
                   (if (!jexc <> 0) then (
                     (jres := 0; raise JRet)
@@ -436,7 +436,7 @@ and j_StartCanvas__m_getCustomCommands_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_StartCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int =
+and j_StartCanvas__m_initCommands_1__pO__xCommandListener (this:int) (p_cmdListener:int) : ML int =
   let this = alloc this in
   let p_cmdListener = alloc p_cmdListener in
     let l_cmdListener = alloc !p_cmdListener in
@@ -451,19 +451,19 @@ and j_StartCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int 
         let l_size = alloc (jr_alen !l_commandArray) in
         (
           let l_index = alloc 0 in
-          let jfirst_N100178 = alloc true in
+          let jfirst_N100746 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N100178 then (
+                  (if not !jfirst_N100746 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N100178 := false;
+                  jfirst_N100746 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
-                  jdrop (jm_addCommand_1__hO !this (jr_aget !l_commandArray !l_index));
+                  jdrop (jm_addCommand_1__hO__xCommand !this (jr_aget !l_commandArray !l_index));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -480,7 +480,7 @@ and j_StartCanvas__m_initCommands_1__pO (this:int) (p_cmdListener:int) : ML int 
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_setCommandListener_1__hO !this !l_cmdListener);
+            jdrop (jm_setCommandListener_1__hO__xCommandListener !this !l_cmdListener);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -501,7 +501,7 @@ and j_StartCanvas__m_mediaInit_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_StartCanvas__m_itemStateChanged_1__pO (this:int) (p_item:int) : ML int =
+and j_StartCanvas__m_itemStateChanged_1__pO__xLcduiItem (this:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_item = alloc p_item in
     let l_item = alloc !p_item in
@@ -645,7 +645,7 @@ and j_StartCanvas__m_addGameKeyEvent_2__pIZ (this:int) (p_keyCode:int) (p_repeat
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (j_DownGameKeyEventHandler__s_getInstance_0 ()) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (j_DownGameKeyEventHandler__s_getInstance_0 ()) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -697,7 +697,7 @@ and j_StartCanvas__m_removeGameKeyEvent_2__pIZ (this:int) (p_keyCode:int) (p_rep
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (j_UpGameKeyEventHandler__s_getInstance_0 ()) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (j_UpGameKeyEventHandler__s_getInstance_0 ()) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -769,7 +769,7 @@ and j_StartCanvas__m_isGameOver_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_StartCanvas__m_setLoadStateHashtable_1__pO (this:int) (p_hashtable:int) : ML int =
+and j_StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable (this:int) (p_hashtable:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
     let l_hashtable = alloc !p_hashtable in
@@ -800,31 +800,31 @@ and j_StartCanvas__m_setHighScoreSubmitted_1__pZ (this:int) (p_isNotUsed:int) : 
   let p_isNotUsed = alloc p_isNotUsed in
     let l_isNotUsed = alloc !p_isNotUsed in
     0
-and j_StartCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_StartCanvas__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_StartCanvas__uget_paintableInterface !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_StartCanvas__uget_paintableInterface !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintXY_3__hOII (j_StartCanvas__uget_paintedSpecialAnimationInterface !this) !l_graphics 0 0);
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_StartCanvas__uget_paintedSpecialAnimationInterface !this) !l_graphics 0 0);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_paint_1__hO (j_StartCanvas__uget_highScoresPaintable !this) !l_graphics);
+        jdrop (jm_paint_1__hO__xGraphics (j_StartCanvas__uget_highScoresPaintable !this) !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_paint_1__hO (jm_getBasicGameDemoPaintable_0 !this) !l_graphics);
+          jdrop (jm_paint_1__hO__xGraphics (jm_getBasicGameDemoPaintable_0 !this) !l_graphics);
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_paint_1__hO (j_StartCanvas__uget_overlayPaintable !this) !l_graphics);
+            jdrop (jm_paint_1__hO__xGraphics (j_StartCanvas__uget_overlayPaintable !this) !l_graphics);
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_paint_1__hO (j_StartCanvas__uget_progressPaintable !this) !l_graphics);
+              jdrop (jm_paint_1__hO__xGraphics (j_StartCanvas__uget_progressPaintable !this) !l_graphics);
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -835,15 +835,15 @@ and j_StartCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
         )
       )
     )
-and j_StartCanvas__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_StartCanvas__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paintThreed_1__hO (j_StartCanvas__uget_paintableInterface !this) !l_graphics);
+    jdrop (jm_paintThreed_1__hO__xGraphics (j_StartCanvas__uget_paintableInterface !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintThreedXYZ_4__hOIII (j_StartCanvas__uget_paintedSpecialAnimationInterface !this) !l_graphics 0 0 0);
+      jdrop (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (j_StartCanvas__uget_paintedSpecialAnimationInterface !this) !l_graphics 0 0 0);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -877,7 +877,7 @@ and j_StartCanvas__m_demoStateChange_0 (this:int) : ML int =
           (if (!l_highScores = (j_NullHighScoresSingletonFactory__s_getInstance_0 ())) then (
             l_newState := 0
           ) else (
-            jdrop (jm_setHighScores_1__hO (jm_getRealHighScoresPaintable_0 !this) !l_highScores);
+            jdrop (jm_setHighScores_1__hO__xHighScores (jm_getRealHighScoresPaintable_0 !this) !l_highScores);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -1272,7 +1272,7 @@ and j_StartCanvas__m_end_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_StartCanvas__m_setGameState_1__pO (this:int) (p_gameState:int) : ML int =
+and j_StartCanvas__m_setGameState_1__pO__xGameState (this:int) (p_gameState:int) : ML int =
   let this = alloc this in
   let p_gameState = alloc p_gameState in
     let l_gameState = alloc !p_gameState in
@@ -1300,7 +1300,7 @@ and j_StartCanvas__m_isHighScoreSubmitted_0 (this:int) : ML int =
 and j_StartCanvas__m_getRealHighScoresPaintable_0 (this:int) : ML int =
   let this = alloc this in
     (j_StartCanvas__uget_realHighScoresPaintable !this)
-and j_StartCanvas__m_setSpecialAnimationInterface_1__pO (this:int) (p_specialAnimationInterface:int) : ML int =
+and j_StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation (this:int) (p_specialAnimationInterface:int) : ML int =
   let this = alloc this in
   let p_specialAnimationInterface = alloc p_specialAnimationInterface in
     let l_specialAnimationInterface = alloc !p_specialAnimationInterface in
@@ -1314,7 +1314,7 @@ and j_StartCanvas__m_setSpecialAnimationInterface_1__pO (this:int) (p_specialAni
 and j_StartCanvas__m_getSpecialAnimationInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_StartCanvas__uget_specialAnimationInterface !this)
-and j_StartCanvas__m_setPaintableInterface_1__pO (this:int) (p_paintableInterface:int) : ML int =
+and j_StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface (this:int) (p_paintableInterface:int) : ML int =
   let this = alloc this in
   let p_paintableInterface = alloc p_paintableInterface in
     let l_paintableInterface = alloc !p_paintableInterface in
@@ -1323,7 +1323,7 @@ and j_StartCanvas__m_setPaintableInterface_1__pO (this:int) (p_paintableInterfac
 and j_StartCanvas__m_getPaintableInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_StartCanvas__uget_paintableInterface !this)
-and j_StartCanvas__m_setDefaultPaintableInterface_1__pO (this:int) (p_defaultPaintableInterface:int) : ML int =
+and j_StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable (this:int) (p_defaultPaintableInterface:int) : ML int =
   let this = alloc this in
   let p_defaultPaintableInterface = alloc p_defaultPaintableInterface in
     let l_defaultPaintableInterface = alloc !p_defaultPaintableInterface in
@@ -1335,7 +1335,7 @@ and j_StartCanvas__m_getDefaultPaintableInterface_0 (this:int) : ML int =
 and j_StartCanvas__m_getHighScoresFactoryInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_StartCanvas__uget_highScoresFactoryInterface !this)
-and j_StartCanvas__m_setMenuInputProcessor_1__pO (this:int) (p_menuInputProcessor:int) : ML int =
+and j_StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor (this:int) (p_menuInputProcessor:int) : ML int =
   let this = alloc this in
   let p_menuInputProcessor = alloc p_menuInputProcessor in
     let l_menuInputProcessor = alloc !p_menuInputProcessor in
@@ -1347,7 +1347,7 @@ and j_StartCanvas__m_getMenuInputProcessor_0 (this:int) : ML int =
 and j_StartCanvas__m_getMenuForm_0 (this:int) : ML int =
   let this = alloc this in
     (j_StartCanvas__uget_menuForm !this)
-and j_StartCanvas__m_setMenuForm_1__pO (this:int) (p_menuForm:int) : ML int =
+and j_StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm (this:int) (p_menuForm:int) : ML int =
   let this = alloc this in
   let p_menuForm = alloc p_menuForm in
     let l_menuForm = alloc !p_menuForm in
@@ -1359,7 +1359,7 @@ and j_StartCanvas__m_isInitialized_0 (this:int) : ML int =
 and j_StartCanvas__m_getOverlayPaintable_0 (this:int) : ML int =
   let this = alloc this in
     (j_StartCanvas__uget_overlayPaintable !this)
-and j_StartCanvas__m_setBasicGameDemoPaintable_1__pO (this:int) (p_basicGameDemoPaintable:int) : ML int =
+and j_StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable (this:int) (p_basicGameDemoPaintable:int) : ML int =
   let this = alloc this in
   let p_basicGameDemoPaintable = alloc p_basicGameDemoPaintable in
     let l_basicGameDemoPaintable = alloc !p_basicGameDemoPaintable in

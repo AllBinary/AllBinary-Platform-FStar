@@ -51,7 +51,7 @@ and j_StupidTimer__new_0 () : ML int =
     ) else (
       !this
     )
-and j_StupidTimer__m_visitBool_1__pO (this:int) (p_visitorInterface:int) : ML int =
+and j_StupidTimer__m_visitBool_1__pO__xVisitor (this:int) (p_visitorInterface:int) : ML int =
   let this = alloc this in
   let p_visitorInterface = alloc p_visitorInterface in
     let l_visitorInterface = alloc !p_visitorInterface in
@@ -66,7 +66,7 @@ and j_StupidTimer__m_visitBool_1__pO (this:int) (p_visitorInterface:int) : ML in
         !l_result2
       )
     )
-and j_StupidTimer__m_visit_2__pOO (this:int) (p_visitorInterface:int) (p_timeDelayHelper:int) : ML int =
+and j_StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper (this:int) (p_visitorInterface:int) (p_timeDelayHelper:int) : ML int =
   let this = alloc this in
   let p_visitorInterface = alloc p_visitorInterface in
   let p_timeDelayHelper = alloc p_timeDelayHelper in
@@ -76,14 +76,14 @@ and j_StupidTimer__m_visit_2__pOO (this:int) (p_visitorInterface:int) (p_timeDel
     let l_timeDelayHelper = alloc !p_timeDelayHelper in
     let l_tookTooLong = alloc 0 in
     let l_WAITING_FOR = alloc (jr_str "Waiting for: ") in
-    jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) !l_WAITING_FOR) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_visitorInterface))) !this (jgetf_VISIT (j_StupidTimer__uget_commonStrings !this)));
+    jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) !l_WAITING_FOR) (jm_toString_1__hO__xVisitor (j_StringUtil__s_getInstance_0 ()) !l_visitorInterface))) !this (jgetf_VISIT (j_StupidTimer__uget_commonStrings !this)));
     if (!jexc <> 0) then (
       0
     ) else (
       let l_index = alloc 0 in
       (try (
         let rec jloop1 () : ML unit =
-          if (jm_visitBool_1__hO !this !l_visitorInterface <> 0) then (
+          if (jm_visitBool_1__hO__xVisitor !this !l_visitorInterface <> 0) then (
             (
               (if ((jirem !l_index 10) = 0) then (
                 jdrop (j_PreLogUtil__s_put_3__hSOS (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (j_StringMaker__new_0 ()) !l_WAITING_FOR) !l_index)) !this (jgetf_VISIT (j_StupidTimer__uget_commonStrings !this)));
@@ -111,7 +111,7 @@ and j_StupidTimer__m_visit_2__pOO (this:int) (p_visitorInterface:int) (p_timeDel
         0
       ) else (
         (if (!l_tookTooLong <> 0) then (
-          jdrop (jm_put_4__hSOSO (j_StupidTimer__uget_logUtil !this) (jgetf_EXCEPTION (j_StupidTimer__uget_commonStrings !this)) !this (jgetf_VISIT (j_StupidTimer__uget_commonStrings !this)) (j_Exception__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Took Too Long: ")) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_visitorInterface)))));
+          jdrop (jm_put_4__hSOSO (j_StupidTimer__uget_logUtil !this) (jgetf_EXCEPTION (j_StupidTimer__uget_commonStrings !this)) !this (jgetf_VISIT (j_StupidTimer__uget_commonStrings !this)) (j_Exception__new_1 (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Took Too Long: ")) (jm_toString_1__hO__xVisitor (j_StringUtil__s_getInstance_0 ()) !l_visitorInterface)))));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))

@@ -44,7 +44,7 @@ and j_PathFinderGraphVisitorFactoryBase__new_0 () : ML int =
     ) else (
       !this
     )
-and j_PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO (this:int) (p_geographicMapInterface:int) : ML int =
+and j_PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap (this:int) (p_geographicMapInterface:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
     let l_geographicMapInterface = alloc !p_geographicMapInterface in

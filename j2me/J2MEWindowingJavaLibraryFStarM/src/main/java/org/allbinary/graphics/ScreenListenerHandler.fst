@@ -63,7 +63,7 @@ and j_ScreenListenerHandler__new_0 () : ML int =
 and j_ScreenListenerHandler__s_getInstance_0 () : ML int =
     jdrop (j_ScreenListenerHandler__clinit ());
     (j_ScreenListenerHandler__sget_instance ())
-and j_ScreenListenerHandler__m_setListener_1__pO (this:int) (p_screenListenerInterface:int) : ML int =
+and j_ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface (this:int) (p_screenListenerInterface:int) : ML int =
   let this = alloc this in
   let p_screenListenerInterface = alloc p_screenListenerInterface in
     let l_screenListenerInterface = alloc !p_screenListenerInterface in

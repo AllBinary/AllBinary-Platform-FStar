@@ -115,7 +115,7 @@ and j_GameConfigurationTextInput__s_update_1__pO (p_textField:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_gameConfigurationTextInput = alloc (jm_get_1__hO (j_GameConfigurationTextInput__sget_hashtable ()) !l_anyType) in
+      let l_gameConfigurationTextInput = alloc (jm_get_1__hO__xAny (j_GameConfigurationTextInput__sget_hashtable ()) !l_anyType) in
       if (!jexc <> 0) then (
         0
       ) else (

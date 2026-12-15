@@ -67,7 +67,7 @@ and j_DisplayPointScalar__m_processY_1__pI (this:int) (p_value:int) : ML int =
   let p_value = alloc p_value in
     let l_value = alloc !p_value in
     !l_value
-and j_DisplayPointScalar__m_process_1__pO (this:int) (p_point:int) : ML int =
+and j_DisplayPointScalar__m_process_1__pO__xGPoint (this:int) (p_point:int) : ML int =
   let this = alloc this in
   let p_point = alloc p_point in
     let l_point = alloc !p_point in

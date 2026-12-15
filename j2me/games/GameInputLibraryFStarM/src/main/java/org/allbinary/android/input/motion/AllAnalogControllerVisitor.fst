@@ -44,7 +44,7 @@ and j_AllAnalogControllerVisitor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_AllAnalogControllerVisitor__m_process_2__pOO (this:int) (p_allbinaryLayerManager:int) (p_analogLocationInputProcessor:int) : ML int =
+and j_AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor (this:int) (p_allbinaryLayerManager:int) (p_analogLocationInputProcessor:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_analogLocationInputProcessor = alloc p_analogLocationInputProcessor in
@@ -73,7 +73,7 @@ and j_AllAnalogControllerVisitor__m_process_2__pOO (this:int) (p_allbinaryLayerM
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_process_2__hOO !l_analogLocationInputProcessor !l_allbinaryLayerManager !l_analogLocationInput);
+                jdrop (jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput !l_analogLocationInputProcessor !l_allbinaryLayerManager !l_analogLocationInput);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

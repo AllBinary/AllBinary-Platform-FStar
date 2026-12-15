@@ -66,7 +66,7 @@ and j_AdjustedSpriteIndexedAnimation__new_6 (p_sprite:int) (p_image:int) (p_basi
     ) else (
       !this
     )
-and j_AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII (this:int) (p_graphics:int) (p_frame:int) (p_x:int) (p_y:int) : ML int =
+and j_AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_frame:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_frame = alloc p_frame in
@@ -84,7 +84,7 @@ and j_AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII (this:int) (p_graphi
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (j_SpriteIndexedAnimation__m_paint_1__hO !this !l_graphics);
+        jdrop (j_SpriteIndexedAnimation__m_paint_1__hO__xGraphics !this !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -92,7 +92,7 @@ and j_AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII (this:int) (p_graphi
         )
       )
     )
-and j_AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII (this:int) (p_g:int) (p_x:int) (p_y:int) : ML int =
+and j_AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_g:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_g = alloc p_g in
   let p_x = alloc p_x in
@@ -104,14 +104,14 @@ and j_AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII (this:int) (p_g:int) (p_
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_SpriteIndexedAnimation__m_paint_1__hO !this !l_g);
+      jdrop (j_SpriteIndexedAnimation__m_paint_1__hO__xGraphics !this !l_g);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_AdjustedSpriteIndexedAnimation__m_paint_1__pO (this:int) (p_g:int) : ML int =
+and j_AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics (this:int) (p_g:int) : ML int =
   let this = alloc this in
   let p_g = alloc p_g in
     let l_g = alloc !p_g in
@@ -119,7 +119,7 @@ and j_AdjustedSpriteIndexedAnimation__m_paint_1__pO (this:int) (p_g:int) : ML in
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_SpriteIndexedAnimation__m_paint_1__hO !this !l_g);
+      jdrop (j_SpriteIndexedAnimation__m_paint_1__hO__xGraphics !this !l_g);
       if (!jexc <> 0) then (
         0
       ) else (

@@ -125,11 +125,11 @@ and j_UpKeyEventHandler__m_removeAllListeners_0 (this:int) : ML int =
         0
       )
     )
-and j_UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (j_UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO !this !l_eventListenerInterface);
+    jdrop (j_UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface !this !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -147,7 +147,7 @@ and j_UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this:int) (p_even
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_removeListenerSingleThreaded_1__hO (jr_aget (j_UpKeyEventHandler__sget_instanceArray ()) !l_index) !l_eventListenerInterface);
+                jdrop (jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface (jr_aget (j_UpKeyEventHandler__sget_instanceArray ()) !l_index) !l_eventListenerInterface);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -163,11 +163,11 @@ and j_UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this:int) (p_even
         0
       )
     )
-and j_UpKeyEventHandler__m_removeListener_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_UpKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (j_UpKeyEventHandlerBase__m_removeListener_1__hO !this !l_eventListenerInterface);
+    jdrop (j_UpKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface !this !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -185,7 +185,7 @@ and j_UpKeyEventHandler__m_removeListener_1__pO (this:int) (p_eventListenerInter
                 (if not (!l_index >= 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_removeListener_1__hO (jr_aget (j_UpKeyEventHandler__sget_instanceArray ()) !l_index) !l_eventListenerInterface);
+                jdrop (jm_removeListener_1__hO__xEventListenerInterface (jr_aget (j_UpKeyEventHandler__sget_instanceArray ()) !l_index) !l_eventListenerInterface);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

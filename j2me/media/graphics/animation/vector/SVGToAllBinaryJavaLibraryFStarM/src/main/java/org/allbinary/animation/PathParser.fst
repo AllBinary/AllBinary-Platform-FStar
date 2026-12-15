@@ -115,7 +115,7 @@ and j_PathParser__s_tokenize_1__pS (p_d:int) : ML int =
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_toArrayType_1__hA !l_tokens !l_res);
+            jdrop (jm_toArrayType_1__hA__xStringA !l_tokens !l_res);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -279,7 +279,7 @@ and j_PathParser__s_parsePath_4__pSAAI (p_d:int) (p_outX:int) (p_outY:int) (p_ma
                             l_x3 := (ji (jw (!l_x3 + !l_curX)));
                             l_y3 := (ji (jw (!l_y3 + !l_curY)))
                           ));
-                          jdrop (jm_flattenCubicBezier_12__hIIIIIIIIAAAI (j_PGUtil__s_getInstance_0 ()) !l_curX !l_curY !l_x1 !l_y1 !l_x2 !l_y2 !l_x3 !l_y3 !l_outX !l_outY !l_count !l_maxPoints);
+                          jdrop (jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int (j_PGUtil__s_getInstance_0 ()) !l_curX !l_curY !l_x1 !l_y1 !l_x2 !l_y2 !l_x3 !l_y3 !l_outX !l_outY !l_count !l_maxPoints);
                           (if (!jexc <> 0) then (
                             raise JBreak
                           ));

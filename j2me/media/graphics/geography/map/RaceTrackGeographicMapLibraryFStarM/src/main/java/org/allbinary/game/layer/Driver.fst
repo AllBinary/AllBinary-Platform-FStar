@@ -61,11 +61,11 @@ and j_Driver__init_3 (this:int) (p_turnSpeed:int) (p_trackPathSelectionSkill:int
       0
     ) else (
       jdrop (j_Driver__initFields !this);
-      jdrop (jm_setTurnSpeed_1__hO !this !l_turnSpeed);
+      jdrop (jm_setTurnSpeed_1__hO__xInteger !this !l_turnSpeed);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setTrackPathSelectionSkill_1__hO !this !l_trackPathSelectionSkill);
+        jdrop (jm_setTrackPathSelectionSkill_1__hO__xInteger !this !l_trackPathSelectionSkill);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -89,7 +89,7 @@ and j_Driver__new_3 (p_turnSpeed:int) (p_trackPathSelectionSkill:int) (p_aggress
 and j_Driver__m_getTurnSpeed_0 (this:int) : ML int =
   let this = alloc this in
     (j_Driver__uget_turnSpeed !this)
-and j_Driver__m_setTurnSpeed_1__pO (this:int) (p_turnSpeed:int) : ML int =
+and j_Driver__m_setTurnSpeed_1__pO__xInteger (this:int) (p_turnSpeed:int) : ML int =
   let this = alloc this in
   let p_turnSpeed = alloc p_turnSpeed in
     let l_turnSpeed = alloc !p_turnSpeed in
@@ -98,7 +98,7 @@ and j_Driver__m_setTurnSpeed_1__pO (this:int) (p_turnSpeed:int) : ML int =
 and j_Driver__m_getTrackPathSelectionSkill_0 (this:int) : ML int =
   let this = alloc this in
     (j_Driver__uget_trackPathSelectionSkill !this)
-and j_Driver__m_setTrackPathSelectionSkill_1__pO (this:int) (p_trackPathSelectionSkill:int) : ML int =
+and j_Driver__m_setTrackPathSelectionSkill_1__pO__xInteger (this:int) (p_trackPathSelectionSkill:int) : ML int =
   let this = alloc this in
   let p_trackPathSelectionSkill = alloc p_trackPathSelectionSkill in
     let l_trackPathSelectionSkill = alloc !p_trackPathSelectionSkill in
@@ -107,7 +107,7 @@ and j_Driver__m_setTrackPathSelectionSkill_1__pO (this:int) (p_trackPathSelectio
 and j_Driver__m_getAggression_0 (this:int) : ML int =
   let this = alloc this in
     (j_Driver__uget_aggression !this)
-and j_Driver__m_setAggression_1__pO (this:int) (p_aggression:int) : ML int =
+and j_Driver__m_setAggression_1__pO__xAggression (this:int) (p_aggression:int) : ML int =
   let this = alloc this in
   let p_aggression = alloc p_aggression in
     let l_aggression = alloc !p_aggression in

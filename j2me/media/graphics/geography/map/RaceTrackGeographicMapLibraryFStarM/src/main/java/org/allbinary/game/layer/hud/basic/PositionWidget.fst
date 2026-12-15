@@ -79,11 +79,11 @@ and j_PositionWidget__m_set_1__pI (this:int) (p_position:int) : ML int =
     ) else (
       0
     )
-and j_PositionWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PositionWidget__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_BasicHud__m_paintString_2__hOS !this !l_graphics (j_PositionWidget__uget_positionString !this));
+    jdrop (j_BasicHud__m_paintString_2__hOS__xGraphics_String !this !l_graphics (j_PositionWidget__uget_positionString !this));
     if (!jexc <> 0) then (
       0
     ) else (

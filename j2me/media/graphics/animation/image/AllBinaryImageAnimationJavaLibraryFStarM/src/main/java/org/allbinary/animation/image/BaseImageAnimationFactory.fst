@@ -113,7 +113,7 @@ and j_BaseImageAnimationFactory__m_getImage_0 (this:int) : ML int =
 and j_BaseImageAnimationFactory__m_getSequenceArray_0 (this:int) : ML int =
   let this = alloc this in
     (j_BaseImageAnimationFactory__uget_sequenceArray !this)
-and j_BaseImageAnimationFactory__m_setInitialScale_1__pO (this:int) (p_scaleProperties:int) : ML int =
+and j_BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this:int) (p_scaleProperties:int) : ML int =
   let this = alloc this in
   let p_scaleProperties = alloc p_scaleProperties in
     let l_scaleProperties = alloc !p_scaleProperties in

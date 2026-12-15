@@ -65,7 +65,7 @@ and j_OpenGLESDeviceImageTranslate__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OpenGLESDeviceImageTranslate__m_translate_4__pOODD (this:int) (p_gl:int) (p_openGLESImage:int) (p_x:int) (p_y:int) : ML int =
+and j_OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float (this:int) (p_gl:int) (p_openGLESImage:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_openGLESImage = alloc p_openGLESImage in
@@ -75,19 +75,19 @@ and j_OpenGLESDeviceImageTranslate__m_translate_4__pOODD (this:int) (p_gl:int) (
     let l_openGLESImage = alloc !p_openGLESImage in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_translate_3__hODD (jgetf_imageProcessor !l_openGLESImage) !l_gl (jd2f (jr_dadd (j_OpenGLESDeviceImageTranslate__uget_translateX !this) (jd2f (jr_dmul (jgetf_scaleX (jgetf_openGLESImageProperties !l_openGLESImage)) !l_x)))) (jd2f (jr_dadd (j_OpenGLESDeviceImageTranslate__uget_translateY !this) (jd2f (jr_dmul (jgetf_scaleY (jgetf_openGLESImageProperties !l_openGLESImage)) !l_y)))));
+    jdrop (jm_translate_3__hODD__xGL10_float_float (jgetf_imageProcessor !l_openGLESImage) !l_gl (jd2f (jr_dadd (j_OpenGLESDeviceImageTranslate__uget_translateX !this) (jd2f (jr_dmul (jgetf_scaleX (jgetf_openGLESImageProperties !l_openGLESImage)) !l_x)))) (jd2f (jr_dadd (j_OpenGLESDeviceImageTranslate__uget_translateY !this) (jd2f (jr_dmul (jgetf_scaleY (jgetf_openGLESImageProperties !l_openGLESImage)) !l_y)))));
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_OpenGLESDeviceImageTranslate__m_translate2_2__pOO (this:int) (p_gl:int) (p_openGLESImage:int) : ML int =
+and j_OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage (this:int) (p_gl:int) (p_openGLESImage:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_openGLESImage = alloc p_openGLESImage in
     let l_gl = alloc !p_gl in
     let l_openGLESImage = alloc !p_openGLESImage in
-    jdrop (jm_translate_3__hODD (jgetf_imageProcessor !l_openGLESImage) !l_gl (j_OpenGLESDeviceImageTranslate__uget_translateX2 !this) (j_OpenGLESDeviceImageTranslate__uget_translateY2 !this));
+    jdrop (jm_translate_3__hODD__xGL10_float_float (jgetf_imageProcessor !l_openGLESImage) !l_gl (j_OpenGLESDeviceImageTranslate__uget_translateX2 !this) (j_OpenGLESDeviceImageTranslate__uget_translateY2 !this));
     if (!jexc <> 0) then (
       0
     ) else (

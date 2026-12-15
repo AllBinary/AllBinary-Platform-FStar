@@ -45,7 +45,7 @@ and j_Movement__new_0 () : ML int =
     ) else (
       !this
     )
-and j_Movement__m_init_3__pOII (this:int) (p_speedBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
+and j_Movement__m_init_3__pOII__xBasicDecimal_int_int (this:int) (p_speedBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
   let this = alloc this in
   let p_speedBasicDecimal = alloc p_speedBasicDecimal in
   let p_angle = alloc p_angle in
@@ -54,7 +54,7 @@ and j_Movement__m_init_3__pOII (this:int) (p_speedBasicDecimal:int) (p_angle:int
     let l_angle = alloc !p_angle in
     let l_otherAngle = alloc !p_otherAngle in
     0
-and j_Movement__m_process_1__pO (this:int) (p_layer:int) : ML int =
+and j_Movement__m_process_1__pO__xAllBinaryGameLayer (this:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
     let l_layer = alloc !p_layer in

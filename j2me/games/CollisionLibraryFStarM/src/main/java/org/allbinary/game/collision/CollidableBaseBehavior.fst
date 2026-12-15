@@ -82,12 +82,12 @@ and j_CollidableBaseBehavior__m_setCollidable_1__pZ (this:int) (p_collidable:int
     let l_collidable = alloc !p_collidable in
     jdrop (j_CollidableBaseBehavior__uset_collidable !this !l_collidable);
     0
-and j_CollidableBaseBehavior__m_isCollidable_1__pO (this:int) (p_ownerLayer:int) : ML int =
+and j_CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer (this:int) (p_ownerLayer:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
     let l_ownerLayer = alloc !p_ownerLayer in
     (j_CollidableBaseBehavior__uget_collidable !this)
-and j_CollidableBaseBehavior__m_collide_2__pOO (this:int) (p_ownerLayer:int) (p_allbinaryCollidableLayer:int) : ML int =
+and j_CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this:int) (p_ownerLayer:int) (p_allbinaryCollidableLayer:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_allbinaryCollidableLayer = alloc p_allbinaryCollidableLayer in
@@ -99,21 +99,21 @@ and j_CollidableBaseBehavior__m_collide_2__pOO (this:int) (p_ownerLayer:int) (p_
     ) else (
       0
     )
-and j_CollidableBaseBehavior__m_isCollision_2__pOO (this:int) (p_ownerLayer:int) (p_collisionLayer:int) : ML int =
+and j_CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this:int) (p_ownerLayer:int) (p_collisionLayer:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collisionLayer = alloc p_collisionLayer in
     let l_ownerLayer = alloc !p_ownerLayer in
     let l_collisionLayer = alloc !p_collisionLayer in
-    (jm_isCollision_2__hOO (j_CollidableBaseBehavior__uget_layerCollisionUtil !this) !l_ownerLayer !l_collisionLayer)
-and j_CollidableBaseBehavior__m_isCollisionInterface_2__pOO (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
+    (jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer (j_CollidableBaseBehavior__uget_layerCollisionUtil !this) !l_ownerLayer !l_collisionLayer)
+and j_CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collidableInterfaceCompositeInterface = alloc p_collidableInterfaceCompositeInterface in
     let l_ownerLayer = alloc !p_ownerLayer in
     let l_collidableInterfaceCompositeInterface = alloc !p_collidableInterfaceCompositeInterface in
-    (jm_isCollision_2__hOO (j_CollidableBaseBehavior__uget_layerCollisionUtil !this) !l_ownerLayer !l_collidableInterfaceCompositeInterface)
-and j_CollidableBaseBehavior__m_collideInterface_2__pOO (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
+    (jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer (j_CollidableBaseBehavior__uget_layerCollisionUtil !this) !l_ownerLayer !l_collidableInterfaceCompositeInterface)
+and j_CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collidableInterfaceCompositeInterface = alloc p_collidableInterfaceCompositeInterface in
@@ -125,14 +125,14 @@ and j_CollidableBaseBehavior__m_collideInterface_2__pOO (this:int) (p_ownerLayer
     ) else (
       0
     )
-and j_CollidableBaseBehavior__m_paint_2__pOO (this:int) (p_ownerLayer:int) (p_graphics:int) : ML int =
+and j_CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics (this:int) (p_ownerLayer:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_graphics = alloc p_graphics in
     let l_ownerLayer = alloc !p_ownerLayer in
     let l_graphics = alloc !p_graphics in
     0
-and j_CollidableBaseBehavior__m_getCollisionTypeWith_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in

@@ -63,12 +63,12 @@ and j_ABCustomItem__new_3 (p_label:int) (p_backgroundBasicColor:int) (p_foregrou
     ) else (
       !this
     )
-and j_ABCustomItem__m_setOwner_1__pO (this:int) (p_owner:int) : ML int =
+and j_ABCustomItem__m_setOwner_1__pO__xScreen (this:int) (p_owner:int) : ML int =
   let this = alloc this in
   let p_owner = alloc p_owner in
     let l_owner = alloc !p_owner in
     0
-and j_ABCustomItem__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -77,7 +77,7 @@ and j_ABCustomItem__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
     0
-and j_ABCustomItem__m_paintUnselected_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -119,7 +119,7 @@ and j_ABCustomItem__m_getMinimumWidth_0 (this:int) : ML int =
 and j_ABCustomItem__m_getMinimumHeight_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_ABCustomItem__m_preMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ABCustomItem__m_preMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

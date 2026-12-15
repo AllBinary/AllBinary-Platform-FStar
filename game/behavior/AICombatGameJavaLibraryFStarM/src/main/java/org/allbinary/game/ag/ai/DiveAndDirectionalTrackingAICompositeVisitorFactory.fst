@@ -44,7 +44,7 @@ and j_DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO (this:int) (p_diveBombAI:int) : ML int =
+and j_DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI (this:int) (p_diveBombAI:int) : ML int =
   let this = alloc this in
   let p_diveBombAI = alloc p_diveBombAI in
     let l_diveBombAI = alloc !p_diveBombAI in

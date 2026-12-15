@@ -64,7 +64,7 @@ and j_MIDPUtil__m_createImageWH_2__pII (this:int) (p_width:int) (p_height:int) :
     let l_width = alloc !p_width in
     let l_height = alloc !p_height in
     (j_Image__s_createImageWH_2 !l_width !l_height)
-and j_MIDPUtil__m_createImageFromByteArray_3__pAII (this:int) (p_imageData:int) (p_imageOffset:int) (p_imageLength:int) : ML int =
+and j_MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int (this:int) (p_imageData:int) (p_imageOffset:int) (p_imageLength:int) : ML int =
   let this = alloc this in
   let p_imageData = alloc p_imageData in
   let p_imageOffset = alloc p_imageOffset in
@@ -73,19 +73,19 @@ and j_MIDPUtil__m_createImageFromByteArray_3__pAII (this:int) (p_imageData:int) 
     let l_imageOffset = alloc !p_imageOffset in
     let l_imageLength = alloc !p_imageLength in
     (j_Image__s_createImageFromByteArray_3 !l_imageData !l_imageOffset !l_imageLength)
-and j_MIDPUtil__m_createImageFromInputStream_1__pO (this:int) (p_inputStream:int) : ML int =
+and j_MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream (this:int) (p_inputStream:int) : ML int =
   let this = alloc this in
   let p_inputStream = alloc p_inputStream in
     let l_inputStream = alloc !p_inputStream in
     (j_Image__s_createImageFromInputStream_1 !l_inputStream)
-and j_MIDPUtil__m_createPlayerFromInputStream_2__pOS (this:int) (p_inputStream:int) (p_type:int) : ML int =
+and j_MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String (this:int) (p_inputStream:int) (p_type:int) : ML int =
   let this = alloc this in
   let p_inputStream = alloc p_inputStream in
   let p_type = alloc p_type in
     let l_inputStream = alloc !p_inputStream in
     let l_type = alloc !p_type in
     (j_Manager__s_createPlayerFromInputStream_2 !l_inputStream !l_type)
-and j_MIDPUtil__m_appendItem_2__pOO (this:int) (p_form:int) (p_item:int) : ML int =
+and j_MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem (this:int) (p_form:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_form = alloc p_form in
   let p_item = alloc p_item in

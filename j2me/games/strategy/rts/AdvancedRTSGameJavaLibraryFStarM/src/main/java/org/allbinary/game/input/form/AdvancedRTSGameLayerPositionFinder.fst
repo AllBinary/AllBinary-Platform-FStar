@@ -58,18 +58,18 @@ and j_AdvancedRTSGameLayerPositionFinder__new_0 () : ML int =
     ) else (
       !this
     )
-and j_AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
   let jres = alloc 0 in
   (try jres := (
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
-    let l_layerInterface = alloc (jm_getLayerInterface_1__hO (j_DropCellPositionHistory__s_getInstance_0 ()) !l_geographicMapCellPosition) in
+    let l_layerInterface = alloc (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (j_DropCellPositionHistory__s_getInstance_0 ()) !l_geographicMapCellPosition) in
     if (!jexc <> 0) then (
       0
     ) else (
       (if (!l_layerInterface = (j_AllBinaryLayer__sget_NULL_ALLBINARY_LAYER ())) then (
-        l_layerInterface := (jm_getLayerInterface_1__hO (j_WaypointCellPositionHistory__s_getInstance_0 ()) !l_geographicMapCellPosition);
+        l_layerInterface := (jm_getLayerInterface_1__hO__xGeographicMapCellPosition (j_WaypointCellPositionHistory__s_getInstance_0 ()) !l_geographicMapCellPosition);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))

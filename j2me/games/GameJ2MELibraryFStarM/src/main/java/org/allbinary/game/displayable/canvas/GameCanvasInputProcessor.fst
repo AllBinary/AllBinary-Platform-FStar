@@ -116,11 +116,11 @@ and j_GameCanvasInputProcessor__m_keyPressedByDevice_2__pII (this:int) (p_keyCod
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (j_GameCanvasInputProcessor__uget_downGameKeyEventHandler !this) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (j_GameCanvasInputProcessor__uget_downGameKeyEventHandler !this) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (j_GameCanvasInputProcessor__uget_downGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (j_GameCanvasInputProcessor__uget_downGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -134,11 +134,11 @@ and j_GameCanvasInputProcessor__m_keyPressedByDevice_2__pII (this:int) (p_keyCod
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_fireEventI_1__hO (j_GameCanvasInputProcessor__uget_downKeyEventHandler !this) !l_keyCodeAsInteger);
+            jdrop (jm_fireEventI_1__hO__xInteger (j_GameCanvasInputProcessor__uget_downKeyEventHandler !this) !l_keyCodeAsInteger);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_fireEventI_1__hO (jm_getInstanceForDevice_1__hI (j_GameCanvasInputProcessor__uget_downKeyEventHandler !this) !l_deviceId) !l_keyCodeAsInteger);
+            jdrop (jm_fireEventI_1__hO__xInteger (jm_getInstanceForDevice_1__hI (j_GameCanvasInputProcessor__uget_downKeyEventHandler !this) !l_deviceId) !l_keyCodeAsInteger);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -163,7 +163,7 @@ and j_GameCanvasInputProcessor__m_keyPressedByDevice_2__pII (this:int) (p_keyCod
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII (this:int) (p_canvas:int) (p_keyCode:int) (p_deviceId:int) : ML int =
+and j_GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int (this:int) (p_canvas:int) (p_keyCode:int) (p_deviceId:int) : ML int =
   let this = alloc this in
   let p_canvas = alloc p_canvas in
   let p_keyCode = alloc p_keyCode in
@@ -171,13 +171,13 @@ and j_GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII (this:int) (p_canv
     let l_canvas = alloc !p_canvas in
     let l_keyCode = alloc !p_keyCode in
     let l_deviceId = alloc !p_deviceId in
-    jdrop (jm_removeGameKeyEvent_4__hOIIZ !this !l_canvas !l_keyCode !l_deviceId 0);
+    jdrop (jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean !this !l_canvas !l_keyCode !l_deviceId 0);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ (this:int) (p_canvas:int) (p_keyCode:int) (p_deviceId:int) (p_repeated:int) : ML int =
+and j_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean (this:int) (p_canvas:int) (p_keyCode:int) (p_deviceId:int) (p_repeated:int) : ML int =
   let this = alloc this in
   let p_canvas = alloc p_canvas in
   let p_keyCode = alloc p_keyCode in
@@ -193,21 +193,21 @@ and j_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ (this:int) (p_canv
       let rec jloop1 () : ML unit =
         if true then (
           (
-            let l_gameKey = alloc (jm_getInstanceForCanvas_2__hOI (j_GameCanvasInputProcessor__uget_inputToGameKeyMapping !this) !l_canvas !l_keyCode) in
+            let l_gameKey = alloc (jm_getInstanceForCanvas_2__hOI__xCanvas_int (j_GameCanvasInputProcessor__uget_inputToGameKeyMapping !this) !l_canvas !l_keyCode) in
             (if (!jexc <> 0) then (
               raise JBreak
             ));
             (if (!l_gameKey <> (j_GameCanvasInputProcessor__uget_NONE !this)) then (
               let l_gameKeyEventSourceInterface = alloc !l_canvas in
-              let l_gameKeyEvent = alloc (jm_getInstanceForInput_2__hOO (j_GameCanvasInputProcessor__uget_gameKeyEventFactory !this) !l_gameKeyEventSourceInterface !l_gameKey) in
+              let l_gameKeyEvent = alloc (jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey (j_GameCanvasInputProcessor__uget_gameKeyEventFactory !this) !l_gameKeyEventSourceInterface !l_gameKey) in
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (j_GameCanvasInputProcessor__uget_upGameKeyEventHandler !this) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (j_GameCanvasInputProcessor__uget_upGameKeyEventHandler !this) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_fireEvent_1__hO (jm_getInstanceForDevice_1__hI (j_GameCanvasInputProcessor__uget_upGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
+              jdrop (jm_fireEvent_1__hO__xGameKeyEvent (jm_getInstanceForDevice_1__hI (j_GameCanvasInputProcessor__uget_upGameKeyEventHandler !this) !l_deviceId) !l_gameKeyEvent);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))

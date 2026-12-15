@@ -64,7 +64,7 @@ and j_MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO (p_title:i
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_init_2__hOO !l_scrollSelectionForm !l_rectangle !l_formType);
+      jdrop (jm_init_2__hOO__xRectangle_FormType !l_scrollSelectionForm !l_rectangle !l_formType);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -119,7 +119,7 @@ and j_MultipleScrollSelectionHorizontalForm__new_6 (p_title:int) (p_items:int) (
     ) else (
       !this
     )
-and j_MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -134,7 +134,7 @@ and j_MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO (this:int) (p_grap
         0
       )
     )
-and j_MultipleScrollSelectionHorizontalForm__m_init_2__pOO (this:int) (p_rectangle:int) (p_formType:int) : ML int =
+and j_MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType (this:int) (p_rectangle:int) (p_formType:int) : ML int =
   let this = alloc this in
   let p_rectangle = alloc p_rectangle in
   let p_formType = alloc p_formType in
@@ -142,7 +142,7 @@ and j_MultipleScrollSelectionHorizontalForm__m_init_2__pOO (this:int) (p_rectang
   (try jres := (
     let l_rectangle = alloc !p_rectangle in
     let l_formType = alloc !p_formType in
-    jdrop (j_ScrollSelectionForm__m_init_2__hOO !this !l_rectangle !l_formType);
+    jdrop (j_ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType !this !l_rectangle !l_formType);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -177,7 +177,7 @@ and j_MultipleScrollSelectionHorizontalForm__m_init_2__pOO (this:int) (p_rectang
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -197,7 +197,7 @@ and j_MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO (this:int
         )
       )
     )
-and j_MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+and j_MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_index = alloc p_index in
@@ -209,11 +209,11 @@ and j_MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII (this:i
     let l_item = alloc !p_item in
     let l_dx = alloc !p_dx in
     let l_dy = alloc !p_dy in
-    let l_dx2 = alloc (ji (jw ((jm_paintItem_5__hOIOII !this !l_graphics !l_index !l_item !l_dx !l_dy) + (j_MultipleScrollSelectionHorizontalForm__uget_border !this)))) in
+    let l_dx2 = alloc (ji (jw ((jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int !this !l_graphics !l_index !l_item !l_dx !l_dy) + (j_MultipleScrollSelectionHorizontalForm__uget_border !this)))) in
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_4__hOIII (j_MultipleScrollSelectionHorizontalForm__uget_paintable !this) !l_graphics !l_index !l_dx !l_dy);
+      jdrop (jm_paint_4__hOIII__xGraphics_int_int_int (j_MultipleScrollSelectionHorizontalForm__uget_paintable !this) !l_graphics !l_index !l_dx !l_dy);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -221,7 +221,7 @@ and j_MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII (this:i
         !l_dx
       )
     )
-and j_MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
+and j_MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_dx:int) (p_dy:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_index = alloc p_index in
@@ -233,11 +233,11 @@ and j_MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII (this:int
     let l_item = alloc !p_item in
     let l_dx = alloc !p_dx in
     let l_dy = alloc !p_dy in
-    jdrop (jm_paintItem_5__hOIOII !this !l_graphics !l_index !l_item !l_dx !l_dy);
+    jdrop (jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int !this !l_graphics !l_index !l_item !l_dx !l_dy);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_4__hOIII (j_MultipleScrollSelectionHorizontalForm__uget_paintable !this) !l_graphics !l_index !l_dx !l_dy);
+      jdrop (jm_paint_4__hOIII__xGraphics_int_int_int (j_MultipleScrollSelectionHorizontalForm__uget_paintable !this) !l_graphics !l_index !l_dx !l_dy);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -247,7 +247,7 @@ and j_MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII (this:int
 and j_MultipleScrollSelectionHorizontalForm__m_getStartIndex_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getSelectedIndex_0 !this)
-and j_MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -257,7 +257,7 @@ and j_MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this:int) (p_graphic
       let rec jloop1 () : ML unit =
         if true then (
           (
-            jdrop (jm_process_1__hO (j_MultipleScrollSelectionHorizontalForm__uget_myFontProcessor !this) !l_graphics);
+            jdrop (jm_process_1__hO__xGraphics (j_MultipleScrollSelectionHorizontalForm__uget_myFontProcessor !this) !l_graphics);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -271,7 +271,7 @@ and j_MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this:int) (p_graphic
             ));
             let l_dx = alloc (j_MultipleScrollSelectionHorizontalForm__uget_x !this) in
             let l_dy = alloc (j_MultipleScrollSelectionHorizontalForm__uget_y !this) in
-            jdrop (jm_paint_1__hO (j_MultipleScrollSelectionHorizontalForm__uget_rectPaintable !this) !l_graphics);
+            jdrop (jm_paint_1__hO__xGraphics (j_MultipleScrollSelectionHorizontalForm__uget_rectPaintable !this) !l_graphics);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -282,15 +282,15 @@ and j_MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this:int) (p_graphic
             let l_item = alloc 0 in
             (
               let l_index = alloc !l_start in
-              let jfirst_N77537 = alloc true in
+              let jfirst_N77557 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N77537 then (
+                      (if not !jfirst_N77557 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N77537 := false;
+                      jfirst_N77557 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -309,7 +309,7 @@ and j_MultipleScrollSelectionHorizontalForm__m_paint_1__pO (this:int) (p_graphic
                           ))
                         ))
                       ));
-                      l_dx := (jm_paint_5__hOIOII (j_MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable !this) !l_graphics !l_index !l_item !l_dx !l_dy);
+                      l_dx := (jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int (j_MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable !this) !l_graphics !l_index !l_item !l_dx !l_dy);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))

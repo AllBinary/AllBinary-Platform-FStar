@@ -57,7 +57,7 @@ and j_CommonGameInitialization__new_2 (p_resourceInitializationArray:int) (p_por
     ) else (
       !this
     )
-and j_CommonGameInitialization__m_init_3__pOOI (this:int) (p_abeClientInformation:int) (p_commandListener:int) (p_level:int) : ML int =
+and j_CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int (this:int) (p_abeClientInformation:int) (p_commandListener:int) (p_level:int) : ML int =
   let this = alloc this in
   let p_abeClientInformation = alloc p_abeClientInformation in
   let p_commandListener = alloc p_commandListener in
@@ -67,7 +67,7 @@ and j_CommonGameInitialization__m_init_3__pOOI (this:int) (p_abeClientInformatio
     let l_abeClientInformation = alloc !p_abeClientInformation in
     let l_commandListener = alloc !p_commandListener in
     let l_level = alloc !p_level in
-    jdrop (j_BaseGameInitialization__m_init_3__hOOI !this !l_abeClientInformation !l_commandListener !l_level);
+    jdrop (j_BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int !this !l_abeClientInformation !l_commandListener !l_level);
     if (!jexc <> 0) then (
       0
     ) else (

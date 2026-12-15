@@ -87,7 +87,7 @@ and j_GameConfiguration__init_4 (this:int) (p_name:int) (p_defaultValue:int) (p_
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setDefaultValue_1__hO !this !l_defaultValue);
+        jdrop (jm_setDefaultValue_1__hO__xInteger !this !l_defaultValue);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -95,11 +95,11 @@ and j_GameConfiguration__init_4 (this:int) (p_name:int) (p_defaultValue:int) (p_
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_setMinValue_1__hO !this !l_minValue);
+            jdrop (jm_setMinValue_1__hO__xInteger !this !l_minValue);
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_setMaxValue_1__hO !this !l_maxValue);
+              jdrop (jm_setMaxValue_1__hO__xInteger !this !l_maxValue);
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -128,7 +128,7 @@ and j_GameConfiguration__new_4 (p_name:int) (p_defaultValue:int) (p_minValue:int
     ) else (
       !this
     )
-and j_GameConfiguration__m_setValue_1__pO (this:int) (p_value:int) : ML int =
+and j_GameConfiguration__m_setValue_1__pO__xInteger (this:int) (p_value:int) : ML int =
   let this = alloc this in
   let p_value = alloc p_value in
   let jres = alloc 0 in
@@ -137,7 +137,7 @@ and j_GameConfiguration__m_setValue_1__pO (this:int) (p_value:int) : ML int =
     (if ((j_GameConfiguration__uget_value !this) <> !l_value) then (
       let l_oldValue = alloc (j_GameConfiguration__uget_value !this) in
       jdrop (j_GameConfiguration__uset_value !this !l_value);
-      jdrop (jm_fireEvent_1__hO (j_GameFeatureEventHandler__s_getInstance_0 ()) (j_GameFeatureEvent__new_2 !this (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (j_GameConfiguration__uget_name !this)) (jr_str " value: from: ")) (jm_intValue_0 !l_oldValue)) (jr_str " to ")) (jm_intValue_0 (j_GameConfiguration__uget_value !this))))));
+      jdrop (jm_fireEvent_1__hO__xGameFeatureEvent (j_GameFeatureEventHandler__s_getInstance_0 ()) (j_GameFeatureEvent__new_2 !this (jm_toString_0 (jm_appendint_1__hI (jm_append_1__hS (jm_appendint_1__hI (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (j_GameConfiguration__uget_name !this)) (jr_str " value: from: ")) (jm_intValue_0 !l_oldValue)) (jr_str " to ")) (jm_intValue_0 (j_GameConfiguration__uget_value !this))))));
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -148,7 +148,7 @@ and j_GameConfiguration__m_setValue_1__pO (this:int) (p_value:int) : ML int =
 and j_GameConfiguration__m_getValue_0 (this:int) : ML int =
   let this = alloc this in
     (j_GameConfiguration__uget_value !this)
-and j_GameConfiguration__m_setMaxValue_1__pO (this:int) (p_maxValue:int) : ML int =
+and j_GameConfiguration__m_setMaxValue_1__pO__xInteger (this:int) (p_maxValue:int) : ML int =
   let this = alloc this in
   let p_maxValue = alloc p_maxValue in
     let l_maxValue = alloc !p_maxValue in
@@ -157,7 +157,7 @@ and j_GameConfiguration__m_setMaxValue_1__pO (this:int) (p_maxValue:int) : ML in
 and j_GameConfiguration__m_getMaxValue_0 (this:int) : ML int =
   let this = alloc this in
     (j_GameConfiguration__uget_maxValue !this)
-and j_GameConfiguration__m_setMinValue_1__pO (this:int) (p_minValue:int) : ML int =
+and j_GameConfiguration__m_setMinValue_1__pO__xInteger (this:int) (p_minValue:int) : ML int =
   let this = alloc this in
   let p_minValue = alloc p_minValue in
     let l_minValue = alloc !p_minValue in
@@ -175,7 +175,7 @@ and j_GameConfiguration__m_setName_1__pS (this:int) (p_name:int) : ML int =
 and j_GameConfiguration__m_getName_0 (this:int) : ML int =
   let this = alloc this in
     (j_GameConfiguration__uget_name !this)
-and j_GameConfiguration__m_setDefaultValue_1__pO (this:int) (p_defaultValue:int) : ML int =
+and j_GameConfiguration__m_setDefaultValue_1__pO__xInteger (this:int) (p_defaultValue:int) : ML int =
   let this = alloc this in
   let p_defaultValue = alloc p_defaultValue in
     let l_defaultValue = alloc !p_defaultValue in
@@ -260,7 +260,7 @@ and j_GameConfiguration__m_toString_0 (this:int) : ML int =
         )
       )
     )
-and j_GameConfiguration__m_setModifiable_1__pO (this:int) (p_modifiable:int) : ML int =
+and j_GameConfiguration__m_setModifiable_1__pO__xBoolean (this:int) (p_modifiable:int) : ML int =
   let this = alloc this in
   let p_modifiable = alloc p_modifiable in
     let l_modifiable = alloc !p_modifiable in

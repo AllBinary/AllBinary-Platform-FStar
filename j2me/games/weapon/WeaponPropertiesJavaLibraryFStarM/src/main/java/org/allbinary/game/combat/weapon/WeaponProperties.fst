@@ -140,7 +140,7 @@ and j_WeaponProperties__init_5 (this:int) (p_reloadTime:int) (p_targetingTime:in
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_setSpeed_1__hO !this (j_BasicDecimal__new_1 !l_speed));
+              jdrop (jm_setSpeed_1__hO__xBasicDecimal !this (j_BasicDecimal__new_1 !l_speed));
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -203,7 +203,7 @@ and j_WeaponProperties__m_getTargetingTime_0 (this:int) : ML int =
 and j_WeaponProperties__m_getSpeed_0 (this:int) : ML int =
   let this = alloc this in
     (j_WeaponProperties__uget_speed !this)
-and j_WeaponProperties__m_setSpeed_1__pO (this:int) (p_speed:int) : ML int =
+and j_WeaponProperties__m_setSpeed_1__pO__xBasicDecimal (this:int) (p_speed:int) : ML int =
   let this = alloc this in
   let p_speed = alloc p_speed in
     let l_speed = alloc !p_speed in

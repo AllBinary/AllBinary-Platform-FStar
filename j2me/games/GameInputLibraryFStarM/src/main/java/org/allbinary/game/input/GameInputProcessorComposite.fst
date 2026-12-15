@@ -71,7 +71,7 @@ and j_GameInputProcessorComposite__m_update_0 (this:int) : ML int =
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_onInput_1__hO (j_GameInputProcessorComposite__uget_gameInputProcessorInterface !this) !l_list);
+            jdrop (jm_onInput_1__hO__xBasicArrayList (j_GameInputProcessorComposite__uget_gameInputProcessorInterface !this) !l_list);
             (if (!jexc <> 0) then (
               raise JBreak
             ));

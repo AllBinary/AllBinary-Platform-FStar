@@ -88,7 +88,7 @@ and j_InputMapping__m_removeAll_0 (this:int) : ML int =
         0
       )
     )
-and j_InputMapping__m_remove_2__pOO (this:int) (p_input:int) (p_mappedToInput:int) : ML int =
+and j_InputMapping__m_remove_2__pOO__xInput_Input (this:int) (p_input:int) (p_mappedToInput:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
   let p_mappedToInput = alloc p_mappedToInput in
@@ -108,7 +108,7 @@ and j_InputMapping__m_remove_2__pOO (this:int) (p_input:int) (p_mappedToInput:in
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO !l_stringUtil !l_input));
+          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xInput !l_stringUtil !l_input));
           if (!jexc <> 0) then (
             0
           ) else (
@@ -116,7 +116,7 @@ and j_InputMapping__m_remove_2__pOO (this:int) (p_input:int) (p_mappedToInput:in
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO !l_stringUtil !l_mappedToInput));
+              jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xInput !l_stringUtil !l_mappedToInput));
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -124,16 +124,16 @@ and j_InputMapping__m_remove_2__pOO (this:int) (p_input:int) (p_mappedToInput:in
                 if (!jexc <> 0) then (
                   0
                 ) else (
-                  let l_list = alloc (jm_getMappedInput_1__hO !this !l_input) in
+                  let l_list = alloc (jm_getMappedInput_1__hO__xInput !this !l_input) in
                   if (!jexc <> 0) then (
                     0
                   ) else (
-                    (if (jm_contains_1__hO !l_list !l_mappedToInput <> 0) then (
-                      jdrop (jm_remove_1__hO !l_list !l_mappedToInput);
+                    (if (jm_contains_1__hO__xInput !l_list !l_mappedToInput <> 0) then (
+                      jdrop (jm_remove_1__hO__xInput !l_list !l_mappedToInput);
                       (if (!jexc <> 0) then (
                         (jres := 0; raise JRet)
                       ));
-                      jdrop (jm_remove_1__hO (j_InputMapping__uget_mappedList !this) !l_mappedToInput);
+                      jdrop (jm_remove_1__hO__xInput (j_InputMapping__uget_mappedList !this) !l_mappedToInput);
                       (if (!jexc <> 0) then (
                         (jres := 0; raise JRet)
                       ));
@@ -145,7 +145,7 @@ and j_InputMapping__m_remove_2__pOO (this:int) (p_input:int) (p_mappedToInput:in
                       (if (!jexc <> 0) then (
                         (jres := 0; raise JRet)
                       ));
-                      jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO !l_stringUtil !l_input));
+                      jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xInput !l_stringUtil !l_input));
                       (if (!jexc <> 0) then (
                         (jres := 0; raise JRet)
                       ));
@@ -153,7 +153,7 @@ and j_InputMapping__m_remove_2__pOO (this:int) (p_input:int) (p_mappedToInput:in
                       (if (!jexc <> 0) then (
                         (jres := 0; raise JRet)
                       ));
-                      jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO !l_stringUtil !l_mappedToInput));
+                      jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xInput !l_stringUtil !l_mappedToInput));
                       (if (!jexc <> 0) then (
                         (jres := 0; raise JRet)
                       ));
@@ -170,7 +170,7 @@ and j_InputMapping__m_remove_2__pOO (this:int) (p_input:int) (p_mappedToInput:in
                       (if (!jexc <> 0) then (
                         (jres := 0; raise JRet)
                       ));
-                      jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO !l_stringUtil !l_input));
+                      jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xInput !l_stringUtil !l_input));
                       (if (!jexc <> 0) then (
                         (jres := 0; raise JRet)
                       ));
@@ -178,7 +178,7 @@ and j_InputMapping__m_remove_2__pOO (this:int) (p_input:int) (p_mappedToInput:in
                       (if (!jexc <> 0) then (
                         (jres := 0; raise JRet)
                       ));
-                      jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO !l_stringUtil !l_mappedToInput));
+                      jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xInput !l_stringUtil !l_mappedToInput));
                       (if (!jexc <> 0) then (
                         (jres := 0; raise JRet)
                       ));
@@ -198,7 +198,7 @@ and j_InputMapping__m_remove_2__pOO (this:int) (p_input:int) (p_mappedToInput:in
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_InputMapping__m_addMapping_1__pO (this:int) (p_inputToGameKeyMapping:int) : ML int =
+and j_InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping (this:int) (p_inputToGameKeyMapping:int) : ML int =
   let this = alloc this in
   let p_inputToGameKeyMapping = alloc p_inputToGameKeyMapping in
     let l_inputToGameKeyMapping = alloc !p_inputToGameKeyMapping in
@@ -208,7 +208,7 @@ and j_InputMapping__m_addMapping_1__pO (this:int) (p_inputToGameKeyMapping:int) 
     ) else (
       0
     )
-and j_InputMapping__m_add_2__pOO (this:int) (p_input:int) (p_mappedToInput:int) : ML int =
+and j_InputMapping__m_add_2__pOO__xInput_Input (this:int) (p_input:int) (p_mappedToInput:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
   let p_mappedToInput = alloc p_mappedToInput in
@@ -216,16 +216,16 @@ and j_InputMapping__m_add_2__pOO (this:int) (p_input:int) (p_mappedToInput:int) 
   (try jres := (
     let l_input = alloc !p_input in
     let l_mappedToInput = alloc !p_mappedToInput in
-    let l_list = alloc (jm_getMappedInput_1__hO !this !l_input) in
+    let l_list = alloc (jm_getMappedInput_1__hO__xInput !this !l_input) in
     if (!jexc <> 0) then (
       0
     ) else (
-      (if ((jm_contains_1__hO !l_list !l_mappedToInput) = 0) then (
-        jdrop (jm_add_1__hO !l_list !l_mappedToInput);
+      (if ((jm_contains_1__hO__xInput !l_list !l_mappedToInput) = 0) then (
+        jdrop (jm_add_1__hO__xInput !l_list !l_mappedToInput);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_add_1__hO (j_InputMapping__uget_mappedList !this) !l_mappedToInput);
+        jdrop (jm_add_1__hO__xInput (j_InputMapping__uget_mappedList !this) !l_mappedToInput);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -234,16 +234,16 @@ and j_InputMapping__m_add_2__pOO (this:int) (p_input:int) (p_mappedToInput:int) 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_InputMapping__m_isMapped_1__pO (this:int) (p_input:int) : ML int =
+and j_InputMapping__m_isMapped_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
-    (jm_contains_1__hO (j_InputMapping__uget_mappedList !this) !l_input)
-and j_InputMapping__m_getMappedInput_1__pO (this:int) (p_id:int) : ML int =
+    (jm_contains_1__hO__xInput (j_InputMapping__uget_mappedList !this) !l_input)
+and j_InputMapping__m_getMappedInput_1__pO__xInput (this:int) (p_id:int) : ML int =
   let this = alloc this in
   let p_id = alloc p_id in
     let l_id = alloc !p_id in
-    let l_mappingInputCanBeNullList = alloc (jm_get_1__hO (j_InputMapping__uget_hashtable !this) !l_id) in
+    let l_mappingInputCanBeNullList = alloc (jm_get_1__hO__xInput (j_InputMapping__uget_hashtable !this) !l_id) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -252,7 +252,7 @@ and j_InputMapping__m_getMappedInput_1__pO (this:int) (p_id:int) : ML int =
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_put_2__hOO (j_InputMapping__uget_hashtable !this) !l_id !l_list);
+          jdrop (jm_put_2__hOO__xInput_BasicArrayList (j_InputMapping__uget_hashtable !this) !l_id !l_list);
           if (!jexc <> 0) then (
             0
           ) else (

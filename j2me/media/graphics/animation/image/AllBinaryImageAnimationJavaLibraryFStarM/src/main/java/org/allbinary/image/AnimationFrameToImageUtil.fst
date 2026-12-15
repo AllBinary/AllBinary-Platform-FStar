@@ -57,7 +57,7 @@ and j_AnimationFrameToImageUtil__new_0 () : ML int =
 and j_AnimationFrameToImageUtil__s_getInstance_0 () : ML int =
     jdrop (j_AnimationFrameToImageUtil__clinit ());
     (j_AnimationFrameToImageUtil__sget_instance ())
-and j_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO (this:int) (p_width:int) (p_height:int) (p_animationInterface:int) : ML int =
+and j_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation (this:int) (p_width:int) (p_height:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_width = alloc p_width in
   let p_height = alloc p_height in
@@ -79,7 +79,7 @@ and j_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO (this:int) (p_wi
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_paintXY_3__hOII !l_animationInterface !l_graphics 0 0);
+          jdrop (jm_paintXY_3__hOII__xGraphics_int_int !l_animationInterface !l_graphics 0 0);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -93,7 +93,7 @@ and j_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO (this:int) (p_wi
         )
       )
     )
-and j_AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO (this:int) (p_width:int) (p_height:int) (p_animationInterface:int) : ML int =
+and j_AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation (this:int) (p_width:int) (p_height:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_width = alloc p_width in
   let p_height = alloc p_height in
@@ -109,7 +109,7 @@ and j_AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO (this:int) (p_width:int
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_paintXY_3__hOII !l_animationInterface !l_graphics 0 0);
+        jdrop (jm_paintXY_3__hOII__xGraphics_int_int !l_animationInterface !l_graphics 0 0);
         if (!jexc <> 0) then (
           0
         ) else (

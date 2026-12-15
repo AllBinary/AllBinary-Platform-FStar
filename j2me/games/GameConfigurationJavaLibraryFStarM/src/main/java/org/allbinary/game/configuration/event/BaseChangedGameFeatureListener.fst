@@ -65,7 +65,7 @@ and j_BaseChangedGameFeatureListener__new_0 () : ML int =
     ) else (
       !this
     )
-and j_BaseChangedGameFeatureListener__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -75,7 +75,7 @@ and j_BaseChangedGameFeatureListener__m_onEvent_1__pO (this:int) (p_eventObject:
     ) else (
       0
     )
-and j_BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO (this:int) (p_gameFeatureEvent:int) : ML int =
+and j_BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent (this:int) (p_gameFeatureEvent:int) : ML int =
   let this = alloc this in
   let p_gameFeatureEvent = alloc p_gameFeatureEvent in
     let l_gameFeatureEvent = alloc !p_gameFeatureEvent in
@@ -95,21 +95,21 @@ and j_BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO (this:int) (p_
         )
       )
     )
-and j_BaseChangedGameFeatureListener__m_add_1__pO (this:int) (p_gameFeature:int) : ML int =
+and j_BaseChangedGameFeatureListener__m_add_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
     let l_gameFeature = alloc !p_gameFeature in
-    jdrop (jm_add_1__hO (j_BaseChangedGameFeatureListener__uget_list !this) !l_gameFeature);
+    jdrop (jm_add_1__hO__xFeature (j_BaseChangedGameFeatureListener__uget_list !this) !l_gameFeature);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_BaseChangedGameFeatureListener__m_remove_1__pO (this:int) (p_gameFeature:int) : ML int =
+and j_BaseChangedGameFeatureListener__m_remove_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
     let l_gameFeature = alloc !p_gameFeature in
-    jdrop (jm_remove_1__hO (j_BaseChangedGameFeatureListener__uget_list !this) !l_gameFeature);
+    jdrop (jm_remove_1__hO__xFeature (j_BaseChangedGameFeatureListener__uget_list !this) !l_gameFeature);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -131,11 +131,11 @@ and j_BaseChangedGameFeatureListener__m_setChanged_1__pZ (this:int) (p_initializ
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO (this:int) (p_gameFeature:int) : ML int =
+and j_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
     let l_gameFeature = alloc !p_gameFeature in
-    let l_isChanged = alloc (jm_contains_1__hO (j_BaseChangedGameFeatureListener__uget_list !this) !l_gameFeature) in
+    let l_isChanged = alloc (jm_contains_1__hO__xFeature (j_BaseChangedGameFeatureListener__uget_list !this) !l_gameFeature) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -147,7 +147,7 @@ and j_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO (this:int) (p_gam
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_gameFeature));
+          jdrop (jm_append_1__hS !l_stringBuffer (jm_toString_1__hO__xFeature (j_StringUtil__s_getInstance_0 ()) !l_gameFeature));
           if (!jexc <> 0) then (
             0
           ) else (
@@ -155,7 +155,7 @@ and j_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO (this:int) (p_gam
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_appendboolean_1__hZ !l_stringBuffer (jm_isFeature_1__hO (j_Features__s_getInstance_0 ()) !l_gameFeature));
+              jdrop (jm_appendboolean_1__hZ !l_stringBuffer (jm_isFeature_1__hO__xFeature (j_Features__s_getInstance_0 ()) !l_gameFeature));
               if (!jexc <> 0) then (
                 0
               ) else (

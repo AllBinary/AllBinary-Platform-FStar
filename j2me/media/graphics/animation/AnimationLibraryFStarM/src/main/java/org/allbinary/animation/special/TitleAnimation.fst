@@ -154,7 +154,7 @@ and j_TitleAnimation__m_isComplete_0 (this:int) : ML int =
         1
       )
     )
-and j_TitleAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_TitleAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in
@@ -258,7 +258,7 @@ and j_TitleAnimation__m_previousFrame_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_TitleAnimation__m_paintFrameXY_4__pOIII (this:int) (p_graphics:int) (p_frame:int) (p_x:int) (p_y:int) : ML int =
+and j_TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_frame:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_frame = alloc p_frame in
@@ -272,14 +272,14 @@ and j_TitleAnimation__m_paintFrameXY_4__pOIII (this:int) (p_graphics:int) (p_fra
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintXY_3__hOII !this !l_graphics !l_x !l_y);
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int !this !l_graphics !l_x !l_y);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_TitleAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_ax:int) (p_ay:int) : ML int =
+and j_TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_ax:int) (p_ay:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_ax = alloc p_ax in
@@ -326,7 +326,7 @@ and j_TitleAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_ax:int) (
                   raise JBreak
                 ))
               ));
-              jdrop (jm_paintXY_3__hOII (jr_aget (j_TitleAnimation__uget_animationInterfaceArray !this) !l_index) !l_graphics !l_deltaX !l_deltaY);
+              jdrop (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (j_TitleAnimation__uget_animationInterfaceArray !this) !l_index) !l_graphics !l_deltaX !l_deltaY);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))

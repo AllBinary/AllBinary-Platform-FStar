@@ -58,7 +58,7 @@ and j_ImageToRotationImageArrayUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ImageToRotationImageArrayUtil__m_generate_3__pOII (this:int) (p_image:int) (p_angleIncrement:int) (p_totalAngle:int) : ML int =
+and j_ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int (this:int) (p_image:int) (p_angleIncrement:int) (p_totalAngle:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
   let p_angleIncrement = alloc p_angleIncrement in
@@ -81,19 +81,19 @@ and j_ImageToRotationImageArrayUtil__m_generate_3__pOII (this:int) (p_image:int)
         ) else (
           (
             let l_index = alloc 1 in
-            let jfirst_N70815 = alloc true in
+            let jfirst_N70842 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N70815 then (
+                    (if not !jfirst_N70842 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N70815 := false;
+                    jfirst_N70842 := false;
                     (if not (!l_index < !l_totalFrames) then (
                       raise JBreak
                     ));
-                    jdrop (jr_aset !l_imageArray !l_index (jm_createRotatedImage_2__hOI !l_imageRotationUtil !l_image (ji (jw (!l_index * !l_angleIncrement)))));
+                    jdrop (jr_aset !l_imageArray !l_index (jm_createRotatedImage_2__hOI__xImage_int !l_imageRotationUtil !l_image (ji (jw (!l_index * !l_angleIncrement)))));
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))

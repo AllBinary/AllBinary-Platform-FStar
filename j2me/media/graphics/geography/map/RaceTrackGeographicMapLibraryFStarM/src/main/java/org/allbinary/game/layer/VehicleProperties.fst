@@ -57,7 +57,7 @@ and j_VehicleProperties__new_2 (p_velocityProperties:int) (p_vehicleFrictionProp
 and j_VehicleProperties__m_getVehicleFrictionProperties_0 (this:int) : ML int =
   let this = alloc this in
     (j_VehicleProperties__uget_vehicleFrictionProperties !this)
-and j_VehicleProperties__m_setVehicleFrictionProperties_1__pO (this:int) (p_vehicleFrictionProperties:int) : ML int =
+and j_VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties (this:int) (p_vehicleFrictionProperties:int) : ML int =
   let this = alloc this in
   let p_vehicleFrictionProperties = alloc p_vehicleFrictionProperties in
     let l_vehicleFrictionProperties = alloc !p_vehicleFrictionProperties in

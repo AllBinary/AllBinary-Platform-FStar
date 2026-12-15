@@ -45,7 +45,7 @@ and j_AllBinaryLayerCircularPool__new_0 () : ML int =
     ) else (
       !this
     )
-and j_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI (this:int) (p_allbinaryLayerFactoryInterface:int) (p_total:int) : ML int =
+and j_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int (this:int) (p_allbinaryLayerFactoryInterface:int) (p_total:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerFactoryInterface = alloc p_allbinaryLayerFactoryInterface in
   let p_total = alloc p_total in

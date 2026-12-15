@@ -48,7 +48,7 @@ and j_CollidableCharacterBehavior__new_1 (p_collidable:int) : ML int =
     ) else (
       !this
     )
-and j_CollidableCharacterBehavior__m_collide_2__pOO (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
+and j_CollidableCharacterBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collidableInterfaceCompositeInterface = alloc p_collidableInterfaceCompositeInterface in
@@ -60,18 +60,18 @@ and j_CollidableCharacterBehavior__m_collide_2__pOO (this:int) (p_ownerLayer:int
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_collisionType = alloc (jm_getCollisionTypeWith_1__hO (jm_getCollidableInferface_0 !l_collidableInterfaceCompositeInterface) !l_ownerLayer) in
+      let l_collisionType = alloc (jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 !l_collidableInterfaceCompositeInterface) !l_ownerLayer) in
       if (!jexc <> 0) then (
         0
       ) else (
         (if (!l_collisionType = (jgetf_PICKUP !l_collisionTypeFactory)) then (
           let l_collidableDestroyableDamageableLayer = alloc !l_ownerLayer in
-          jdrop (jm_doPickupLayer_1__hO (jm_getPickupBehavior_0 !l_collidableDestroyableDamageableLayer) !l_collidableInterfaceCompositeInterface);
+          jdrop (jm_doPickupLayer_1__hO__xPickedUpLayerInterface (jm_getPickupBehavior_0 !l_collidableDestroyableDamageableLayer) !l_collidableInterfaceCompositeInterface);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
         ) else (
-          jdrop (j_CollidableDestroyableDamageableBehavior__m_collide_2__hOO !this !l_ownerLayer !l_collidableInterfaceCompositeInterface);
+          jdrop (j_CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer !this !l_ownerLayer !l_collidableInterfaceCompositeInterface);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
@@ -81,7 +81,7 @@ and j_CollidableCharacterBehavior__m_collide_2__pOO (this:int) (p_ownerLayer:int
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CollidableCharacterBehavior__m_collideInterface_2__pOO (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
+and j_CollidableCharacterBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this:int) (p_ownerLayer:int) (p_collidableInterfaceCompositeInterface:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collidableInterfaceCompositeInterface = alloc p_collidableInterfaceCompositeInterface in

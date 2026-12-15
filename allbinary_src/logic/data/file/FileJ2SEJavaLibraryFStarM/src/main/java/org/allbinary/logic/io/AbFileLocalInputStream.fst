@@ -31,7 +31,7 @@ and j_AbFileLocalInputStream__init_1 (this:int) (p_file:int) : ML int =
   let this = alloc this in
   let p_file = alloc p_file in
     let l_file = alloc !p_file in
-    jdrop (j_AbFileInputStream__init_1 !this (jm_getPath_0 (j_AbFileNativeUtil__s_get_1__hO !l_file)));
+    jdrop (j_AbFileInputStream__init_1 !this (jm_getPath_0 (j_AbFileNativeUtil__s_get_1__hO__xAbFile !l_file)));
     if (!jexc <> 0) then (
       0
     ) else (

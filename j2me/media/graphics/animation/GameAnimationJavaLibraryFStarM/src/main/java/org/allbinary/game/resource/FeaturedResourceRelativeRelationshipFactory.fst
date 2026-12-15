@@ -64,7 +64,7 @@ and j_FeaturedResourceRelativeRelationshipFactory__new_0 () : ML int =
 and j_FeaturedResourceRelativeRelationshipFactory__s_getInstance_0 () : ML int =
     jdrop (j_FeaturedResourceRelativeRelationshipFactory__clinit ());
     (j_FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE ())
-and j_FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO (this:int) (p_resource:int) (p_layer:int) : ML int =
+and j_FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer (this:int) (p_resource:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_resource = alloc p_resource in
   let p_layer = alloc p_layer in
@@ -81,15 +81,15 @@ and j_FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList
         0
       ) else (
         let l_index = alloc 0 in
-        let jfirst_N69844 = alloc true in
+        let jfirst_N69859 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N69844 then (
+                (if not !jfirst_N69859 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N69844 := false;
+                jfirst_N69859 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -103,7 +103,7 @@ and j_FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList
                     raise JBreak
                   ));
                   (if (!l_list <> (jm_getImmutableInstance_0 (j_FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil !this))) then (
-                    (jres := (jm_duplicate_2__hOO !this !l_list !l_layer); raise JRet)
+                    (jres := (jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer !this !l_list !l_layer); raise JRet)
                   ))
                 ))
               );
@@ -125,7 +125,7 @@ and j_FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO (this:int) (p_list:int) (p_layer:int) : ML int =
+and j_FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer (this:int) (p_list:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
   let p_layer = alloc p_layer in
@@ -145,15 +145,15 @@ and j_FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO (this:int)
         ) else (
           (
             let l_index = alloc 0 in
-            let jfirst_N70436 = alloc true in
+            let jfirst_N70451 = alloc true in
             (try (
               let rec jloop1 () : ML unit =
                 if true then (
                   (
-                    (if not !jfirst_N70436 then (
+                    (if not !jfirst_N70451 then (
                       l_index := (ji (jw (!l_index + 1)))
                     ));
-                    jfirst_N70436 := false;
+                    jfirst_N70451 := false;
                     (if not (!l_index < !l_size) then (
                       raise JBreak
                     ));
@@ -161,7 +161,7 @@ and j_FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO (this:int)
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_add_1__hO !l_newList (j_RelativeLayerRelationship__new_3 !l_layer (jm_createXY_2__hII !l_pointFactory (jm_getX_0 !l_relativeRelationship) (jm_getY_0 !l_relativeRelationship)) (jm_getImmutableInstance_0 (j_BasicArrayListUtil__s_getInstance_0 ()))));
+                    jdrop (jm_add_1__hO__xRelativeLayerRelationship !l_newList (j_RelativeLayerRelationship__new_3 !l_layer (jm_createXY_2__hII !l_pointFactory (jm_getX_0 !l_relativeRelationship) (jm_getY_0 !l_relativeRelationship)) (jm_getImmutableInstance_0 (j_BasicArrayListUtil__s_getInstance_0 ()))));
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))

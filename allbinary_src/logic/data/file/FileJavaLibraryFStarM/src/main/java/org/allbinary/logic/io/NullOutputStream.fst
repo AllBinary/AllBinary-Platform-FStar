@@ -59,7 +59,7 @@ and j_NullOutputStream__m_write_1__pI (this:int) (p_b:int) : ML int =
   let p_b = alloc p_b in
     let l_b = alloc !p_b in
     0
-and j_NullOutputStream__m_write_3__pAII (this:int) (p_b:int) (p_off:int) (p_len:int) : ML int =
+and j_NullOutputStream__m_write_3__pAII__xbyteA_int_int (this:int) (p_b:int) (p_off:int) (p_len:int) : ML int =
   let this = alloc this in
   let p_b = alloc p_b in
   let p_off = alloc p_off in

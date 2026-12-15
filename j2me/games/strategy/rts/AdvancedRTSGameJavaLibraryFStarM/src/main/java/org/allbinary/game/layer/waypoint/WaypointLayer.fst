@@ -54,11 +54,11 @@ and j_WaypointLayer__init_10 (this:int) (p_remoteInfo:int) (p_parentLayer:int) (
       0
     ) else (
       jdrop (j_WaypointLayer__initFields !this);
-      jdrop (jm_setCollidableInferface_1__hO !this (j_CollidableWaypointBehavior__new_1 1));
+      jdrop (jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior !this (j_CollidableWaypointBehavior__new_1 1));
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setWaypoint_1__hO (jm_getWaypointBehavior_0 !this) (j_Waypoint__new_2 !this (j_AttackSound__s_getInstance_0 ())));
+        jdrop (jm_setWaypoint_1__hO__xWaypoint (jm_getWaypointBehavior_0 !this) (j_Waypoint__new_2 !this (j_AttackSound__s_getInstance_0 ())));
         if (!jexc <> 0) then (
           0
         ) else (
@@ -90,25 +90,25 @@ and j_WaypointLayer__new_10 (p_remoteInfo:int) (p_parentLayer:int) (p_groupInter
     ) else (
       !this
     )
-and j_WaypointLayer__m_construct_1__pO (this:int) (p_rtsPlayerLayerInterface:int) : ML int =
+and j_WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this:int) (p_rtsPlayerLayerInterface:int) : ML int =
   let this = alloc this in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
     let l_rtsPlayerLayerInterface = alloc !p_rtsPlayerLayerInterface in
     jdrop (j_WaypointLayer__uset_percentCompleteP !this 100);
-    jdrop (jm_initVisibility_1__hO !this !l_rtsPlayerLayerInterface);
+    jdrop (jm_initVisibility_1__hO__xRTSPlayerLayerInterface !this !l_rtsPlayerLayerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_WaypointLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_WaypointLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
   (try jres := (
     let l_graphics = alloc !p_graphics in
     (if (jm_isVisible_0 !this <> 0) then (
-      jdrop (j_AdvancedRTSGameLayer__m_paint_1__hO !this !l_graphics);
+      jdrop (j_AdvancedRTSGameLayer__m_paint_1__hO__xGraphics !this !l_graphics);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -116,7 +116,7 @@ and j_WaypointLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_WaypointLayer__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in

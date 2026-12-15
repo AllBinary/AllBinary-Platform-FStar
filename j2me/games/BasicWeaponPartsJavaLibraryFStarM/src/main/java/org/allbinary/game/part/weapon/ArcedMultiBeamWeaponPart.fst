@@ -74,7 +74,7 @@ and j_ArcedMultiBeamWeaponPart__new_7 (p_animationInterface:int) (p_sourceLayerI
     ) else (
       !this
     )
-and j_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO (this:int) (p_allbinaryLayerManager:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreableInterface:int) : ML int =
+and j_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface (this:int) (p_allbinaryLayerManager:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreableInterface:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_angle = alloc p_angle in
@@ -92,15 +92,15 @@ and j_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO (this:int) (p_allbinary
     let l_weaponLayer = alloc 0 in
     (
       let l_index = alloc 0 in
-      let jfirst_N73847 = alloc true in
+      let jfirst_N73862 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N73847 then (
+              (if not !jfirst_N73862 then (
                 l_index := (ji (jw (!l_index + 1)))
               ));
-              jfirst_N73847 := false;
+              jfirst_N73862 := false;
               (if not (!l_index < (j_ArcedMultiBeamWeaponPart__uget_total !this)) then (
                 raise JBreak
               ));

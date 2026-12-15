@@ -89,7 +89,7 @@ and j_ImageSwtRotationUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ImageSwtRotationUtil__m_getRotatedImage_2__pOI (this:int) (p_bufferedImage:int) (p_totalAngle:int) : ML int =
+and j_ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int (this:int) (p_bufferedImage:int) (p_totalAngle:int) : ML int =
   let this = alloc this in
   let p_bufferedImage = alloc p_bufferedImage in
   let p_totalAngle = alloc p_totalAngle in
@@ -105,7 +105,7 @@ and j_ImageSwtRotationUtil__m_getRotatedImage_2__pOI (this:int) (p_bufferedImage
     ) else (
       !l_bufferedImage
     )
-and j_ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD (this:int) (p_bufferedImage:int) (p_newBufferedImage:int) (p_gc:int) (p_angle:int) : ML int =
+and j_ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float (this:int) (p_bufferedImage:int) (p_newBufferedImage:int) (p_gc:int) (p_angle:int) : ML int =
   let this = alloc this in
   let p_bufferedImage = alloc p_bufferedImage in
   let p_newBufferedImage = alloc p_newBufferedImage in
@@ -125,7 +125,7 @@ and j_ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD (this:int) (p_bufferedIm
     ) else (
       !l_bufferedImage
     )
-and j_ImageSwtRotationUtil__m_rotateImage_4__pOOOI (this:int) (p_originalSwtImage:int) (p_newSwtImage:int) (p_gc:int) (p_totalAngle:int) : ML int =
+and j_ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int (this:int) (p_originalSwtImage:int) (p_newSwtImage:int) (p_gc:int) (p_totalAngle:int) : ML int =
   let this = alloc this in
   let p_originalSwtImage = alloc p_originalSwtImage in
   let p_newSwtImage = alloc p_newSwtImage in
@@ -135,8 +135,8 @@ and j_ImageSwtRotationUtil__m_rotateImage_4__pOOOI (this:int) (p_originalSwtImag
     let l_newSwtImage = alloc !p_newSwtImage in
     let l_gc = alloc !p_gc in
     let l_totalAngle = alloc !p_totalAngle in
-    (jm_getRotatedImage2_4__hOOOI !this !l_originalSwtImage !l_newSwtImage !l_gc !l_totalAngle)
-and j_ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI (this:int) (p_bufferedImage:int) (p_newSwtImage:int) (p_gc:int) (p_totalAngle:int) : ML int =
+    (jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int !this !l_originalSwtImage !l_newSwtImage !l_gc !l_totalAngle)
+and j_ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int (this:int) (p_bufferedImage:int) (p_newSwtImage:int) (p_gc:int) (p_totalAngle:int) : ML int =
   let this = alloc this in
   let p_bufferedImage = alloc p_bufferedImage in
   let p_newSwtImage = alloc p_newSwtImage in
@@ -146,8 +146,8 @@ and j_ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI (this:int) (p_buffered
     let l_newSwtImage = alloc !p_newSwtImage in
     let l_gc = alloc !p_gc in
     let l_totalAngle = alloc !p_totalAngle in
-    (jm_getRotatedImage2_4__hOOOI !this !l_bufferedImage !l_newSwtImage !l_gc !l_totalAngle)
-and j_ImageSwtRotationUtil__m_getRotatedImages_3__pOII (this:int) (p_bufferedImage:int) (p_numberOfFrames:int) (p_totalAngle:int) : ML int =
+    (jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int !this !l_bufferedImage !l_newSwtImage !l_gc !l_totalAngle)
+and j_ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int (this:int) (p_bufferedImage:int) (p_numberOfFrames:int) (p_totalAngle:int) : ML int =
   let this = alloc this in
   let p_bufferedImage = alloc p_bufferedImage in
   let p_numberOfFrames = alloc p_numberOfFrames in
@@ -163,20 +163,20 @@ and j_ImageSwtRotationUtil__m_getRotatedImages_3__pOII (this:int) (p_bufferedIma
       let l_size = alloc (jr_alen !l_bufferedImageArray) in
       (
         let l_index = alloc 0 in
-        let jfirst_N76485 = alloc true in
+        let jfirst_N76648 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N76485 then (
+                (if not !jfirst_N76648 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N76485 := false;
+                jfirst_N76648 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
                 l_angle := (ji (jw ((jidiv !l_totalAngle !l_size) * !l_index)));
-                jdrop (jr_aset !l_bufferedImageArray !l_index (jm_getRotatedImage_2__hOI !this !l_bufferedImage !l_angle));
+                jdrop (jr_aset !l_bufferedImageArray !l_index (jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int !this !l_bufferedImage !l_angle));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -192,7 +192,7 @@ and j_ImageSwtRotationUtil__m_getRotatedImages_3__pOII (this:int) (p_bufferedIma
         !l_bufferedImageArray
       )
     )
-and j_ImageSwtRotationUtil__m_createSpriteImage_1__pA (this:int) (p_bufferedImageArray:int) : ML int =
+and j_ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA (this:int) (p_bufferedImageArray:int) : ML int =
   let this = alloc this in
   let p_bufferedImageArray = alloc p_bufferedImageArray in
     let l_bufferedImageArray = alloc !p_bufferedImageArray in
@@ -235,15 +235,15 @@ and j_ImageSwtRotationUtil__m_createSpriteImage_1__pA (this:int) (p_bufferedImag
                 let l_nextBufferedImage = alloc 0 in
                 (
                   let l_index = alloc 0 in
-                  let jfirst_N77475 = alloc true in
+                  let jfirst_N77638 = alloc true in
                   (try (
                     let rec jloop1 () : ML unit =
                       if true then (
                         (
-                          (if not !jfirst_N77475 then (
+                          (if not !jfirst_N77638 then (
                             l_index := (ji (jw (!l_index + 1)))
                           ));
-                          jfirst_N77475 := false;
+                          jfirst_N77638 := false;
                           (if not (!l_index < !l_size) then (
                             raise JBreak
                           ));

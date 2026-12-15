@@ -54,7 +54,7 @@ and j_NullRecordComparator__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NullRecordComparator__m_compare_2__pAA (this:int) (p_rec1:int) (p_rec2:int) : ML int =
+and j_NullRecordComparator__m_compare_2__pAA__xbyteA_byteA (this:int) (p_rec1:int) (p_rec2:int) : ML int =
   let this = alloc this in
   let p_rec1 = alloc p_rec1 in
   let p_rec2 = alloc p_rec2 in

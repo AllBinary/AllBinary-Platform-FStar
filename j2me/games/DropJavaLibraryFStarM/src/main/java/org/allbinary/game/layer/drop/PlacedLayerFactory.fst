@@ -69,11 +69,11 @@ and j_PlacedLayerFactory__m_getSize_0 (this:int) : ML int =
 and j_PlacedLayerFactory__m_getRandomInstance_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getRandom_1__hO (j_PlacedLayerFactory__uget_basicArrayListUtil !this) (j_PlacedLayerFactory__uget_list !this))
-and j_PlacedLayerFactory__m_add_1__pO (this:int) (p_layerInterfaceFactoryInterface:int) : ML int =
+and j_PlacedLayerFactory__m_add_1__pO__xAllBinaryLayerFactoryInterface (this:int) (p_layerInterfaceFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterfaceFactoryInterface = alloc p_layerInterfaceFactoryInterface in
     let l_layerInterfaceFactoryInterface = alloc !p_layerInterfaceFactoryInterface in
-    jdrop (jm_add_1__hO (j_PlacedLayerFactory__uget_list !this) !l_layerInterfaceFactoryInterface);
+    jdrop (jm_add_1__hO__xAllBinaryLayerFactoryInterface (j_PlacedLayerFactory__uget_list !this) !l_layerInterfaceFactoryInterface);
     if (!jexc <> 0) then (
       0
     ) else (

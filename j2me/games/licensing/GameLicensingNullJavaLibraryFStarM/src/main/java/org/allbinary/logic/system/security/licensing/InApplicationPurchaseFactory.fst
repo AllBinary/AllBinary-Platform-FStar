@@ -58,14 +58,14 @@ and j_InApplicationPurchaseFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_InApplicationPurchaseFactory__m_init_2__pOO (this:int) (p_anyType:int) (p_stateObject:int) : ML int =
+and j_InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any (this:int) (p_anyType:int) (p_stateObject:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let p_stateObject = alloc p_stateObject in
     let l_anyType = alloc !p_anyType in
     let l_stateObject = alloc !p_stateObject in
     0
-and j_InApplicationPurchaseFactory__m_onCreate_2__pOO (this:int) (p_anyType:int) (p_stateObject:int) : ML int =
+and j_InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any (this:int) (p_anyType:int) (p_stateObject:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let p_stateObject = alloc p_stateObject in
@@ -75,7 +75,7 @@ and j_InApplicationPurchaseFactory__m_onCreate_2__pOO (this:int) (p_anyType:int)
 and j_InApplicationPurchaseFactory__m_onStart_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_InApplicationPurchaseFactory__m_onResult_3__pIIO (this:int) (p_requestCode:int) (p_resultCode:int) (p_data:int) : ML int =
+and j_InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any (this:int) (p_requestCode:int) (p_resultCode:int) (p_data:int) : ML int =
   let this = alloc this in
   let p_requestCode = alloc p_requestCode in
   let p_resultCode = alloc p_resultCode in
@@ -84,7 +84,7 @@ and j_InApplicationPurchaseFactory__m_onResult_3__pIIO (this:int) (p_requestCode
     let l_resultCode = alloc !p_resultCode in
     let l_data = alloc !p_data in
     0
-and j_InApplicationPurchaseFactory__m_onSaveState_1__pO (this:int) (p_anyType:int) : ML int =
+and j_InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
@@ -95,17 +95,17 @@ and j_InApplicationPurchaseFactory__m_onStop_0 (this:int) : ML int =
 and j_InApplicationPurchaseFactory__m_onDestroy_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_InApplicationPurchaseFactory__m_purchase_1__pO (this:int) (p_lockableFeature:int) : ML int =
+and j_InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature (this:int) (p_lockableFeature:int) : ML int =
   let this = alloc this in
   let p_lockableFeature = alloc p_lockableFeature in
     let l_lockableFeature = alloc !p_lockableFeature in
     0
-and j_InApplicationPurchaseFactory__m_isPurchased_1__pO (this:int) (p_lockableFeature:int) : ML int =
+and j_InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature (this:int) (p_lockableFeature:int) : ML int =
   let this = alloc this in
   let p_lockableFeature = alloc p_lockableFeature in
     let l_lockableFeature = alloc !p_lockableFeature in
     0
-and j_InApplicationPurchaseFactory__m_add_1__pO (this:int) (p_lockableFeature:int) : ML int =
+and j_InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature (this:int) (p_lockableFeature:int) : ML int =
   let this = alloc this in
   let p_lockableFeature = alloc p_lockableFeature in
     let l_lockableFeature = alloc !p_lockableFeature in

@@ -58,7 +58,7 @@ and j_ByteUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ByteUtil__m_xor_2__pAI (this:int) (p_array:int) (p_mask:int) : ML int =
+and j_ByteUtil__m_xor_2__pAI__xbyteA_byte (this:int) (p_array:int) (p_mask:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
   let p_mask = alloc p_mask in
@@ -95,7 +95,7 @@ and j_ByteUtil__m_xor_2__pAI (this:int) (p_array:int) (p_mask:int) : ML int =
         !l_bytes
       )
     )
-and j_ByteUtil__m_not_1__pA (this:int) (p_array:int) : ML int =
+and j_ByteUtil__m_not_1__pA__xbyteA (this:int) (p_array:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
     let l_array = alloc !p_array in
@@ -125,7 +125,7 @@ and j_ByteUtil__m_not_1__pA (this:int) (p_array:int) : ML int =
         !l_bytes
       )
     )
-and j_ByteUtil__m_xorByte_2__pAI (this:int) (p_array:int) (p_index:int) : ML int =
+and j_ByteUtil__m_xorByte_2__pAI__xbyteA_int (this:int) (p_array:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_array = alloc p_array in
   let p_index = alloc p_index in
@@ -156,8 +156,8 @@ and j_ByteUtil__m_xorByte_2__pAI (this:int) (p_array:int) (p_index:int) : ML int
     (if (!l_index = 7) then (
       l_mask := (jr_i8 (-127))
     ));
-    (jm_xor_2__hAI !this !l_array !l_mask)
-and j_ByteUtil__m_compare_2__pAA (this:int) (p_newByteArray:int) (p_oldByteArray:int) : ML int =
+    (jm_xor_2__hAI__xbyteA_byte !this !l_array !l_mask)
+and j_ByteUtil__m_compare_2__pAA__xbyteA_byteA (this:int) (p_newByteArray:int) (p_oldByteArray:int) : ML int =
   let this = alloc this in
   let p_newByteArray = alloc p_newByteArray in
   let p_oldByteArray = alloc p_oldByteArray in
@@ -198,7 +198,7 @@ and j_ByteUtil__m_compare_2__pAA (this:int) (p_newByteArray:int) (p_oldByteArray
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_ByteUtil__m_compareWithStats_4__pAIAA (this:int) (p_newByteArray:int) (p_newSize:int) (p_oldByteArray:int) (p_stats:int) : ML int =
+and j_ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA (this:int) (p_newByteArray:int) (p_newSize:int) (p_oldByteArray:int) (p_stats:int) : ML int =
   let this = alloc this in
   let p_newByteArray = alloc p_newByteArray in
   let p_newSize = alloc p_newSize in

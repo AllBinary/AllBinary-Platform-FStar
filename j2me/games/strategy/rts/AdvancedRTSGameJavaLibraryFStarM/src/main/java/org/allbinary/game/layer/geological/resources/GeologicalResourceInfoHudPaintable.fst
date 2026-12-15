@@ -66,11 +66,11 @@ and j_GeologicalResourceInfoHudPaintable__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_WaypointInfoHudPaintable__m_updateMeasurement_1__hO !this !l_graphics);
+    jdrop (j_WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -100,12 +100,12 @@ and j_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 (this:int) : M
         let l_total = alloc 0 in
         (
           let l_index = alloc (jm_size_0 !l_list) in
-          let jfirst_N77123 = alloc true in
+          let jfirst_N77138 = alloc true in
           (try (
             let rec jloop2 () : ML unit =
               if true then (
                 (
-                  jfirst_N77123 := false;
+                  jfirst_N77138 := false;
                   (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                     raise JBreak
                   ));
@@ -135,11 +135,11 @@ and j_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 (this:int) : M
         )
       )
     )
-and j_GeologicalResourceInfoHudPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_WaypointInfoHudPaintable__m_paint_1__hO !this !l_graphics);
+    jdrop (j_WaypointInfoHudPaintable__m_paint_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (

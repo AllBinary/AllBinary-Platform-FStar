@@ -55,7 +55,7 @@ and j_LineAnimationFactory__m_getInstance_1__pI (this:int) (p_instanceId:int) : 
   let p_instanceId = alloc p_instanceId in
     let l_instanceId = alloc !p_instanceId in
     (j_LineAnimation__new_1 (j_LineAnimationFactory__uget_basicColor !this))
-and j_LineAnimationFactory__m_setInitialScale_1__pO (this:int) (p_scaleProperties:int) : ML int =
+and j_LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties (this:int) (p_scaleProperties:int) : ML int =
   let this = alloc this in
   let p_scaleProperties = alloc p_scaleProperties in
     let l_scaleProperties = alloc !p_scaleProperties in

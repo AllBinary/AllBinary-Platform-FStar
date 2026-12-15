@@ -57,19 +57,19 @@ and j_PreResourceImageUtil__new_0 () : ML int =
 and j_PreResourceImageUtil__s_getInstance_0 () : ML int =
     jdrop (j_PreResourceImageUtil__clinit ());
     (j_PreResourceImageUtil__sget_instance ())
-and j_PreResourceImageUtil__m_encapsulate_1__pO (this:int) (p_image:int) : ML int =
+and j_PreResourceImageUtil__m_encapsulate_1__pO__xImage (this:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
     let l_image = alloc !p_image in
     !l_image
-and j_PreResourceImageUtil__m_updateGL_2__pOO (this:int) (p_gl:int) (p_image:int) : ML int =
+and j_PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image (this:int) (p_gl:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_image = alloc p_image in
     let l_gl = alloc !p_gl in
     let l_image = alloc !p_image in
     0
-and j_PreResourceImageUtil__m_update_2__pOO (this:int) (p_graphics:int) (p_image:int) : ML int =
+and j_PreResourceImageUtil__m_update_2__pOO__xGraphics_Image (this:int) (p_graphics:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_image = alloc p_image in

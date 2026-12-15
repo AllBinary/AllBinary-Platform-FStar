@@ -83,7 +83,7 @@ and j_AnimationFactorySpriteScaleUtil__new_0 () : ML int =
 and j_AnimationFactorySpriteScaleUtil__s_getInstance_0 () : ML int =
     jdrop (j_AnimationFactorySpriteScaleUtil__clinit ());
     (j_AnimationFactorySpriteScaleUtil__sget_instance ())
-and j_AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII (this:int) (p_image:int) (p_width:int) (p_height:int) (p_scaleWidth:int) (p_scaleHeight:int) : ML int =
+and j_AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int (this:int) (p_image:int) (p_width:int) (p_height:int) (p_scaleWidth:int) (p_scaleHeight:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
   let p_width = alloc p_width in
@@ -107,16 +107,16 @@ and j_AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII (this:int) (p_ima
         let l_scaleX = alloc (jd2f (jr_ddiv (jd2f (jl2d !l_scaleWidth)) (jd2f (jl2d !l_width)))) in
         let l_scaleY = alloc (jd2f (jr_ddiv (jd2f (jl2d !l_scaleHeight)) (jd2f (jl2d !l_height)))) in
         (if (if (if (jr_deq !l_scaleX 4607182418800017408) then (jr_deq !l_scaleY 4607182418800017408) else false) then true else (if (jr_deq !l_scaleX 0) then true else (jr_deq !l_scaleY 0))) then (
-          l_scaledImage := (jm_addImage_1__hO (j_AnimationFactorySpriteScaleUtil__uget_openGLUtil !this) !l_image);
+          l_scaledImage := (jm_addImage_1__hO__xImage (j_AnimationFactorySpriteScaleUtil__uget_openGLUtil !this) !l_image);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          l_sprite := (jm_createSprite_3__hOII !l_spriteFactory !l_scaledImage !l_width !l_height);
+          l_sprite := (jm_createSprite_3__hOII__xImage_int_int !l_spriteFactory !l_scaledImage !l_width !l_height);
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
         ) else (
-          (if (jm_isCustomScaling_1__hO (j_AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil !this) !l_image <> 0) then (
+          (if (jm_isCustomScaling_1__hO__xImage (j_AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil !this) !l_image <> 0) then (
             let l_width2 = alloc (jm_round_1__hD (j_AnimationFactorySpriteScaleUtil__uget_j2seMath !this) (jd2f (jr_dsub (jd2f (jl2d !l_scaleWidth)) 4602678819172646912))) in
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
@@ -142,17 +142,17 @@ and j_AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII (this:int) (p_ima
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          l_sprite := (jm_createSprite_3__hOII !l_spriteFactory !l_scaledImage (jr_d2i (jd2f (jr_dmul (jd2f (jl2d !l_width)) !l_scaleX))) (jr_d2i (jd2f (jr_dmul (jd2f (jl2d !l_height)) !l_scaleY))));
+          l_sprite := (jm_createSprite_3__hOII__xImage_int_int !l_spriteFactory !l_scaledImage (jr_d2i (jd2f (jr_dmul (jd2f (jl2d !l_width)) !l_scaleX))) (jr_d2i (jd2f (jr_dmul (jd2f (jl2d !l_height)) !l_scaleY))));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))
         ))
       ) else (
-        l_scaledImage := (jm_addImage_1__hO (j_AnimationFactorySpriteScaleUtil__uget_openGLUtil !this) !l_image);
+        l_scaledImage := (jm_addImage_1__hO__xImage (j_AnimationFactorySpriteScaleUtil__uget_openGLUtil !this) !l_image);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        l_sprite := (jm_createSprite_3__hOII !l_spriteFactory !l_scaledImage !l_width !l_height);
+        l_sprite := (jm_createSprite_3__hOII__xImage_int_int !l_spriteFactory !l_scaledImage !l_width !l_height);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))

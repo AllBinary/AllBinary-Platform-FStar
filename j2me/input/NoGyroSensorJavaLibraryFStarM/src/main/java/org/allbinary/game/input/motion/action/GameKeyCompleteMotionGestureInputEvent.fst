@@ -71,7 +71,7 @@ and j_GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0 (this:int) : ML in
 and j_GameKeyCompleteMotionGestureInputEvent__m_update_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO (this:int) (p_gameKeyEvent:int) : ML int =
+and j_GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent (this:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
@@ -80,7 +80,7 @@ and j_GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO (this:int)
 and j_GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 (this:int) : ML int =
   let this = alloc this in
     (j_GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent !this)
-and j_GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO (this:int) (p_gameKey:int) : ML int =
+and j_GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey (this:int) (p_gameKey:int) : ML int =
   let this = alloc this in
   let p_gameKey = alloc p_gameKey in
     let l_gameKey = alloc !p_gameKey in

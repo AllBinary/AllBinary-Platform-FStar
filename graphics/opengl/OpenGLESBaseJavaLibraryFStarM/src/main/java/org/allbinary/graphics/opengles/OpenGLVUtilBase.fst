@@ -44,7 +44,7 @@ and j_OpenGLVUtilBase__new_0 () : ML int =
     ) else (
       !this
     )
-and j_OpenGLVUtilBase__m_glTexEnvix_4__pOIII (this:int) (p_gl:int) (p_target:int) (p_pname:int) (p_param:int) : ML int =
+and j_OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int (this:int) (p_gl:int) (p_target:int) (p_pname:int) (p_param:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_target = alloc p_target in
@@ -55,7 +55,7 @@ and j_OpenGLVUtilBase__m_glTexEnvix_4__pOIII (this:int) (p_gl:int) (p_target:int
     let l_pname = alloc !p_pname in
     let l_param = alloc !p_param in
     0
-and j_OpenGLVUtilBase__m_glTexParameterix_4__pOIII (this:int) (p_gl:int) (p_target:int) (p_pname:int) (p_param:int) : ML int =
+and j_OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int (this:int) (p_gl:int) (p_target:int) (p_pname:int) (p_param:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_target = alloc p_target in
@@ -66,7 +66,7 @@ and j_OpenGLVUtilBase__m_glTexParameterix_4__pOIII (this:int) (p_gl:int) (p_targ
     let l_pname = alloc !p_pname in
     let l_param = alloc !p_param in
     0
-and j_OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ (this:int) (p_gl:int) (p_textureId:int) (p_target:int) (p_generateMipMap:int) : ML int =
+and j_OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean (this:int) (p_gl:int) (p_textureId:int) (p_target:int) (p_generateMipMap:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_textureId = alloc p_textureId in

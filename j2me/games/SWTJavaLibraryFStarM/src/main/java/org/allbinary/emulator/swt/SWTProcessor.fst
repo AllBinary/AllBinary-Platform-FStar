@@ -64,7 +64,7 @@ and j_SWTProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_SWTProcessor__m_process_1__pO (this:int) (p_display:int) : ML int =
+and j_SWTProcessor__m_process_1__pO__xEclipseDisplay (this:int) (p_display:int) : ML int =
   let this = alloc this in
   let p_display = alloc p_display in
     let l_display = alloc !p_display in

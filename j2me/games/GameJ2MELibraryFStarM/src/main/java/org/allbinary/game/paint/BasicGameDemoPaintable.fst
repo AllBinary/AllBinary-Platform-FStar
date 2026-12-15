@@ -95,11 +95,11 @@ and j_BasicGameDemoPaintable__m_setState_1__pI (this:int) (p_state:int) : ML int
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicGameDemoPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_BasicGameDemoPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (jm_getCurrentStatePaintable_0 !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (jm_getCurrentStatePaintable_0 !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -108,7 +108,7 @@ and j_BasicGameDemoPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int
 and j_BasicGameDemoPaintable__m_getHelpPaintableInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicGameDemoPaintable__uget_helpPaintableInterface !this)
-and j_BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO (this:int) (p_currentStatePaintable:int) : ML int =
+and j_BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable (this:int) (p_currentStatePaintable:int) : ML int =
   let this = alloc this in
   let p_currentStatePaintable = alloc p_currentStatePaintable in
     let l_currentStatePaintable = alloc !p_currentStatePaintable in

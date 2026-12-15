@@ -87,12 +87,12 @@ and j_ABTextFieldItem__m_setFocus_1__pZ (this:int) (p_state:int) : ML int =
 and j_ABTextFieldItem__m_getFontHeight_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getHeight_0 (j_ABTextFieldItem__uget_font !this))
-and j_ABTextFieldItem__m_setBackgroundBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
     0
-and j_ABTextFieldItem__m_setForegroundBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in

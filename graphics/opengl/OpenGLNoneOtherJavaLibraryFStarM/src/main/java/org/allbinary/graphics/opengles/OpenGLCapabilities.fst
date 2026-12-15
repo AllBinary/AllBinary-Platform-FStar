@@ -122,7 +122,7 @@ and j_OpenGLCapabilities__new_0 () : ML int =
 and j_OpenGLCapabilities__m_isInitialized_0 (this:int) : ML int =
   let this = alloc this in
     1
-and j_OpenGLCapabilities__m_initCapabilities_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLCapabilities__m_initCapabilities_1__pO__xAny (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in

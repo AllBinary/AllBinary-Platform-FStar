@@ -99,7 +99,7 @@ and j_TimeHudWidget__new_5 (p_location:int) (p_direction:int) (p_bufferZone:int)
     ) else (
       !this
     )
-and j_TimeHudWidget__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_TimeHudWidget__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -111,11 +111,11 @@ and j_TimeHudWidget__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML 
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (j_TimeHudWidget__uset_offset !this (ji (jw ((jm_stringWidth_1__hS !l_font (j_TimeHudWidget__uget_TIME_STRING !this)) + (j_MyFontProcessor__s_defaultStringWidth_2__hOI !l_font 3)))));
+        jdrop (j_TimeHudWidget__uset_offset !this (ji (jw ((jm_stringWidth_1__hS !l_font (j_TimeHudWidget__uget_TIME_STRING !this)) + (j_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int !l_font 3)))));
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (j_BasicHud__m_updateMeasurement_1__hO !this !l_graphics);
+          jdrop (j_BasicHud__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -153,7 +153,7 @@ and j_TimeHudWidget__m_set_0 (this:int) : ML int =
 and j_TimeHudWidget__m_getTimer_0 (this:int) : ML int =
   let this = alloc this in
     (j_TimeHudWidget__uget_timer !this)
-and j_TimeHudWidget__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_TimeHudWidget__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

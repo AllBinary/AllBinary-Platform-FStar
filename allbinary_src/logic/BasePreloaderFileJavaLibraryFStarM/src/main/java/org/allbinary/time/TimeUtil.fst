@@ -67,7 +67,7 @@ and j_TimeUtil__new_0 () : ML int =
 and j_TimeUtil__s_getInstance_0 () : ML int =
     jdrop (j_TimeUtil__clinit ());
     (j_TimeUtil__sget_instance ())
-and j_TimeUtil__m_setCalendar_5__pOSSSS (this:int) (p_calendar:int) (p_yearString:int) (p_monthString:int) (p_dayString:int) (p_hourString:int) : ML int =
+and j_TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String (this:int) (p_calendar:int) (p_yearString:int) (p_monthString:int) (p_dayString:int) (p_hourString:int) : ML int =
   let this = alloc this in
   let p_calendar = alloc p_calendar in
   let p_yearString = alloc p_yearString in
@@ -105,7 +105,7 @@ and j_TimeUtil__m_setCalendar_5__pOSSSS (this:int) (p_calendar:int) (p_yearStrin
         )
       )
     )
-and j_TimeUtil__m_setCalendarWithTime_7__pOSSSSSS (this:int) (p_calendar:int) (p_yearString:int) (p_monthString:int) (p_dayString:int) (p_hourString:int) (p_minuteString:int) (p_secondString:int) : ML int =
+and j_TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String (this:int) (p_calendar:int) (p_yearString:int) (p_monthString:int) (p_dayString:int) (p_hourString:int) (p_minuteString:int) (p_secondString:int) : ML int =
   let this = alloc this in
   let p_calendar = alloc p_calendar in
   let p_yearString = alloc p_yearString in
@@ -157,7 +157,7 @@ and j_TimeUtil__m_setCalendarWithTime_7__pOSSSSSS (this:int) (p_calendar:int) (p
         )
       )
     )
-and j_TimeUtil__m_setExpirationCalendar_7__pOSSSSSS (this:int) (p_calendar:int) (p_yearsString:int) (p_monthsString:int) (p_daysString:int) (p_hoursString:int) (p_minutesString:int) (p_secondsString:int) : ML int =
+and j_TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String (this:int) (p_calendar:int) (p_yearsString:int) (p_monthsString:int) (p_daysString:int) (p_hoursString:int) (p_minutesString:int) (p_secondsString:int) : ML int =
   let this = alloc this in
   let p_calendar = alloc p_calendar in
   let p_yearsString = alloc p_yearsString in

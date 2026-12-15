@@ -54,7 +54,7 @@ and j_NullRecordFilter__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NullRecordFilter__m_matches_1__pA (this:int) (p_candidate:int) : ML int =
+and j_NullRecordFilter__m_matches_1__pA__xbyteA (this:int) (p_candidate:int) : ML int =
   let this = alloc this in
   let p_candidate = alloc p_candidate in
     let l_candidate = alloc !p_candidate in

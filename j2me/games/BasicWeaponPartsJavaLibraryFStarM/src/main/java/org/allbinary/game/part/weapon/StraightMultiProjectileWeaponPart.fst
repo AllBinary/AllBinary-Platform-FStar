@@ -81,7 +81,7 @@ and j_StraightMultiProjectileWeaponPart__new_7 (p_animationInterface:int) (p_sou
     ) else (
       !this
     )
-and j_StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO (this:int) (p_allbinaryLayerManager:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreableInterface:int) : ML int =
+and j_StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface (this:int) (p_allbinaryLayerManager:int) (p_angle:int) (p_otherAngle:int) (p_weaponProperties:int) (p_scoreableInterface:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_angle = alloc p_angle in
@@ -119,15 +119,15 @@ and j_StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO (this:int) (p_
             let l_next = alloc (ji (jw (0 - !l_halfWidth))) in
             (
               let l_index = alloc 0 in
-              let jfirst_N74354 = alloc true in
+              let jfirst_N74369 = alloc true in
               (try (
                 let rec jloop1 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N74354 then (
+                      (if not !jfirst_N74369 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N74354 := false;
+                      jfirst_N74369 := false;
                       (if not (!l_index < (j_StraightMultiProjectileWeaponPart__uget_total !this)) then (
                         raise JBreak
                       ));
@@ -141,7 +141,7 @@ and j_StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO (this:int) (p_
                         raise JBreak
                       ));
                       l_beamY := (ji (jw (0 - (ji (jldiv !l_cosine (jgetf_SCALE (j_StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable !this)))))));
-                      l_weaponLayer := (jm_getInstanceWeaponLayer_8__hOIIIIIOO (j_StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool !this) !l_sourceLayerInterface (ji (jw (!l_x + !l_beamX))) (ji (jw (!l_y + !l_beamY))) 0 !l_angle !l_otherAngle !l_weaponProperties !l_scoreableInterface);
+                      l_weaponLayer := (jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface (j_StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool !this) !l_sourceLayerInterface (ji (jw (!l_x + !l_beamX))) (ji (jw (!l_y + !l_beamY))) 0 !l_angle !l_otherAngle !l_weaponProperties !l_scoreableInterface);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));

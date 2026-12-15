@@ -68,7 +68,7 @@ and j_RandomRotationFactory__new_0 () : ML int =
 and j_RandomRotationFactory__s_getInstance_0 () : ML int =
     jdrop (j_RandomRotationFactory__clinit ());
     (j_RandomRotationFactory__sget_instance ())
-and j_RandomRotationFactory__m_getInstanceList_2__pOI (this:int) (p_vector:int) (p_howMuch:int) : ML int =
+and j_RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int (this:int) (p_vector:int) (p_howMuch:int) : ML int =
   let this = alloc this in
   let p_vector = alloc p_vector in
   let p_howMuch = alloc p_howMuch in

@@ -56,11 +56,11 @@ and j_AdvancedRTSLayerUtil__new_0 () : ML int =
 and j_AdvancedRTSLayerUtil__s_getInstance_0 () : ML int =
     jdrop (j_AdvancedRTSLayerUtil__clinit ());
     (j_AdvancedRTSLayerUtil__sget_instance ())
-and j_AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO (this:int) (p_baseRaceTrackGeographicMap:int) : ML int =
+and j_AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap (this:int) (p_baseRaceTrackGeographicMap:int) : ML int =
   let this = alloc this in
   let p_baseRaceTrackGeographicMap = alloc p_baseRaceTrackGeographicMap in
     let l_baseRaceTrackGeographicMap = alloc !p_baseRaceTrackGeographicMap in
-    let l_hashtable = alloc (jm_createFakeRTSLayerHashtable_1__hO (j_RTSLayerUtil__s_getInstance_0 ()) !l_baseRaceTrackGeographicMap) in
+    let l_hashtable = alloc (jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap (j_RTSLayerUtil__s_getInstance_0 ()) !l_baseRaceTrackGeographicMap) in
     if (!jexc <> 0) then (
       0
     ) else (

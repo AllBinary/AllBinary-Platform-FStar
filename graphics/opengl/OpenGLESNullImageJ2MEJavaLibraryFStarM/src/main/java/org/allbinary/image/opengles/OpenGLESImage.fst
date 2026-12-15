@@ -81,7 +81,7 @@ and j_OpenGLESImage__init_3 (this:int) (p_image:int) (p_bitmapFactory:int) (p_te
       0
     ) else (
       jdrop (j_OpenGLESImage__initFields !this);
-      jdrop (j_OpenGLESImage__uset_openGLBitmap !this (jm_createBitmap_1__hO !l_bitmapFactory !l_image));
+      jdrop (j_OpenGLESImage__uset_openGLBitmap !this (jm_createBitmap_1__hO__xImage !l_bitmapFactory !l_image));
       if (!jexc <> 0) then (
         0
       ) else (
@@ -101,7 +101,7 @@ and j_OpenGLESImage__new_3 (p_image:int) (p_bitmapFactory:int) (p_textureFactory
     ) else (
       !this
     )
-and j_OpenGLESImage__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLESImage__m_set_1__pO__xGL (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
@@ -111,12 +111,12 @@ and j_OpenGLESImage__m_set_1__pO (this:int) (p_gl:int) : ML int =
     ) else (
       0
     )
-and j_OpenGLESImage__m_initTexture_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLESImage__m_initTexture_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
     0
-and j_OpenGLESImage__m_drawRegion_9__pOIDDDDIII (this:int) (p_gl:int) (p_viewHeight:int) (p_x_src:int) (p_y_src:int) (p_width:int) (p_height:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int (this:int) (p_gl:int) (p_viewHeight:int) (p_x_src:int) (p_y_src:int) (p_width:int) (p_height:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_viewHeight = alloc p_viewHeight in
@@ -137,7 +137,7 @@ and j_OpenGLESImage__m_drawRegion_9__pOIDDDDIII (this:int) (p_gl:int) (p_viewHei
     let l_y = alloc !p_y in
     let l_z = alloc !p_z in
     0
-and j_OpenGLESImage__m_draw_4__pOIII (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int (this:int) (p_gl:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_x = alloc p_x in

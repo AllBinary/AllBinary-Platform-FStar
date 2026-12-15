@@ -67,7 +67,7 @@ and j_OnDemandResources__m_waitFor_0 (this:int) : ML int =
 and j_OnDemandResources__m_init_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_OnDemandResources__m_initAt_5__pOOISI (this:int) (p_imageCache:int) (p_resourceAnimationInterfaceFactoryInterfaceFactory:int) (p_portion:int) (p_loadingString:int) (p_index:int) : ML int =
+and j_OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int (this:int) (p_imageCache:int) (p_resourceAnimationInterfaceFactoryInterfaceFactory:int) (p_portion:int) (p_loadingString:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_imageCache = alloc p_imageCache in
   let p_resourceAnimationInterfaceFactoryInterfaceFactory = alloc p_resourceAnimationInterfaceFactoryInterfaceFactory in

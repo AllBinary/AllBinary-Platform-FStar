@@ -84,13 +84,13 @@ and j_RaceTrackRandomDropCellPositionGenerator__new_0 () : ML int =
     ) else (
       !this
     )
-and j_RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO (this:int) (p_allBinaryGameLayerManager:int) (p_geographicMapInterface:int) : ML int =
+and j_RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap (this:int) (p_allBinaryGameLayerManager:int) (p_geographicMapInterface:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
     let l_geographicMapInterface = alloc !p_geographicMapInterface in
-    jdrop (j_RaceTrackDropCellPositionGenerator__m_update_2__hOO !this !l_allBinaryGameLayerManager !l_geographicMapInterface);
+    jdrop (j_RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap !this !l_allBinaryGameLayerManager !l_geographicMapInterface);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -111,7 +111,7 @@ and j_RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO (this:int) (p_al
         )
       )
     )
-and j_RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI (this:int) (p_allBinaryLayerManager:int) (p_index:int) : ML int =
+and j_RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int (this:int) (p_allBinaryLayerManager:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let p_index = alloc p_index in
@@ -153,11 +153,11 @@ and j_RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI (this:int) (p_allB
                     if (!jexc <> 0) then (
                       0
                     ) else (
-                      let l_pickupLayer = alloc (jm_getInstanceXYZ_4__hOIII (j_PickupLayerCircularStaticPool__s_getInstance_0 ()) !l_pickedUpLayerInterfaceFactory !l_x !l_y (ji (jw ((jm_getZP_0 !l_tiledLayer) + 3)))) in
+                      let l_pickupLayer = alloc (jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int (j_PickupLayerCircularStaticPool__s_getInstance_0 ()) !l_pickedUpLayerInterfaceFactory !l_x !l_y (ji (jw ((jm_getZP_0 !l_tiledLayer) + 3)))) in
                       if (!jexc <> 0) then (
                         0
                       ) else (
-                        jdrop (jm_setTiledLayer_1__hO !l_pickupLayer !l_tiledLayer);
+                        jdrop (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer !l_pickupLayer !l_tiledLayer);
                         if (!jexc <> 0) then (
                           0
                         ) else (

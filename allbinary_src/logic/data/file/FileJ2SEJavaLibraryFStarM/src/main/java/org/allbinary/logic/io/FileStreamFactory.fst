@@ -78,11 +78,11 @@ and j_FileStreamFactory__m_getFileInputStreamInstance_2__pSS (this:int) (p_path:
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_file = alloc (j_AbFile__s_createAbFileFromAbPath_1__hO !l_FILEABPATH) in
+      let l_file = alloc (j_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath !l_FILEABPATH) in
       if (!jexc <> 0) then (
         0
       ) else (
-        (j_AbFileInputStream__s_createFromAbFile_1__hO !l_file)
+        (j_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile !l_file)
       )
     )
 and j_FileStreamFactory__m_getFileOutputStreamInstance_2__pSS (this:int) (p_path:int) (p_fileName:int) : ML int =
@@ -97,7 +97,7 @@ and j_FileStreamFactory__m_getFileOutputStreamInstance_2__pSS (this:int) (p_path
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_file = alloc (j_AbFile__s_createAbFileFromAbPath_1__hO !l_FILEABPATH) in
+      let l_file = alloc (j_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath !l_FILEABPATH) in
       if (!jexc <> 0) then (
         0
       ) else (
@@ -111,7 +111,7 @@ and j_FileStreamFactory__m_getFileOutputStreamInstance_2__pSS (this:int) (p_path
             (jres := 0; raise JRet)
           ))
         ));
-        (j_AbFileOutputStream__s_createFromAbFile_1__hO !l_file)
+        (j_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile !l_file)
       )
     )
   ) with | JRet -> () | e -> raise e);
@@ -126,7 +126,7 @@ and j_FileStreamFactory__m_delete_2__pSS (this:int) (p_path:int) (p_fileName:int
     if (!jexc <> 0) then (
       0
     ) else (
-      let l_file = alloc (j_AbFile__s_createAbFileFromAbPath_1__hO !l_FILEABPATH) in
+      let l_file = alloc (j_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath !l_FILEABPATH) in
       if (!jexc <> 0) then (
         0
       ) else (

@@ -74,7 +74,7 @@ and j_BasicEventHandler__m_removeAllListeners_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_BasicEventHandler__m_addListeners_1__pO (this:int) (p_vector:int) : ML int =
+and j_BasicEventHandler__m_addListeners_1__pO__xBasicArrayList (this:int) (p_vector:int) : ML int =
   let this = alloc this in
   let p_vector = alloc p_vector in
     let l_vector = alloc !p_vector in
@@ -101,7 +101,7 @@ and j_BasicEventHandler__m_addListeners_1__pO (this:int) (p_vector:int) : ML int
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_addListenerInterface_1__hO !this !l_eventListenerInterface);
+                jdrop (jm_addListenerInterface_1__hO__xEventListenerInterface !this !l_eventListenerInterface);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -117,7 +117,7 @@ and j_BasicEventHandler__m_addListeners_1__pO (this:int) (p_vector:int) : ML int
         0
       )
     )
-and j_BasicEventHandler__m_removeListeners_1__pO (this:int) (p_vector:int) : ML int =
+and j_BasicEventHandler__m_removeListeners_1__pO__xBasicArrayList (this:int) (p_vector:int) : ML int =
   let this = alloc this in
   let p_vector = alloc p_vector in
     let l_vector = alloc !p_vector in
@@ -144,7 +144,7 @@ and j_BasicEventHandler__m_removeListeners_1__pO (this:int) (p_vector:int) : ML 
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_removeListener_1__hO !this !l_eventListenerInterface);
+                jdrop (jm_removeListener_1__hO__xEventListenerInterface !this !l_eventListenerInterface);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -160,14 +160,14 @@ and j_BasicEventHandler__m_removeListeners_1__pO (this:int) (p_vector:int) : ML 
         0
       )
     )
-and j_BasicEventHandler__m_addListenerSingleThreaded_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
   let jres = alloc 0 in
   (try jres := (
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    (if ((jm_contains_1__hO (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface) = 0) then (
-      jdrop (jm_add_1__hO (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
+    (if ((jm_contains_1__hO__xEventListenerInterface (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface) = 0) then (
+      jdrop (jm_add_1__hO__xEventListenerInterface (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -175,14 +175,14 @@ and j_BasicEventHandler__m_addListenerSingleThreaded_1__pO (this:int) (p_eventLi
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicEventHandler__m_addListenerInterface_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
   let jres = alloc 0 in
   (try jres := (
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    (if ((jm_contains_1__hO (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface) = 0) then (
-      jdrop (jm_add_1__hO (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
+    (if ((jm_contains_1__hO__xEventListenerInterface (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface) = 0) then (
+      jdrop (jm_add_1__hO__xEventListenerInterface (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -190,27 +190,27 @@ and j_BasicEventHandler__m_addListenerInterface_1__pO (this:int) (p_eventListene
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicEventHandler__m_removeListenerSingleThreaded_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (jm_remove_1__hO (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
+    jdrop (jm_remove_1__hO__xEventListenerInterface (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_BasicEventHandler__m_removeListener_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (jm_remove_1__hO (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
+    jdrop (jm_remove_1__hO__xEventListenerInterface (j_BasicEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_BasicEventHandler__m_fireEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -228,7 +228,7 @@ and j_BasicEventHandler__m_fireEvent_1__pO (this:int) (p_eventObject:int) : ML i
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_process_2__hOO !this !l_eventObject !l_eventListenerInterface);
+                    jdrop (jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface !this !l_eventObject !l_eventListenerInterface);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -260,13 +260,13 @@ and j_BasicEventHandler__m_fireEvent_1__pO (this:int) (p_eventObject:int) : ML i
     ) else (
       0
     )
-and j_BasicEventHandler__m_process_2__pOO (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
+and j_BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface (this:int) (p_eventObject:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventObject = alloc !p_eventObject in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (jm_onEvent_1__hO !l_eventListenerInterface !l_eventObject);
+    jdrop (jm_onEvent_1__hO__xAllBinaryEventObject !l_eventListenerInterface !l_eventObject);
     if (!jexc <> 0) then (
       0
     ) else (

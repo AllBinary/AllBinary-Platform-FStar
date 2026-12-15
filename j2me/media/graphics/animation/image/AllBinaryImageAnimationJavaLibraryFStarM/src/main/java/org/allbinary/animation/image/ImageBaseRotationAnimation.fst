@@ -67,7 +67,7 @@ and j_ImageBaseRotationAnimation__new_4 (p_image:int) (p_angleInfo:int) (p_total
 and j_ImageBaseRotationAnimation__m_getAnimationSize_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getSize_0 !this)
-and j_ImageBaseRotationAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_ImageBaseRotationAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in
@@ -75,7 +75,7 @@ and j_ImageBaseRotationAnimation__m_setSequence_1__pA (this:int) (p_sequence:int
 and j_ImageBaseRotationAnimation__m_getSequence_0 (this:int) : ML int =
   let this = alloc this in
     (j_PrimitiveIntUtil__s_getArrayInstance_0 ())
-and j_ImageBaseRotationAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in

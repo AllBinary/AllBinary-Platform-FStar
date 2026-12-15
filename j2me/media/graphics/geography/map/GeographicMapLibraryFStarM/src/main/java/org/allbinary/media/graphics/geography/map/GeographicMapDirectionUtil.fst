@@ -74,7 +74,7 @@ and j_GeographicMapDirectionUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO (this:int) (p_fromGeographicMapCellPosition:int) (p_toGeographicMapCellPosition:int) : ML int =
+and j_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this:int) (p_fromGeographicMapCellPosition:int) (p_toGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_fromGeographicMapCellPosition = alloc p_fromGeographicMapCellPosition in
   let p_toGeographicMapCellPosition = alloc p_toGeographicMapCellPosition in
@@ -136,7 +136,7 @@ and j_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPo
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO (this:int) (p_fromGeographicMapCellPosition:int) (p_toGeographicMapCellPosition:int) : ML int =
+and j_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this:int) (p_fromGeographicMapCellPosition:int) (p_toGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_fromGeographicMapCellPosition = alloc p_fromGeographicMapCellPosition in
   let p_toGeographicMapCellPosition = alloc p_toGeographicMapCellPosition in
@@ -218,7 +218,7 @@ and j_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentC
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO (this:int) (p_fromGeographicMapCellPosition:int) (p_toGeographicMapCellPosition:int) : ML int =
+and j_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this:int) (p_fromGeographicMapCellPosition:int) (p_toGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_fromGeographicMapCellPosition = alloc p_fromGeographicMapCellPosition in
   let p_toGeographicMapCellPosition = alloc p_toGeographicMapCellPosition in
@@ -260,7 +260,7 @@ and j_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2
                       if (!jexc <> 0) then (
                         0
                       ) else (
-                        let l_string = alloc (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS !l_stringMaker (j_CellPosition__s_toStringCellPosition_1__hO !l_fromGeographicMapCellPosition)) (jr_str " == ")) (j_CellPosition__s_toStringCellPosition_1__hO !l_toGeographicMapCellPosition))) in
+                        let l_string = alloc (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS !l_stringMaker (j_CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition !l_fromGeographicMapCellPosition)) (jr_str " == ")) (j_CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition !l_toGeographicMapCellPosition))) in
                         if (!jexc <> 0) then (
                           0
                         ) else (
@@ -286,7 +286,7 @@ and j_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2
         )
       )
     )
-and j_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO (this:int) (p_fromGeographicMapCellPosition:int) (p_toGeographicMapCellPosition:int) : ML int =
+and j_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition (this:int) (p_fromGeographicMapCellPosition:int) (p_toGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_fromGeographicMapCellPosition = alloc p_fromGeographicMapCellPosition in
   let p_toGeographicMapCellPosition = alloc p_toGeographicMapCellPosition in
@@ -362,7 +362,7 @@ and j_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosit
                   if (!jexc <> 0) then (
                     0
                   ) else (
-                    jdrop (jm_append_1__hS !l_stringBuffer (j_CellPosition__s_toStringCellPosition_1__hO !l_fromGeographicMapCellPosition));
+                    jdrop (jm_append_1__hS !l_stringBuffer (j_CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition !l_fromGeographicMapCellPosition));
                     if (!jexc <> 0) then (
                       0
                     ) else (
@@ -370,7 +370,7 @@ and j_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosit
                       if (!jexc <> 0) then (
                         0
                       ) else (
-                        jdrop (jm_append_1__hS !l_stringBuffer (j_CellPosition__s_toStringCellPosition_1__hO !l_toGeographicMapCellPosition));
+                        jdrop (jm_append_1__hS !l_stringBuffer (j_CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition !l_toGeographicMapCellPosition));
                         if (!jexc <> 0) then (
                           0
                         ) else (

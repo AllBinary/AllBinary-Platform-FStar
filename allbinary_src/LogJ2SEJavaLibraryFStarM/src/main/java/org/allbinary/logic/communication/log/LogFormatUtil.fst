@@ -124,7 +124,7 @@ and j_LogFormatUtil__new_0 () : ML int =
     ) else (
       !this
     )
-and j_LogFormatUtil__m_get_4__pSSSO (this:int) (p_className:int) (p_functionName:int) (p_specialMessage:int) (p_exception:int) : ML int =
+and j_LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any (this:int) (p_className:int) (p_functionName:int) (p_specialMessage:int) (p_exception:int) : ML int =
   let this = alloc this in
   let p_className = alloc p_className in
   let p_functionName = alloc p_functionName in
@@ -138,7 +138,7 @@ and j_LogFormatUtil__m_get_4__pSSSO (this:int) (p_className:int) (p_functionName
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_append_1 !l_stringBuffer (jr_strOf (jm_getO_1__hO !this !l_exception)));
+      jdrop (jm_append_1 !l_stringBuffer (jr_strOf (jm_getO_1__hO__xAny !this !l_exception)));
       if (!jexc <> 0) then (
         0
       ) else (
@@ -231,7 +231,7 @@ and j_LogFormatUtil__m_getF_2__pSS (this:int) (p_className:int) (p_functionName:
         )
       )
     )
-and j_LogFormatUtil__m_getO_1__pO (this:int) (p_exception:int) : ML int =
+and j_LogFormatUtil__m_getO_1__pO__xAny (this:int) (p_exception:int) : ML int =
   let this = alloc this in
   let p_exception = alloc p_exception in
   let jres = alloc 0 in
@@ -259,7 +259,7 @@ and j_LogFormatUtil__m_getO_1__pO (this:int) (p_exception:int) : ML int =
                 0
               ) else (
                 (if (!l_exception <> (jgetf_NULL_OBJECT (j_LogFormatUtil__uget_nullUtil !this))) then (
-                  jdrop (jm_append_1__hS !l_stringBuffer (jm_getStackTrace_1__hO (j_LogFormatUtil__uget_exceptionUtil !this) !l_exception));
+                  jdrop (jm_append_1__hS !l_stringBuffer (jm_getStackTrace_1__hO__xThrowable (j_LogFormatUtil__uget_exceptionUtil !this) !l_exception));
                   (if (!jexc <> 0) then (
                     (jres := 0; raise JRet)
                   ))

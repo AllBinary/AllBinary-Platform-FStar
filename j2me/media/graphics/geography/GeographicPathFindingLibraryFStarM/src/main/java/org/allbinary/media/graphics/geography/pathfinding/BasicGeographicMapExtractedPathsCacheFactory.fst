@@ -68,7 +68,7 @@ and j_BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII (this:int) (p_
                 (if not (!l_index >= (j_BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths !this)) then (
                   raise JBreak
                 ));
-                jdrop (jm_add_1__hO (j_BasicGeographicMapExtractedPathsCacheFactory__uget_list !this) (j_BasicArrayListS__new_1 !l_maxPaths));
+                jdrop (jm_add_1__hO__xBasicArrayListS (j_BasicGeographicMapExtractedPathsCacheFactory__uget_list !this) (j_BasicArrayListS__new_1 !l_maxPaths));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -94,7 +94,7 @@ and j_BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0 (this:int) : ML
     ) else (
       (j_BasicArrayListS__new_1 (j_BasicGeographicMapExtractedPathsCacheFactory__uget_maxPaths !this))
     )
-and j_BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO (this:int) (p_list:int) : ML int =
+and j_BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -112,7 +112,7 @@ and j_BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO (this:int) (
               (if not (!l_index >= 0) then (
                 raise JBreak
               ));
-              jdrop (jm_release_1__hO (j_BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0 ()) (jm_get_1__hI !l_list !l_index));
+              jdrop (jm_release_1__hO__xBasicArrayList (j_BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0 ()) (jm_get_1__hI !l_list !l_index));
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -129,7 +129,7 @@ and j_BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO (this:int) (
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_add_1__hO (j_BasicGeographicMapExtractedPathsCacheFactory__uget_list !this) !l_list);
+        jdrop (jm_add_1__hO__xBasicArrayList (j_BasicGeographicMapExtractedPathsCacheFactory__uget_list !this) !l_list);
         if (!jexc <> 0) then (
           0
         ) else (

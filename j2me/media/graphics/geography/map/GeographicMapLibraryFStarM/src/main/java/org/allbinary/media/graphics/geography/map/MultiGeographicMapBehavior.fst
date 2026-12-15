@@ -44,7 +44,7 @@ and j_MultiGeographicMapBehavior__new_0 () : ML int =
     ) else (
       !this
     )
-and j_MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_geographicMapCellPosition:int) : ML int =
+and j_MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_geographicMapCellTypeArray = alloc p_geographicMapCellTypeArray in
@@ -65,7 +65,7 @@ and j_MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO (this:int) (p_geograph
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
-              l_cellType := (jm_getCellTypeAt_1__hO (jr_aget !l_geographicMapInterfaceArray !l_index) !l_geographicMapCellPosition);
+              l_cellType := (jm_getCellTypeAt_1__hO__xGeographicMapCellPosition (jr_aget !l_geographicMapInterfaceArray !l_index) !l_geographicMapCellPosition);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));

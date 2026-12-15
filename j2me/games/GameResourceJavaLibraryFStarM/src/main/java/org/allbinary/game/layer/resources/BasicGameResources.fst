@@ -71,7 +71,7 @@ and j_BasicGameResources__new_0 () : ML int =
     ) else (
       !this
     )
-and j_BasicGameResources__m_init_2__pSA (this:int) (p_ROOT:int) (p_SIZE:int) : ML int =
+and j_BasicGameResources__m_init_2__pSA__xString_StringA (this:int) (p_ROOT:int) (p_SIZE:int) : ML int =
   let this = alloc this in
   let p_ROOT = alloc p_ROOT in
   let p_SIZE = alloc p_SIZE in

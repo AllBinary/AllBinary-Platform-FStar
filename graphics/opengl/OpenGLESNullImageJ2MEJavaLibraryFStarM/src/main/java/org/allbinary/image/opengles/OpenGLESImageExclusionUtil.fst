@@ -63,7 +63,7 @@ and j_OpenGLESImageExclusionUtil__new_0 () : ML int =
 and j_OpenGLESImageExclusionUtil__s_getInstance_0 () : ML int =
     jdrop (j_OpenGLESImageExclusionUtil__clinit ());
     (j_OpenGLESImageExclusionUtil__sget_instance ())
-and j_OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO (this:int) (p_image:int) : ML int =
+and j_OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage (this:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
     let l_image = alloc !p_image in

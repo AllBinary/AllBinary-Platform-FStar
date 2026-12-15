@@ -60,7 +60,7 @@ and j_LockedUtil__s_getInstance_0 () : ML int =
 and j_LockedUtil__m_isLocked_0 (this:int) : ML int =
   let this = alloc this in
     1
-and j_LockedUtil__m_isLockedFeature_1__pO (this:int) (p_lockableFeatrue:int) : ML int =
+and j_LockedUtil__m_isLockedFeature_1__pO__xLockableFeature (this:int) (p_lockableFeatrue:int) : ML int =
   let this = alloc this in
   let p_lockableFeatrue = alloc p_lockableFeatrue in
     let l_lockableFeatrue = alloc !p_lockableFeatrue in

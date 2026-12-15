@@ -64,15 +64,15 @@ and j_DemoCanvasBasicStartInputProcessor__m_processInputList_0 (this:int) : ML i
         let l_gameKeyEvent = alloc 0 in
         (
           let l_index = alloc 0 in
-          let jfirst_N76742 = alloc true in
+          let jfirst_N76820 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N76742 then (
+                  (if not !jfirst_N76820 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N76742 := false;
+                  jfirst_N76820 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -80,7 +80,7 @@ and j_DemoCanvasBasicStartInputProcessor__m_processInputList_0 (this:int) : ML i
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_putF_3__hSOS (j_DemoCanvasBasicStartInputProcessor__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Start GameKey: ")) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_gameKeyEvent))) !this (jgetf_PROCESS_INPUT (j_GameInputStrings__s_getInstance_0 ())));
+                  jdrop (jm_putF_3__hSOS (j_DemoCanvasBasicStartInputProcessor__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jr_str "Start GameKey: ")) (jm_toString_1__hO__xGameKeyEvent (j_StringUtil__s_getInstance_0 ()) !l_gameKeyEvent))) !this (jgetf_PROCESS_INPUT (j_GameInputStrings__s_getInstance_0 ())));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))

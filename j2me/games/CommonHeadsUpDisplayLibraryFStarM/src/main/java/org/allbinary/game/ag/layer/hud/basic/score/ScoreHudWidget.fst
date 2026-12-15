@@ -70,7 +70,7 @@ and j_ScoreHudWidget__new_5 (p_maxscore:int) (p_location:int) (p_direction:int) 
     ) else (
       !this
     )
-and j_ScoreHudWidget__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -82,7 +82,7 @@ and j_ScoreHudWidget__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (j_NumberStringHud__m_updateMeasurement_1__hO !this !l_graphics);
+        jdrop (j_NumberStringHud__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (

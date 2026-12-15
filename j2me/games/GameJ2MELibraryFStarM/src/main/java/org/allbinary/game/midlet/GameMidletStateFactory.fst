@@ -58,11 +58,11 @@ and j_GameMidletStateFactory__s_getInstance_0 () : ML int =
 and j_GameMidletStateFactory__m_getCurrentGameState_0 (this:int) : ML int =
   let this = alloc this in
     (j_GameMidletStateFactory__uget_currentGameState !this)
-and j_GameMidletStateFactory__m_setCurrentGameState_1__pO (this:int) (p_currentGameState:int) : ML int =
+and j_GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState (this:int) (p_currentGameState:int) : ML int =
   let this = alloc this in
   let p_currentGameState = alloc p_currentGameState in
     let l_currentGameState = alloc !p_currentGameState in
-    jdrop (jm_putF_3__hSOS (j_GameMidletStateFactory__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_CURRENT (j_CommonLabels__s_getInstance_0 ()))) (jr_str " GameState: ")) (jm_toString_1__hO (j_StringUtil__s_getInstance_0 ()) !l_currentGameState))) !this (jr_str "setCurrentGameState"));
+    jdrop (jm_putF_3__hSOS (j_GameMidletStateFactory__uget_logUtil !this) (jm_toString_0 (jm_append_1__hS (jm_append_1__hS (jm_append_1__hS (j_StringMaker__new_0 ()) (jgetf_CURRENT (j_CommonLabels__s_getInstance_0 ()))) (jr_str " GameState: ")) (jm_toString_1__hO__xGameState (j_StringUtil__s_getInstance_0 ()) !l_currentGameState))) !this (jr_str "setCurrentGameState"));
     if (!jexc <> 0) then (
       0
     ) else (

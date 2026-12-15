@@ -315,11 +315,11 @@ and j_RTSLayer__new_16 (p_remoteInfo:int) (p_groupInterface:int) (p_rootName:int
     ) else (
       !this
     )
-and j_RTSLayer__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGameLayerManager:int) : ML int =
+and j_RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager (this:int) (p_allBinaryGameLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryGameLayerManager = alloc p_allBinaryGameLayerManager in
     let l_allBinaryGameLayerManager = alloc !p_allBinaryGameLayerManager in
-    jdrop (j_MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO !this !l_allBinaryGameLayerManager);
+    jdrop (j_MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager !this !l_allBinaryGameLayerManager);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -336,11 +336,11 @@ and j_RTSLayer__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGame
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_setTiledLayer_1__hO !l_viewPosition2 !l_tiledLayer);
+            jdrop (jm_setTiledLayer_1__hO__xAllBinaryTiledLayer !l_viewPosition2 !l_tiledLayer);
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_updateWaypointBehavior_1__hO !this !l_geographicMapInterface);
+              jdrop (jm_updateWaypointBehavior_1__hO__xBasicGeographicMap !this !l_geographicMapInterface);
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -351,21 +351,21 @@ and j_RTSLayer__m_setAllBinaryGameLayerManager_1__pO (this:int) (p_allBinaryGame
         )
       )
     )
-and j_RTSLayer__m_updateWaypointBehavior_1__pO (this:int) (p_geographicMapInterface:int) : ML int =
+and j_RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap (this:int) (p_geographicMapInterface:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
     let l_geographicMapInterface = alloc !p_geographicMapInterface in
-    jdrop (jm_update_1__hO (j_RTSLayer__uget_geographicMapCellPositionAreaBase !this) !l_geographicMapInterface);
+    jdrop (jm_update_1__hO__xBasicGeographicMap (j_RTSLayer__uget_geographicMapCellPositionAreaBase !this) !l_geographicMapInterface);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_RTSLayer__m_construct_1__pO (this:int) (p_rtsPlayerLayerInterface:int) : ML int =
+and j_RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface (this:int) (p_rtsPlayerLayerInterface:int) : ML int =
   let this = alloc this in
   let p_rtsPlayerLayerInterface = alloc p_rtsPlayerLayerInterface in
     let l_rtsPlayerLayerInterface = alloc !p_rtsPlayerLayerInterface in
-    jdrop (jm_addListener_1__hO (j_ViewPositionEventHandler__s_getInstance_0 ()) !this);
+    jdrop (jm_addListener_1__hO__xAllBinaryLayer (j_ViewPositionEventHandler__s_getInstance_0 ()) !this);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -421,13 +421,13 @@ and j_RTSLayer__m_initInputProcessors_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_RTSLayer__m_processBuiltTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
     let l_allBinaryLayerManager = alloc !p_allBinaryLayerManager in
     jdrop (j_RTSLayer__uset_animationInterface !this (j_RTSLayer__uget_indexedButShouldBeRotationAnimationInterface !this));
     0
-and j_RTSLayer__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : ML int =
+and j_RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager (this:int) (p_allBinaryLayerManager:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let jres = alloc 0 in
@@ -438,7 +438,7 @@ and j_RTSLayer__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : M
         if true then (
           (
             (if (jm_isCompleted_0 !this <> 0) then (
-              jdrop (jm_processBuiltTick_1__hO !this !l_allBinaryLayerManager);
+              jdrop (jm_processBuiltTick_1__hO__xAllBinaryLayerManager !this !l_allBinaryLayerManager);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -469,7 +469,7 @@ and j_RTSLayer__m_processTick_1__pO (this:int) (p_allBinaryLayerManager:int) : M
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_RTSLayer__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
+and j_RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager (this:int) (p_layerManager:int) : ML int =
   let this = alloc this in
   let p_layerManager = alloc p_layerManager in
     let l_layerManager = alloc !p_layerManager in
@@ -477,21 +477,21 @@ and j_RTSLayer__m_processInput_1__pO (this:int) (p_layerManager:int) : ML int =
 and j_RTSLayer__m_reload_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_RTSLayer__m_onMovement_1__pO (this:int) (p_trackingEvent:int) : ML int =
+and j_RTSLayer__m_onMovement_1__pO__xTrackingEvent (this:int) (p_trackingEvent:int) : ML int =
   let this = alloc this in
   let p_trackingEvent = alloc p_trackingEvent in
     let l_trackingEvent = alloc !p_trackingEvent in
     0
-and j_RTSLayer__m_onMovementFound_1__pO (this:int) (p_trackingEvent:int) : ML int =
+and j_RTSLayer__m_onMovementFound_1__pO__xTrackingEvent (this:int) (p_trackingEvent:int) : ML int =
   let this = alloc this in
   let p_trackingEvent = alloc p_trackingEvent in
     let l_trackingEvent = alloc !p_trackingEvent in
     0
-and j_RTSLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_RTSLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_MultiPlayerGameLayer__m_paintFirst_1__hO !this !l_graphics);
+    jdrop (j_MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -507,7 +507,7 @@ and j_RTSLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_paintXY_3__hOII (jm_getAnimationInterface_0 !this) !l_graphics !l_viewX !l_viewY);
+            jdrop (jm_paintXY_3__hOII__xGraphics_int_int (jm_getAnimationInterface_0 !this) !l_graphics !l_viewX !l_viewY);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -612,17 +612,17 @@ and j_RTSLayer__m_getVerticleBuildAnimationInterface_0 (this:int) : ML int =
 and j_RTSLayer__m_getAnimationInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_RTSLayer__uget_animationInterface !this)
-and j_RTSLayer__m_setAnimationInterface_1__pO (this:int) (p_animationInterface:int) : ML int =
+and j_RTSLayer__m_setAnimationInterface_1__pO__xAnimation (this:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_animationInterface = alloc p_animationInterface in
     let l_animationInterface = alloc !p_animationInterface in
     jdrop (j_RTSLayer__uset_animationInterface !this !l_animationInterface);
     0
-and j_RTSLayer__m_setTarget_1__pO (this:int) (p_targetGameLayer:int) : ML int =
+and j_RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface (this:int) (p_targetGameLayer:int) : ML int =
   let this = alloc this in
   let p_targetGameLayer = alloc p_targetGameLayer in
     let l_targetGameLayer = alloc !p_targetGameLayer in
-    let l_anotherTargetDistance = alloc (jm_getDistance_2__hOO (j_RTSLayer__uget_layerDistanceUtil !this) !this !l_targetGameLayer) in
+    let l_anotherTargetDistance = alloc (jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer (j_RTSLayer__uget_layerDistanceUtil !this) !this !l_targetGameLayer) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -630,7 +630,7 @@ and j_RTSLayer__m_setTarget_1__pO (this:int) (p_targetGameLayer:int) : ML int =
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setTargetWithDistance_2__hOI !l_waypointBehaviorBase !l_targetGameLayer !l_anotherTargetDistance);
+        jdrop (jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int !l_waypointBehaviorBase !l_targetGameLayer !l_anotherTargetDistance);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -666,7 +666,7 @@ and j_RTSLayer__m_setMaxLevel_1__pI (this:int) (p_maxLevel:int) : ML int =
 and j_RTSLayer__m_getHealthInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_RTSLayer__uget_healthInterface !this)
-and j_RTSLayer__m_setHealthInterface_1__pO (this:int) (p_healthInterface:int) : ML int =
+and j_RTSLayer__m_setHealthInterface_1__pO__xHealth (this:int) (p_healthInterface:int) : ML int =
   let this = alloc this in
   let p_healthInterface = alloc p_healthInterface in
     let l_healthInterface = alloc !p_healthInterface in
@@ -707,7 +707,7 @@ and j_RTSLayer__m_getGeographicMapCellPositionArea_0 (this:int) : ML int =
 and j_RTSLayer__m_shouldHandleStartSameAsEnd_0 (this:int) : ML int =
   let this = alloc this in
     1
-and j_RTSLayer__m_handleCost_1__pO (this:int) (p_ownerLayer:int) : ML int =
+and j_RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface (this:int) (p_ownerLayer:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
     let l_ownerLayer = alloc !p_ownerLayer in
@@ -754,7 +754,7 @@ and j_RTSLayer__m_getCaptionAnimationHelper_0 (this:int) : ML int =
 and j_RTSLayer__m_isShowMoreCaptionStates_0 (this:int) : ML int =
   let this = alloc this in
     (j_RTSLayer__uget_showMoreCaptionStates !this)
-and j_RTSLayer__m_init_2__pOO (this:int) (p_geographicMapCellHistory:int) (p_geographicMapCellPositionBasicArrayList:int) : ML int =
+and j_RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList (this:int) (p_geographicMapCellHistory:int) (p_geographicMapCellPositionBasicArrayList:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellHistory = alloc p_geographicMapCellHistory in
   let p_geographicMapCellPositionBasicArrayList = alloc p_geographicMapCellPositionBasicArrayList in
@@ -777,7 +777,7 @@ and j_RTSLayer__m_getTopLeftGeographicMapCellPosition_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
@@ -787,12 +787,12 @@ and j_RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO (this:int) (p_geographicMapCel
     ) else (
       0
     )
-and j_RTSLayer__m_setClosestGeographicMapCellHistory_1__pO (this:int) (p_pathsList:int) : ML int =
+and j_RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList (this:int) (p_pathsList:int) : ML int =
   let this = alloc this in
   let p_pathsList = alloc p_pathsList in
     let l_pathsList = alloc !p_pathsList in
     0
-and j_RTSLayer__m_teleportTo_1__pO (this:int) (p_geographicMapCellPosition:int) : ML int =
+and j_RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition (this:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapCellPosition = alloc p_geographicMapCellPosition in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
@@ -833,7 +833,7 @@ and j_RTSLayer__m_getTrackingEvent_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_RTSLayer__m_buildingChase_2__pOO (this:int) (p_allbinaryLayer:int) (p_cellPosition:int) : ML int =
+and j_RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition (this:int) (p_allbinaryLayer:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayer = alloc p_allbinaryLayer in
   let p_cellPosition = alloc p_cellPosition in
@@ -880,7 +880,7 @@ and j_RTSLayer__m_setFrame_1__pI (this:int) (p_index:int) : ML int =
     ) else (
       0
     )
-and j_RTSLayer__m_setRotationAnimationInterface_1__pO (this:int) (p_rotationAnimationInterface:int) : ML int =
+and j_RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation (this:int) (p_rotationAnimationInterface:int) : ML int =
   let this = alloc this in
   let p_rotationAnimationInterface = alloc p_rotationAnimationInterface in
     let l_rotationAnimationInterface = alloc !p_rotationAnimationInterface in

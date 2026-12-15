@@ -45,7 +45,7 @@ and j_CollidableAlwaysPickupNeverCollideBehavior__new_0 () : ML int =
     ) else (
       !this
     )
-and j_CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in

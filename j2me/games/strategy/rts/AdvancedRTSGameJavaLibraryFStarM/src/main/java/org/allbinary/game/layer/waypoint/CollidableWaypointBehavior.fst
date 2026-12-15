@@ -48,28 +48,28 @@ and j_CollidableWaypointBehavior__new_1 (p_collidable:int) : ML int =
     ) else (
       !this
     )
-and j_CollidableWaypointBehavior__m_isCollision_2__pOO (this:int) (p_ownerLayer:int) (p_collisionLayer:int) : ML int =
+and j_CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this:int) (p_ownerLayer:int) (p_collisionLayer:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collisionLayer = alloc p_collisionLayer in
     let l_ownerLayer = alloc !p_ownerLayer in
     let l_collisionLayer = alloc !p_collisionLayer in
     0
-and j_CollidableWaypointBehavior__m_collide_2__pOO (this:int) (p_ownerLayer:int) (p_collisionLayer:int) : ML int =
+and j_CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer (this:int) (p_ownerLayer:int) (p_collisionLayer:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collisionLayer = alloc p_collisionLayer in
     let l_ownerLayer = alloc !p_ownerLayer in
     let l_collisionLayer = alloc !p_collisionLayer in
     0
-and j_CollidableWaypointBehavior__m_isCollisionInterface_2__pOO (this:int) (p_ownerLayer:int) (p_collidableInterface:int) : ML int =
+and j_CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this:int) (p_ownerLayer:int) (p_collidableInterface:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collidableInterface = alloc p_collidableInterface in
     let l_ownerLayer = alloc !p_ownerLayer in
     let l_collidableInterface = alloc !p_collidableInterface in
     0
-and j_CollidableWaypointBehavior__m_collideInterface_2__pOO (this:int) (p_ownerLayer:int) (p_collidableInterface:int) : ML int =
+and j_CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface (this:int) (p_ownerLayer:int) (p_collidableInterface:int) : ML int =
   let this = alloc this in
   let p_ownerLayer = alloc p_ownerLayer in
   let p_collidableInterface = alloc p_collidableInterface in

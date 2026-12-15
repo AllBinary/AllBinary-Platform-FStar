@@ -53,7 +53,7 @@ and j_ImmutableBasicArrayList__new_2 (p_name:int) (p_size:int) : ML int =
     ) else (
       !this
     )
-and j_ImmutableBasicArrayList__m_add_1__pO (this:int) (p_e:int) : ML int =
+and j_ImmutableBasicArrayList__m_add_1__pO__xAny (this:int) (p_e:int) : ML int =
   let this = alloc this in
   let p_e = alloc p_e in
     let l_e = alloc !p_e in
@@ -63,7 +63,7 @@ and j_ImmutableBasicArrayList__m_add_1__pO (this:int) (p_e:int) : ML int =
     ) else (
       1
     )
-and j_ImmutableBasicArrayList__m_addAt_2__pIO (this:int) (p_index:int) (p_element:int) : ML int =
+and j_ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any (this:int) (p_index:int) (p_element:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_element = alloc p_element in

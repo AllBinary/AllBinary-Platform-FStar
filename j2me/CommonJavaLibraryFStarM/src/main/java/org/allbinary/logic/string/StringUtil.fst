@@ -137,7 +137,7 @@ and j_StringUtil__m_count_2__pSC (this:int) (p_string:int) (p_aChar:int) : ML in
         !l_count
       )
     )
-and j_StringUtil__m_toString_1__pO (this:int) (p_anyType:int) : ML int =
+and j_StringUtil__m_toString_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in

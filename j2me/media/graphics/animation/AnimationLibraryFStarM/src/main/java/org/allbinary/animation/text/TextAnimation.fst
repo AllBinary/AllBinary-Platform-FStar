@@ -92,7 +92,7 @@ and j_TextAnimation__new_2 (p_text:int) (p_animationBehavior:int) : ML int =
     ) else (
       !this
     )
-and j_TextAnimation__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_TextAnimation__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -131,7 +131,7 @@ and j_TextAnimation__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML 
 and j_TextAnimation__m_nextFrame_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_TextAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_TextAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -139,18 +139,18 @@ and j_TextAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_
     let l_graphics = alloc !p_graphics in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_process_1__hO (j_TextAnimation__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_TextAnimation__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintXYNoUpdate_3__hOII !this !l_graphics !l_x !l_y);
+      jdrop (jm_paintXYNoUpdate_3__hOII__xGraphics_int_int !this !l_graphics !l_x !l_y);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_TextAnimation__m_paintXYNoUpdate_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -193,7 +193,7 @@ and j_TextAnimation__m_paintXYNoUpdate_3__pOII (this:int) (p_graphics:int) (p_x:
         0
       )
     )
-and j_TextAnimation__m_setTextWithOnMeasure_2__pSO (this:int) (p_text:int) (p_textChangeListener:int) : ML int =
+and j_TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener (this:int) (p_text:int) (p_textChangeListener:int) : ML int =
   let this = alloc this in
   let p_text = alloc p_text in
   let p_textChangeListener = alloc p_textChangeListener in

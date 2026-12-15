@@ -68,7 +68,7 @@ and j_CompositeGroup__m_clear_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_CompositeGroup__m_add_1__pO (this:int) (p_groupInterface:int) : ML int =
+and j_CompositeGroup__m_add_1__pO__xGroup (this:int) (p_groupInterface:int) : ML int =
   let this = alloc this in
   let p_groupInterface = alloc p_groupInterface in
     let l_groupInterface = alloc !p_groupInterface in
@@ -104,7 +104,7 @@ and j_CompositeGroup__m_add_1__pO (this:int) (p_groupInterface:int) : ML int =
                   if (!jexc <> 0) then (
                     0
                   ) else (
-                    jdrop (jm_add_1__hO (j_CompositeGroup__uget_list !this) !l_groupInterface);
+                    jdrop (jm_add_1__hO__xGroup (j_CompositeGroup__uget_list !this) !l_groupInterface);
                     if (!jexc <> 0) then (
                       0
                     ) else (
@@ -118,11 +118,11 @@ and j_CompositeGroup__m_add_1__pO (this:int) (p_groupInterface:int) : ML int =
         )
       )
     )
-and j_CompositeGroup__m_isInGroup_1__pO (this:int) (p_groupInterface:int) : ML int =
+and j_CompositeGroup__m_isInGroup_1__pO__xGroup (this:int) (p_groupInterface:int) : ML int =
   let this = alloc this in
   let p_groupInterface = alloc p_groupInterface in
     let l_groupInterface = alloc !p_groupInterface in
-    if (jm_contains_1__hO (j_CompositeGroup__uget_list !this) !l_groupInterface <> 0) then (
+    if (jm_contains_1__hO__xGroup (j_CompositeGroup__uget_list !this) !l_groupInterface <> 0) then (
       1
     ) else (
       0

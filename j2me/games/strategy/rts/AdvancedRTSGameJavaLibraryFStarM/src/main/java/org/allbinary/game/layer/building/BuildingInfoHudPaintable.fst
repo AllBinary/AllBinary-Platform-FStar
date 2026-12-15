@@ -148,7 +148,7 @@ and j_BuildingInfoHudPaintable__new_0 () : ML int =
     ) else (
       !this
     )
-and j_BuildingInfoHudPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -160,7 +160,7 @@ and j_BuildingInfoHudPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setX_1__hU (j_BuildingInfoHudPaintable__uget_maxHealthHud !this) (ji (jw ((j_BuildingInfoHudPaintable__uget_textX !this) + (j_MyFontProcessor__s_defaultStringWidth_2__hOI !l_font !l_totalLength)))));
+        jdrop (jm_setX_1__hU (j_BuildingInfoHudPaintable__uget_maxHealthHud !this) (ji (jw ((j_BuildingInfoHudPaintable__uget_textX !this) + (j_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int !l_font !l_totalLength)))));
         if (!jexc <> 0) then (
           0
         ) else (
@@ -173,27 +173,27 @@ and j_BuildingInfoHudPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics
         )
       )
     )
-and j_BuildingInfoHudPaintable__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
-    jdrop (j_SelectionHudPaintable__m_setBasicColorP_1__hO !this !l_basicColor);
+    jdrop (j_SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_setBasicColorP_1__hO (j_BuildingInfoHudPaintable__uget_productivityHud !this) !l_basicColor);
+      jdrop (jm_setBasicColorP_1__hO__xBasicColor (j_BuildingInfoHudPaintable__uget_productivityHud !this) !l_basicColor);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setBasicColorP_1__hO (j_BuildingInfoHudPaintable__uget_efficiencyHud !this) !l_basicColor);
+        jdrop (jm_setBasicColorP_1__hO__xBasicColor (j_BuildingInfoHudPaintable__uget_efficiencyHud !this) !l_basicColor);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_setBasicColorP_1__hO (j_BuildingInfoHudPaintable__uget_healthHud !this) !l_basicColor);
+          jdrop (jm_setBasicColorP_1__hO__xBasicColor (j_BuildingInfoHudPaintable__uget_healthHud !this) !l_basicColor);
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_setBasicColorP_1__hO (j_BuildingInfoHudPaintable__uget_maxHealthHud !this) !l_basicColor);
+            jdrop (jm_setBasicColorP_1__hO__xBasicColor (j_BuildingInfoHudPaintable__uget_maxHealthHud !this) !l_basicColor);
             if (!jexc <> 0) then (
               0
             ) else (
@@ -203,31 +203,31 @@ and j_BuildingInfoHudPaintable__m_setBasicColorP_1__pO (this:int) (p_basicColor:
         )
       )
     )
-and j_BuildingInfoHudPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_BuildingInfoHudPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_SelectionHudPaintable__m_paint_1__hO !this !l_graphics);
+    jdrop (j_SelectionHudPaintable__m_paint_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_process_1__hO (j_BuildingInfoHudPaintable__uget_myFontProcessor !this) !l_graphics);
+      jdrop (jm_process_1__hO__xGraphics (j_BuildingInfoHudPaintable__uget_myFontProcessor !this) !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_paint_1__hO (j_BuildingInfoHudPaintable__uget_productivityHud !this) !l_graphics);
+        jdrop (jm_paint_1__hO__xGraphics (j_BuildingInfoHudPaintable__uget_productivityHud !this) !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_paint_1__hO (j_BuildingInfoHudPaintable__uget_efficiencyHud !this) !l_graphics);
+          jdrop (jm_paint_1__hO__xGraphics (j_BuildingInfoHudPaintable__uget_efficiencyHud !this) !l_graphics);
           if (!jexc <> 0) then (
             0
           ) else (
-            jdrop (jm_paint_1__hO (j_BuildingInfoHudPaintable__uget_healthHud !this) !l_graphics);
+            jdrop (jm_paint_1__hO__xGraphics (j_BuildingInfoHudPaintable__uget_healthHud !this) !l_graphics);
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_paint_1__hO (j_BuildingInfoHudPaintable__uget_maxHealthHud !this) !l_graphics);
+              jdrop (jm_paint_1__hO__xGraphics (j_BuildingInfoHudPaintable__uget_maxHealthHud !this) !l_graphics);
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -283,13 +283,13 @@ and j_BuildingInfoHudPaintable__m_updateSelectionInfo_0 (this:int) : ML int =
         )
       )
     )
-and j_BuildingInfoHudPaintable__m_setRtsLayer_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
     jdrop (j_BuildingInfoHudPaintable__uset_rtsLayer !this !l_rtsLayer);
     0
-// jclass BuildingNumberHud extends SelectionHudPaintable
+// jclass BuildingNumberHud extends NumberStringHud
 // jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 // jouter BuildingNumberHud BuildingInfoHudPaintable
 let j_BuildingNumberHud__sinit : ref int = alloc 0
@@ -298,13 +298,13 @@ and j_BuildingNumberHud__clinit () : ML int =
       0
     ) else (
       j_BuildingNumberHud__sinit := 1;
-      jdrop (j_SelectionHudPaintable__clinit ());
+      jdrop (j_NumberStringHud__clinit ());
       0
     )
 and j_BuildingNumberHud__initFields (this:int) : ML int =
   let this = alloc this in
     0
-and j_BuildingInfoHudPaintable__init_9 (this:int) (p_label:int) (p_maximum:int) (p_basicHudFactory:int) (p_basicColor:int) (p_baseTextX:int) (p_baseY:int) (p_row:int) (p_prefixLength:int) (p_positionBeforeMeasurement:int) : ML int =
+and j_BuildingNumberHud__init_9 (this:int) (p_label:int) (p_maximum:int) (p_basicHudFactory:int) (p_basicColor:int) (p_baseTextX:int) (p_baseY:int) (p_row:int) (p_prefixLength:int) (p_positionBeforeMeasurement:int) : ML int =
   let this = alloc this in
   let p_label = alloc p_label in
   let p_maximum = alloc p_maximum in
@@ -324,19 +324,19 @@ and j_BuildingInfoHudPaintable__init_9 (this:int) (p_label:int) (p_maximum:int) 
     let l_row = alloc !p_row in
     let l_prefixLength = alloc !p_prefixLength in
     let l_positionBeforeMeasurement = alloc !p_positionBeforeMeasurement in
-    jdrop (j_SelectionHudPaintable__init_6 !this !l_label !l_maximum (jgetf_ABSOLUTE !l_basicHudFactory) (jgetf_HORIZONTAL !l_basicHudFactory) 0 !l_basicColor);
+    jdrop (j_NumberStringHud__init_6 !this !l_label !l_maximum (jgetf_ABSOLUTE !l_basicHudFactory) (jgetf_HORIZONTAL !l_basicHudFactory) 0 !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BuildingInfoHudPaintable__initFields !this);
-      jdrop (j_BuildingInfoHudPaintable__uset_baseTextX !this !l_baseTextX);
-      jdrop (j_BuildingInfoHudPaintable__uset_baseY !this !l_baseY);
-      jdrop (j_BuildingInfoHudPaintable__uset_row !this !l_row);
-      jdrop (j_BuildingInfoHudPaintable__uset_prefixLength !this !l_prefixLength);
-      jdrop (j_BuildingInfoHudPaintable__uset_positionBeforeMeasurement !this !l_positionBeforeMeasurement);
+      jdrop (j_BuildingNumberHud__initFields !this);
+      jdrop (j_BuildingNumberHud__uset_baseTextX !this !l_baseTextX);
+      jdrop (j_BuildingNumberHud__uset_baseY !this !l_baseY);
+      jdrop (j_BuildingNumberHud__uset_row !this !l_row);
+      jdrop (j_BuildingNumberHud__uset_prefixLength !this !l_prefixLength);
+      jdrop (j_BuildingNumberHud__uset_positionBeforeMeasurement !this !l_positionBeforeMeasurement);
       0
     )
-and j_BuildingInfoHudPaintable__new_9 (p_label:int) (p_maximum:int) (p_basicHudFactory:int) (p_basicColor:int) (p_baseTextX:int) (p_baseY:int) (p_row:int) (p_prefixLength:int) (p_positionBeforeMeasurement:int) : ML int =
+and j_BuildingNumberHud__new_9 (p_label:int) (p_maximum:int) (p_basicHudFactory:int) (p_basicColor:int) (p_baseTextX:int) (p_baseY:int) (p_row:int) (p_prefixLength:int) (p_positionBeforeMeasurement:int) : ML int =
   let p_label = alloc p_label in
   let p_maximum = alloc p_maximum in
   let p_basicHudFactory = alloc p_basicHudFactory in
@@ -346,22 +346,22 @@ and j_BuildingInfoHudPaintable__new_9 (p_label:int) (p_maximum:int) (p_basicHudF
   let p_row = alloc p_row in
   let p_prefixLength = alloc p_prefixLength in
   let p_positionBeforeMeasurement = alloc p_positionBeforeMeasurement in
-    jdrop (j_BuildingInfoHudPaintable__clinit ());
-    let this = alloc (jnew jcid_BuildingInfoHudPaintable jsize_BuildingInfoHudPaintable) in
-    jdrop (j_BuildingInfoHudPaintable__init_9 !this !p_label !p_maximum !p_basicHudFactory !p_basicColor !p_baseTextX !p_baseY !p_row !p_prefixLength !p_positionBeforeMeasurement);
+    jdrop (j_BuildingNumberHud__clinit ());
+    let this = alloc (jnew jcid_BuildingNumberHud jsize_BuildingNumberHud) in
+    jdrop (j_BuildingNumberHud__init_9 !this !p_label !p_maximum !p_basicHudFactory !p_basicColor !p_baseTextX !p_baseY !p_row !p_prefixLength !p_positionBeforeMeasurement);
     if (!jexc <> 0) then (
       0
     ) else (
       !this
     )
-and j_BuildingInfoHudPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
   (try jres := (
     let l_graphics = alloc !p_graphics in
-    (if ((j_BuildingInfoHudPaintable__uget_positionBeforeMeasurement !this) = 0) then (
-      jdrop (j_SelectionHudPaintable__m_updateMeasurement_1__hO !this !l_graphics);
+    (if ((j_BuildingNumberHud__uget_positionBeforeMeasurement !this) = 0) then (
+      jdrop (j_NumberStringHud__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -370,16 +370,16 @@ and j_BuildingInfoHudPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_BuildingInfoHudPaintable__uset_updateMaxWidth !this (ji (jw ((j_BuildingInfoHudPaintable__uget_baseTextX !this) + (ji (jw ((j_BuildingInfoHudPaintable__uget_prefixLength !this) * (jm_getHeight_0 !l_font))))))));
+      jdrop (j_BuildingNumberHud__uset_updateMaxWidth !this (ji (jw ((j_BuildingNumberHud__uget_baseTextX !this) + (ji (jw ((j_BuildingNumberHud__uget_prefixLength !this) * (jm_getHeight_0 !l_font))))))));
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (j_BuildingInfoHudPaintable__uset_updateMaxHeight !this (ji (jw ((j_BuildingInfoHudPaintable__uget_baseY !this) + (ji (jw ((j_BuildingInfoHudPaintable__uget_row !this) * (jm_getHeight_0 !l_font))))))));
+        jdrop (j_BuildingNumberHud__uset_updateMaxHeight !this (ji (jw ((j_BuildingNumberHud__uget_baseY !this) + (ji (jw ((j_BuildingNumberHud__uget_row !this) * (jm_getHeight_0 !l_font))))))));
         if (!jexc <> 0) then (
           0
         ) else (
-          (if (j_BuildingInfoHudPaintable__uget_positionBeforeMeasurement !this <> 0) then (
-            jdrop (j_SelectionHudPaintable__m_updateMeasurement_1__hO !this !l_graphics);
+          (if (j_BuildingNumberHud__uget_positionBeforeMeasurement !this <> 0) then (
+            jdrop (j_NumberStringHud__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))

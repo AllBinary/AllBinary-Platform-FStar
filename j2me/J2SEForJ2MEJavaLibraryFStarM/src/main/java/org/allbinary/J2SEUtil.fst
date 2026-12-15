@@ -57,7 +57,7 @@ and j_J2SEUtil__new_0 () : ML int =
 and j_J2SEUtil__s_getInstance_0 () : ML int =
     jdrop (j_J2SEUtil__clinit ());
     (j_J2SEUtil__sget_instance ())
-and j_J2SEUtil__m_getHashMapAsArray_1__pO (this:int) (p_hashMap:int) : ML int =
+and j_J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap (this:int) (p_hashMap:int) : ML int =
   let this = alloc this in
   let p_hashMap = alloc p_hashMap in
     let l_hashMap = alloc !p_hashMap in
@@ -67,7 +67,7 @@ and j_J2SEUtil__m_getHashMapAsArray_1__pO (this:int) (p_hashMap:int) : ML int =
     ) else (
       !l_objectArray
     )
-and j_J2SEUtil__m_getMapAsArray_1__pO (this:int) (p_map:int) : ML int =
+and j_J2SEUtil__m_getMapAsArray_1__pO__xMap (this:int) (p_map:int) : ML int =
   let this = alloc this in
   let p_map = alloc p_map in
     let l_map = alloc !p_map in
@@ -77,7 +77,7 @@ and j_J2SEUtil__m_getMapAsArray_1__pO (this:int) (p_map:int) : ML int =
     ) else (
       !l_objectArray
     )
-and j_J2SEUtil__m_getSetAsArray_1__pO (this:int) (p_set:int) : ML int =
+and j_J2SEUtil__m_getSetAsArray_1__pO__xSet (this:int) (p_set:int) : ML int =
   let this = alloc this in
   let p_set = alloc p_set in
     let l_set = alloc !p_set in

@@ -61,7 +61,7 @@ and j_NullCanvas__m_getCommandStack_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_NullCanvas__m_isCommand_1__pO (this:int) (p_command:int) : ML int =
+and j_NullCanvas__m_isCommand_1__pO__xCommand (this:int) (p_command:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
     let l_command = alloc !p_command in
@@ -71,12 +71,12 @@ and j_NullCanvas__m_isCommand_1__pO (this:int) (p_command:int) : ML int =
     ) else (
       0
     )
-and j_NullCanvas__m_addCommand_1__pO (this:int) (p_command:int) : ML int =
+and j_NullCanvas__m_addCommand_1__pO__xCommand (this:int) (p_command:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
     let l_command = alloc !p_command in
     0
-and j_NullCanvas__m_removeCommand_1__pO (this:int) (p_command:int) : ML int =
+and j_NullCanvas__m_removeCommand_1__pO__xCommand (this:int) (p_command:int) : ML int =
   let this = alloc this in
   let p_command = alloc p_command in
     let l_command = alloc !p_command in
@@ -84,7 +84,7 @@ and j_NullCanvas__m_removeCommand_1__pO (this:int) (p_command:int) : ML int =
 and j_NullCanvas__m_removeAllCommands_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_NullCanvas__m_setCommandListener_1__pO (this:int) (p_l:int) : ML int =
+and j_NullCanvas__m_setCommandListener_1__pO__xCommandListener (this:int) (p_l:int) : ML int =
   let this = alloc this in
   let p_l = alloc p_l in
     let l_l = alloc !p_l in
@@ -117,7 +117,7 @@ and j_NullCanvas__m_unPause_0 (this:int) : ML int =
 and j_NullCanvas__m_process_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_NullCanvas__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_NullCanvas__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

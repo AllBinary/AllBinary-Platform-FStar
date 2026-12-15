@@ -172,7 +172,7 @@ and j_OpenGLCapabilities__m_isInitialized_0 (this:int) : ML int =
 and j_OpenGLCapabilities__m_requireInitialization_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_OpenGLCapabilities__m_initCapabilities_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let jres = alloc 0 in
@@ -337,7 +337,7 @@ and j_OpenGLCapabilities__m_initCapabilities_1__pO (this:int) (p_gl:int) : ML in
             ));
             (if (jm_isDefault_1__hU !l_features (jgetf_OPENGL_AUTO_SELECT !l_openGLFeatureFactory) <> 0) then (
               (if (j_OpenGLCapabilities__uget_vertexBufferObjectSupport !this <> 0) then (
-                jdrop (jm_setImageFactory_1__hO !l_openGLImageSpecificFactory (j_OpenGLESGL11VBOImageFactory__new_0 ()));
+                jdrop (jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory !l_openGLImageSpecificFactory (j_OpenGLESGL11VBOImageFactory__new_0 ()));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -358,7 +358,7 @@ and j_OpenGLCapabilities__m_initCapabilities_1__pO (this:int) (p_gl:int) : ML in
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_setImageFactory_1__hO !l_openGLImageSpecificFactory (j_OpenGLESGL10ImageFactory__new_0 ()));
+                jdrop (jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory !l_openGLImageSpecificFactory (j_OpenGLESGL10ImageFactory__new_0 ()));
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -376,7 +376,7 @@ and j_OpenGLCapabilities__m_initCapabilities_1__pO (this:int) (p_gl:int) : ML in
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
-              jdrop (jm_setImageFactory_1__hO !l_openGLImageSpecificFactory (j_OpenGLESGL10ImageFactory__new_0 ()));
+              jdrop (jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory !l_openGLImageSpecificFactory (j_OpenGLESGL10ImageFactory__new_0 ()));
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -385,7 +385,7 @@ and j_OpenGLCapabilities__m_initCapabilities_1__pO (this:int) (p_gl:int) : ML in
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_glGetIntegerv_3__hIAI !l_gl (j_GL10__sget_GL_MAX_TEXTURE_SIZE ()) !l_maxTextureSizeArray 0);
+            jdrop (jm_glGetIntegerv_3__hIAI__xint_intA_int !l_gl (j_GL10__sget_GL_MAX_TEXTURE_SIZE ()) !l_maxTextureSizeArray 0);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -419,7 +419,7 @@ and j_OpenGLCapabilities__m_initCapabilities_1__pO (this:int) (p_gl:int) : ML in
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLCapabilities__m_isExtension_1__pO (this:int) (p_gameFeature:int) : ML int =
+and j_OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature (this:int) (p_gameFeature:int) : ML int =
   let this = alloc this in
   let p_gameFeature = alloc p_gameFeature in
     let l_gameFeature = alloc !p_gameFeature in
@@ -610,7 +610,7 @@ and j_OpenGLCapabilities__m_toString_0 (this:int) : ML int =
                                                       (if (!jexc <> 0) then (
                                                         raise JBreak
                                                       ));
-                                                      let l_list = alloc (jm_getTokensFromString_2__hSO !l_tokenizer (j_OpenGLCapabilities__uget_glExtensions !this) (j_BasicArrayListD__new_0 ())) in
+                                                      let l_list = alloc (jm_getTokensFromString_2__hSO__xString_BasicArrayListD !l_tokenizer (j_OpenGLCapabilities__uget_glExtensions !this) (j_BasicArrayListD__new_0 ())) in
                                                       (if (!jexc <> 0) then (
                                                         raise JBreak
                                                       ));
@@ -620,15 +620,15 @@ and j_OpenGLCapabilities__m_toString_0 (this:int) : ML int =
                                                       ));
                                                       (
                                                         let l_index = alloc 0 in
-                                                        let jfirst_N79144 = alloc true in
+                                                        let jfirst_N80327 = alloc true in
                                                         (try (
                                                           let rec jloop2 () : ML unit =
                                                             if true then (
                                                               (
-                                                                (if not !jfirst_N79144 then (
+                                                                (if not !jfirst_N80327 then (
                                                                   l_index := (ji (jw (!l_index + 1)))
                                                                 ));
-                                                                jfirst_N79144 := false;
+                                                                jfirst_N80327 := false;
                                                                 (if not (!l_index < !l_size) then (
                                                                   raise JBreak
                                                                 ));

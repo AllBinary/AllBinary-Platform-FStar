@@ -63,7 +63,7 @@ and j_OpenGLESGraphicsCompositeFactory__new_0 () : ML int =
 and j_OpenGLESGraphicsCompositeFactory__s_getInstance_0 () : ML int =
     jdrop (j_OpenGLESGraphicsCompositeFactory__clinit ());
     (j_OpenGLESGraphicsCompositeFactory__sget_instance ())
-and j_OpenGLESGraphicsCompositeFactory__m_set_1__pO (this:int) (p_openGLESGraphicsFactory:int) : ML int =
+and j_OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory (this:int) (p_openGLESGraphicsFactory:int) : ML int =
   let this = alloc this in
   let p_openGLESGraphicsFactory = alloc p_openGLESGraphicsFactory in
     let l_openGLESGraphicsFactory = alloc !p_openGLESGraphicsFactory in

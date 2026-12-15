@@ -49,7 +49,7 @@ and j_FontDebugBase__new_0 () : ML int =
 and j_FontDebugBase__s_getInstance_0 () : ML int =
     jdrop (j_FontDebugBase__clinit ());
     (j_FontDebugBase__sget_instanceBase ())
-and j_FontDebugBase__m_debugMetrics_4__pODOO (this:int) (p_currentFont:int) (p_convertedTextSize:int) (p_displayMetrics:int) (p_stringBuffer:int) : ML int =
+and j_FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker (this:int) (p_currentFont:int) (p_convertedTextSize:int) (p_displayMetrics:int) (p_stringBuffer:int) : ML int =
   let this = alloc this in
   let p_currentFont = alloc p_currentFont in
   let p_convertedTextSize = alloc p_convertedTextSize in
@@ -60,14 +60,14 @@ and j_FontDebugBase__m_debugMetrics_4__pODOO (this:int) (p_currentFont:int) (p_c
     let l_displayMetrics = alloc !p_displayMetrics in
     let l_stringBuffer = alloc !p_stringBuffer in
     0
-and j_FontDebugBase__m_debugDpi_2__pIO (this:int) (p_densityDpi:int) (p_stringBuffer:int) : ML int =
+and j_FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker (this:int) (p_densityDpi:int) (p_stringBuffer:int) : ML int =
   let this = alloc this in
   let p_densityDpi = alloc p_densityDpi in
   let p_stringBuffer = alloc p_stringBuffer in
     let l_densityDpi = alloc !p_densityDpi in
     let l_stringBuffer = alloc !p_stringBuffer in
     0
-and j_FontDebugBase__m_debugDimension_4__pODIO (this:int) (p_currentFont:int) (p_convertedTextSize:int) (p_longestDimensionTotalPixels:int) (p_stringBuffer:int) : ML int =
+and j_FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker (this:int) (p_currentFont:int) (p_convertedTextSize:int) (p_longestDimensionTotalPixels:int) (p_stringBuffer:int) : ML int =
   let this = alloc this in
   let p_currentFont = alloc p_currentFont in
   let p_convertedTextSize = alloc p_convertedTextSize in

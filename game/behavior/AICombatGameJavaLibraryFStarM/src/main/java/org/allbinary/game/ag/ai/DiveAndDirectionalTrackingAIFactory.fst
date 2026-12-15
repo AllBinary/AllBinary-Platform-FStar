@@ -44,7 +44,7 @@ and j_DiveAndDirectionalTrackingAIFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO (this:int) (p_hashtable:int) (p_ownerLayerInterface:int) (p_gameInput:int) : ML int =
+and j_DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput (this:int) (p_hashtable:int) (p_ownerLayerInterface:int) (p_gameInput:int) : ML int =
   let this = alloc this in
   let p_hashtable = alloc p_hashtable in
   let p_ownerLayerInterface = alloc p_ownerLayerInterface in
@@ -54,7 +54,7 @@ and j_DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO (this:int) (p_h
     let l_hashtable = alloc !p_hashtable in
     let l_ownerLayerInterface = alloc !p_ownerLayerInterface in
     let l_gameInput = alloc !p_gameInput in
-    let l_visitorCanBeNull = alloc (jm_get_1__hO !l_hashtable (j_BasicAI__sget_AI_VISITOR ())) in
+    let l_visitorCanBeNull = alloc (jm_get_1__hO__xAny !l_hashtable (j_BasicAI__sget_AI_VISITOR ())) in
     if (!jexc <> 0) then (
       0
     ) else (
@@ -72,7 +72,7 @@ and j_DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO (this:int) (p_h
         if (!jexc <> 0) then (
           0
         ) else (
-          let l_artificialIntelligenceInterface = alloc (jm_getInstance_3__hOOO (j_BasicRandomAIFactory__new_0 ()) !l_hashtable2 !l_ownerLayerInterface !l_gameInput) in
+          let l_artificialIntelligenceInterface = alloc (jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput (j_BasicRandomAIFactory__new_0 ()) !l_hashtable2 !l_ownerLayerInterface !l_gameInput) in
           if (!jexc <> 0) then (
             0
           ) else (

@@ -66,7 +66,7 @@ and j_ImageArrayRotationAnimationInfo__new_5 (p_imageArray:int) (p_angleIncremen
     ) else (
       !this
     )
-and j_ImageArrayRotationAnimationInfo__m_setImageArray_1__pA (this:int) (p_imageArray:int) : ML int =
+and j_ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA (this:int) (p_imageArray:int) : ML int =
   let this = alloc this in
   let p_imageArray = alloc p_imageArray in
     let l_imageArray = alloc !p_imageArray in

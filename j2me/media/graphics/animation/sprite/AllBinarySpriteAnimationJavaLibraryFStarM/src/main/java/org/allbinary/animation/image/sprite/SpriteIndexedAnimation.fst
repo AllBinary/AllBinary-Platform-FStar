@@ -74,21 +74,21 @@ and j_SpriteIndexedAnimation__new_4 (p_sprite:int) (p_image:int) (p_basicColorAr
 and j_SpriteIndexedAnimation__m_getAnimationSize_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getSize_0 !this)
-and j_SpriteIndexedAnimation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
     (
       let l_index = alloc 0 in
-      let jfirst_N73762 = alloc true in
+      let jfirst_N73789 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N73762 then (
+              (if not !jfirst_N73789 then (
                 l_index := (ji (jw (!l_index + 1)))
               ));
-              jfirst_N73762 := false;
+              jfirst_N73789 := false;
               (if not (!l_index < (jr_alen (j_SpriteIndexedAnimation__uget_basicColorArray !this))) then (
                 raise JBreak
               ));
@@ -117,7 +117,7 @@ and j_SpriteIndexedAnimation__m_getBasicColorP_0 (this:int) : ML int =
     ) else (
       (jgetf_WHITE (j_BasicColorFactory__s_getInstance_0 ()))
     )
-and j_SpriteIndexedAnimation__m_paintFrame_4__pOIII (this:int) (p_graphics:int) (p_frame:int) (p_x:int) (p_y:int) : ML int =
+and j_SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_frame:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_frame = alloc p_frame in
@@ -135,7 +135,7 @@ and j_SpriteIndexedAnimation__m_paintFrame_4__pOIII (this:int) (p_graphics:int) 
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_paint_1__hO (j_SpriteIndexedAnimation__uget_sprite !this) !l_graphics);
+        jdrop (jm_paint_1__hO__xGraphics (j_SpriteIndexedAnimation__uget_sprite !this) !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -143,7 +143,7 @@ and j_SpriteIndexedAnimation__m_paintFrame_4__pOIII (this:int) (p_graphics:int) 
         )
       )
     )
-and j_SpriteIndexedAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -155,18 +155,18 @@ and j_SpriteIndexedAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paint_1__hO (j_SpriteIndexedAnimation__uget_sprite !this) !l_graphics);
+      jdrop (jm_paint_1__hO__xGraphics (j_SpriteIndexedAnimation__uget_sprite !this) !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_SpriteIndexedAnimation__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_SpriteIndexedAnimation__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_paint_1__hO (j_SpriteIndexedAnimation__uget_sprite !this) !l_graphics);
+    jdrop (jm_paint_1__hO__xGraphics (j_SpriteIndexedAnimation__uget_sprite !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -214,7 +214,7 @@ and j_SpriteIndexedAnimation__m_isLastFrame_0 (this:int) : ML int =
 and j_SpriteIndexedAnimation__m_getLastFrame_0 (this:int) : ML int =
   let this = alloc this in
     (jm_getSize_0 !this)
-and j_SpriteIndexedAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_SpriteIndexedAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in

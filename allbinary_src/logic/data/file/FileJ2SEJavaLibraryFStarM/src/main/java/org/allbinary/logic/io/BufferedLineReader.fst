@@ -37,7 +37,7 @@ and j_BufferedLineReader__init_1 (this:int) (p_file:int) : ML int =
       0
     ) else (
       jdrop (j_BufferedLineReader__initFields !this);
-      jdrop (j_BufferedLineReader__uset_tmpIn !this (j_BufferedReader__new_1 (j_FileReader__new_1 (j_AbFileNativeUtil__s_get_1__hO !l_file))));
+      jdrop (j_BufferedLineReader__uset_tmpIn !this (j_BufferedReader__new_1 (j_FileReader__new_1 (j_AbFileNativeUtil__s_get_1__hO__xAbFile !l_file))));
       if (!jexc <> 0) then (
         0
       ) else (

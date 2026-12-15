@@ -239,7 +239,7 @@ and j_Health__m_setHealth_1__pI (this:int) (p_health:int) : ML int =
 and j_Health__m_getHealth_0 (this:int) : ML int =
   let this = alloc this in
     (j_Health__uget_health !this)
-and j_Health__m_addListener_1__pO (this:int) (p_healthGraphic:int) : ML int =
+and j_Health__m_addListener_1__pO__xHealthListenerInterface (this:int) (p_healthGraphic:int) : ML int =
   let this = alloc this in
   let p_healthGraphic = alloc p_healthGraphic in
     let l_healthGraphic = alloc !p_healthGraphic in

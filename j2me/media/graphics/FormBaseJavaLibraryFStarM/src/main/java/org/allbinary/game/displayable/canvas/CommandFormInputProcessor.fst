@@ -159,7 +159,7 @@ and j_CommandFormInputProcessor__m_processCommand_0 (this:int) : ML int =
                 (jres := 0; raise JRet)
               ))
             ) else (
-              jdrop (jm_runTask_1__hO (j_PrimaryThreadPool__s_getInstance_0 ()) (j_CommandRunnable__new_2 !this !l_command));
+              jdrop (jm_runTask_1__hO__xCommandRunnable (j_PrimaryThreadPool__s_getInstance_0 ()) (j_CommandRunnable__new_2 !this !l_command));
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ))
@@ -199,15 +199,15 @@ and j_CommandFormInputProcessor__m_processInputList_0 (this:int) : ML int =
             let l_gameKeyEvent = alloc 0 in
             (
               let l_index = alloc 0 in
-              let jfirst_N83522 = alloc true in
+              let jfirst_N83635 = alloc true in
               (try (
                 let rec jloop2 () : ML unit =
                   if true then (
                     (
-                      (if not !jfirst_N83522 then (
+                      (if not !jfirst_N83635 then (
                         l_index := (ji (jw (!l_index + 1)))
                       ));
-                      jfirst_N83522 := false;
+                      jfirst_N83635 := false;
                       (if not (!l_index < !l_size) then (
                         raise JBreak
                       ));
@@ -279,7 +279,7 @@ and j_CommandFormInputProcessor__m_processMotionInputs_0 (this:int) : ML int =
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ));
-        jdrop (jm_processMotionInput_1__hO !this !l_motionGestureEvent);
+        jdrop (jm_processMotionInput_1__hO__xMotionGestureEvent !this !l_motionGestureEvent);
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
@@ -293,7 +293,7 @@ and j_CommandFormInputProcessor__m_processMotionInputs_0 (this:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CommandFormInputProcessor__m_processMotionInput_1__pO (this:int) (p_motionGestureEvent:int) : ML int =
+and j_CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent (this:int) (p_motionGestureEvent:int) : ML int =
   let this = alloc this in
   let p_motionGestureEvent = alloc p_motionGestureEvent in
   let jres = alloc 0 in
@@ -312,8 +312,8 @@ and j_CommandFormInputProcessor__m_processMotionInput_1__pO (this:int) (p_motion
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ));
-          (if (jm_isInForm_1__hO (j_CommandFormInputProcessor__uget_form !this) !l_point <> 0) then (
-            let l_index = alloc (jm_getSelectedIndexForPoint_1__hO (j_CommandFormInputProcessor__uget_form !this) !l_point) in
+          (if (jm_isInForm_1__hO__xGPoint (j_CommandFormInputProcessor__uget_form !this) !l_point <> 0) then (
+            let l_index = alloc (jm_getSelectedIndexForPoint_1__hO__xGPoint (j_CommandFormInputProcessor__uget_form !this) !l_point) in
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));

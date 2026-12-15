@@ -57,7 +57,7 @@ and j_AllBinaryRenderer__new_0 () : ML int =
 and j_AllBinaryRenderer__s_getInstance_0 () : ML int =
     jdrop (j_AllBinaryRenderer__clinit ());
     (j_AllBinaryRenderer__sget_instance ())
-and j_AllBinaryRenderer__m_setRunnable_1__pO (this:int) (p_runnable:int) : ML int =
+and j_AllBinaryRenderer__m_setRunnable_1__pO__xRunnable (this:int) (p_runnable:int) : ML int =
   let this = alloc this in
   let p_runnable = alloc p_runnable in
     let l_runnable = alloc !p_runnable in

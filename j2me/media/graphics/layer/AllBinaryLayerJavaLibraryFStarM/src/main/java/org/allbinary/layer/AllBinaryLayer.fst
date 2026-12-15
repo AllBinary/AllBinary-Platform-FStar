@@ -174,22 +174,22 @@ and j_AllBinaryLayer__m_setVisible_1__pZ (this:int) (p_visible:int) : ML int =
 and j_AllBinaryLayer__m_isVisible_0 (this:int) : ML int =
   let this = alloc this in
     (j_Layer__m_isVisible_0 !this)
-and j_AllBinaryLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (j_Layer__m_paint_1__hO !this !l_graphics);
+    jdrop (j_Layer__m_paint_1__hO__xGraphics !this !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_AllBinaryLayer__m_onChangeEvent_1__pO (this:int) (p_layerManagerEvent:int) : ML int =
+and j_AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent (this:int) (p_layerManagerEvent:int) : ML int =
   let this = alloc this in
   let p_layerManagerEvent = alloc p_layerManagerEvent in
     let l_layerManagerEvent = alloc !p_layerManagerEvent in
     0
-and j_AllBinaryLayer__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_AllBinaryLayer__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -230,7 +230,7 @@ and j_AllBinaryLayer__m_getHalfDepth_0 (this:int) : ML int =
 and j_AllBinaryLayer__m_getViewPosition_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryLayer__uget_viewPosition !this)
-and j_AllBinaryLayer__m_setViewPosition_1__pO (this:int) (p_viewPosition:int) : ML int =
+and j_AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase (this:int) (p_viewPosition:int) : ML int =
   let this = alloc this in
   let p_viewPosition = alloc p_viewPosition in
     let l_viewPosition = alloc !p_viewPosition in
@@ -260,7 +260,7 @@ and j_AllBinaryLayer__m_getType_0 (this:int) : ML int =
 and j_AllBinaryLayer__m_getMultiPlayerType_0 (this:int) : ML int =
   let this = alloc this in
     (-1)
-and j_AllBinaryLayer__m_toStringAppend_1__pO (this:int) (p_stringBuffer:int) : ML int =
+and j_AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker (this:int) (p_stringBuffer:int) : ML int =
   let this = alloc this in
   let p_stringBuffer = alloc p_stringBuffer in
     let l_stringBuffer = alloc !p_stringBuffer in
@@ -381,7 +381,7 @@ and j_AllBinaryLayer__m_toString_0 (this:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_toStringAppend_1__hO !this !l_stringBuffer);
+      jdrop (jm_toStringAppend_1__hO__xStringMaker !this !l_stringBuffer);
       if (!jexc <> 0) then (
         0
       ) else (

@@ -82,7 +82,7 @@ and j_BasicPopupMenuPaintable__init_3 (this:int) (p_rectangle:int) (p_background
           (jres := 0; raise JRet)
         ))
       ));
-      jdrop (jm_init_1__hO !this !l_rectangle);
+      jdrop (jm_init_1__hO__xRectangle !this !l_rectangle);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -103,7 +103,7 @@ and j_BasicPopupMenuPaintable__new_3 (p_rectangle:int) (p_backgroundBasicColor:i
     ) else (
       !this
     )
-and j_BasicPopupMenuPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let jres = alloc 0 in
@@ -121,24 +121,24 @@ and j_BasicPopupMenuPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_updateMeasurement_2__hOS (j_BasicPopupMenuPaintable__uget_drawStringUtil !this) !l_graphics (j_BasicPopupMenuPaintable__uget_label !this));
+          jdrop (jm_updateMeasurement_2__hOS__xGraphics_String (j_BasicPopupMenuPaintable__uget_drawStringUtil !this) !l_graphics (j_BasicPopupMenuPaintable__uget_label !this));
           if (!jexc <> 0) then (
             0
           ) else (
             let l_BORDER = alloc 0 in
             (if (if (j_J2MEUtil__s_isHTML_0 () <> 0) then true else (!l_isOpenGL <> 0)) then (
-              l_BORDER := (jidiv (j_MyFontProcessor__s_defaultCharWidth_1__hO !l_font) 2);
+              l_BORDER := (jidiv (j_MyFontProcessor__s_defaultCharWidth_1__hO__xFont !l_font) 2);
               (if (!jexc <> 0) then (
                 (jres := 0; raise JRet)
               ))
             ) else (
               (if (if (if (j_AndroidUtil__s_isAndroid_0 () <> 0) then true else (j_J2MEUtil__s_isJ2SE_0 () <> 0)) then true else (j_SWTUtil__sget_isSWT () <> 0)) then (
-                l_BORDER := (j_MyFontProcessor__s_defaultCharWidth_1__hO !l_font);
+                l_BORDER := (j_MyFontProcessor__s_defaultCharWidth_1__hO__xFont !l_font);
                 (if (!jexc <> 0) then (
                   (jres := 0; raise JRet)
                 ))
               ) else (
-                l_BORDER := (ji (jw ((j_MyFontProcessor__s_defaultCharWidth_1__hO !l_font) * 2)));
+                l_BORDER := (ji (jw ((j_MyFontProcessor__s_defaultCharWidth_1__hO__xFont !l_font) * 2)));
                 (if (!jexc <> 0) then (
                   (jres := 0; raise JRet)
                 ))
@@ -184,7 +184,7 @@ and j_BasicPopupMenuPaintable__m_updateMeasurement_1__pO (this:int) (p_graphics:
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicPopupMenuPaintable__m_init_1__pO (this:int) (p_rectangle:int) : ML int =
+and j_BasicPopupMenuPaintable__m_init_1__pO__xRectangle (this:int) (p_rectangle:int) : ML int =
   let this = alloc this in
   let p_rectangle = alloc p_rectangle in
   let jres = alloc 0 in
@@ -217,11 +217,11 @@ and j_BasicPopupMenuPaintable__m_init_1__pO (this:int) (p_rectangle:int) : ML in
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicPopupMenuPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_BasicPopupMenuPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_BasicPopupMenuPaintable__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_BasicPopupMenuPaintable__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -245,7 +245,7 @@ and j_BasicPopupMenuPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML in
               if (!jexc <> 0) then (
                 0
               ) else (
-                jdrop (jm_paintXY_3__hOII (j_BasicPopupMenuPaintable__uget_animationInterface !this) !l_graphics !l_x !l_y);
+                jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_BasicPopupMenuPaintable__uget_animationInterface !this) !l_graphics !l_x !l_y);
                 if (!jexc <> 0) then (
                   0
                 ) else (
@@ -253,7 +253,7 @@ and j_BasicPopupMenuPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML in
                   if (!jexc <> 0) then (
                     0
                   ) else (
-                    jdrop (jm_paintVerticle_5__hOSIII (j_BasicPopupMenuPaintable__uget_drawStringUtil !this) !l_graphics (j_BasicPopupMenuPaintable__uget_label !this) (ji (jw (!l_x + (j_BasicPopupMenuPaintable__uget_BORDER !this)))) (ji (jw (!l_y + (j_BasicPopupMenuPaintable__uget_offset !this)))) 0);
+                    jdrop (jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int (j_BasicPopupMenuPaintable__uget_drawStringUtil !this) !l_graphics (j_BasicPopupMenuPaintable__uget_label !this) (ji (jw (!l_x + (j_BasicPopupMenuPaintable__uget_BORDER !this)))) (ji (jw (!l_y + (j_BasicPopupMenuPaintable__uget_offset !this)))) 0);
                     if (!jexc <> 0) then (
                       0
                     ) else (

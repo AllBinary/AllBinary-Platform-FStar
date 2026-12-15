@@ -102,7 +102,7 @@ and j_PathFindingNodeCostInfo__m_addCostFromStart_1__pL (this:int) (p_cost:int) 
     let l_cost = alloc !p_cost in
     jdrop (j_PathFindingNodeCostInfo__uset_costFromStartP !this (jladd (j_PathFindingNodeCostInfo__uget_costFromStartP !this) !l_cost));
     0
-and j_PathFindingNodeCostInfo__m_compareTo_1__pO (this:int) (p_pathFindingNodeCostInfo:int) : ML int =
+and j_PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo (this:int) (p_pathFindingNodeCostInfo:int) : ML int =
   let this = alloc this in
   let p_pathFindingNodeCostInfo = alloc p_pathFindingNodeCostInfo in
     let l_pathFindingNodeCostInfo = alloc !p_pathFindingNodeCostInfo in

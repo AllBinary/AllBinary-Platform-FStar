@@ -67,7 +67,7 @@ and j_BasicLayerPlacement__m_getHeight_0 (this:int) : ML int =
 and j_BasicLayerPlacement__m_getLayerType_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicLayerPlacement__uget_layerType !this)
-and j_BasicLayerPlacement__m_setLayerType_1__pO (this:int) (p_layerType:int) : ML int =
+and j_BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType (this:int) (p_layerType:int) : ML int =
   let this = alloc this in
   let p_layerType = alloc p_layerType in
     let l_layerType = alloc !p_layerType in

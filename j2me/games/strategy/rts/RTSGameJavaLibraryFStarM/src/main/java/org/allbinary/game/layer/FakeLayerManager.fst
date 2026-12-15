@@ -61,7 +61,7 @@ and j_FakeLayerManager__new_1 (p_gameInfo:int) : ML int =
 and j_FakeLayerManager__m_getGeographicMapInterface_0 (this:int) : ML int =
   let this = alloc this in
     (j_FakeLayerManager__uget_geographicMapInterfaceArray !this)
-and j_FakeLayerManager__m_setGeographicMapInterface_1__pA (this:int) (p_geographicMapInterfaceArray:int) : ML int =
+and j_FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA (this:int) (p_geographicMapInterfaceArray:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
     let l_geographicMapInterfaceArray = alloc !p_geographicMapInterfaceArray in

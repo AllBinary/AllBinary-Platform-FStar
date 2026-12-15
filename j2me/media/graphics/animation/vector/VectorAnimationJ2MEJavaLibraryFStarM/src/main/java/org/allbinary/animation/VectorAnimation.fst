@@ -98,11 +98,11 @@ and j_VectorAnimation__init_3 (this:int) (p_currentPoints:int) (p_basicColor:int
       0
     ) else (
       jdrop (j_VectorAnimation__initFields !this);
-      jdrop (jm_setPoints_1__hA !this !l_currentPoints);
+      jdrop (jm_setPoints_1__hA__xintAAA !this !l_currentPoints);
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setBasicColorP_1__hO !this !l_basicColor);
+        jdrop (jm_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -122,7 +122,7 @@ and j_VectorAnimation__new_3 (p_currentPoints:int) (p_basicColor:int) (p_animati
     ) else (
       !this
     )
-and j_VectorAnimation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_VectorAnimation__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
   let jres = alloc 0 in
@@ -132,7 +132,7 @@ and j_VectorAnimation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML
     (if (if ((jm_getBasicColorP_0 !this) = 0) then true else ((jm_intValue_0 (jm_getBasicColorP_0 !this)) <> (jm_intValue_0 !l_basicColor))) then (
       l_changed := 1
     ));
-    jdrop (j_IndexedAnimation__m_setBasicColorP_1__hO !this !l_basicColor);
+    jdrop (j_IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -146,7 +146,7 @@ and j_VectorAnimation__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_VectorAnimation__m_changeBasicColor_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_VectorAnimation__m_changeBasicColor_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
   let jres = alloc 0 in
@@ -156,7 +156,7 @@ and j_VectorAnimation__m_changeBasicColor_1__pO (this:int) (p_basicColor:int) : 
     (if (if ((jm_getChangeBasicColor_0 !this) = 0) then true else ((jm_intValue_0 (jm_getChangeBasicColor_0 !this)) <> (jm_intValue_0 !l_basicColor))) then (
       l_changed := 1
     ));
-    jdrop (j_IndexedAnimation__m_changeBasicColor_1__hO !this !l_basicColor);
+    jdrop (j_IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor !this !l_basicColor);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -217,7 +217,7 @@ and j_VectorAnimation__m_getAnimationSize_0 (this:int) : ML int =
 and j_VectorAnimation__m_getSize_0 (this:int) : ML int =
   let this = alloc this in
     (jr_alen (j_VectorAnimation__uget_currentPoints !this))
-and j_VectorAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_VectorAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in
@@ -241,7 +241,7 @@ and j_VectorAnimation__m_previousFrame_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_VectorAnimation__m_paintVectors_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -322,7 +322,7 @@ and j_VectorAnimation__m_paintVectors_3__pOII (this:int) (p_graphics:int) (p_x:i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_VectorAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -334,7 +334,7 @@ and j_VectorAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintVectors_3__hOII !this !l_graphics !l_x !l_y);
+      jdrop (jm_paintVectors_3__hOII__xGraphics_int_int !this !l_graphics !l_x !l_y);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -359,7 +359,7 @@ and j_VectorAnimation__m_getPoints_1__pI (this:int) (p_frame:int) : ML int =
   let p_frame = alloc p_frame in
     let l_frame = alloc !p_frame in
     (jr_aget (j_VectorAnimation__uget_currentPoints !this) !l_frame)
-and j_VectorAnimation__m_setPoints_1__pA (this:int) (p_currentPoints:int) : ML int =
+and j_VectorAnimation__m_setPoints_1__pA__xintAAA (this:int) (p_currentPoints:int) : ML int =
   let this = alloc this in
   let p_currentPoints = alloc p_currentPoints in
     let l_currentPoints = alloc !p_currentPoints in

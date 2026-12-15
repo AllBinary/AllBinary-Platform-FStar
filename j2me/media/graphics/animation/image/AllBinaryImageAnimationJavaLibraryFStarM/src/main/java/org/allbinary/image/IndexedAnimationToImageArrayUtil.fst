@@ -62,15 +62,15 @@ and j_IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO (p_width:int) (p_h
       ) else (
         (
           let l_index = alloc 0 in
-          let jfirst_N71234 = alloc true in
+          let jfirst_N71261 = alloc true in
           (try (
             let rec jloop1 () : ML unit =
               if true then (
                 (
-                  (if not !jfirst_N71234 then (
+                  (if not !jfirst_N71261 then (
                     l_index := (ji (jw (!l_index + 1)))
                   ));
-                  jfirst_N71234 := false;
+                  jfirst_N71261 := false;
                   (if not (!l_index < !l_size) then (
                     raise JBreak
                   ));
@@ -78,7 +78,7 @@ and j_IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO (p_width:int) (p_h
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jr_aset !l_imageArray !l_index (jm_getInstanceWH_3__hIIO (j_AnimationFrameToImageUtil__s_getInstance_0 ()) !l_width !l_height !l_sequentialAnimationInterface));
+                  jdrop (jr_aset !l_imageArray !l_index (jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation (j_AnimationFrameToImageUtil__s_getInstance_0 ()) !l_width !l_height !l_sequentialAnimationInterface));
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))

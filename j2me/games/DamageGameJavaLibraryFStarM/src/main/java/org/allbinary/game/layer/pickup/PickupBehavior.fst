@@ -82,7 +82,7 @@ and j_PickupBehavior__new_2 (p_ownerLayerInterface:int) (p_countedIndex:int) : M
     ) else (
       !this
     )
-and j_PickupBehavior__m_doPickup_1__pO (this:int) (p_pickupProcessorInterface:int) : ML int =
+and j_PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface (this:int) (p_pickupProcessorInterface:int) : ML int =
   let this = alloc this in
   let p_pickupProcessorInterface = alloc p_pickupProcessorInterface in
   let jres = alloc 0 in
@@ -124,7 +124,7 @@ and j_PickupBehavior__m_doPickup_1__pO (this:int) (p_pickupProcessorInterface:in
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_PickupBehavior__m_doPickupLayer_1__pO (this:int) (p_pickupLayerInterface:int) : ML int =
+and j_PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface (this:int) (p_pickupLayerInterface:int) : ML int =
   let this = alloc this in
   let p_pickupLayerInterface = alloc p_pickupLayerInterface in
   let jres = alloc 0 in
@@ -147,14 +147,14 @@ and j_PickupBehavior__m_doPickupLayer_1__pO (this:int) (p_pickupLayerInterface:i
               raise JBreak
             ));
             (if (if (if (if (!l_pickedUpLayerType = (jgetf_BEAM !l_pickedUpLayerTypeFactory)) then true else (!l_pickedUpLayerType = (jgetf_MINE !l_pickedUpLayerTypeFactory))) then true else (!l_pickedUpLayerType = (jgetf_PROJECTILE !l_pickedUpLayerTypeFactory))) then true else (!l_pickedUpLayerType = (jgetf_ENHANCEMENT !l_pickedUpLayerTypeFactory))) then (
-              jdrop (jm_add_1__hO !this !l_pickedUpLayerInterfaceFactoryInterface);
+              jdrop (jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface !this !l_pickedUpLayerInterfaceFactoryInterface);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
             ) else (
               (if ((jm_getPickedUpLayerType_0 !l_pickedUpLayerInterfaceFactoryInterface) = (jgetf_PART !l_pickedUpLayerTypeFactory)) then (
                 let l_collidableDestroyableDamageableLayer = alloc (j_PickupBehavior__uget_ownerLayerInterface !this) in
-                jdrop (jm_addPart_1__hO !l_collidableDestroyableDamageableLayer !l_pickedUpLayerInterfaceFactoryInterface);
+                jdrop (jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface !l_collidableDestroyableDamageableLayer !l_pickedUpLayerInterfaceFactoryInterface);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -163,7 +163,7 @@ and j_PickupBehavior__m_doPickupLayer_1__pO (this:int) (p_pickupLayerInterface:i
                   ()
                 ) else (
                   let l_pickupProcessorInterface = alloc !l_pickedUpLayerInterfaceFactoryInterface in
-                  jdrop (jm_doPickup_1__hO !this !l_pickupProcessorInterface);
+                  jdrop (jm_doPickup_1__hO__xPickupProcessorInterface !this !l_pickupProcessorInterface);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -199,7 +199,7 @@ and j_PickupBehavior__m_doPickupLayer_1__pO (this:int) (p_pickupLayerInterface:i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_PickupBehavior__m_add_1__pO (this:int) (p_countedPickedUpLayerInterfaceFactoryInterface:int) : ML int =
+and j_PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface (this:int) (p_countedPickedUpLayerInterfaceFactoryInterface:int) : ML int =
   let this = alloc this in
   let p_countedPickedUpLayerInterfaceFactoryInterface = alloc p_countedPickedUpLayerInterfaceFactoryInterface in
     let l_countedPickedUpLayerInterfaceFactoryInterface = alloc !p_countedPickedUpLayerInterfaceFactoryInterface in
@@ -207,14 +207,14 @@ and j_PickupBehavior__m_add_1__pO (this:int) (p_countedPickedUpLayerInterfaceFac
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_addAt_2__hOI !this !l_countedPickedUpLayerInterfaceFactoryInterface !l_partIndex);
+      jdrop (jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int !this !l_countedPickedUpLayerInterfaceFactoryInterface !l_partIndex);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_PickupBehavior__m_addAt_2__pOI (this:int) (p_countedPickedUpLayerInterfaceFactoryInterface:int) (p_partIndex:int) : ML int =
+and j_PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int (this:int) (p_countedPickedUpLayerInterfaceFactoryInterface:int) (p_partIndex:int) : ML int =
   let this = alloc this in
   let p_countedPickedUpLayerInterfaceFactoryInterface = alloc p_countedPickedUpLayerInterfaceFactoryInterface in
   let p_partIndex = alloc p_partIndex in
@@ -232,7 +232,7 @@ and j_PickupBehavior__m_addAt_2__pOI (this:int) (p_countedPickedUpLayerInterface
         0
       )
     )
-and j_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA (this:int) (p_pickedUpLayerTypeArray:int) : ML int =
+and j_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA (this:int) (p_pickedUpLayerTypeArray:int) : ML int =
   let this = alloc this in
   let p_pickedUpLayerTypeArray = alloc p_pickedUpLayerTypeArray in
   let jres = alloc 0 in
@@ -247,15 +247,15 @@ and j_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA (thi
       let l_nextCountedLayerInterfaceFactory = alloc 0 in
       let l_countedPickedUpLayerInterfaceFactory = alloc 0 in
       let l_index = alloc (j_PickupBehavior__uget_countedIndex !this) in
-      let jfirst_N74677 = alloc true in
+      let jfirst_N74692 = alloc true in
       (try (
         let rec jloop2 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N74677 then (
+              (if not !jfirst_N74692 then (
                 l_index := (ji (jw (!l_index + 1)))
               ));
-              jfirst_N74677 := false;
+              jfirst_N74692 := false;
               (if not (!l_index < !l_size) then (
                 raise JBreak
               ));
@@ -269,12 +269,12 @@ and j_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA (thi
               ));
               (
                 let l_index2 = alloc (jr_alen !l_pickedUpLayerTypeArray) in
-                let jfirst_N74775 = alloc true in
+                let jfirst_N74790 = alloc true in
                 (try (
                   let rec jloop3 () : ML unit =
                     if true then (
                       (
-                        jfirst_N74775 := false;
+                        jfirst_N74790 := false;
                         (if not ((let jt1 = ji (!l_index2 - 1) in l_index2 := jt1; jt1) >= 0) then (
                           raise JBreak
                         ));
@@ -320,15 +320,15 @@ and j_PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI (this:int) 
       let l_size = alloc (jr_alen !l_partInterfaceArray) in
       let l_nextCountedLayerInterfaceFactory = alloc 0 in
       let l_index = alloc (j_PickupBehavior__uget_countedIndex !this) in
-      let jfirst_N75310 = alloc true in
+      let jfirst_N75325 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N75310 then (
+              (if not !jfirst_N75325 then (
                 l_index := (ji (jw (!l_index + 1)))
               ));
-              jfirst_N75310 := false;
+              jfirst_N75325 := false;
               (if not (!l_index < !l_size) then (
                 raise JBreak
               ));

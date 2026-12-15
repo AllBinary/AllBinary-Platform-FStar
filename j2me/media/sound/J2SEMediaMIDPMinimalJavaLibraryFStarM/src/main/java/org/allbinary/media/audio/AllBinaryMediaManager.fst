@@ -132,8 +132,8 @@ and j_AllBinaryMediaManager__s_createPlayer_1__pS (p_resource:int) : ML int =
   (try jres := (
     jdrop (j_AllBinaryMediaManager__clinit ());
     let l_resource = alloc !p_resource in
-    if (jm_startsWith_1__hS !l_resource (j_Manager__sget_TONE_DEVICE_LOCATOR ()) <> 0) then (
-      (j_AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS (j_ByteArrayInputStream__new_1 (jgetf_NULL_BYTE_ARRAY (j_NullUtil__s_getInstance_0 ()))) (jm_getName_0 (jgetf_MIME_AUDIO_TONE (j_AudioContentTypeDataFactory__s_getInstance_0 ()))))
+    if (if (if (!l_resource <> 0) then ((j_Manager__sget_TONE_DEVICE_LOCATOR ()) <> 0) else false) then (jm_startsWith_1__hS !l_resource (j_Manager__sget_TONE_DEVICE_LOCATOR ()) <> 0) else false) then (
+      (j_AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String (j_ByteArrayInputStream__new_1 (jgetf_NULL_BYTE_ARRAY (j_NullUtil__s_getInstance_0 ()))) (jm_getName_0 (jgetf_MIME_AUDIO_TONE (j_AudioContentTypeDataFactory__s_getInstance_0 ()))))
     ) else (
       if (jm_isFeature_1__hU (j_Features__s_getInstance_0 ()) (jgetf_SOUND (j_GameFeatureFactory__s_getInstance_0 ())) <> 0) then (
         (try (

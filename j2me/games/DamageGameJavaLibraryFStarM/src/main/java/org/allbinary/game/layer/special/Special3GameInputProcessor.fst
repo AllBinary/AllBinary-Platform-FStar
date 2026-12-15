@@ -48,13 +48,13 @@ and j_Special3GameInputProcessor__new_1 (p_collidableDestroyableDamageableLayer:
     ) else (
       !this
     )
-and j_Special3GameInputProcessor__m_processEvent_2__pOO (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_Special3GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_allbinaryLayerManager = alloc !p_allbinaryLayerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    jdrop (jm_special3_2__hOO (j_Special3GameInputProcessor__uget_collidableDestroyableDamageableLayer !this) !l_allbinaryLayerManager !l_gameKeyEvent);
+    jdrop (jm_special3_2__hOO__xAllBinaryLayerManager_GameKeyEvent (j_Special3GameInputProcessor__uget_collidableDestroyableDamageableLayer !this) !l_allbinaryLayerManager !l_gameKeyEvent);
     if (!jexc <> 0) then (
       0
     ) else (

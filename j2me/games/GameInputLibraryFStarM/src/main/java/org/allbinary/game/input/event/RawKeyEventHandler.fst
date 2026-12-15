@@ -97,7 +97,7 @@ and j_RawKeyEventHandler__m_removeAllListeners_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_RawKeyEventHandler__m_addListeners_1__pO (this:int) (p_vector:int) : ML int =
+and j_RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList (this:int) (p_vector:int) : ML int =
   let this = alloc this in
   let p_vector = alloc p_vector in
     let l_vector = alloc !p_vector in
@@ -124,7 +124,7 @@ and j_RawKeyEventHandler__m_addListeners_1__pO (this:int) (p_vector:int) : ML in
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_addListener_1__hO !this !l_eventListenerInterface);
+                jdrop (jm_addListener_1__hO__xRawKeyEventListener !this !l_eventListenerInterface);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))
@@ -140,14 +140,14 @@ and j_RawKeyEventHandler__m_addListeners_1__pO (this:int) (p_vector:int) : ML in
         0
       )
     )
-and j_RawKeyEventHandler__m_addListenerSingleThreaded_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
   let jres = alloc 0 in
   (try jres := (
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    (if ((jm_contains_1__hO (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface) = 0) then (
-      jdrop (jm_add_1__hO (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
+    (if ((jm_contains_1__hO__xRawKeyEventListener (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface) = 0) then (
+      jdrop (jm_add_1__hO__xRawKeyEventListener (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -155,14 +155,14 @@ and j_RawKeyEventHandler__m_addListenerSingleThreaded_1__pO (this:int) (p_eventL
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_RawKeyEventHandler__m_addListener_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
   let jres = alloc 0 in
   (try jres := (
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    (if ((jm_contains_1__hO (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface) = 0) then (
-      jdrop (jm_add_1__hO (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
+    (if ((jm_contains_1__hO__xRawKeyEventListener (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface) = 0) then (
+      jdrop (jm_add_1__hO__xRawKeyEventListener (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -170,21 +170,21 @@ and j_RawKeyEventHandler__m_addListener_1__pO (this:int) (p_eventListenerInterfa
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (jm_remove_1__hO (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
+    jdrop (jm_remove_1__hO__xRawKeyEventListener (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_RawKeyEventHandler__m_removeListener_1__pO (this:int) (p_eventListenerInterface:int) : ML int =
+and j_RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener (this:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_eventListenerInterface = alloc p_eventListenerInterface in
     let l_eventListenerInterface = alloc !p_eventListenerInterface in
-    jdrop (jm_remove_1__hO (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
+    jdrop (jm_remove_1__hO__xRawKeyEventListener (j_RawKeyEventHandler__uget_eventListenerInterfaceList !this) !l_eventListenerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -212,7 +212,7 @@ and j_RawKeyEventHandler__m_fireEvent_3__pIIZ (this:int) (p_keyCode:int) (p_devi
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
-                    jdrop (jm_process_4__hIIZO !this !l_keyCode !l_deviceId !l_repeated !l_eventListenerInterface);
+                    jdrop (jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener !this !l_keyCode !l_deviceId !l_repeated !l_eventListenerInterface);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ));
@@ -248,7 +248,7 @@ and j_RawKeyEventHandler__m_fireEvent_3__pIIZ (this:int) (p_keyCode:int) (p_devi
     ) else (
       0
     )
-and j_RawKeyEventHandler__m_process_4__pIIZO (this:int) (p_keyCode:int) (p_deviceId:int) (p_repeated:int) (p_eventListenerInterface:int) : ML int =
+and j_RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener (this:int) (p_keyCode:int) (p_deviceId:int) (p_repeated:int) (p_eventListenerInterface:int) : ML int =
   let this = alloc this in
   let p_keyCode = alloc p_keyCode in
   let p_deviceId = alloc p_deviceId in

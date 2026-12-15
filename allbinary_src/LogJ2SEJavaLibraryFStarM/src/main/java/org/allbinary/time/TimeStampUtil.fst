@@ -74,7 +74,7 @@ and j_TimeStampUtil__m_getAsString_0 (this:int) : ML int =
       if (!jexc <> 0) then (
         0
       ) else (
-        (jm_format_1__hO (j_TimeStampUtil__uget_simpleDataFormat !this) !l_date)
+        (jm_format_1__hO__xDate (j_TimeStampUtil__uget_simpleDataFormat !this) !l_date)
       )
     )
 

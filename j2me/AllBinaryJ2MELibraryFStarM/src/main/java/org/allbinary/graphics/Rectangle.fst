@@ -61,7 +61,7 @@ and j_Rectangle__new_3 (p_point:int) (p_width:int) (p_height:int) : ML int =
 and j_Rectangle__m_getPoint_0 (this:int) : ML int =
   let this = alloc this in
     (j_Rectangle__uget_point !this)
-and j_Rectangle__m_setPoint_1__pO (this:int) (p_point:int) : ML int =
+and j_Rectangle__m_setPoint_1__pO__xGPoint (this:int) (p_point:int) : ML int =
   let this = alloc this in
   let p_point = alloc p_point in
     let l_point = alloc !p_point in

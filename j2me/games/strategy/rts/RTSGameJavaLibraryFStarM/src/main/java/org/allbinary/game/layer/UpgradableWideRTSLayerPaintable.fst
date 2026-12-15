@@ -54,11 +54,11 @@ and j_UpgradableWideRTSLayerPaintable__new_1 (p_upgradableRTSLayerHudPaintable:i
     ) else (
       !this
     )
-and j_UpgradableWideRTSLayerPaintable__m_update_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in
-    jdrop (j_RTSLayerCompositePaintable__m_update_1__hO !this !l_rtsLayer);
+    jdrop (j_RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer !this !l_rtsLayer);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -69,7 +69,7 @@ and j_UpgradableWideRTSLayerPaintable__m_update_1__pO (this:int) (p_rtsLayer:int
         0
       )
     )
-and j_UpgradableWideRTSLayerPaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

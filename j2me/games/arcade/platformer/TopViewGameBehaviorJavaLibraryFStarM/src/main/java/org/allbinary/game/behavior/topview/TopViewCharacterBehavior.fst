@@ -44,7 +44,7 @@ and j_TopViewCharacterBehavior__new_0 () : ML int =
     ) else (
       !this
     )
-and j_TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO (this:int) (p_layer:int) (p_direction:int) (p_x:int) (p_y:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellPosition:int) : ML int =
+and j_TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition (this:int) (p_layer:int) (p_direction:int) (p_x:int) (p_y:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
   let p_direction = alloc p_direction in
@@ -59,7 +59,7 @@ and j_TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO (this:int) (p_layer:in
     let l_geographicMapInterfaceArray = alloc !p_geographicMapInterfaceArray in
     let l_geographicMapCellPosition = alloc !p_geographicMapCellPosition in
     0
-and j_TopViewCharacterBehavior__m_terrainMove_4__pOAII (this:int) (p_layer:int) (p_geographicMapInterfaceArray:int) (p_x:int) (p_y:int) : ML int =
+and j_TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int (this:int) (p_layer:int) (p_geographicMapInterfaceArray:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
@@ -70,7 +70,7 @@ and j_TopViewCharacterBehavior__m_terrainMove_4__pOAII (this:int) (p_layer:int) 
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
     0
-and j_TopViewCharacterBehavior__m_hasSolidBlock_2__pAA (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) : ML int =
+and j_TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA (this:int) (p_geographicMapInterfaceArray:int) (p_geographicMapCellTypeArray:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterfaceArray = alloc p_geographicMapInterfaceArray in
   let p_geographicMapCellTypeArray = alloc p_geographicMapCellTypeArray in
@@ -81,15 +81,15 @@ and j_TopViewCharacterBehavior__m_hasSolidBlock_2__pAA (this:int) (p_geographicM
     let l_size = alloc (jr_alen !l_geographicMapInterfaceArray) in
     let l_basicTopViewGeographicMapCellTypeFactory = alloc 0 in
     let l_index = alloc 0 in
-    let jfirst_N70375 = alloc true in
+    let jfirst_N70390 = alloc true in
     (try (
       let rec jloop1 () : ML unit =
         if true then (
           (
-            (if not !jfirst_N70375 then (
+            (if not !jfirst_N70390 then (
               l_index := (ji (jw (!l_index + 1)))
             ));
-            jfirst_N70375 := false;
+            jfirst_N70390 := false;
             (if not (!l_index < !l_size) then (
               raise JBreak
             ));

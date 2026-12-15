@@ -98,7 +98,7 @@ and j_J2MEKeyFactory__m_init_0 (this:int) : ML int =
         0
       )
     )
-and j_J2MEKeyFactory__m_isSubmission_1__pO (this:int) (p_input:int) : ML int =
+and j_J2MEKeyFactory__m_isSubmission_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -107,7 +107,7 @@ and j_J2MEKeyFactory__m_isSubmission_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_J2MEKeyFactory__m_isDelete_1__pO (this:int) (p_input:int) : ML int =
+and j_J2MEKeyFactory__m_isDelete_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -116,12 +116,12 @@ and j_J2MEKeyFactory__m_isDelete_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_J2MEKeyFactory__m_isBackSpace_1__pO (this:int) (p_input:int) : ML int =
+and j_J2MEKeyFactory__m_isBackSpace_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
     0
-and j_J2MEKeyFactory__m_isUp_1__pO (this:int) (p_input:int) : ML int =
+and j_J2MEKeyFactory__m_isUp_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -130,7 +130,7 @@ and j_J2MEKeyFactory__m_isUp_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_J2MEKeyFactory__m_isDown_1__pO (this:int) (p_input:int) : ML int =
+and j_J2MEKeyFactory__m_isDown_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -139,7 +139,7 @@ and j_J2MEKeyFactory__m_isDown_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_J2MEKeyFactory__m_isLeft_1__pO (this:int) (p_input:int) : ML int =
+and j_J2MEKeyFactory__m_isLeft_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -148,7 +148,7 @@ and j_J2MEKeyFactory__m_isLeft_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_J2MEKeyFactory__m_isRight_1__pO (this:int) (p_input:int) : ML int =
+and j_J2MEKeyFactory__m_isRight_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in
@@ -157,7 +157,7 @@ and j_J2MEKeyFactory__m_isRight_1__pO (this:int) (p_input:int) : ML int =
     ) else (
       0
     )
-and j_J2MEKeyFactory__m_isEnter_1__pO (this:int) (p_input:int) : ML int =
+and j_J2MEKeyFactory__m_isEnter_1__pO__xInput (this:int) (p_input:int) : ML int =
   let this = alloc this in
   let p_input = alloc p_input in
     let l_input = alloc !p_input in

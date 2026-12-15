@@ -55,7 +55,7 @@ and j_BasicGraphicsPipeline__new_1 (p_points:int) : ML int =
     ) else (
       !this
     )
-and j_BasicGraphicsPipeline__m_setInitMatrix_1__pO (this:int) (p_points:int) : ML int =
+and j_BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList (this:int) (p_points:int) : ML int =
   let this = alloc this in
   let p_points = alloc p_points in
     let l_points = alloc !p_points in
@@ -107,7 +107,7 @@ and j_BasicGraphicsPipeline__m_translate_2__pII (this:int) (p_x:int) (p_y:int) :
                         raise JBreak
                       ))
                     ) else (
-                      jdrop (jm_add_1__hO !l_newBasicArrayList !l_secondPoint);
+                      jdrop (jm_add_1__hO__xGPoint !l_newBasicArrayList !l_secondPoint);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))
@@ -127,7 +127,7 @@ and j_BasicGraphicsPipeline__m_translate_2__pII (this:int) (p_x:int) (p_y:int) :
         )
       )
     )
-and j_BasicGraphicsPipeline__m_rotateToAngle_1__pO (this:int) (p_angle:int) : ML int =
+and j_BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle (this:int) (p_angle:int) : ML int =
   let this = alloc this in
   let p_angle = alloc p_angle in
     let l_angle = alloc !p_angle in
@@ -203,12 +203,12 @@ and j_BasicGraphicsPipeline__m_rotate_1__pI (this:int) (p_angle:int) : ML int =
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_add_1__hO !l_newBasicArrayList !l_point);
+                      jdrop (jm_add_1__hO__xGPoint !l_newBasicArrayList !l_point);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))
                     ) else (
-                      jdrop (jm_add_1__hO !l_newBasicArrayList !l_secondPoint);
+                      jdrop (jm_add_1__hO__xGPoint !l_newBasicArrayList !l_secondPoint);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))
@@ -283,12 +283,12 @@ and j_BasicGraphicsPipeline__m_mirror_1__pI (this:int) (p_width:int) : ML int =
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ));
-                      jdrop (jm_add_1__hO !l_newBasicArrayList !l_point);
+                      jdrop (jm_add_1__hO__xGPoint !l_newBasicArrayList !l_point);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))
                     ) else (
-                      jdrop (jm_add_1__hO !l_newBasicArrayList !l_secondPoint);
+                      jdrop (jm_add_1__hO__xGPoint !l_newBasicArrayList !l_secondPoint);
                       (if (!jexc <> 0) then (
                         raise JBreak
                       ))

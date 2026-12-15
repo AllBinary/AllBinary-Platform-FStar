@@ -84,7 +84,7 @@ and j_TrueTypeFontUtil__m_getCellSize_1__pI (this:int) (p_cellSize:int) : ML int
     ) else (
       0
     )
-and j_TrueTypeFontUtil__m_getFontBitmap_4__pSIIO (this:int) (p_filename:int) (p_fontSize:int) (p_cellSize:int) (p_basicColor:int) : ML int =
+and j_TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor (this:int) (p_filename:int) (p_fontSize:int) (p_cellSize:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_filename = alloc p_filename in
   let p_fontSize = alloc p_fontSize in
@@ -103,7 +103,7 @@ and j_TrueTypeFontUtil__m_getFontBitmap_4__pSIIO (this:int) (p_filename:int) (p_
 and j_TrueTypeFontUtil__m_saveFontAtlasAsFile_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO (this:int) (p_gl:int) (p_filename:int) (p_cellSize:int) (p_basicColor:int) : ML int =
+and j_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor (this:int) (p_gl:int) (p_filename:int) (p_cellSize:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_filename = alloc p_filename in

@@ -70,12 +70,12 @@ and j_PlayerGameInputGameLayer__m_getPlayerGameInput_0 (this:int) : ML int =
 and j_PlayerGameInputGameLayer__m_initInputProcessors_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_PlayerGameInputGameLayer__m_processInput_1__pO (this:int) (p_myManager:int) : ML int =
+and j_PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager (this:int) (p_myManager:int) : ML int =
   let this = alloc this in
   let p_myManager = alloc p_myManager in
     let l_myManager = alloc !p_myManager in
     0
-and j_PlayerGameInputGameLayer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_PlayerGameInputGameLayer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

@@ -73,7 +73,7 @@ and j_CaptionAnimation__new_6 (p_animationInterface:int) (p_overlayAnimationInte
 and j_CaptionAnimation__m_nextFrame_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_CaptionAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -81,18 +81,18 @@ and j_CaptionAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) 
     let l_graphics = alloc !p_graphics in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_paintXY_3__hOII (j_CaptionAnimation__uget_animationInterface !this) !l_graphics (ji (jw (!l_x + (j_CaptionAnimation__uget_captionDx !this)))) (ji (jw (!l_y + (j_CaptionAnimation__uget_captionDy !this)))));
+    jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_CaptionAnimation__uget_animationInterface !this) !l_graphics (ji (jw (!l_x + (j_CaptionAnimation__uget_captionDx !this)))) (ji (jw (!l_y + (j_CaptionAnimation__uget_captionDy !this)))));
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintXY_3__hOII (j_CaptionAnimation__uget_overlayAnimationInterface !this) !l_graphics (ji (jw ((ji (jw (!l_x + (j_CaptionAnimation__uget_captionDx !this)))) + (j_CaptionAnimation__uget_dx !this)))) (ji (jw ((ji (jw (!l_y + (j_CaptionAnimation__uget_captionDy !this)))) + (j_CaptionAnimation__uget_dy !this)))));
+      jdrop (jm_paintXY_3__hOII__xGraphics_int_int (j_CaptionAnimation__uget_overlayAnimationInterface !this) !l_graphics (ji (jw ((ji (jw (!l_x + (j_CaptionAnimation__uget_captionDx !this)))) + (j_CaptionAnimation__uget_dx !this)))) (ji (jw ((ji (jw (!l_y + (j_CaptionAnimation__uget_captionDy !this)))) + (j_CaptionAnimation__uget_dy !this)))));
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_CaptionAnimation__m_paintThreedXYZ_4__pOIII (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -102,11 +102,11 @@ and j_CaptionAnimation__m_paintThreedXYZ_4__pOIII (this:int) (p_graphics:int) (p
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
     let l_z = alloc !p_z in
-    jdrop (jm_paintThreedXYZ_4__hOIII (j_CaptionAnimation__uget_animationInterface !this) !l_graphics (ji (jw (!l_x + (j_CaptionAnimation__uget_captionDx !this)))) (ji (jw (!l_y + (j_CaptionAnimation__uget_captionDy !this)))) !l_z);
+    jdrop (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (j_CaptionAnimation__uget_animationInterface !this) !l_graphics (ji (jw (!l_x + (j_CaptionAnimation__uget_captionDx !this)))) (ji (jw (!l_y + (j_CaptionAnimation__uget_captionDy !this)))) !l_z);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_paintThreedXYZ_4__hOIII (j_CaptionAnimation__uget_overlayAnimationInterface !this) !l_graphics (ji (jw ((ji (jw (!l_x + (j_CaptionAnimation__uget_captionDx !this)))) + (j_CaptionAnimation__uget_dx !this)))) (ji (jw ((ji (jw (!l_y + (j_CaptionAnimation__uget_captionDy !this)))) + (j_CaptionAnimation__uget_dy !this)))) !l_z);
+      jdrop (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (j_CaptionAnimation__uget_overlayAnimationInterface !this) !l_graphics (ji (jw ((ji (jw (!l_x + (j_CaptionAnimation__uget_captionDx !this)))) + (j_CaptionAnimation__uget_dx !this)))) (ji (jw ((ji (jw (!l_y + (j_CaptionAnimation__uget_captionDy !this)))) + (j_CaptionAnimation__uget_dy !this)))) !l_z);
       if (!jexc <> 0) then (
         0
       ) else (

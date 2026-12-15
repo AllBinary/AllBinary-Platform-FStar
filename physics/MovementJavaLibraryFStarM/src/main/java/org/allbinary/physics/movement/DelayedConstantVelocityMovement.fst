@@ -57,7 +57,7 @@ and j_DelayedConstantVelocityMovement__new_2 (p_basicDecimal:int) (p_velocityPro
     ) else (
       !this
     )
-and j_DelayedConstantVelocityMovement__m_init_3__pOII (this:int) (p_speedBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
+and j_DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int (this:int) (p_speedBasicDecimal:int) (p_angle:int) (p_otherAngle:int) : ML int =
   let this = alloc this in
   let p_speedBasicDecimal = alloc p_speedBasicDecimal in
   let p_angle = alloc p_angle in
@@ -66,14 +66,14 @@ and j_DelayedConstantVelocityMovement__m_init_3__pOII (this:int) (p_speedBasicDe
     let l_angle = alloc !p_angle in
     let l_otherAngle = alloc !p_otherAngle in
     0
-and j_DelayedConstantVelocityMovement__m_process_1__pO (this:int) (p_layer:int) : ML int =
+and j_DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer (this:int) (p_layer:int) : ML int =
   let this = alloc this in
   let p_layer = alloc p_layer in
   let jres = alloc 0 in
   (try jres := (
     let l_layer = alloc !p_layer in
     (if (jm_isTime_1__hL (j_DelayedConstantVelocityMovement__uget_timeDelayHelper !this) (jgetf_startTime (j_GameTickTimeDelayHelperFactory__s_getInstance_0 ())) <> 0) then (
-      jdrop (j_BasicConstantVelocityMovement__m_process_1__hO !this !l_layer);
+      jdrop (j_BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer !this !l_layer);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))

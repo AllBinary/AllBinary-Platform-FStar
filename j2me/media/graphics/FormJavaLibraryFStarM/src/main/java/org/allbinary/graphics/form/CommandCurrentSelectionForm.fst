@@ -61,7 +61,7 @@ and j_CommandCurrentSelectionForm__init_6 (this:int) (p_title:int) (p_items:int)
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_addAll_1__hA !this !l_items);
+        jdrop (jm_addAll_1__hA__xABCustomItemA !this !l_items);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -84,7 +84,7 @@ and j_CommandCurrentSelectionForm__new_6 (p_title:int) (p_items:int) (p_border:i
     ) else (
       !this
     )
-and j_CommandCurrentSelectionForm__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -92,7 +92,7 @@ and j_CommandCurrentSelectionForm__m_updateMeasurement_1__pO (this:int) (p_graph
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_ScrollCurrentSelectionForm__m_updateMeasurement_1__hO !this !l_graphics);
+      jdrop (j_ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -107,12 +107,12 @@ and j_CommandCurrentSelectionForm__m_initAnimations_0 (this:int) : ML int =
     ) else (
       (
         let l_index = alloc (jr_alen (j_CommandCurrentSelectionForm__uget_selectedAnimationArray !this)) in
-        let jfirst_N75324 = alloc true in
+        let jfirst_N75437 = alloc true in
         (try (
           let rec jloop3 () : ML unit =
             if true then (
               (
-                jfirst_N75324 := false;
+                jfirst_N75437 := false;
                 (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                   raise JBreak
                 ));
@@ -131,12 +131,12 @@ and j_CommandCurrentSelectionForm__m_initAnimations_0 (this:int) : ML int =
       ) else (
         (
           let l_index = alloc (jr_alen (j_CommandCurrentSelectionForm__uget_unSelectedAnimationArray !this)) in
-          let jfirst_N75438 = alloc true in
+          let jfirst_N75551 = alloc true in
           (try (
             let rec jloop4 () : ML unit =
               if true then (
                 (
-                  jfirst_N75438 := false;
+                  jfirst_N75551 := false;
                   (if not ((let jt2 = ji (!l_index - 1) in l_index := jt2; jt2) >= 0) then (
                     raise JBreak
                   ));
@@ -157,18 +157,18 @@ and j_CommandCurrentSelectionForm__m_initAnimations_0 (this:int) : ML int =
         )
       )
     )
-and j_CommandCurrentSelectionForm__m_addAll_1__pA (this:int) (p_items:int) : ML int =
+and j_CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA (this:int) (p_items:int) : ML int =
   let this = alloc this in
   let p_items = alloc p_items in
     let l_items = alloc !p_items in
     (
       let l_index = alloc (jr_alen !l_items) in
-      let jfirst_N75577 = alloc true in
+      let jfirst_N75690 = alloc true in
       (try (
         let rec jloop2 () : ML unit =
           if true then (
             (
-              jfirst_N75577 := false;
+              jfirst_N75690 := false;
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
@@ -187,7 +187,7 @@ and j_CommandCurrentSelectionForm__m_addAll_1__pA (this:int) (p_items:int) : ML 
     ) else (
       0
     )
-and j_CommandCurrentSelectionForm__m_addAt_2__pIO (this:int) (p_index:int) (p_item:int) : ML int =
+and j_CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem (this:int) (p_index:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_item = alloc p_item in
@@ -242,7 +242,7 @@ and j_CommandCurrentSelectionForm__m_addAt_2__pIO (this:int) (p_index:int) (p_it
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CommandCurrentSelectionForm__m_updateAll_2__pOA (this:int) (p_graphics:int) (p_items:int) : ML int =
+and j_CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA (this:int) (p_graphics:int) (p_items:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_items = alloc p_items in
@@ -250,16 +250,16 @@ and j_CommandCurrentSelectionForm__m_updateAll_2__pOA (this:int) (p_graphics:int
     let l_items = alloc !p_items in
     (
       let l_index = alloc (jr_alen !l_items) in
-      let jfirst_N76762 = alloc true in
+      let jfirst_N76875 = alloc true in
       (try (
         let rec jloop2 () : ML unit =
           if true then (
             (
-              jfirst_N76762 := false;
+              jfirst_N76875 := false;
               (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                 raise JBreak
               ));
-              jdrop (jm_preMeasurement_1__hO (jr_aget !l_items !l_index) !l_graphics);
+              jdrop (jm_preMeasurement_1__hO__xGraphics (jr_aget !l_items !l_index) !l_graphics);
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
@@ -278,7 +278,7 @@ and j_CommandCurrentSelectionForm__m_updateAll_2__pOA (this:int) (p_graphics:int
     ) else (
       0
     )
-and j_CommandCurrentSelectionForm__m_updateAt_2__pIO (this:int) (p_index:int) (p_item:int) : ML int =
+and j_CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem (this:int) (p_index:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_item = alloc p_item in
@@ -325,7 +325,7 @@ and j_CommandCurrentSelectionForm__m_updateAt_2__pIO (this:int) (p_index:int) (p
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            jdrop (jm_setBasicColorP_1__hO !l_rectangleAdjustedAnimation !l_selectedButtonColor);
+            jdrop (jm_setBasicColorP_1__hO__xBasicColor !l_rectangleAdjustedAnimation !l_selectedButtonColor);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -350,7 +350,7 @@ and j_CommandCurrentSelectionForm__m_updateAt_2__pIO (this:int) (p_index:int) (p
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            jdrop (jm_setBasicColorP_1__hO !l_rectangleAdjustedAnimation !l_selectedButtonColor);
+            jdrop (jm_setBasicColorP_1__hO__xBasicColor !l_rectangleAdjustedAnimation !l_selectedButtonColor);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -377,7 +377,7 @@ and j_CommandCurrentSelectionForm__m_updateAt_2__pIO (this:int) (p_index:int) (p
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            jdrop (jm_setBasicColorP_1__hO !l_rectangleAdjustedAnimation !l_buttonColor);
+            jdrop (jm_setBasicColorP_1__hO__xBasicColor !l_rectangleAdjustedAnimation !l_buttonColor);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -402,7 +402,7 @@ and j_CommandCurrentSelectionForm__m_updateAt_2__pIO (this:int) (p_index:int) (p
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ));
-            jdrop (jm_setBasicColorP_1__hO !l_rectangleAdjustedAnimation !l_buttonColor);
+            jdrop (jm_setBasicColorP_1__hO__xBasicColor !l_rectangleAdjustedAnimation !l_buttonColor);
             (if (!jexc <> 0) then (
               (jres := 0; raise JRet)
             ))
@@ -426,15 +426,15 @@ and j_CommandCurrentSelectionForm__m_getSelectedCommand_0 (this:int) : ML int =
         (jm_getCommand_0 !l_commandTextItem)
       )
     )
-and j_CommandCurrentSelectionForm__m_append_1__pO (this:int) (p_item:int) : ML int =
+and j_CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem (this:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_item = alloc p_item in
     let l_item = alloc !p_item in
-    let l_result = alloc (j_ScrollCurrentSelectionForm__m_append_1__hO !this !l_item) in
+    let l_result = alloc (j_ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem !this !l_item) in
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_addAt_2__hIO !this !l_result !l_item);
+      jdrop (jm_addAt_2__hIO__xint_ABCustomItem !this !l_result !l_item);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -464,46 +464,46 @@ and j_CommandCurrentSelectionForm__m_deleteAll_0 (this:int) : ML int =
         0
       )
     )
-and j_CommandCurrentSelectionForm__m_insert_2__pIO (this:int) (p_itemNum:int) (p_item:int) : ML int =
+and j_CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem (this:int) (p_itemNum:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_itemNum = alloc p_itemNum in
   let p_item = alloc p_item in
     let l_itemNum = alloc !p_itemNum in
     let l_item = alloc !p_item in
-    jdrop (j_ScrollCurrentSelectionForm__m_insert_2__hIO !this !l_itemNum !l_item);
+    jdrop (j_ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem !this !l_itemNum !l_item);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_CommandCurrentSelectionForm__m_set_2__pIO (this:int) (p_itemNum:int) (p_item:int) : ML int =
+and j_CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem (this:int) (p_itemNum:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_itemNum = alloc p_itemNum in
   let p_item = alloc p_item in
     let l_itemNum = alloc !p_itemNum in
     let l_item = alloc !p_item in
-    jdrop (j_ScrollCurrentSelectionForm__m_set_2__hIO !this !l_itemNum !l_item);
+    jdrop (j_ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem !this !l_itemNum !l_item);
     if (!jexc <> 0) then (
       0
     ) else (
       0
     )
-and j_CommandCurrentSelectionForm__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CommandCurrentSelectionForm__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_process_1__hO (j_CommandCurrentSelectionForm__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_CommandCurrentSelectionForm__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_ScrollCurrentSelectionForm__m_paint_1__hO !this !l_graphics);
+      jdrop (j_ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics !this !l_graphics);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_CommandCurrentSelectionForm__m_paintItem_5__pOIOII (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
+and j_CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_index = alloc p_index in
@@ -515,13 +515,13 @@ and j_CommandCurrentSelectionForm__m_paintItem_5__pOIOII (this:int) (p_graphics:
     let l_item = alloc !p_item in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_paintXY_3__hOII (jr_aget (j_CommandCurrentSelectionForm__uget_selectedAnimationArray !this) !l_index) !l_graphics !l_x !l_y);
+    jdrop (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (j_CommandCurrentSelectionForm__uget_selectedAnimationArray !this) !l_index) !l_graphics !l_x !l_y);
     if (!jexc <> 0) then (
       0
     ) else (
-      (j_ScrollCurrentSelectionForm__m_paintItem_5__hOIOII !this !l_graphics !l_index !l_item !l_x !l_y)
+      (j_ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int !this !l_graphics !l_index !l_item !l_x !l_y)
     )
-and j_CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
+and j_CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int (this:int) (p_graphics:int) (p_index:int) (p_item:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_index = alloc p_index in
@@ -533,10 +533,10 @@ and j_CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII (this:int) (p
     let l_item = alloc !p_item in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_paintXY_3__hOII (jr_aget (j_CommandCurrentSelectionForm__uget_unSelectedAnimationArray !this) !l_index) !l_graphics !l_x !l_y);
+    jdrop (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (j_CommandCurrentSelectionForm__uget_unSelectedAnimationArray !this) !l_index) !l_graphics !l_x !l_y);
     if (!jexc <> 0) then (
       0
     ) else (
-      (j_ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII !this !l_graphics !l_index !l_item !l_x !l_y)
+      (j_ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int !this !l_graphics !l_index !l_item !l_x !l_y)
     )
 

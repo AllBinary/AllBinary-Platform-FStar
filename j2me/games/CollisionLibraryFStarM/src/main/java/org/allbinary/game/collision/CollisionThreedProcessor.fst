@@ -30,7 +30,7 @@ and j_CollisionThreedProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_CollisionThreedProcessor__m_isCollision_2__pOO (this:int) (p_myLayer:int) (p_myLayer2:int) : ML int =
+and j_CollisionThreedProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer (this:int) (p_myLayer:int) (p_myLayer2:int) : ML int =
   let this = alloc this in
   let p_myLayer = alloc p_myLayer in
   let p_myLayer2 = alloc p_myLayer2 in

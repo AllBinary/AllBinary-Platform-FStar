@@ -147,7 +147,7 @@ and j_Layer__m_setVisible_1__pZ (this:int) (p_visible:int) : ML int =
 and j_Layer__m_isVisible_0 (this:int) : ML int =
   let this = alloc this in
     (j_Layer__uget_visible !this)
-and j_Layer__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_Layer__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -199,7 +199,7 @@ and j_Layer__m_setLayerHeight_1__pI (this:int) (p_height:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_Layer__m_toStringAppend_1__pO (this:int) (p_stringBuffer:int) : ML int =
+and j_Layer__m_toStringAppend_1__pO__xStringMaker (this:int) (p_stringBuffer:int) : ML int =
   let this = alloc this in
   let p_stringBuffer = alloc p_stringBuffer in
     let l_stringBuffer = alloc !p_stringBuffer in

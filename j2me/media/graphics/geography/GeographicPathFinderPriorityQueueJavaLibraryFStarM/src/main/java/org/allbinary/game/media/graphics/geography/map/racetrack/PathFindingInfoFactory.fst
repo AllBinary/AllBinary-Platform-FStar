@@ -85,7 +85,7 @@ and j_PathFindingInfoFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA (this:int) (p_geographicMapInterface:int) (p_mapArray:int) : ML int =
+and j_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA (this:int) (p_geographicMapInterface:int) (p_mapArray:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_mapArray = alloc p_mapArray in
@@ -99,11 +99,11 @@ and j_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA (this:int) (p_
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_init_3__hOOA !this !l_geographicMapInterface !l_pathFindingInfo !l_mapArray);
+        jdrop (jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA !this !l_geographicMapInterface !l_pathFindingInfo !l_mapArray);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_init_1__hO (j_PathFindingInfoFactory__uget_pathFinder !this) !l_geographicMapInterface);
+          jdrop (jm_init_1__hO__xBasicGeographicMap (j_PathFindingInfoFactory__uget_pathFinder !this) !l_geographicMapInterface);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -117,7 +117,7 @@ and j_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA (this:int) (p_
         )
       )
     )
-and j_PathFindingInfoFactory__m_init_3__pOOA (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_mapArray:int) : ML int =
+and j_PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_mapArray:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_pathFindingInfo = alloc p_pathFindingInfo in
@@ -125,18 +125,18 @@ and j_PathFindingInfoFactory__m_init_3__pOOA (this:int) (p_geographicMapInterfac
     let l_geographicMapInterface = alloc !p_geographicMapInterface in
     let l_pathFindingInfo = alloc !p_pathFindingInfo in
     let l_mapArray = alloc !p_mapArray in
-    jdrop (j_BasePathFindingInfoFactory__m_init_3__hOOA !this !l_geographicMapInterface !l_pathFindingInfo !l_mapArray);
+    jdrop (j_BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA !this !l_geographicMapInterface !l_pathFindingInfo !l_mapArray);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_buildPathFindingNodes_3__hOOA !this !l_geographicMapInterface !l_pathFindingInfo !l_mapArray);
+      jdrop (jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA !this !l_geographicMapInterface !l_pathFindingInfo !l_mapArray);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_mapArray:int) (p_cellPosition:int) : ML int =
+and j_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_mapArray:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_pathFindingInfo = alloc p_pathFindingInfo in
@@ -147,7 +147,7 @@ and j_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO (t
     let l_mapArray = alloc !p_mapArray in
     let l_cellPosition = alloc !p_cellPosition in
     0
-and j_PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_mapArray:int) : ML int =
+and j_PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA (this:int) (p_geographicMapInterface:int) (p_pathFindingInfo:int) (p_mapArray:int) : ML int =
   let this = alloc this in
   let p_geographicMapInterface = alloc p_geographicMapInterface in
   let p_pathFindingInfo = alloc p_pathFindingInfo in

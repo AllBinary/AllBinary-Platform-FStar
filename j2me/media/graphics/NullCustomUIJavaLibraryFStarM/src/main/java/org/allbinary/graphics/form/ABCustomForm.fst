@@ -76,19 +76,19 @@ and j_ABCustomForm__m_delete_1__pI (this:int) (p_itemNum:int) : ML int =
   let p_itemNum = alloc p_itemNum in
     let l_itemNum = alloc !p_itemNum in
     0
-and j_ABCustomForm__m_append_1__pO (this:int) (p_item:int) : ML int =
+and j_ABCustomForm__m_append_1__pO__xABCustomItem (this:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_item = alloc p_item in
     let l_item = alloc !p_item in
     (-1)
-and j_ABCustomForm__m_insert_2__pIO (this:int) (p_itemNum:int) (p_item:int) : ML int =
+and j_ABCustomForm__m_insert_2__pIO__xint_ABCustomItem (this:int) (p_itemNum:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_itemNum = alloc p_itemNum in
   let p_item = alloc p_item in
     let l_itemNum = alloc !p_itemNum in
     let l_item = alloc !p_item in
     0
-and j_ABCustomForm__m_set_2__pIO (this:int) (p_itemNum:int) (p_item:int) : ML int =
+and j_ABCustomForm__m_set_2__pIO__xint_ABCustomItem (this:int) (p_itemNum:int) (p_item:int) : ML int =
   let this = alloc this in
   let p_itemNum = alloc p_itemNum in
   let p_item = alloc p_item in
@@ -108,7 +108,7 @@ and j_ABCustomForm__m_getWidth_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_ABCustomForm__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ABCustomForm__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

@@ -53,13 +53,13 @@ and j_AccelerometerSensorUpdateProcessor__m_process_0 (this:int) : ML int =
       0
     ) else (
       (if (jm_isFeature_1__hU (j_Features__s_getInstance_0 ()) (jgetf_ORIENTATION_SENSORS !l_sensorFeatureFactory) <> 0) then (
-        jdrop (jm_setCompleteMotionGestureInputEventListener_1__hO (j_AccelerometerSensorFactory__s_getInstance_0 ()) (j_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 ()));
+        jdrop (jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener (j_AccelerometerSensorFactory__s_getInstance_0 ()) (j_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 ()));
         (if (!jexc <> 0) then (
           (jres := 0; raise JRet)
         ))
       ) else (
         (if (jm_isFeature_1__hU (j_Features__s_getInstance_0 ()) (jgetf_SIMULATED_ORIENTATION_SENSORS !l_sensorFeatureFactory) <> 0) then (
-          jdrop (jm_setCompleteMotionGestureInputEventListener_1__hO (j_AccelerometerSensorFactory__s_getInstance_0 ()) (j_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 ()));
+          jdrop (jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener (j_AccelerometerSensorFactory__s_getInstance_0 ()) (j_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 ()));
           (if (!jexc <> 0) then (
             (jres := 0; raise JRet)
           ))

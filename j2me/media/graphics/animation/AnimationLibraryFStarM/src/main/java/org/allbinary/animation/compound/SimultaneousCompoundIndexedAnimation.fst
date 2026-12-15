@@ -137,7 +137,7 @@ and j_SimultaneousCompoundIndexedAnimation__m_previousFrame_0 (this:int) : ML in
     ) else (
       0
     )
-and j_SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA (this:int) (p_sequence:int) : ML int =
+and j_SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA (this:int) (p_sequence:int) : ML int =
   let this = alloc this in
   let p_sequence = alloc p_sequence in
     let l_sequence = alloc !p_sequence in
@@ -173,7 +173,7 @@ and j_SimultaneousCompoundIndexedAnimation__m_nextFrame_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -196,7 +196,7 @@ and j_SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII (this:int) (p_grap
               (if not (!l_index < !l_size) then (
                 raise JBreak
               ));
-              jdrop (jm_paintXY_3__hOII (jr_aget (j_SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray !this) !l_index) !l_graphics !l_x !l_y);
+              jdrop (jm_paintXY_3__hOII__xGraphics_int_int (jr_aget (j_SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray !this) !l_index) !l_graphics !l_x !l_y);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -211,7 +211,7 @@ and j_SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII (this:int) (p_grap
     ) else (
       0
     )
-and j_SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
+and j_SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) (p_z:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -236,7 +236,7 @@ and j_SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII (this:int)
               (if not (!l_index < !l_size) then (
                 raise JBreak
               ));
-              jdrop (jm_paintThreedXYZ_4__hOIII (jr_aget (j_SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray !this) !l_index) !l_graphics !l_x !l_y !l_z);
+              jdrop (jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int (jr_aget (j_SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray !this) !l_index) !l_graphics !l_x !l_y !l_z);
               (if (!jexc <> 0) then (
                 raise JBreak
               ))
@@ -254,7 +254,7 @@ and j_SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII (this:int)
 and j_SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0 (this:int) : ML int =
   let this = alloc this in
     (j_SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray !this)
-and j_SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA (this:int) (p_animationInterfaceArray:int) : ML int =
+and j_SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA (this:int) (p_animationInterfaceArray:int) : ML int =
   let this = alloc this in
   let p_animationInterfaceArray = alloc p_animationInterfaceArray in
     let l_animationInterfaceArray = alloc !p_animationInterfaceArray in

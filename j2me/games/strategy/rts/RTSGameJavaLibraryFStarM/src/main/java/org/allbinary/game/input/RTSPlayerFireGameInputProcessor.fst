@@ -48,13 +48,13 @@ and j_RTSPlayerFireGameInputProcessor__new_1 (p_rtsPlayerGameInput:int) : ML int
     ) else (
       !this
     )
-and j_RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) : ML int =
+and j_RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent (this:int) (p_allbinaryLayerManager:int) (p_gameKeyEvent:int) : ML int =
   let this = alloc this in
   let p_allbinaryLayerManager = alloc p_allbinaryLayerManager in
   let p_gameKeyEvent = alloc p_gameKeyEvent in
     let l_allbinaryLayerManager = alloc !p_allbinaryLayerManager in
     let l_gameKeyEvent = alloc !p_gameKeyEvent in
-    jdrop (jm_addForRemoval_1__hO (j_RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput !this) !l_gameKeyEvent);
+    jdrop (jm_addForRemoval_1__hO__xGameKeyEvent (j_RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput !this) !l_gameKeyEvent);
     if (!jexc <> 0) then (
       0
     ) else (

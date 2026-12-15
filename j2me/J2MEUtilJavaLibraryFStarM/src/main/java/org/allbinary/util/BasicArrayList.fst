@@ -56,7 +56,7 @@ and j_BasicArrayList__new_1 (p_objectArray:int) : ML int =
     ) else (
       !this
     )
-and j_BasicArrayList__m_addAt_2__pIO (this:int) (p_index:int) (p_element:int) : ML int =
+and j_BasicArrayList__m_addAt_2__pIO__xint_Any (this:int) (p_index:int) (p_element:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_element = alloc p_element in
@@ -109,7 +109,7 @@ and j_BasicArrayList__m_addAt_2__pIO (this:int) (p_index:int) (p_element:int) : 
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicArrayList__m_add_1__pO (this:int) (p_anyType:int) : ML int =
+and j_BasicArrayList__m_add_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
@@ -176,7 +176,7 @@ and j_BasicArrayList__m_removeAt_1__pI (this:int) (p_index:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicArrayList__m_remove_1__pO (this:int) (p_anyType:int) : ML int =
+and j_BasicArrayList__m_remove_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let jres = alloc 0 in
@@ -262,7 +262,7 @@ and j_BasicArrayList__m_remove_1__pO (this:int) (p_anyType:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicArrayList__m_removeAll2_1__pO (this:int) (p_list:int) : ML int =
+and j_BasicArrayList__m_removeAll2_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -302,7 +302,7 @@ and j_BasicArrayList__m_removeAll2_1__pO (this:int) (p_list:int) : ML int =
         !l_result
       )
     )
-and j_BasicArrayList__m_addAll2_1__pO (this:int) (p_list:int) : ML int =
+and j_BasicArrayList__m_addAll2_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -341,7 +341,7 @@ and j_BasicArrayList__m_addAll2_1__pO (this:int) (p_list:int) : ML int =
         1
       )
     )
-and j_BasicArrayList__m_addAllList_1__pO (this:int) (p_list:int) : ML int =
+and j_BasicArrayList__m_addAllList_1__pO__xBasicArrayList (this:int) (p_list:int) : ML int =
   let this = alloc this in
   let p_list = alloc p_list in
     let l_list = alloc !p_list in
@@ -349,9 +349,9 @@ and j_BasicArrayList__m_addAllList_1__pO (this:int) (p_list:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      (jm_addAll_1__hA !this !l_newObjectArray)
+      (jm_addAll_1__hA__xAnyA !this !l_newObjectArray)
     )
-and j_BasicArrayList__m_addAll_1__pA (this:int) (p_newObjectArray:int) : ML int =
+and j_BasicArrayList__m_addAll_1__pA__xAnyA (this:int) (p_newObjectArray:int) : ML int =
   let this = alloc this in
   let p_newObjectArray = alloc p_newObjectArray in
     let l_newObjectArray = alloc !p_newObjectArray in
@@ -402,7 +402,7 @@ and j_BasicArrayList__m_trimToSize_0 (this:int) : ML int =
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicArrayList__m_indexOf_1__pO (this:int) (p_anyType:int) : ML int =
+and j_BasicArrayList__m_indexOf_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let jres = alloc 0 in
@@ -466,7 +466,7 @@ and j_BasicArrayList__m_indexOf_1__pO (this:int) (p_anyType:int) : ML int =
     (-1)
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicArrayList__m_lastIndexOf_1__pO (this:int) (p_anyType:int) : ML int =
+and j_BasicArrayList__m_lastIndexOf_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
   let jres = alloc 0 in
@@ -565,7 +565,7 @@ and j_BasicArrayList__m_get_1__pI (this:int) (p_index:int) : ML int =
     (jr_aget (j_BasicArrayList__uget_objectArray !this) !l_index)
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicArrayList__m_set_2__pIO (this:int) (p_index:int) (p_element:int) : ML int =
+and j_BasicArrayList__m_set_2__pIO__xint_Any (this:int) (p_index:int) (p_element:int) : ML int =
   let this = alloc this in
   let p_index = alloc p_index in
   let p_element = alloc p_element in
@@ -650,15 +650,15 @@ and j_BasicArrayList__m_size_0 (this:int) : ML int =
 and j_BasicArrayList__m_isEmpty_0 (this:int) : ML int =
   let this = alloc this in
     (if ((j_BasicArrayList__uget_currentIndex !this) = 0) then 1 else 0)
-and j_BasicArrayList__m_contains_1__pO (this:int) (p_anyType:int) : ML int =
+and j_BasicArrayList__m_contains_1__pO__xAny (this:int) (p_anyType:int) : ML int =
   let this = alloc this in
   let p_anyType = alloc p_anyType in
     let l_anyType = alloc !p_anyType in
-    (if ((jm_indexOf_1__hO !this !l_anyType) >= 0) then 1 else 0)
+    (if ((jm_indexOf_1__hO__xAny !this !l_anyType) >= 0) then 1 else 0)
 and j_BasicArrayList__m_toArray_0 (this:int) : ML int =
   let this = alloc this in
     (jm_copyOf_2__hAI (j_BasicArrayList__uget_arrayUtil !this) (j_BasicArrayList__uget_objectArray !this) (j_BasicArrayList__uget_currentIndex !this))
-and j_BasicArrayList__m_toArrayType_1__pA (this:int) (p_objectArray:int) : ML int =
+and j_BasicArrayList__m_toArrayType_1__pA__xAnyA (this:int) (p_objectArray:int) : ML int =
   let this = alloc this in
   let p_objectArray = alloc p_objectArray in
   let jres = alloc 0 in
@@ -711,7 +711,7 @@ and j_BasicArrayList__m_clone_0 (this:int) : ML int =
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_add_1__hO !l_list !l_anyType);
+                  jdrop (jm_add_1__hO__xAny !l_list !l_anyType);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))

@@ -67,7 +67,7 @@ and j_PrimaryWaypointHelper__new_0 () : ML int =
 and j_PrimaryWaypointHelper__m_getWaypointLayer_0 (this:int) : ML int =
   let this = alloc this in
     (j_PrimaryWaypointHelper__uget_waypointLayer !this)
-and j_PrimaryWaypointHelper__m_setWaypointLayer_1__pO (this:int) (p_waypointLayer:int) : ML int =
+and j_PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer (this:int) (p_waypointLayer:int) : ML int =
   let this = alloc this in
   let p_waypointLayer = alloc p_waypointLayer in
     let l_waypointLayer = alloc !p_waypointLayer in

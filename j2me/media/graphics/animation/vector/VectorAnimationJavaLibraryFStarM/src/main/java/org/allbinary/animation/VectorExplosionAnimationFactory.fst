@@ -50,7 +50,7 @@ and j_VectorExplosionAnimationFactory__init_2 (this:int) (p_basicColor:int) (p_a
     ) else (
       jdrop (j_VectorExplosionAnimationFactory__initFields !this);
       jdrop (j_VectorExplosionAnimationFactory__uset_animationBehaviorFactory !this !l_animationBehaviorFactory);
-      jdrop (jm_setBasicColorP_1__hO !this !l_basicColor);
+      jdrop (jm_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -68,7 +68,7 @@ and j_VectorExplosionAnimationFactory__new_2 (p_basicColor:int) (p_animationBeha
     ) else (
       !this
     )
-and j_VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO (this:int) (p_animationInterface:int) : ML int =
+and j_VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation (this:int) (p_animationInterface:int) : ML int =
   let this = alloc this in
   let p_animationInterface = alloc p_animationInterface in
     let l_animationInterface = alloc !p_animationInterface in
@@ -89,7 +89,7 @@ and j_VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO (this:int) (
         )
       )
     )
-and j_VectorExplosionAnimationFactory__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in

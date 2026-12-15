@@ -63,7 +63,7 @@ and j_ShaderInitializer__new_0 () : ML int =
 and j_ShaderInitializer__s_getInstance_0 () : ML int =
     jdrop (j_ShaderInitializer__clinit ());
     (j_ShaderInitializer__sget_instance ())
-and j_ShaderInitializer__m_init_3__pOAA (this:int) (p_gl:int) (p_shader:int) (p_attributeArray:int) : ML int =
+and j_ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA (this:int) (p_gl:int) (p_shader:int) (p_attributeArray:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_shader = alloc p_shader in

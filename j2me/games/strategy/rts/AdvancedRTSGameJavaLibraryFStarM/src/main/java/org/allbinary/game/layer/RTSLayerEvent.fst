@@ -79,7 +79,7 @@ and j_RTSLayerEvent__m_toString_0 (this:int) : ML int =
 and j_RTSLayerEvent__m_getRtsLayer_0 (this:int) : ML int =
   let this = alloc this in
     (j_RTSLayerEvent__uget_rtsLayer !this)
-and j_RTSLayerEvent__m_setRtsLayer_1__pO (this:int) (p_rtsLayer:int) : ML int =
+and j_RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface (this:int) (p_rtsLayer:int) : ML int =
   let this = alloc this in
   let p_rtsLayer = alloc p_rtsLayer in
     let l_rtsLayer = alloc !p_rtsLayer in

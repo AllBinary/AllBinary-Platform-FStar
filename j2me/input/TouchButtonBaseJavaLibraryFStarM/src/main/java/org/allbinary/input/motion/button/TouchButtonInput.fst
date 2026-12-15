@@ -82,7 +82,7 @@ and j_TouchButtonInput__new_2 (p_id:int) (p_name:int) : ML int =
     ) else (
       !this
     )
-and j_TouchButtonInput__m_update_1__pO (this:int) (p_inputToGameKeyMapping:int) : ML int =
+and j_TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping (this:int) (p_inputToGameKeyMapping:int) : ML int =
   let this = alloc this in
   let p_inputToGameKeyMapping = alloc p_inputToGameKeyMapping in
   let jres = alloc 0 in

@@ -69,7 +69,7 @@ and j_AllBinaryLayerManager__new_0 () : ML int =
 and j_AllBinaryLayerManager__m_getLayerProcessorArray_0 (this:int) : ML int =
   let this = alloc this in
     (j_AllBinaryLayerManager__uget_basicLayerProcessorArray !this)
-and j_AllBinaryLayerManager__m_setLayerProcessorArray_1__pA (this:int) (p_layerProcessorArray:int) : ML int =
+and j_AllBinaryLayerManager__m_setLayerProcessorArray_1__pA__xLayerProcessorA (this:int) (p_layerProcessorArray:int) : ML int =
   let this = alloc this in
   let p_layerProcessorArray = alloc p_layerProcessorArray in
     let l_layerProcessorArray = alloc !p_layerProcessorArray in
@@ -80,15 +80,15 @@ and j_AllBinaryLayerManager__m_log_0 (this:int) : ML int =
     let l_size = alloc (jr_alen (j_AllBinaryLayerManager__uget_basicLayerProcessorArray !this)) in
     (
       let l_index = alloc 0 in
-      let jfirst_N70008 = alloc true in
+      let jfirst_N70023 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N70008 then (
+              (if not !jfirst_N70023 then (
                 l_index := (ji (jw (!l_index + 1)))
               ));
-              jfirst_N70008 := false;
+              jfirst_N70023 := false;
               (if not (!l_index < !l_size) then (
                 raise JBreak
               ));
@@ -107,18 +107,18 @@ and j_AllBinaryLayerManager__m_log_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_AllBinaryLayerManager__m_append_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_AllBinaryLayerManager__m_append_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let jres = alloc 0 in
   (try jres := (
     let l_layerInterface = alloc !p_layerInterface in
-    (if ((jm_contains_1__hO !this !l_layerInterface) = 0) then (
-      jdrop (jm_appendProcessors_1__hO !this !l_layerInterface);
+    (if ((jm_contains_1__hO__xAllBinaryLayer !this !l_layerInterface) = 0) then (
+      jdrop (jm_appendProcessors_1__hO__xAllBinaryLayer !this !l_layerInterface);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (j_LayerManager__m_append_1__hO !this !l_layerInterface);
+      jdrop (j_LayerManager__m_append_1__hO__xAllBinaryLayer !this !l_layerInterface);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -126,7 +126,7 @@ and j_AllBinaryLayerManager__m_append_1__pO (this:int) (p_layerInterface:int) : 
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AllBinaryLayerManager__m_appendAt_2__pOI (this:int) (p_layerInterface:int) (p_index:int) : ML int =
+and j_AllBinaryLayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int (this:int) (p_layerInterface:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let p_index = alloc p_index in
@@ -134,12 +134,12 @@ and j_AllBinaryLayerManager__m_appendAt_2__pOI (this:int) (p_layerInterface:int)
   (try jres := (
     let l_layerInterface = alloc !p_layerInterface in
     let l_index = alloc !p_index in
-    (if ((jm_contains_1__hO !this !l_layerInterface) = 0) then (
-      jdrop (jm_appendProcessors_1__hO !this !l_layerInterface);
+    (if ((jm_contains_1__hO__xAllBinaryLayer !this !l_layerInterface) = 0) then (
+      jdrop (jm_appendProcessors_1__hO__xAllBinaryLayer !this !l_layerInterface);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
-      jdrop (j_LayerManager__m_appendAt_2__hOI !this !l_layerInterface !l_index);
+      jdrop (j_LayerManager__m_appendAt_2__hOI__xAllBinaryLayer_int !this !l_layerInterface !l_index);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -147,11 +147,11 @@ and j_AllBinaryLayerManager__m_appendAt_2__pOI (this:int) (p_layerInterface:int)
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AllBinaryLayerManager__m_appendProcessors_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_AllBinaryLayerManager__m_appendProcessors_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
-    jdrop (jm_setLayerInterface_1__hO (j_AllBinaryLayerManager__uget_createLayerManagerEvent !this) !l_layerInterface);
+    jdrop (jm_setLayerInterface_1__hO__xAllBinaryLayer (j_AllBinaryLayerManager__uget_createLayerManagerEvent !this) !l_layerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -162,12 +162,12 @@ and j_AllBinaryLayerManager__m_appendProcessors_1__pO (this:int) (p_layerInterfa
         let l_layerProcessorInterface = alloc 0 in
         (
           let l_index = alloc (jr_alen (j_AllBinaryLayerManager__uget_basicLayerProcessorArray !this)) in
-          let jfirst_N70619 = alloc true in
+          let jfirst_N70634 = alloc true in
           (try (
             let rec jloop2 () : ML unit =
               if true then (
                 (
-                  jfirst_N70619 := false;
+                  jfirst_N70634 := false;
                   (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                     raise JBreak
                   ));
@@ -175,8 +175,8 @@ and j_AllBinaryLayerManager__m_appendProcessors_1__pO (this:int) (p_layerInterfa
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  (if (jm_isProcessorLayer_1__hO !l_layerProcessorInterface !l_layerInterface <> 0) then (
-                    jdrop (jm_append_1__hO (jm_getLayerManager_0 !l_layerProcessorInterface) !l_layerInterface);
+                  (if (jm_isProcessorLayer_1__hO__xAllBinaryLayer !l_layerProcessorInterface !l_layerInterface <> 0) then (
+                    jdrop (jm_append_1__hO__xAllBinaryLayer (jm_getLayerManager_0 !l_layerProcessorInterface) !l_layerInterface);
                     (if (!jexc <> 0) then (
                       raise JBreak
                     ))
@@ -194,11 +194,11 @@ and j_AllBinaryLayerManager__m_appendProcessors_1__pO (this:int) (p_layerInterfa
         )
       )
     )
-and j_AllBinaryLayerManager__m_remove_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_AllBinaryLayerManager__m_remove_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in
-    jdrop (jm_setLayerInterface_1__hO (j_AllBinaryLayerManager__uget_deleteLayerManagerEvent !this) !l_layerInterface);
+    jdrop (jm_setLayerInterface_1__hO__xAllBinaryLayer (j_AllBinaryLayerManager__uget_deleteLayerManagerEvent !this) !l_layerInterface);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -209,12 +209,12 @@ and j_AllBinaryLayerManager__m_remove_1__pO (this:int) (p_layerInterface:int) : 
         let l_layerProcessorInterface = alloc 0 in
         (
           let l_index = alloc (jr_alen (j_AllBinaryLayerManager__uget_basicLayerProcessorArray !this)) in
-          let jfirst_N70987 = alloc true in
+          let jfirst_N71002 = alloc true in
           (try (
             let rec jloop2 () : ML unit =
               if true then (
                 (
-                  jfirst_N70987 := false;
+                  jfirst_N71002 := false;
                   (if not ((let jt1 = ji (!l_index - 1) in l_index := jt1; jt1) >= 0) then (
                     raise JBreak
                   ));
@@ -222,7 +222,7 @@ and j_AllBinaryLayerManager__m_remove_1__pO (this:int) (p_layerInterface:int) : 
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ));
-                  jdrop (jm_remove_1__hO (jm_getLayerManager_0 !l_layerProcessorInterface) !l_layerInterface);
+                  jdrop (jm_remove_1__hO__xAllBinaryLayer (jm_getLayerManager_0 !l_layerProcessorInterface) !l_layerInterface);
                   (if (!jexc <> 0) then (
                     raise JBreak
                   ))
@@ -235,7 +235,7 @@ and j_AllBinaryLayerManager__m_remove_1__pO (this:int) (p_layerInterface:int) : 
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (j_LayerManager__m_remove_1__hO !this !l_layerInterface);
+          jdrop (j_LayerManager__m_remove_1__hO__xAllBinaryLayer !this !l_layerInterface);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -250,15 +250,15 @@ and j_AllBinaryLayerManager__m_process_0 (this:int) : ML int =
     let l_size = alloc (jr_alen (j_AllBinaryLayerManager__uget_basicLayerProcessorArray !this)) in
     (
       let l_index = alloc 0 in
-      let jfirst_N71317 = alloc true in
+      let jfirst_N71332 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N71317 then (
+              (if not !jfirst_N71332 then (
                 l_index := (ji (jw (!l_index + 1)))
               ));
-              jfirst_N71317 := false;
+              jfirst_N71332 := false;
               (if not (!l_index < !l_size) then (
                 raise JBreak
               ));
@@ -287,15 +287,15 @@ and j_AllBinaryLayerManager__m_cleanup_0 (this:int) : ML int =
     let l_size = alloc (jr_alen (j_AllBinaryLayerManager__uget_basicLayerProcessorArray !this)) in
     (
       let l_index = alloc 0 in
-      let jfirst_N71574 = alloc true in
+      let jfirst_N71589 = alloc true in
       (try (
         let rec jloop1 () : ML unit =
           if true then (
             (
-              (if not !jfirst_N71574 then (
+              (if not !jfirst_N71589 then (
                 l_index := (ji (jw (!l_index + 1)))
               ));
-              jfirst_N71574 := false;
+              jfirst_N71589 := false;
               (if not (!l_index < !l_size) then (
                 raise JBreak
               ));

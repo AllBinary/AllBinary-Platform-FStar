@@ -53,7 +53,7 @@ and j_GameInputMapping__init_2 (this:int) (p_name:int) (p_gameKey:int) : ML int 
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_setGameKey_1__hO !this !l_gameKey);
+        jdrop (jm_setGameKey_1__hO__xGameKey !this !l_gameKey);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -72,7 +72,7 @@ and j_GameInputMapping__new_2 (p_name:int) (p_gameKey:int) : ML int =
     ) else (
       !this
     )
-and j_GameInputMapping__m_setGameKey_1__pO (this:int) (p_gameKey:int) : ML int =
+and j_GameInputMapping__m_setGameKey_1__pO__xGameKey (this:int) (p_gameKey:int) : ML int =
   let this = alloc this in
   let p_gameKey = alloc p_gameKey in
     let l_gameKey = alloc !p_gameKey in

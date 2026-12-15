@@ -85,14 +85,14 @@ and j_BasicPlayer__m_getControls_0 (this:int) : ML int =
 and j_BasicPlayer__m_close_0 (this:int) : ML int =
   let this = alloc this in
     0
-and j_BasicPlayer__m_addPlayerListener_1__pO (this:int) (p_playerListener:int) : ML int =
+and j_BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener (this:int) (p_playerListener:int) : ML int =
   let this = alloc this in
   let p_playerListener = alloc p_playerListener in
   let jres = alloc 0 in
   (try jres := (
     let l_playerListener = alloc !p_playerListener in
-    (if ((jm_contains_1__hO (j_BasicPlayer__uget_listenersList !this) !l_playerListener) = 0) then (
-      jdrop (jm_add_1__hO (j_BasicPlayer__uget_listenersList !this) !l_playerListener);
+    (if ((jm_contains_1__hO__xPlayerListener (j_BasicPlayer__uget_listenersList !this) !l_playerListener) = 0) then (
+      jdrop (jm_add_1__hO__xPlayerListener (j_BasicPlayer__uget_listenersList !this) !l_playerListener);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -100,11 +100,11 @@ and j_BasicPlayer__m_addPlayerListener_1__pO (this:int) (p_playerListener:int) :
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_BasicPlayer__m_removePlayerListener_1__pO (this:int) (p_playerListener:int) : ML int =
+and j_BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener (this:int) (p_playerListener:int) : ML int =
   let this = alloc this in
   let p_playerListener = alloc p_playerListener in
     let l_playerListener = alloc !p_playerListener in
-    jdrop (jm_remove_1__hO (j_BasicPlayer__uget_listenersList !this) !l_playerListener);
+    jdrop (jm_remove_1__hO__xPlayerListener (j_BasicPlayer__uget_listenersList !this) !l_playerListener);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -128,7 +128,7 @@ and j_BasicPlayer__m_getMediaTime_0 (this:int) : ML int =
 and j_BasicPlayer__m_getTimeBase_0 (this:int) : ML int =
   let this = alloc this in
     (j_BasicPlayer__uget_timeBase !this)
-and j_BasicPlayer__m_setTimeBase_1__pO (this:int) (p_timeBase:int) : ML int =
+and j_BasicPlayer__m_setTimeBase_1__pO__xTimeBase (this:int) (p_timeBase:int) : ML int =
   let this = alloc this in
   let p_timeBase = alloc p_timeBase in
     let l_timeBase = alloc !p_timeBase in

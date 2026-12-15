@@ -81,7 +81,7 @@ and j_AdjustCustomTextAnimation__m_setDy_1__pI (this:int) (p_dy:int) : ML int =
     let l_dy = alloc !p_dy in
     jdrop (j_AdjustCustomTextAnimation__uset_dy !this !l_dy);
     0
-and j_AdjustCustomTextAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_AdjustCustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -89,7 +89,7 @@ and j_AdjustCustomTextAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (
     let l_graphics = alloc !p_graphics in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (j_CustomTextAnimation__m_paintXY_3__hOII !this !l_graphics (ji (jw (!l_x + (j_AdjustCustomTextAnimation__uget_dx !this)))) (ji (jw (!l_y + (j_AdjustCustomTextAnimation__uget_dy !this)))));
+    jdrop (j_CustomTextAnimation__m_paintXY_3__hOII__xGraphics_int_int !this !l_graphics (ji (jw (!l_x + (j_AdjustCustomTextAnimation__uget_dx !this)))) (ji (jw (!l_y + (j_AdjustCustomTextAnimation__uget_dy !this)))));
     if (!jexc <> 0) then (
       0
     ) else (

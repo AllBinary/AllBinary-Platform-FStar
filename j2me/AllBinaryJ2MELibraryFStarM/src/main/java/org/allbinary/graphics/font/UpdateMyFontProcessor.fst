@@ -50,11 +50,11 @@ and j_UpdateMyFontProcessor__new_1 (p_keyValueDrawCharArray:int) : ML int =
     ) else (
       !this
     )
-and j_UpdateMyFontProcessor__m_process_1__pO (this:int) (p_graphics:int) : ML int =
+and j_UpdateMyFontProcessor__m_process_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
-    jdrop (jm_updateMeasurement_1__hO (j_UpdateMyFontProcessor__uget_updateMeasurementProcessor !this) !l_graphics);
+    jdrop (jm_updateMeasurement_1__hO__xGraphics (j_UpdateMyFontProcessor__uget_updateMeasurementProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (

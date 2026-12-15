@@ -105,9 +105,9 @@ and j_AbFileSystem__m_readAsString_1__pS (this:int) (p_fileName:int) : ML int =
     if (!jexc <> 0) then (
       0
     ) else (
-      (jm_readAsString_2__hSA !this !l_fileName !l_bytes)
+      (jm_readAsString_2__hSA__xString_byteA !this !l_fileName !l_bytes)
     )
-and j_AbFileSystem__m_readAsString_2__pSA (this:int) (p_fileName:int) (p_bytes:int) : ML int =
+and j_AbFileSystem__m_readAsString_2__pSA__xString_byteA (this:int) (p_fileName:int) (p_bytes:int) : ML int =
   let this = alloc this in
   let p_fileName = alloc p_fileName in
   let p_bytes = alloc p_bytes in
@@ -128,7 +128,7 @@ and j_AbFileSystem__m_readAsString_2__pSA (this:int) (p_fileName:int) (p_bytes:i
                 raise JBreak
               ));
               l_closeable := !l_idFile;
-              let l_size = alloc (jm_read_1__hA !l_idFile !l_bytes) in
+              let l_size = alloc (jm_read_1__hA__xbyteA !l_idFile !l_bytes) in
               (if (!jexc <> 0) then (
                 raise JBreak
               ));
@@ -151,7 +151,7 @@ and j_AbFileSystem__m_readAsString_2__pSA (this:int) (p_fileName:int) (p_bytes:i
       ));
       let jsave_N70261 = alloc !jexc in
       jexc := 0;
-      jdrop (jm_close_1__hO !this !l_closeable);
+      jdrop (jm_close_1__hO__xAny !this !l_closeable);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -167,7 +167,7 @@ and j_AbFileSystem__m_readAsString_2__pSA (this:int) (p_fileName:int) (p_bytes:i
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_AbFileSystem__m_close_1__pO (this:int) (p_closeable:int) : ML int =
+and j_AbFileSystem__m_close_1__pO__xAny (this:int) (p_closeable:int) : ML int =
   let this = alloc this in
   let p_closeable = alloc p_closeable in
   let jres = alloc 0 in

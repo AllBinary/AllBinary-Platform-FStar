@@ -69,7 +69,7 @@ and j_NoHighScoresFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_NoHighScoresFactory__m_fetchHighScores_2__pOO (this:int) (p_gameInfo:int) (p_highScoresResultsListener:int) : ML int =
+and j_NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener (this:int) (p_gameInfo:int) (p_highScoresResultsListener:int) : ML int =
   let this = alloc this in
   let p_gameInfo = alloc p_gameInfo in
   let p_highScoresResultsListener = alloc p_highScoresResultsListener in

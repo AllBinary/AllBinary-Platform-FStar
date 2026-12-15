@@ -77,7 +77,7 @@ and j_TopViewGameLayerBehavior__m_gravity_0 (this:int) : ML int =
       jdrop (j_TopViewGameLayerBehavior__uset_isFallingWithoutJumpAttempt !this 1)
     ));
     0
-and j_TopViewGameLayerBehavior__m_land_1__pO (this:int) (p_velocityProperties:int) : ML int =
+and j_TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties (this:int) (p_velocityProperties:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
     let l_velocityProperties = alloc !p_velocityProperties in
@@ -99,7 +99,7 @@ and j_TopViewGameLayerBehavior__m_landReset_0 (this:int) : ML int =
     jdrop (j_TopViewGameLayerBehavior__uset_isJumpAction !this 1);
     jdrop (j_TopViewGameLayerBehavior__uset_isJumpOver !this 0);
     0
-and j_TopViewGameLayerBehavior__m_up_4__pOOOI (this:int) (p_velocityProperties:int) (p_acceleration:int) (p_jumpBehavior:int) (p_accelerationMultiplier:int) : ML int =
+and j_TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int (this:int) (p_velocityProperties:int) (p_acceleration:int) (p_jumpBehavior:int) (p_accelerationMultiplier:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
   let p_acceleration = alloc p_acceleration in
@@ -142,7 +142,7 @@ and j_TopViewGameLayerBehavior__m_up_4__pOOOI (this:int) (p_velocityProperties:i
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_TopViewGameLayerBehavior__m_inputFrames_1__pO (this:int) (p_velocityProperties:int) : ML int =
+and j_TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties (this:int) (p_velocityProperties:int) : ML int =
   let this = alloc this in
   let p_velocityProperties = alloc p_velocityProperties in
     let l_velocityProperties = alloc !p_velocityProperties in

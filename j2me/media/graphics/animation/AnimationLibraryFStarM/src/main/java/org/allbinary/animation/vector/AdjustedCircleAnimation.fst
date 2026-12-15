@@ -121,7 +121,7 @@ and j_AdjustedCircleAnimation__m_init_1__pI (this:int) (p_innerWidth:int) : ML i
       jdrop (j_AdjustedCircleAnimation__uset_yAdjustment !this (j_AdjustedCircleAnimation__uget_xAdjustment !this))
     ));
     0
-and j_AdjustedCircleAnimation__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in

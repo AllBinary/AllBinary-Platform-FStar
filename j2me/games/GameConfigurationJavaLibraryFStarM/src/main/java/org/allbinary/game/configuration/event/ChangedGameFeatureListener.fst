@@ -57,9 +57,9 @@ and j_ChangedGameFeatureListener__new_0 () : ML int =
 and j_ChangedGameFeatureListener__s_getInstance_0 () : ML int =
     jdrop (j_ChangedGameFeatureListener__clinit ());
     (j_ChangedGameFeatureListener__sget_gameFeatureListener ())
-and j_ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO (this:int) (p_gameConfiguration:int) : ML int =
+and j_ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration (this:int) (p_gameConfiguration:int) : ML int =
   let this = alloc this in
   let p_gameConfiguration = alloc p_gameConfiguration in
     let l_gameConfiguration = alloc !p_gameConfiguration in
-    (jm_contains_1__hO (j_ChangedGameFeatureListener__uget_list !this) !l_gameConfiguration)
+    (jm_contains_1__hO__xGameConfiguration (j_ChangedGameFeatureListener__uget_list !this) !l_gameConfiguration)
 

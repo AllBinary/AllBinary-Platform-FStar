@@ -45,7 +45,7 @@ and j_CollidableInterfaceLayerProcessor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_CollidableInterfaceLayerProcessor__m_processAt_3__pOOI (this:int) (p_allBinaryLayerManager:int) (p_layerInterface:int) (p_index:int) : ML int =
+and j_CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int (this:int) (p_allBinaryLayerManager:int) (p_layerInterface:int) (p_index:int) : ML int =
   let this = alloc this in
   let p_allBinaryLayerManager = alloc p_allBinaryLayerManager in
   let p_layerInterface = alloc p_layerInterface in
@@ -56,7 +56,7 @@ and j_CollidableInterfaceLayerProcessor__m_processAt_3__pOOI (this:int) (p_allBi
     let l_layerInterface = alloc !p_layerInterface in
     let l_index = alloc !p_index in
     let l_collidableInterfaceCompositeInterface = alloc !l_layerInterface in
-    (if (jm_isCollidable_1__hO (jm_getCollidableInferface_0 !l_collidableInterfaceCompositeInterface) !l_collidableInterfaceCompositeInterface <> 0) then (
+    (if (jm_isCollidable_1__hO__xCollidableCompositeLayer (jm_getCollidableInferface_0 !l_collidableInterfaceCompositeInterface) !l_collidableInterfaceCompositeInterface <> 0) then (
       jdrop (jm_process_3__hUOI (j_AllBinaryCollisionManager__s_getInstance_0 ()) (jm_getLayerManager_0 !this) !l_collidableInterfaceCompositeInterface !l_index);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
@@ -65,7 +65,7 @@ and j_CollidableInterfaceLayerProcessor__m_processAt_3__pOOI (this:int) (p_allBi
     0
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO (this:int) (p_layerInterface:int) : ML int =
+and j_CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer (this:int) (p_layerInterface:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
     let l_layerInterface = alloc !p_layerInterface in

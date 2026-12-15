@@ -63,7 +63,7 @@ and j_LayerDistanceUtil__new_0 () : ML int =
 and j_LayerDistanceUtil__s_getInstance_0 () : ML int =
     jdrop (j_LayerDistanceUtil__clinit ());
     (j_LayerDistanceUtil__sget_instance ())
-and j_LayerDistanceUtil__m_getDistance_2__pOO (this:int) (p_layerInterface:int) (p_layerInterface2:int) : ML int =
+and j_LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer (this:int) (p_layerInterface:int) (p_layerInterface2:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let p_layerInterface2 = alloc p_layerInterface2 in
@@ -80,7 +80,7 @@ and j_LayerDistanceUtil__m_getDistance_2__pOO (this:int) (p_layerInterface:int) 
         (jm_sqrt_1__hI (j_LayerDistanceUtil__uget_mathUtil !this) (ji (jw ((ji (jw (!l_dx * !l_dx))) + (ji (jw (!l_dy * !l_dy)))))))
       )
     )
-and j_LayerDistanceUtil__m_getDistance3D_2__pOO (this:int) (p_layerInterface:int) (p_layerInterface2:int) : ML int =
+and j_LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer (this:int) (p_layerInterface:int) (p_layerInterface2:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let p_layerInterface2 = alloc p_layerInterface2 in
@@ -102,7 +102,7 @@ and j_LayerDistanceUtil__m_getDistance3D_2__pOO (this:int) (p_layerInterface:int
         )
       )
     )
-and j_LayerDistanceUtil__m_getDistanceAt_2__pOO (this:int) (p_layerInterface:int) (p_point:int) : ML int =
+and j_LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint (this:int) (p_layerInterface:int) (p_point:int) : ML int =
   let this = alloc this in
   let p_layerInterface = alloc p_layerInterface in
   let p_point = alloc p_point in

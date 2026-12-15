@@ -160,7 +160,7 @@ and j_BasicGeographicMapCellPositionFactory__m_init_0 (this:int) : ML int =
         )
       )
     )
-and j_BasicGeographicMapCellPositionFactory__m_visit_1__pO (this:int) (p_geographicMapCelPositionFactoryInitVisitorInterface:int) : ML int =
+and j_BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface (this:int) (p_geographicMapCelPositionFactoryInitVisitorInterface:int) : ML int =
   let this = alloc this in
   let p_geographicMapCelPositionFactoryInitVisitorInterface = alloc p_geographicMapCelPositionFactoryInitVisitorInterface in
   let jres = alloc 0 in
@@ -212,7 +212,7 @@ and j_BasicGeographicMapCellPositionFactory__m_visit_1__pO (this:int) (p_geograp
                                     (if (!jexc <> 0) then (
                                       raise JBreak
                                     ));
-                                    jdrop (jm_visit_2__hOO !l_geographicMapCelPositionFactoryInitVisitorInterface !l_tiledLayer !l_cellPosition);
+                                    jdrop (jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition !l_geographicMapCelPositionFactoryInitVisitorInterface !l_tiledLayer !l_cellPosition);
                                     (if (!jexc <> 0) then (
                                       raise JBreak
                                     ))
@@ -272,7 +272,7 @@ and j_BasicGeographicMapCellPositionFactory__m_getAt_2__pII (this:int) (p_i_colu
     let l_i_column = alloc !p_i_column in
     let l_i_row = alloc !p_i_row in
     (jr_aget (jr_aget (j_BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionArray !this) !l_i_row) !l_i_column)
-and j_BasicGeographicMapCellPositionFactory__m_getInstance_1__pO (this:int) (p_anotherMapGeographicMapCellPosition:int) : ML int =
+and j_BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition (this:int) (p_anotherMapGeographicMapCellPosition:int) : ML int =
   let this = alloc this in
   let p_anotherMapGeographicMapCellPosition = alloc p_anotherMapGeographicMapCellPosition in
     let l_anotherMapGeographicMapCellPosition = alloc !p_anotherMapGeographicMapCellPosition in

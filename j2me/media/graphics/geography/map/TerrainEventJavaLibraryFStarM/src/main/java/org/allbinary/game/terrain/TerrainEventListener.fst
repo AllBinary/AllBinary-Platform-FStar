@@ -36,7 +36,7 @@ and j_TerrainEventListener__new_0 () : ML int =
     ) else (
       !this
     )
-and j_TerrainEventListener__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML int =
+and j_TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject (this:int) (p_eventObject:int) : ML int =
   let this = alloc this in
   let p_eventObject = alloc p_eventObject in
     let l_eventObject = alloc !p_eventObject in
@@ -46,7 +46,7 @@ and j_TerrainEventListener__m_onEvent_1__pO (this:int) (p_eventObject:int) : ML 
     ) else (
       0
     )
-and j_TerrainEventListener__m_onTerrainEvent_1__pO (this:int) (p_terrainEvent:int) : ML int =
+and j_TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent (this:int) (p_terrainEvent:int) : ML int =
   let this = alloc this in
   let p_terrainEvent = alloc p_terrainEvent in
     let l_terrainEvent = alloc !p_terrainEvent in
@@ -54,7 +54,7 @@ and j_TerrainEventListener__m_onTerrainEvent_1__pO (this:int) (p_terrainEvent:in
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_add_1__hO (j_TerrainEventListener__uget_list !this) !l_terrainEvent);
+      jdrop (jm_add_1__hO__xTerrainEvent (j_TerrainEventListener__uget_list !this) !l_terrainEvent);
       if (!jexc <> 0) then (
         0
       ) else (

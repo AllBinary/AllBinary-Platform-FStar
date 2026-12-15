@@ -42,7 +42,7 @@ and j_ColorFillBasePaintable__init_1 (this:int) (p_basicColor:int) : ML int =
       0
     ) else (
       jdrop (j_ColorFillBasePaintable__initFields !this);
-      jdrop (jm_setBasicColorP_1__hO !this !l_basicColor);
+      jdrop (jm_setBasicColorP_1__hO__xBasicColor !this !l_basicColor);
       if (!jexc <> 0) then (
         0
       ) else (
@@ -59,7 +59,7 @@ and j_ColorFillBasePaintable__new_1 (p_basicColor:int) : ML int =
     ) else (
       !this
     )
-and j_ColorFillBasePaintable__m_setBasicColorP_1__pO (this:int) (p_basicColor:int) : ML int =
+and j_ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor (this:int) (p_basicColor:int) : ML int =
   let this = alloc this in
   let p_basicColor = alloc p_basicColor in
     let l_basicColor = alloc !p_basicColor in
@@ -82,7 +82,7 @@ and j_ColorFillBasePaintable__m_setColor_1__pI (this:int) (p_color:int) : ML int
     let l_color = alloc !p_color in
     jdrop (j_ColorFillBasePaintable__uset_colorP !this !l_color);
     0
-and j_ColorFillBasePaintable__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_ColorFillBasePaintable__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in

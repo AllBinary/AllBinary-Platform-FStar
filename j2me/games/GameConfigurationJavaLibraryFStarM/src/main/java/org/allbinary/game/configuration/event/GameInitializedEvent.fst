@@ -68,7 +68,7 @@ and j_GameInitializedEvent__m_setLevel_1__pI (this:int) (p_level:int) : ML int =
 and j_GameInitializedEvent__m_getLevel_0 (this:int) : ML int =
   let this = alloc this in
     (j_GameInitializedEvent__uget_level !this)
-and j_GameInitializedEvent__m_setResourceLoadingLevel_1__pO (this:int) (p_resourceLoadingLevel:int) : ML int =
+and j_GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel (this:int) (p_resourceLoadingLevel:int) : ML int =
   let this = alloc this in
   let p_resourceLoadingLevel = alloc p_resourceLoadingLevel in
     let l_resourceLoadingLevel = alloc !p_resourceLoadingLevel in

@@ -85,13 +85,13 @@ and j_TerrainEvent__m_toString_0 (this:int) : ML int =
 and j_TerrainEvent__m_getBasicTerrainInfo_0 (this:int) : ML int =
   let this = alloc this in
     (j_TerrainEvent__uget_basicTerrainInfo !this)
-and j_TerrainEvent__m_setBasicTerrainInfo_1__pO (this:int) (p_basicTerrainInfo:int) : ML int =
+and j_TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo (this:int) (p_basicTerrainInfo:int) : ML int =
   let this = alloc this in
   let p_basicTerrainInfo = alloc p_basicTerrainInfo in
     let l_basicTerrainInfo = alloc !p_basicTerrainInfo in
     jdrop (j_TerrainEvent__uset_basicTerrainInfo !this !l_basicTerrainInfo);
     0
-and j_TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO (this:int) (p_basicTerrainInfo:int) : ML int =
+and j_TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo (this:int) (p_basicTerrainInfo:int) : ML int =
   let this = alloc this in
   let p_basicTerrainInfo = alloc p_basicTerrainInfo in
     let l_basicTerrainInfo = alloc !p_basicTerrainInfo in

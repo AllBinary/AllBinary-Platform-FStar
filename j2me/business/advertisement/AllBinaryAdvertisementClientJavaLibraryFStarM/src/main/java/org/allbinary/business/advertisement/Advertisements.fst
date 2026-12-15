@@ -60,14 +60,14 @@ and j_Advertisements__new_0 () : ML int =
     ) else (
       !this
     )
-and j_Advertisements__m_addPage_1__pO (this:int) (p_advertisementProcessorInterface:int) : ML int =
+and j_Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface (this:int) (p_advertisementProcessorInterface:int) : ML int =
   let this = alloc this in
   let p_advertisementProcessorInterface = alloc p_advertisementProcessorInterface in
   let jres = alloc 0 in
   (try jres := (
     let l_advertisementProcessorInterface = alloc !p_advertisementProcessorInterface in
-    (if ((jm_contains_1__hO (j_Advertisements__uget_pageList !this) !l_advertisementProcessorInterface) = 0) then (
-      jdrop (jm_add_1__hO (j_Advertisements__uget_pageList !this) !l_advertisementProcessorInterface);
+    (if ((jm_contains_1__hO__xAdvertisementProcessorInterface (j_Advertisements__uget_pageList !this) !l_advertisementProcessorInterface) = 0) then (
+      jdrop (jm_add_1__hO__xAdvertisementProcessorInterface (j_Advertisements__uget_pageList !this) !l_advertisementProcessorInterface);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))
@@ -160,14 +160,14 @@ and j_Advertisements__m_stopAllPage_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_Advertisements__m_addBanner_1__pO (this:int) (p_advertisementProcessorInterface:int) : ML int =
+and j_Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface (this:int) (p_advertisementProcessorInterface:int) : ML int =
   let this = alloc this in
   let p_advertisementProcessorInterface = alloc p_advertisementProcessorInterface in
   let jres = alloc 0 in
   (try jres := (
     let l_advertisementProcessorInterface = alloc !p_advertisementProcessorInterface in
-    (if ((jm_contains_1__hO (j_Advertisements__uget_bannerList !this) !l_advertisementProcessorInterface) = 0) then (
-      jdrop (jm_add_1__hO (j_Advertisements__uget_bannerList !this) !l_advertisementProcessorInterface);
+    (if ((jm_contains_1__hO__xAdvertisementProcessorInterface (j_Advertisements__uget_bannerList !this) !l_advertisementProcessorInterface) = 0) then (
+      jdrop (jm_add_1__hO__xAdvertisementProcessorInterface (j_Advertisements__uget_bannerList !this) !l_advertisementProcessorInterface);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ))

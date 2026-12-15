@@ -44,7 +44,7 @@ and j_GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0 () : ML int =
     ) else (
       !this
     )
-and j_GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO (this:int) (p_tiledLayer:int) (p_cellPosition:int) : ML int =
+and j_GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition (this:int) (p_tiledLayer:int) (p_cellPosition:int) : ML int =
   let this = alloc this in
   let p_tiledLayer = alloc p_tiledLayer in
   let p_cellPosition = alloc p_cellPosition in

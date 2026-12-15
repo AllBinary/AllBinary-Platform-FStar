@@ -49,12 +49,12 @@ and j_FixedPoint__new_0 () : ML int =
 and j_FixedPoint__s_getInstance_0 () : ML int =
     jdrop (j_FixedPoint__clinit ());
     (j_FixedPoint__sget_instance ())
-and j_FixedPoint__m_toFixed_1__pD (this:int) (p_val:int) : ML int =
+and j_FixedPoint__m_toFixed_1__pD__xdouble (this:int) (p_val:int) : ML int =
   let this = alloc this in
   let p_val = alloc p_val in
     let l_val = alloc !p_val in
     (jr_d2i (jr_dmul !l_val 4679240012837945344))
-and j_FixedPoint__m_toFixed_1__pD (this:int) (p_val:int) : ML int =
+and j_FixedPoint__m_toFixed_1__pD__xfloat (this:int) (p_val:int) : ML int =
   let this = alloc this in
   let p_val = alloc p_val in
     let l_val = alloc !p_val in

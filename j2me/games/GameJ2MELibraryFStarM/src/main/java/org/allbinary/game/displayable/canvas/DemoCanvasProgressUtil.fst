@@ -48,7 +48,7 @@ and j_DemoCanvasProgressUtil__s_showProgress_1__pO (p_demoCanvas:int) : ML int =
   let p_demoCanvas = alloc p_demoCanvas in
     jdrop (j_DemoCanvasProgressUtil__clinit ());
     let l_demoCanvas = alloc !p_demoCanvas in
-    jdrop (j_DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ !l_demoCanvas 0);
+    jdrop (j_DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean !l_demoCanvas 0);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -80,7 +80,7 @@ and j_DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ (p_
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_setDefaultPaintableInterface_1__hO !l_demoCanvas (j_PaintableComposite__new_1 !l_paintableArray));
+              jdrop (jm_setDefaultPaintableInterface_1__hO__xPaintableComposite !l_demoCanvas (j_PaintableComposite__new_1 !l_paintableArray));
               if (!jexc <> 0) then (
                 0
               ) else (

@@ -64,7 +64,7 @@ and j_KeyValueDrawString__new_2 (p_label:int) (p_x:int) : ML int =
     ) else (
       !this
     )
-and j_KeyValueDrawString__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -80,13 +80,13 @@ and j_KeyValueDrawString__m_updateMeasurement_1__pO (this:int) (p_graphics:int) 
         0
       )
     )
-and j_KeyValueDrawString__m_paint_2__pOI (this:int) (p_graphics:int) (p_y:int) : ML int =
+and j_KeyValueDrawString__m_paint_2__pOI__xGraphics_int (this:int) (p_graphics:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_y = alloc p_y in
     let l_graphics = alloc !p_graphics in
     let l_y = alloc !p_y in
-    jdrop (jm_process_1__hO (j_KeyValueDrawString__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_KeyValueDrawString__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (

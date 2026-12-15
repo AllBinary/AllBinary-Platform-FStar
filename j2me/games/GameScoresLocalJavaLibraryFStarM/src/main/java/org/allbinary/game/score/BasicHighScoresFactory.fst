@@ -69,7 +69,7 @@ and j_BasicHighScoresFactory__new_2 (p_abeClientInformation:int) (p_softwareInfo
     ) else (
       !this
     )
-and j_BasicHighScoresFactory__m_fetchHighScores_2__pOO (this:int) (p_gameInfo:int) (p_highScoresResultsListener:int) : ML int =
+and j_BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener (this:int) (p_gameInfo:int) (p_highScoresResultsListener:int) : ML int =
   let this = alloc this in
   let p_gameInfo = alloc p_gameInfo in
   let p_highScoresResultsListener = alloc p_highScoresResultsListener in
@@ -79,14 +79,14 @@ and j_BasicHighScoresFactory__m_fetchHighScores_2__pOO (this:int) (p_gameInfo:in
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_fetchHighScoresPreload_3__hOOZ !this !l_gameInfo !l_highScoresResultsListener 1);
+      jdrop (jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean !this !l_gameInfo !l_highScoresResultsListener 1);
       if (!jexc <> 0) then (
         0
       ) else (
         0
       )
     )
-and j_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ (this:int) (p_gameInfo:int) (p_highScoresResultsListener:int) (p_preload:int) : ML int =
+and j_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean (this:int) (p_gameInfo:int) (p_highScoresResultsListener:int) (p_preload:int) : ML int =
   let this = alloc this in
   let p_gameInfo = alloc p_gameInfo in
   let p_highScoresResultsListener = alloc p_highScoresResultsListener in

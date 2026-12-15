@@ -79,7 +79,7 @@ and j_CanvasDrawLineString__new_2 (p_x:int) (p_y:int) : ML int =
     ) else (
       !this
     )
-and j_CanvasDrawLineString__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -99,7 +99,7 @@ and j_CanvasDrawLineString__m_updateMeasurement_1__pO (this:int) (p_graphics:int
         )
       )
     )
-and j_CanvasDrawLineString__m_paint_3__pOSI (this:int) (p_graphics:int) (p_string:int) (p_line:int) : ML int =
+and j_CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int (this:int) (p_graphics:int) (p_string:int) (p_line:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_string = alloc p_string in
@@ -107,11 +107,11 @@ and j_CanvasDrawLineString__m_paint_3__pOSI (this:int) (p_graphics:int) (p_strin
     let l_graphics = alloc !p_graphics in
     let l_string = alloc !p_string in
     let l_line = alloc !p_line in
-    jdrop (jm_process_1__hO (j_CanvasDrawLineString__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_CanvasDrawLineString__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (jm_drawCenterString_6__hOSIIII (j_CanvasDrawLineString__uget_drawStringUtil !this) !l_graphics !l_string 0 (jm_length_0 !l_string) (j_CanvasDrawLineString__uget_x !this) (ji (jw ((j_CanvasDrawLineString__uget_y !this) + (ji (jw (!l_line * (j_CanvasDrawLineString__uget_fontHeight !this))))))));
+      jdrop (jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int (j_CanvasDrawLineString__uget_drawStringUtil !this) !l_graphics !l_string 0 (jm_length_0 !l_string) (j_CanvasDrawLineString__uget_x !this) (ji (jw ((j_CanvasDrawLineString__uget_y !this) + (ji (jw (!l_line * (j_CanvasDrawLineString__uget_fontHeight !this))))))));
       if (!jexc <> 0) then (
         0
       ) else (

@@ -58,7 +58,7 @@ and j_ScreenRepaintProcessorFactory__new_0 () : ML int =
     ) else (
       !this
     )
-and j_ScreenRepaintProcessorFactory__m_create_1__pO (this:int) (p_displayable:int) : ML int =
+and j_ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable (this:int) (p_displayable:int) : ML int =
   let this = alloc this in
   let p_displayable = alloc p_displayable in
     let l_displayable = alloc !p_displayable in

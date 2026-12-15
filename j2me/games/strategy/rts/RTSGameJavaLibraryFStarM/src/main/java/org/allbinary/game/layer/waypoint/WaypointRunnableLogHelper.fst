@@ -57,12 +57,12 @@ and j_WaypointRunnableLogHelper__new_0 () : ML int =
 and j_WaypointRunnableLogHelper__s_getInstance_0 () : ML int =
     jdrop (j_WaypointRunnableLogHelper__clinit ());
     (j_WaypointRunnableLogHelper__sget_instance ())
-and j_WaypointRunnableLogHelper__m_start_1__pO (this:int) (p_pathFindingLayerInterface:int) : ML int =
+and j_WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface (this:int) (p_pathFindingLayerInterface:int) : ML int =
   let this = alloc this in
   let p_pathFindingLayerInterface = alloc p_pathFindingLayerInterface in
     let l_pathFindingLayerInterface = alloc !p_pathFindingLayerInterface in
     0
-and j_WaypointRunnableLogHelper__m_end_1__pO (this:int) (p_pathFindingLayerInterface:int) : ML int =
+and j_WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface (this:int) (p_pathFindingLayerInterface:int) : ML int =
   let this = alloc this in
   let p_pathFindingLayerInterface = alloc p_pathFindingLayerInterface in
     let l_pathFindingLayerInterface = alloc !p_pathFindingLayerInterface in

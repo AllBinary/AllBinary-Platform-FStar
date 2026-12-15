@@ -104,7 +104,7 @@ and j_OpenGLUtil__new_0 () : ML int =
 and j_OpenGLUtil__s_getInstance_0 () : ML int =
     jdrop (j_OpenGLUtil__clinit ());
     (j_OpenGLUtil__sget_instance ())
-and j_OpenGLUtil__m_onSurfaceCreated_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let jres = alloc 0 in
@@ -142,7 +142,7 @@ and j_OpenGLUtil__m_onSurfaceCreated_1__pO (this:int) (p_gl:int) : ML int =
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLUtil__m_onSurfaceCreated_2__pOO (this:int) (p_gl:int) (p_loadTextures:int) : ML int =
+and j_OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures (this:int) (p_gl:int) (p_loadTextures:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_loadTextures = alloc p_loadTextures in
@@ -154,11 +154,11 @@ and j_OpenGLUtil__m_onSurfaceCreated_2__pOO (this:int) (p_gl:int) (p_loadTexture
       let rec jloop1 () : ML unit =
         if true then (
           (
-            jdrop (jm_load_1__hO !l_loadTextures !l_gl);
+            jdrop (jm_load_1__hO__xGL10 !l_loadTextures !l_gl);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
-            jdrop (jm_logError_1__hO (j_OpenGLLogUtil__s_getInstance_0 ()) !l_gl);
+            jdrop (jm_logError_1__hO__xGL10 (j_OpenGLLogUtil__s_getInstance_0 ()) !l_gl);
             (if (!jexc <> 0) then (
               raise JBreak
             ));
@@ -183,7 +183,7 @@ and j_OpenGLUtil__m_onSurfaceCreated_2__pOO (this:int) (p_gl:int) (p_loadTexture
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLUtil__m_onSurfaceChanged_2__pOO (this:int) (p_gl:int) (p_graphics:int) : ML int =
+and j_OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics (this:int) (p_gl:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
   let p_graphics = alloc p_graphics in
@@ -206,11 +206,11 @@ and j_OpenGLUtil__m_onSurfaceChanged_2__pOO (this:int) (p_gl:int) (p_graphics:in
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_update_1__hO !l_progressCanvas !l_graphics);
+        jdrop (jm_update_1__hO__xOpenGLESGraphics !l_progressCanvas !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_update_1__hO (j_OpenGLImageCacheFactory__s_getInstance_0 ()) !l_gl);
+          jdrop (jm_update_1__hO__xGL10 (j_OpenGLImageCacheFactory__s_getInstance_0 ()) !l_gl);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -218,7 +218,7 @@ and j_OpenGLUtil__m_onSurfaceChanged_2__pOO (this:int) (p_gl:int) (p_graphics:in
             if (!jexc <> 0) then (
               0
             ) else (
-              jdrop (jm_set_1__hO !this !l_gl);
+              jdrop (jm_set_1__hO__xGL10 !this !l_gl);
               if (!jexc <> 0) then (
                 0
               ) else (
@@ -231,16 +231,16 @@ and j_OpenGLUtil__m_onSurfaceChanged_2__pOO (this:int) (p_gl:int) (p_graphics:in
     )
   ) with | JRet -> () | e -> raise e);
   !jres
-and j_OpenGLUtil__m_addImage_1__pO (this:int) (p_image:int) : ML int =
+and j_OpenGLUtil__m_addImage_1__pO__xImage (this:int) (p_image:int) : ML int =
   let this = alloc this in
   let p_image = alloc p_image in
     let l_image = alloc !p_image in
-    let l_encapsulateImage = alloc (jm_encapsulate_1__hO (j_OpenGLUtil__uget_preResourceImageUtil !this) !l_image) in
+    let l_encapsulateImage = alloc (jm_encapsulate_1__hO__xImage (j_OpenGLUtil__uget_preResourceImageUtil !this) !l_image) in
     if (!jexc <> 0) then (
       0
     ) else (
       if (!l_encapsulateImage <> !l_image) then (
-        jdrop (jm_add_1__hO (j_OpenGLUtil__uget_list !this) !l_encapsulateImage);
+        jdrop (jm_add_1__hO__xImage (j_OpenGLUtil__uget_list !this) !l_encapsulateImage);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -258,14 +258,14 @@ and j_OpenGLUtil__m_clear_0 (this:int) : ML int =
     ) else (
       0
     )
-and j_OpenGLUtil__m_addRunnable_1__pO (this:int) (p_runnable:int) : ML int =
+and j_OpenGLUtil__m_addRunnable_1__pO__xRunnable (this:int) (p_runnable:int) : ML int =
   let this = alloc this in
   let p_runnable = alloc p_runnable in
   let jres = alloc 0 in
   (try jres := (
     let l_runnable = alloc !p_runnable in
-    (if ((jm_contains_1__hO (j_OpenGLUtil__uget_runnableList !this) !l_runnable) = 0) then (
-      jdrop (jm_add_1__hO (j_OpenGLUtil__uget_runnableList !this) !l_runnable);
+    (if ((jm_contains_1__hO__xRunnable (j_OpenGLUtil__uget_runnableList !this) !l_runnable) = 0) then (
+      jdrop (jm_add_1__hO__xRunnable (j_OpenGLUtil__uget_runnableList !this) !l_runnable);
       (if (!jexc <> 0) then (
         (jres := 0; raise JRet)
       ));
@@ -286,15 +286,15 @@ and j_OpenGLUtil__m_processRunnables_0 (this:int) : ML int =
     ) else (
       (
         let l_index = alloc 0 in
-        let jfirst_N88818 = alloc true in
+        let jfirst_N88931 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N88818 then (
+                (if not !jfirst_N88931 then (
                   l_index := (ji (jw (!l_index + 1)))
                 ));
-                jfirst_N88818 := false;
+                jfirst_N88931 := false;
                 (if not (!l_index < !l_size) then (
                   raise JBreak
                 ));
@@ -323,7 +323,7 @@ and j_OpenGLUtil__m_processRunnables_0 (this:int) : ML int =
         )
       )
     )
-and j_OpenGLUtil__m_set_1__pO (this:int) (p_gl:int) : ML int =
+and j_OpenGLUtil__m_set_1__pO__xGL10 (this:int) (p_gl:int) : ML int =
   let this = alloc this in
   let p_gl = alloc p_gl in
     let l_gl = alloc !p_gl in
@@ -334,15 +334,15 @@ and j_OpenGLUtil__m_set_1__pO (this:int) (p_gl:int) : ML int =
       let l_image = alloc 0 in
       (
         let l_index2 = alloc 0 in
-        let jfirst_N89117 = alloc true in
+        let jfirst_N89230 = alloc true in
         (try (
           let rec jloop1 () : ML unit =
             if true then (
               (
-                (if not !jfirst_N89117 then (
+                (if not !jfirst_N89230 then (
                   l_index2 := (ji (jw (!l_index2 + 1)))
                 ));
-                jfirst_N89117 := false;
+                jfirst_N89230 := false;
                 (if not (!l_index2 < !l_size) then (
                   raise JBreak
                 ));
@@ -350,7 +350,7 @@ and j_OpenGLUtil__m_set_1__pO (this:int) (p_gl:int) : ML int =
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ));
-                jdrop (jm_set_1__hO !l_image !l_gl);
+                jdrop (jm_set_1__hO__xGL10 !l_image !l_gl);
                 (if (!jexc <> 0) then (
                   raise JBreak
                 ))

@@ -61,11 +61,11 @@ and j_ImageArrayRotationAnimationPool__new_1 (p_cacheableInterfaceFactoryInterfa
 and j_ImageArrayRotationAnimationPool__s_getInstance_0 () : ML int =
     jdrop (j_ImageArrayRotationAnimationPool__clinit ());
     (j_ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL ())
-and j_ImageArrayRotationAnimationPool__m_remove_1__pO (this:int) (p_key:int) : ML int =
+and j_ImageArrayRotationAnimationPool__m_remove_1__pO__xAny (this:int) (p_key:int) : ML int =
   let this = alloc this in
   let p_key = alloc p_key in
     let l_key = alloc !p_key in
-    let l_cacheableInterface = alloc (j_BasicArrayListResetablePool__m_remove_1__hO !this !l_key) in
+    let l_cacheableInterface = alloc (j_BasicArrayListResetablePool__m_remove_1__hO__xAny !this !l_key) in
     if (!jexc <> 0) then (
       0
     ) else (

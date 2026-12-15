@@ -92,7 +92,7 @@ and j_NumberStringHud__new_6 (p_prependString:int) (p_max:int) (p_location:int) 
     ) else (
       !this
     )
-and j_NumberStringHud__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : ML int =
+and j_NumberStringHud__m_updateMeasurement_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -100,11 +100,11 @@ and j_NumberStringHud__m_updateMeasurement_1__pO (this:int) (p_graphics:int) : M
     if (!jexc <> 0) then (
       0
     ) else (
-      jdrop (j_NumberStringHud__uset_offset !this (ji (jw ((jm_stringWidth_1__hS !l_font (j_NumberStringHud__uget_prependString !this)) + (j_MyFontProcessor__s_defaultCharWidth_1__hO !l_font)))));
+      jdrop (j_NumberStringHud__uset_offset !this (ji (jw ((jm_stringWidth_1__hS !l_font (j_NumberStringHud__uget_prependString !this)) + (j_MyFontProcessor__s_defaultCharWidth_1__hO__xFont !l_font)))));
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (j_BasicHud__m_updateMeasurement_1__hO !this !l_graphics);
+        jdrop (j_BasicHud__m_updateMeasurement_1__hO__xGraphics !this !l_graphics);
         if (!jexc <> 0) then (
           0
         ) else (
@@ -154,7 +154,7 @@ and j_NumberStringHud__m_reduce_1__pI (this:int) (p_value:int) : ML int =
     ) else (
       0
     )
-and j_NumberStringHud__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
+and j_NumberStringHud__m_paint_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
@@ -164,7 +164,7 @@ and j_NumberStringHud__m_paint_1__pO (this:int) (p_graphics:int) : ML int =
     ) else (
       0
     )
-and j_NumberStringHud__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
+and j_NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int (this:int) (p_graphics:int) (p_x:int) (p_y:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
   let p_x = alloc p_x in
@@ -172,7 +172,7 @@ and j_NumberStringHud__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (
     let l_graphics = alloc !p_graphics in
     let l_x = alloc !p_x in
     let l_y = alloc !p_y in
-    jdrop (jm_process_1__hO (j_NumberStringHud__uget_myFontProcessor !this) !l_graphics);
+    jdrop (jm_process_1__hO__xGraphics (j_NumberStringHud__uget_myFontProcessor !this) !l_graphics);
     if (!jexc <> 0) then (
       0
     ) else (
@@ -184,11 +184,11 @@ and j_NumberStringHud__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (
       if (!jexc <> 0) then (
         0
       ) else (
-        jdrop (jm_drawChars_6__hAIIIII !l_graphics !l_charArray 0 !l_len !l_x !l_y 0);
+        jdrop (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int !l_graphics !l_charArray 0 !l_len !l_x !l_y 0);
         if (!jexc <> 0) then (
           0
         ) else (
-          jdrop (jm_drawChars_6__hAIIIII !l_graphics !l_charArray2 0 !l_len2 (ji (jw (!l_x - (j_NumberStringHud__uget_offset !this)))) !l_y 0);
+          jdrop (jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int !l_graphics !l_charArray2 0 !l_len2 (ji (jw (!l_x - (j_NumberStringHud__uget_offset !this)))) !l_y 0);
           if (!jexc <> 0) then (
             0
           ) else (
@@ -197,7 +197,7 @@ and j_NumberStringHud__m_paintXY_3__pOII (this:int) (p_graphics:int) (p_x:int) (
         )
       )
     )
-and j_NumberStringHud__m_paintThreed_1__pO (this:int) (p_graphics:int) : ML int =
+and j_NumberStringHud__m_paintThreed_1__pO__xGraphics (this:int) (p_graphics:int) : ML int =
   let this = alloc this in
   let p_graphics = alloc p_graphics in
     let l_graphics = alloc !p_graphics in
