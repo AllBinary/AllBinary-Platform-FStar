@@ -26,3 +26,14 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/NikhilSwamy_FStar.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/NikhilSwamy_FStar.png" width="310" alt="Nikhil Swamy — F*"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/JuanChen_FStar.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/JuanChen_FStar.png" width="310" alt="Juan Chen — F*"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/CedricFournet_FStar.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/CedricFournet_FStar.png" width="310" alt="Cédric Fournet — F*"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/PierreYvesStrub_FStar.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/PierreYvesStrub_FStar.png" width="310" alt="Pierre-Yves Strub — F*"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/KarthikeyanBhargavan_FStar.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/KarthikeyanBhargavan_FStar.png" width="310" alt="Karthikeyan Bhargavan — F*"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/JeanYang_FStar.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/JeanYang_FStar.png" width="310" alt="Jean Yang — F*"></a>
+<!-- /polyglot-cards -->
